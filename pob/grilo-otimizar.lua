@@ -3027,6 +3027,20 @@ elseif modo == "filtro" then
   local r = {} for _, g in pairs(data.gems) do if ehDanoPrincipal(g) and DISPARO.refazer(g) then r[#r + 1] = g.name end end table.sort(r) print("REFAZER " .. #r .. ": " .. table.concat(r, ", "))
   for _, g in pairs(data.gems) do local t = g.tagString or "" if t:find("Trigger") and not g.grantedEffect.support then
     print((ehDanoPrincipal(g) and "ENTRA " or "fora ") .. g.name .. " | " .. g.gemType .. " | " .. tostring(g.weaponRequirements) .. " | " .. t .. " | tier " .. tostring(g.Tier) .. " | " .. (ehDanoPrincipal(g) and table.concat(armasDaGema(g) or {}, ",") or "")) end end
+elseif modo == "combinar" then -- passo, resto: a segunda via de descoberta, por combinações (grilo-combinar.lua). Não mexe na busca de sempre
+  local X = { DISPARO = DISPARO, ligar = ligar, unicos = unicos, SUPORTES = SUPORTES, LINHAGEM = LINHAGEM, ARMAS = ARMAS, log = log, gravar = gravar, ler = function(c) return json.decode(ler(c)) end, ehp = ehp, faltaAtributos = faltaAtributos,
+    gemaPorNome = gemaPorNome, instancia = instancia, preparar = preparar, rawItem = rawItem, arvoreGulosa = arvoreGulosa, revisar = revisar, combinar = combinar, nosAlocados = nosAlocados, variantesDe = variantesDe, comVariantes = comVariantes, ascNoNivel = ascNoNivel, soquetes = soquetesNoNivel, itensModelo = itensTopoRaros, equipar = equipar, limparArmas = limparArmas, itensArma = itensArma, elementoTags = elementoTags, melhorParte = melhorParte, suportesGulosos = suportesGulosos,
+    acertar = acertarAtributos, nosDaAscensao = nosDaAscensao, otimizar = function(...) return otimizarCandidato(...) end, montarVencedor = montarVencedor, itensTopo = itensTopo, itensTopoRaros = itensTopoRaros, unicosDoEspaco = unicosDoEspaco,
+    habilidades = habilidadesPermitidas, ehDano = ehDanoPrincipal, armasDaGema = armasDaGema, nivelDoTier = nivelDoTier, nivelGema = nivelGema, indiceGrupo = indiceGrupo, pontosNoNivel = pontosNoNivel, linhasDoItem = linhasDoItem,
+    antes = { dps = dps, nota = nota, calcular = calcular, montarGrupo = montarGrupo, reconstruir = reconstruir, topoDoEspaco = topoDoEspaco, melhorUnico = melhorUnico },
+    grupo = function() return grupo end, usarGrupo = function(g) grupo = g end, nivelFim = function(L) if L then NIVEL_FIM = L end return NIVEL_FIM end, obriga = function() return OBRIGA end }
+  X.vida1, X.pegarKeystone, X.CI, X.PORNOME, X.pontosUsados = function(v) VIDA1 = v and true or false end, pegarKeystone, CI, gemaPorNome, pontosUsados
+  function X.trocar(t)
+    dps = t.dps or dps nota = t.nota or nota calcular = t.calcular or calcular montarGrupo = t.montarGrupo or montarGrupo reconstruir = t.reconstruir or reconstruir
+    topoDoEspaco = t.topoDoEspaco or topoDoEspaco melhorUnico = t.melhorUnico or melhorUnico
+  end
+  local ok, erro = xpcall(function() assert(loadfile("grilo-combinar.lua"))(X)[a1](a2, a3, a4, a5, a6, a7, a8) end, debug.traceback)
+  if not ok then log("ERRO", erro) io.stderr:write(tostring(erro), "\n") os.exit(1) end
 elseif modo == "gemas" then exportarGemas(a1)
 elseif modo == "sonda" then
   novoBuild() build.characterLevel = NIVEL_FIM build.characterLevelAutoMode = false

@@ -38,3 +38,7 @@ otimizador/escolhas/_partes/
 /_atualizacao/
 /_anterior/
 PQP-manifesto.json
+
+# Segunda via de descoberta: os cálculos brutos ficam só aqui; vai o resumo do piloto
+/otimizador/combina/*
+!/otimizador/combina/piloto-*.json
