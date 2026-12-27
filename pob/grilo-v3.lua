@@ -296,6 +296,31 @@ function M.testarSolta(classe, asc, arq, saida)
   table.sort(r.testes, function(a, b) return a.ganhoEstimado > b.ganhoEstimado end) while #r.testes > 5 do r.testes[#r.testes] = nil end
   X.gravar(saida, r)
 end
+---------------------------------------------------------------- alternar armas: a primeira mata o chefe, a segunda limpa grupos. Árvore, equipamento e atributos são os mesmos
+function M.conjuntos(classe, asc, arq, arqA, saida)
+  local m = X.ler(arq) M.remontar(classe, asc, m) local cfg = build.configTab.input
+  local function comum() cfg.enemyIsBoss = "None" build.configTab:BuildModList() X.ligar.zerar() D.guardado = {} I.reconstruir() end
+  local antes = cfg.enemyIsBoss local function modo(v) if v then comum() else cfg.enemyIsBoss = antes build.configTab:BuildModList() X.ligar.zerar() D.guardado = {} I.reconstruir() end end
+  modo(true) local o1 = I.calcular(nil) local base = { dps = I.dps(o1), ehp = X.ehp(o1), falta = X.faltaAtributos(o1), req = { o1.ReqStr or 0, o1.ReqDex or 0, o1.ReqInt or 0 } }
+  local usados = {} for _, n in ipairs(m.suportes or {}) do usados[n] = true end for _, n in ipairs(m.suportesDisparo or {}) do usados[n] = true end
+  local por, l = {}, {} for _, e in ipairs(X.habilidades(arqA, asc, true)) do if (e.tags or ""):find("AoE") and e.gema ~= m.spec.gema and e.arma ~= m.spec.arma and e.tipo ~= "Minion" then local p = por[e.arma] or {} por[e.arma] = p if #p < 2 then p[#p + 1] = e l[#l + 1] = e end end end
+  local r = { primeira = { gema = m.spec.gema, arma = m.spec.arma, limpa = base.dps }, testadas = {} }
+  I.P(nil, true)
+  for _, e in ipairs(l) do local ok, erro = pcall(function()
+      local g = data.gems[e.id] X.limparArmas() I.kit(nil, true) X.equipar(X.itensArma(e.arma, X.nivelFim(), X.elementoTags(g.tagString), g.name))
+      for _, it in ipairs((I.kitDe(e.arma, g.name) or {})) do if it.slot:find("Weapon") then X.equipar({ it }) end end
+      if I.INCERTAS[g.name] then I.porAcertos(g.name, 1) end
+      X.montar1(g, {}) X.melhorParte() local lista = build.skillsTab.socketGroupList for _, b in ipairs(m.efeitos or {}) do local gr = D.grupoDe(X.gemaPorNome(b.gema), b.nivelGema or 20) lista[#lista + 1] = gr build.skillsTab:ProcessSocketGroup(gr) end
+      D.guardado = {} I.reconstruir() X.suportesGulosos(5, nil, usados) X.melhorParte() local o = I.calcular(nil) local s = {} for k, x in ipairs(X.grupo().gemList) do if k > 1 then s[#s + 1] = x.gemData.name end end
+      r.testadas[#r.testadas + 1] = { gema = e.gema, arma = e.arma, limpa = I.dps(o), porAcerto = o.AverageDamage, velocidade = o.Speed, ehp = X.ehp(o), falta = X.faltaAtributos(o), espiritoLivre = o.SpiritUnreserved or 0, suportes = s }
+    end) if not ok then X.log("erro conjunto", e.gema, erro) end end
+  modo(false) table.sort(r.testadas, function(a, b) if a.limpa ~= b.limpa then return a.limpa > b.limpa end return a.gema < b.gema end)
+  -- só serve a que funciona com os atributos que a build já tem: ponto de atributo e equipamento não mudam ao trocar de arma
+  for _, x in ipairs(r.testadas) do if x.falta <= 0.01 and x.espiritoLivre >= 0 then r.segunda = x break end end
+  r.ganho = r.segunda and r.segunda.limpa / max(1, base.dps) or nil r.vale = r.ganho and r.ganho >= 1.1 or false
+  X.gravar(saida, r)
+end
+
 ---------------------------------------------------------------- a ficha de combate: o que motor/luta.js precisa para simular a luta
 function M.combate(classe, asc, arq, saida)
   local m = X.ler(arq) local o = M.remontar(classe, asc, m) local p, d = P(), nil if p and p.grupo then d = I.medirDisparo(nil) end

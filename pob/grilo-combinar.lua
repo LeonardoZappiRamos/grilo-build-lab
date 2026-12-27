@@ -655,5 +655,5 @@ end
 -- a busca em etapas, as joias e a ficha de combate moram em grilo-v3.lua
 assert(loadfile("grilo-v3.lua"))(X, M, { P = function(v, muda) if muda then P = v end return P end, palco = palco, calcular = calcular, dps = dps, bruto = bruto, nota = nota, reconstruir = reconstruir, regra = itensDeRegra, armasUnicas = armasUnicas,
   pino = pino, vaga = vaga, porPacote = porPacote, valendo = valendo, semRecarga = semRecarga, gatilhos = gatilhos, INCERTAS = INCERTAS, porAcertos = porAcertos, A0 = A0, usoReal = usoReal, sustenta = sustenta, medirDisparo = medirDisparo,
-  achar = achar, indiceDe = indiceDe, grupoGatilho = grupoGatilho, kit = function(v, muda) if muda then KIT = v end return KIT end, arvoreMedia = arvoreMedia, ROLA = ROLA, FRASCO = FRASCO, taxaReal = taxaReal, PORNOME = PORNOME, magias = magias, condicao = condicao, REGRAS = REGRAS, armar = armar, itemDe = itemDe })
+  achar = achar, indiceDe = indiceDe, grupoGatilho = grupoGatilho, kit = function(v, muda) if muda then KIT = v end return KIT end, kitDe = kitDe, arvoreMedia = arvoreMedia, ROLA = ROLA, FRASCO = FRASCO, taxaReal = taxaReal, PORNOME = PORNOME, magias = magias, condicao = condicao, REGRAS = REGRAS, armar = armar, itemDe = itemDe })
 return M

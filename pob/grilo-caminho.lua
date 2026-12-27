@@ -118,29 +118,36 @@ function M.orcamento(classe, asc, arq, arqPrecos, saida, arqAlvo)
   r.testes = {} for _, u in ipairs(uni) do X.equipar({ { slot = u.slot, raw = u.item.raw } }) I.reconstruir() local ok, p = pcall(foto) if ok then local g = p.nota - f0.nota if g > 0.005 then acerta() p = foto() end
       r.testes[#r.testes + 1] = { slot = u.slot, nome = u.nome, base = u.item.baseName, preco = u.preco, linhas = u.linhas, nota = p.nota - f0.nota, dano = 100 * (p.dps / f0.dps - 1), defesa = 100 * (p.ehp / f0.ehp - 1), atributos = { Str = p.atr.Str - f0.atr.Str, Dex = p.atr.Dex - f0.atr.Dex, Int = p.atr.Int - f0.atr.Int }, res = { p.res[1] - f0.res[1], p.res[2] - f0.res[2], p.res[3] - f0.res[3], p.res[4] - f0.res[4] }, espirito = p.espiritoLivre - f0.espiritoLivre, sai = it0[u.slot].nome, desliga = motivos(p, f0) } end
     por(u.slot, it0[u.slot]) end I.reconstruir() acerta()
-  local gasto, comprados, f, ocupa = 0, {}, f0, {}
-  for _, lim in ipairs(limites) do
+  local gasto, comprados, f, ocupa
+  local function voltaTudo(oc) for s in pairs(it0) do if oc and oc[s] then X.equipar({ { slot = s, raw = oc[s].item.raw } }) else por(s, it0[s]) end end I.reconstruir() acerta() end
+  -- compra enquanto melhorar. porPreco: primeiro o que mais rende por Divine; senão, primeiro o que mais rende, custe o que custar dentro do limite
+  local function comprar(lim, porPreco)
     local seguir = true while seguir do seguir = false
-      -- teste rápido de cada único que cabe; os melhores são conferidos com a build inteira
       local l, n0 = {}, I.nota(I.calcular(nil))
-      for _, u in ipairs(uni) do local volta = ocupa[u.slot] and ocupa[u.slot].preco or 0 if u.preco + gasto - volta <= lim and not (ocupa[u.slot] and ocupa[u.slot].nome == u.nome) then local rep = false for s, c in pairs(ocupa) do if c.nome == u.nome then rep = true end end
-        if not rep then local ok, o = pcall(I.calcular, { repSlotName = u.slot, repItem = u.item }) if ok then local g = I.nota(o) - n0 if g > 0.01 then l[#l + 1] = { u = u, g = g / (1 + max(0, u.preco - volta) / max(1, min(lim, 1000))), puro = g } end end end end end
+      for _, u in ipairs(uni) do local volta = ocupa[u.slot] and ocupa[u.slot].preco or 0 if u.preco + gasto - volta <= lim and not (ocupa[u.slot] and ocupa[u.slot].nome == u.nome) then local rep = false for _, c in pairs(ocupa) do if c.nome == u.nome then rep = true end end
+        if not rep then local ok, o = pcall(I.calcular, { repSlotName = u.slot, repItem = u.item }) if ok then local g = I.nota(o) - n0 if g > 0.01 then l[#l + 1] = { u = u, g = porPreco and g / (1 + max(0, u.preco - volta) / max(1, min(lim, 1000))) or g } end end end end end
       table.sort(l, function(a, b) if a.g ~= b.g then return a.g > b.g end return a.u.nome < b.u.nome end)
-      -- confere os que mais rendem pelo preço e, depois, os que mais rendem sem olhar preço: senão a peça cara e forte nunca é nem testada
-      local fila, visto = {}, {} for k = 1, min(8, #l) do if lim < 1e9 then fila[#fila + 1] = l[k] visto[l[k]] = true end end
-      table.sort(l, function(a, b) if a.puro ~= b.puro then return a.puro > b.puro end return a.u.nome < b.u.nome end)
-      for k = 1, min(8, #l) do if not visto[l[k]] then fila[#fila + 1] = l[k] end end
-      for k = 1, #fila do local u = fila[k].u local antes = ocupa[u.slot] X.equipar({ { slot = u.slot, raw = u.item.raw } }) I.reconstruir() acerta() local p = foto()
+      for k = 1, min(8, #l) do local u = l[k].u local antes = ocupa[u.slot] X.equipar({ { slot = u.slot, raw = u.item.raw } }) I.reconstruir() acerta() local p = foto()
         if #motivos(p, f) == 0 and p.nota > f.nota + 0.01 and p.ehp >= 0.8 * f.ehp then
           gasto = gasto + u.preco - (antes and antes.preco or 0) ocupa[u.slot] = u
-          comprados[#comprados + 1] = { orcamento = lim, slot = u.slot, nome = u.nome, base = u.item.baseName, preco = u.preco, sai = antes and antes.nome or it0[u.slot].nome, linhas = u.linhas, dano = 100 * (p.dps / f.dps - 1), defesa = 100 * (p.ehp / f.ehp - 1), atributos = { Str = p.atr.Str - f.atr.Str, Dex = p.atr.Dex - f.atr.Dex, Int = p.atr.Int - f.atr.Int }, res = { p.res[1] - f.res[1], p.res[2] - f.res[2], p.res[3] - f.res[3], p.res[4] - f.res[4] }, espirito = p.espiritoLivre - f.espiritoLivre }
+          comprados[#comprados + 1] = { orcamento = lim < 1e9 and lim or "ilimitado", slot = u.slot, nome = u.nome, base = u.item.baseName, preco = u.preco, sai = antes and antes.nome or it0[u.slot].nome, linhas = u.linhas, dano = 100 * (p.dps / f.dps - 1), defesa = 100 * (p.ehp / f.ehp - 1), atributos = { Str = p.atr.Str - f.atr.Str, Dex = p.atr.Dex - f.atr.Dex, Int = p.atr.Int - f.atr.Int }, res = { p.res[1] - f.res[1], p.res[2] - f.res[2], p.res[3] - f.res[3], p.res[4] - f.res[4] }, espirito = p.espiritoLivre - f.espiritoLivre }
           f = p seguir = true break
         else if antes then X.equipar({ { slot = u.slot, raw = antes.item.raw } }) else por(u.slot, it0[u.slot]) end I.reconstruir() acerta() end end
     end
-    local c = {} for s, u in pairs(ocupa) do c[#c + 1] = { slot = s, nome = u.nome, preco = u.preco } end table.sort(c, function(a, b) return a.slot < b.slot end)
-    r.orcamentos[#r.orcamentos + 1] = { limite = lim < 1e9 and lim or "ilimitado", gasto = gasto, dps = f.dps, ehp = f.ehp, falta = f.falta, espiritoLivre = f.espiritoLivre, res = f.res, pecas = c }
   end
-  r.compras = comprados X.gravar(saida, r)
+  local tem = { gasto = 0, comprados = {}, f = f0, ocupa = {} } -- o que o orçamento menor já comprou
+  local function copiaT(t) local c = {} for k, v in pairs(t) do c[k] = v end return c end
+  r.compras = {}
+  for _, lim in ipairs(limites) do
+    -- dois caminhos: seguir do que já foi comprado, ou guardar o dinheiro e ir direto na peça que mais rende. Fica o melhor
+    local melhor for _, modo in ipairs({ "continuar", "guardar" }) do local s = modo == "continuar" and tem or { gasto = 0, comprados = {}, f = f0, ocupa = {} }
+      gasto, comprados, f, ocupa = s.gasto, { unpack(s.comprados) }, s.f, copiaT(s.ocupa) voltaTudo(ocupa) comprar(lim, modo == "continuar") comprar(lim, false)
+      if not melhor or f.nota > melhor.f.nota + 0.01 then melhor = { gasto = gasto, comprados = comprados, f = f, ocupa = ocupa, modo = modo } end end
+    tem = melhor gasto, comprados, f, ocupa = melhor.gasto, melhor.comprados, melhor.f, melhor.ocupa
+    local c = {} for s, u in pairs(ocupa) do c[#c + 1] = { slot = s, nome = u.nome, preco = u.preco } end table.sort(c, function(a, b) return a.slot < b.slot end)
+    r.orcamentos[#r.orcamentos + 1] = { limite = lim < 1e9 and lim or "ilimitado", caminho = melhor.modo, gasto = gasto, dps = f.dps, ehp = f.ehp, falta = f.falta, espiritoLivre = f.espiritoLivre, res = f.res, pecas = c, compras = comprados }
+  end
+  r.compras = tem.comprados X.gravar(saida, r)
 end
 
 -- Regressão de atributo: monta uma build que só fica ligada por causa de um amuleto único (o nome vem do teste) e a versão sem ele.
