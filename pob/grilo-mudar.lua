@@ -15,7 +15,18 @@ local function itemNoSlot(s) local sl = build.itemsTab.slots[s] return sl and bu
 local SLOTS = { "Weapon 1", "Weapon 2", "Helmet", "Body Armour", "Gloves", "Boots", "Amulet", "Ring 1", "Ring 2", "Belt" }
 
 local M_colheita -- só se sabe quem colhe Impale depois de ler as habilidades
+-- O simulador testa todas as combinações dos números de uma linha. Com base desconhecida ele lê a identificação da peça (20 e poucos números) como atributo e
+-- perde meio minuto por peça. Nenhum atributo do jogo tem mais de 4 números: linha com mais de 10 e sem faixa de valor volta como veio.
+local function semTravar()
+  if itemLib.griloFaixa then return end
+  itemLib.griloFaixa = itemLib.applyRange
+  function itemLib.applyRange(l, ...)
+    if #l > 40 and not l:find("%(%-?%d+%.?%d*%-") then local _, n = l:gsub("%d+%.?%d*", "") if n > 10 then return l end end
+    return itemLib.griloFaixa(l, ...)
+  end
+end
 local function abrir(arq)
+  semTravar()
   local f = assert(io.open(arq, "rb")) local xml = f:read("*a") f:close()
   loadBuildFromXML(xml, "personagem")
   X.AFIN = assert(loadfile("grilo-afinidades.lua"))()(build.calcsTab.calcs, X.ler("../dados/afinidades.json"))

@@ -9,15 +9,17 @@ const ler = (nome, xml) => new Promise(ok => { const e = path.join(tmp, nome + '
 // ids: pontos do centro; ov: { ponto: efeito }
 const comPontos = (ids, ov = {}) => base.replace(/(<Spec [^>]* nodes=")([^"]*)("[^>]*>)/, (_, a, b, c) => `${a}${b},${ids.join(',')}${c}<VariantOverrides>${Object.entries(ov).map(([p, e]) => `<VariantOverride effectId="${e}" nodeId="${p}"/>`).join('')}</VariantOverrides>`);
 const efeito = texto => Object.entries(D.efeitos).find(([, l]) => l.some(x => x.val === texto))[0], fixo = linha => Object.entries(D.fixas).find(([, f]) => f.linha === linha)[0], livre = D.centro.map(String).filter(c => !D.fixas[c]);
-const item = (id, slot, linhas) => x => x.replace('</Item>', `</Item>\n<Item id="${id}">\nRarity: RARE\n${linhas.join('\n')}\n</Item>`).replace(new RegExp(`itemId="\\d+"( itemPbURL="" name="${slot}")`), `itemId="${id}"$1`);
+const HASH = 'Unique ID: 5e1d3a9b7c2f3d7a8c2b9f3d2c1b3f7e4e1a3d0f7c4e7b3f8e2a7a6b1c2d3e4f', item = (id, slot, linhas) => x => x.replace('</Item>', `</Item>\n<Item id="${id}">\nRarity: RARE\n${[linhas[0], linhas[1], HASH, ...linhas.slice(2)].join('\n')}\n</Item>`).replace(new RegExp(`itemId="\\d+"( itemPbURL="" name="${slot}")`), `itemId="${id}"$1`);
 const joia = linhas => item(71, 'Ring 2', ['Anel de teste', 'Ruby Ring', 'Item Level: 82', 'Implicits: 0', ...linhas]);
 (async () => {
+  const t0 = Date.now();
   const F5 = '+5% to Fire Resistance', nada = [livre[0]], spirit = Object.entries(D.fixas).filter(([, f]) => /to Spirit/.test(f.linha)).map(([k]) => k), tudo = Object.keys(D.fixas);
   const anel = b => item(70, 'Ring 2', ['Anel de teste', b, 'Item Level: 82', 'Implicits: 0', '+100 to maximum Life', '+20 to Strength'])(base), vazio = base;
   const [b, so1, todas, fogo, estranho, conhecido, novo, sumido, jv, jt, jt2] = await Promise.all([
     ler('base', vazio), ler('so1', comPontos(nada)), ler('todas', comPontos(tudo)), ler('fogo', comPontos([...tudo, livre[1]], { [livre[1]]: efeito(F5) })), ler('estranho', comPontos([...tudo, livre[1]], { [livre[1]]: 999999 })),
     ler('conhecido', anel('Ruby Ring')), ler('novo', anel('Enriched Ruby Ring')), ler('sumido', anel('Peça Que Não Existe')),
     ler('jv', joia(['Grants Lesser Vitae Affinity'])(base)), ler('jt', joia(['+30 to maximum Life'])(base)), ler('jt2', joia(['Grants Greater Bewitchment Affinity'])(base))]);
+  teste('identificação comprida não trava a leitura', Date.now() - t0 < 45000, Date.now() - t0);
   const a = r => r && r.atual || {};
   teste('arquivo sem pontos de missão não muda', b && !b.missoes);
   teste('quem não fez a missão não ganha o Spirit dela', so1 && a(todas).espiritoTotal !== undefined ? a(todas).espiritoTotal > a(so1).espiritoTotal : a(todas).vida > a(so1).vida, [a(so1), a(todas)]);
