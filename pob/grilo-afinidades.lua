@@ -33,6 +33,27 @@ return function(calcs, D)
     table.sort(r, function(p, q) return p.nome < q.nome end)
     return r
   end
+  -- A única peça do jogo que dá Affinity. O Path of Building instalado não a tem na lista de únicos. Cada exemplar vem com uma de cada degrau (Lesser, Moderate, Greater):
+  -- cada degrau é escolhido medindo todas as opções dele nesta build, já com os outros degraus. medir(item) devolve a nota.
+  A.JOIA, A.DEGRAUS = "Pale Sovereign's Demand", { "Greater", "Moderate", "Lesser" }
+  function A.joia(medir)
+    local function fazer(e)
+      local l = { "Rarity: UNIQUE", A.JOIA, "Diamond", "Limited to: 1", "Implicits: 0" }
+      for i = #A.DEGRAUS, 1, -1 do if e[A.DEGRAUS[i]] then l[#l + 1] = "Grants " .. e[A.DEGRAUS[i]] end end
+      local it = new("Item"):Item(table.concat(l, "\n")) if not it.base then return nil end it:BuildModList() return it
+    end
+    local nomes = {} for n in pairs(D.lista) do nomes[#nomes + 1] = n end table.sort(nomes)
+    local e, v0 = {}, nil
+    for _, volta in ipairs({ 1, 2 }) do for _, g in ipairs(A.DEGRAUS) do if volta == 1 or g ~= "Lesser" then
+      local melhor, mv
+      for _, n in ipairs(nomes) do if n:find("^" .. g .. " ") and (volta == 1 or n ~= e[g]) then
+        local x = {} for k, v in pairs(e) do x[k] = v end x[g] = n
+        local ok, v = pcall(medir, fazer(x)) if ok and v and (not mv or v > mv + 1e-6) then melhor, mv = n, v end
+      end end
+      if melhor and (volta == 1 or mv > v0 + 1e-6) then e[g], v0 = melhor, mv end
+    end end end
+    return fazer(e), e, fazer
+  end
   if calcs.griloAfinidades then calcs.griloAfinidades = A return A end
   calcs.griloAfinidades = A
   local antes, fundo, feito = calcs.initEnv, 0, {}

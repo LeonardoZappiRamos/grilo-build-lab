@@ -2036,6 +2036,39 @@ local function unicosDaBuild()
   end
   return { testados = #cands, porSlot = porSlot, combo = combo }
 end
+function DISPARO.buscaAffinity(linhas) local b = {} for _, l in ipairs(linhas) do local id = unicos.codigo(l, false) if id then b[#b + 1] = { linha = l, id = id, versao = true } end end return b end
+function DISPARO.encaixePerto()
+  local perto
+  for _, node in pairs(build.spec.nodes) do
+    if node.type == "Socket" and not node.ascendancyName and build.itemsTab.sockets[node.id] and not node.alloc and node.path and #node.path > 0 and (not perto or #node.path < #perto.path or (#node.path == #perto.path and node.id < perto.id)) then perto = node end
+  end
+  return perto
+end
+-- A joia das Affinities (grilo-afinidades.lua) disputa com as outras joias únicas, no mesmo encaixe e com a mesma régua.
+function DISPARO.joiaAffinity(add, slot)
+  local antes = ligar.fixo
+  local ok, j = pcall(function() local ov = { addNodes = add } ligar.fixo = ligar.de(calcular(ov), ov) return DISPARO.medirAffinity(add, slot, calcular(ov)) end)
+  ligar.fixo = antes
+  if not ok then log("erro joia das Affinities", j) return nil end return j
+end
+function DISPARO.medirAffinity(add, slot, o0)
+  local nj, dj, ej = nota(o0), dps(o0), ehp(o0)
+  local A = assert(loadfile("grilo-afinidades.lua"))()(build.calcsTab.calcs, json.decode(ler("../dados/afinidades.json")))
+  local function medir(i) return nota(calcular({ addNodes = add, repSlotName = slot, repItem = i })) end
+  local ok, item, escolha, fazer = pcall(A.joia, medir) if not ok or not item then log("erro joia das Affinities", item) return nil end
+  local o = calcular({ addNodes = add, repSlotName = slot, repItem = item })
+  if nota(o) - nj <= 0.02 then return nil end
+  local itens = {} for s, sl in pairs(build.itemsTab.slots) do if not s:find("^Jewel") and not s:find("Swap$") then itens[s] = build.itemsTab.items[sl.selItemId] end end itens[slot] = item
+  -- quanto se perde sem cada linha: exemplar com as três é raro, e a pessoa precisa saber qual não pode faltar
+  local efeitos = {} for _, a in ipairs(A.usa(itens)) do
+    local sem = {} for g, n in pairs(escolha) do if n ~= a.nome then sem[g] = n end end
+    local s = calcular({ addNodes = add, repSlotName = slot, repItem = fazer(sem) })
+    efeitos[#efeitos + 1] = { nome = a.nome, etiqueta = a.etiqueta, pecas = a.pecas, total = a.total, linhas = a.linhas, vale = nota(o) - nota(s), dano = r(1000 * (dps(o) / max(dps(s), 1) - 1)) / 10, defesa = r(1000 * (ehp(o) / max(ehp(s), 1) - 1)) / 10 }
+  end
+  table.sort(efeitos, function(x, y) if x.vale ~= y.vale then return x.vale > y.vale end return x.nome < y.nome end)
+  return { nome = A.JOIA, base = item.baseName, linhas = linhasDoItem(item), item = item, medir = medir, affinities = efeitos, valor = nota(o) - nj,
+    dano = r(1000 * (dps(o) / max(dj, 1) - 1)) / 10, defesa = r(1000 * (ehp(o) / max(ej, 1) - 1)) / 10 }
+end
 local function passivasExtras()
   local base = calcular(nil)
   local n0, d0, e0 = nota(base), dps(base), ehp(base)
@@ -2050,10 +2083,7 @@ local function passivasExtras()
   table.sort(ungidos, function(x, y) if x.valor ~= y.valor then return x.valor > y.valor end return x.id < y.id end)
   for i = #ungidos, 6, -1 do ungidos[i] = nil end
   -- joias únicas no encaixe mais perto da árvore (conta o caminho até ele)
-  local perto
-  for _, node in pairs(build.spec.nodes) do
-    if node.type == "Socket" and not node.ascendancyName and build.itemsTab.sockets[node.id] and not node.alloc and node.path and #node.path > 0 and (not perto or #node.path < #perto.path or (#node.path == #perto.path and node.id < perto.id)) then perto = node end
-  end
+  local perto = DISPARO.encaixePerto()
   local joias = {}
   if perto then
     local add = {} for _, p in ipairs(perto.path) do add[p] = true end
@@ -2068,9 +2098,10 @@ local function passivasExtras()
       if ok and o and nota(o) - nj > 0.02 then joias[#joias + 1] = { nome = item.title or nome, base = item.baseName, linhas = linhasDoItem(item), item = item, medir = medir, valor = nota(o) - nj, dano = r(1000 * (dps(o) / max(dj, 1) - 1)) / 10, defesa = r(1000 * (ehp(o) / max(ej, 1) - 1)) / 10 }
       elseif not ok then log("erro joia", nome, o) end
     end
+    local af = DISPARO.joiaAffinity(add, "Jewel " .. perto.id) if af then joias[#joias + 1] = af end
     table.sort(joias, function(x, y) if x.valor ~= y.valor then return x.valor > y.valor end return x.nome < y.nome end)
     for i = #joias, 5, -1 do joias[i] = nil end
-    for _, j in ipairs(joias) do j.busca, j.item, j.medir = unicos.pede(j.item, j.medir, 0.4) end
+    for _, j in ipairs(joias) do if j.affinities then j.busca, j.item, j.medir = DISPARO.buscaAffinity(j.linhas) else j.busca, j.item, j.medir = unicos.pede(j.item, j.medir, 0.4) end end
   end
   return ungidos, joias, perto and { id = perto.id, pontos = #perto.path } or nil
 end
@@ -2778,6 +2809,16 @@ elseif modo == "versoes" then -- classe, ascensão, resultado, saída: a versão
 elseif modo == "unicos" then -- classe, ascensão, resultado, saída: mede de novo só os únicos, as joias e o amuleto de uma build pronta
   local res = json.decode(ler(a3))
   montarVencedor(a1, a2, res.vencedor) log("montada") res.interacoes = interacoesDeItem() log("únicos medidos") gravar(a4, res)
+elseif modo == "affinity" then -- classe, ascensão, resultado, saída: só a joia das Affinities numa build pronta. Não mexe na build.
+  local res = json.decode(ler(a3)) montarVencedor(a1, a2, res.vencedor)
+  local perto, saida = DISPARO.encaixePerto(), { ok = true }
+  if perto then
+    local add = {} for _, p in ipairs(perto.path) do add[p] = true end
+    local j = DISPARO.joiaAffinity(add, "Jewel " .. perto.id)
+    if j then j.busca, j.item, j.medir = DISPARO.buscaAffinity(j.linhas) saida.joia = j end
+    saida.encaixe = { id = perto.id, pontos = #perto.path }
+  end
+  gravar(a4, saida)
 elseif modo == "ciclo" then -- o mesmo, medindo também a volta completa (para testar rápido)
   local res = json.decode(ler(a3)) local v = res.vencedor
   local A = {} for _, e in ipairs(habilidadesPermitidas(a5, a2, true)) do if not ciclo.exige(data.gems[e.id]) then A[#A + 1] = e end end

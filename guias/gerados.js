@@ -1071,6 +1071,122 @@
    ],
    "joias": [
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 2.3,
+     "defesa": 17.9,
+     "linhas": [
+      "Grants Lesser Aegis Affinity",
+      "Grants Moderate Scorching Affinity",
+      "Grants Greater Defiance Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|11",
+       "linha": "Grants Lesser Aegis Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|2",
+       "linha": "Grants Moderate Scorching Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|17",
+       "linha": "Grants Greater Defiance Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 13.7,
+       "etiqueta": "resistance",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+12% to all Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "20% increased Elemental Ailment Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "+1% to all maximum Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "30% reduced duration of Ailments on you"
+        },
+        {
+         "conta": false,
+         "texto": "Your Elemental Resistances cannot be lowered by Curses"
+        },
+        {
+         "conta": true,
+         "texto": "33% increased Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "5% of Physical Damage from Hits taken as Damage of a Random Element"
+        }
+       ],
+       "nome": "Greater Defiance Affinity",
+       "pecas": 7,
+       "total": 7,
+       "vale": 0.24041883297479
+      },
+      {
+       "dano": 0,
+       "defesa": 4.5,
+       "etiqueta": "energy_shield",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased maximum Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "+50 to maximum Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "8% faster start of Energy Shield Recharge"
+        }
+       ],
+       "nome": "Lesser Aegis Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.070716991208183
+      },
+      {
+       "dano": 2.3,
+       "defesa": 0.9,
+       "etiqueta": "fire",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+1% to Maximum Fire Resistance"
+        },
+        {
+         "conta": true,
+         "texto": "20% reduced Magnitude of Ignite on you"
+        },
+        {
+         "conta": true,
+         "texto": "Ignites you inflict deal Damage 12% faster"
+        }
+       ],
+       "nome": "Moderate Scorching Affinity",
+       "pecas": 3,
+       "total": 5,
+       "vale": 0.029965194365936
+      }
+     ]
+    },
+    {
      "nome": "Prism of Belief",
      "base": "Diamond",
      "espaco": "",
@@ -1145,32 +1261,6 @@
        "id": "explicit.stat_795138349",
        "linha": "7% chance to Poison on Hit",
        "min": 7,
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Against the Darkness",
-     "base": "Time-Lost Diamond",
-     "espaco": "",
-     "dano": 6.3,
-     "defesa": 4,
-     "linhas": [
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-      "Small Passive Skills in Radius also grant +3% to Fire Resistance"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_2603051299",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-       "min": 3,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_2948688907",
-       "linha": "Small Passive Skills in Radius also grant +3% to Fire Resistance",
        "versao": true,
        "vezes": 1
       }
@@ -4459,15 +4549,128 @@
      ]
     },
     {
-     "nome": "Grand Spectrum",
-     "base": "Sapphire",
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
      "espaco": "",
-     "dano": 0,
-     "defesa": 7.7,
+     "dano": 6.1,
+     "defesa": 9.5,
      "linhas": [
-      "+6% to all Elemental Resistances per socketed Grand Spectrum"
+      "Grants Lesser Aegis Affinity",
+      "Grants Moderate Hunger Affinity",
+      "Grants Greater Defiance Affinity"
      ],
-     "busca": []
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|11",
+       "linha": "Grants Lesser Aegis Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|23",
+       "linha": "Grants Moderate Hunger Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|17",
+       "linha": "Grants Greater Defiance Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 10.7,
+       "etiqueta": "resistance",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+12% to all Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "20% increased Elemental Ailment Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "+1% to all maximum Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "30% reduced duration of Ailments on you"
+        },
+        {
+         "conta": false,
+         "texto": "Your Elemental Resistances cannot be lowered by Curses"
+        },
+        {
+         "conta": true,
+         "texto": "33% increased Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "5% of Physical Damage from Hits taken as Damage of a Random Element"
+        }
+       ],
+       "nome": "Greater Defiance Affinity",
+       "pecas": 7,
+       "total": 7,
+       "vale": 0.11899439077639
+      },
+      {
+       "dano": 6.1,
+       "defesa": 1.1,
+       "etiqueta": "life",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "33% increased amount of Life Leeched"
+        },
+        {
+         "conta": true,
+         "texto": "4% increased maximum Life"
+        },
+        {
+         "conta": true,
+         "texto": "Recover 2% of maximum Life on Kill"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Damage while Leeching Life"
+        },
+        {
+         "conta": true,
+         "texto": "Leech Life 12% faster"
+        }
+       ],
+       "nome": "Moderate Hunger Affinity",
+       "pecas": 8,
+       "total": 5,
+       "vale": 0.067590824816474
+      },
+      {
+       "dano": 0,
+       "defesa": 3.9,
+       "etiqueta": "energy_shield",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased maximum Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "+50 to maximum Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "8% faster start of Energy Shield Recharge"
+        }
+       ],
+       "nome": "Lesser Aegis Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.030367720257875
+      }
+     ]
     }
    ],
    "encaixe": {
@@ -7925,6 +8128,122 @@
      ]
     },
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 2.9,
+     "defesa": 16.3,
+     "linhas": [
+      "Grants Lesser Aegis Affinity",
+      "Grants Moderate Scorching Affinity",
+      "Grants Greater Defiance Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|11",
+       "linha": "Grants Lesser Aegis Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|2",
+       "linha": "Grants Moderate Scorching Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|17",
+       "linha": "Grants Greater Defiance Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 11.2,
+       "etiqueta": "resistance",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+12% to all Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "20% increased Elemental Ailment Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "+1% to all maximum Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "30% reduced duration of Ailments on you"
+        },
+        {
+         "conta": false,
+         "texto": "Your Elemental Resistances cannot be lowered by Curses"
+        },
+        {
+         "conta": true,
+         "texto": "33% increased Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "5% of Physical Damage from Hits taken as Damage of a Random Element"
+        }
+       ],
+       "nome": "Greater Defiance Affinity",
+       "pecas": 7,
+       "total": 7,
+       "vale": 0.085022098919865
+      },
+      {
+       "dano": 0,
+       "defesa": 4.7,
+       "etiqueta": "energy_shield",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased maximum Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "+50 to maximum Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "8% faster start of Energy Shield Recharge"
+        }
+       ],
+       "nome": "Lesser Aegis Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.036368471818818
+      },
+      {
+       "dano": 2.9,
+       "defesa": 0.5,
+       "etiqueta": "fire",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+1% to Maximum Fire Resistance"
+        },
+        {
+         "conta": true,
+         "texto": "20% reduced Magnitude of Ignite on you"
+        },
+        {
+         "conta": true,
+         "texto": "Ignites you inflict deal Damage 12% faster"
+        }
+       ],
+       "nome": "Moderate Scorching Affinity",
+       "pecas": 3,
+       "total": 5,
+       "vale": 0.033026948917069
+      }
+     ]
+    },
+    {
      "nome": "Heart of the Well",
      "base": "Diamond",
      "espaco": "",
@@ -7962,32 +8281,6 @@
        "id": "explicit.stat_1195319608",
        "linha": "48% increased Energy Shield from Equipped Body Armour",
        "min": 48,
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Against the Darkness",
-     "base": "Time-Lost Diamond",
-     "espaco": "",
-     "dano": 5.5,
-     "defesa": 2.4,
-     "linhas": [
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-      "Small Passive Skills in Radius also grant +3% to Fire Resistance"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_2603051299",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-       "min": 3,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_2948688907",
-       "linha": "Small Passive Skills in Radius also grant +3% to Fire Resistance",
        "versao": true,
        "vezes": 1
       }
@@ -11304,6 +11597,122 @@
      ]
     },
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 2.9,
+     "defesa": 16.3,
+     "linhas": [
+      "Grants Lesser Aegis Affinity",
+      "Grants Moderate Scorching Affinity",
+      "Grants Greater Defiance Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|11",
+       "linha": "Grants Lesser Aegis Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|2",
+       "linha": "Grants Moderate Scorching Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|17",
+       "linha": "Grants Greater Defiance Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 11.2,
+       "etiqueta": "resistance",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+12% to all Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "20% increased Elemental Ailment Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "+1% to all maximum Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "30% reduced duration of Ailments on you"
+        },
+        {
+         "conta": false,
+         "texto": "Your Elemental Resistances cannot be lowered by Curses"
+        },
+        {
+         "conta": true,
+         "texto": "33% increased Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "5% of Physical Damage from Hits taken as Damage of a Random Element"
+        }
+       ],
+       "nome": "Greater Defiance Affinity",
+       "pecas": 7,
+       "total": 7,
+       "vale": 0.085022098919865
+      },
+      {
+       "dano": 0,
+       "defesa": 4.7,
+       "etiqueta": "energy_shield",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased maximum Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "+50 to maximum Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "8% faster start of Energy Shield Recharge"
+        }
+       ],
+       "nome": "Lesser Aegis Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.036368471818818
+      },
+      {
+       "dano": 2.9,
+       "defesa": 0.5,
+       "etiqueta": "fire",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+1% to Maximum Fire Resistance"
+        },
+        {
+         "conta": true,
+         "texto": "20% reduced Magnitude of Ignite on you"
+        },
+        {
+         "conta": true,
+         "texto": "Ignites you inflict deal Damage 12% faster"
+        }
+       ],
+       "nome": "Moderate Scorching Affinity",
+       "pecas": 3,
+       "total": 5,
+       "vale": 0.033026948917069
+      }
+     ]
+    },
+    {
      "nome": "Heart of the Well",
      "base": "Diamond",
      "espaco": "",
@@ -11341,32 +11750,6 @@
        "id": "explicit.stat_1195319608",
        "linha": "48% increased Energy Shield from Equipped Body Armour",
        "min": 48,
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Against the Darkness",
-     "base": "Time-Lost Diamond",
-     "espaco": "",
-     "dano": 5.5,
-     "defesa": 2.4,
-     "linhas": [
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-      "Small Passive Skills in Radius also grant +3% to Fire Resistance"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_2603051299",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-       "min": 3,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_2948688907",
-       "linha": "Small Passive Skills in Radius also grant +3% to Fire Resistance",
        "versao": true,
        "vezes": 1
       }
@@ -14823,6 +15206,114 @@
      ]
     },
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 7.1,
+     "defesa": 16.8,
+     "linhas": [
+      "Grants Lesser Elusion Affinity",
+      "Grants Moderate Elusion Affinity",
+      "Grants Greater Molten Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|10",
+       "linha": "Grants Lesser Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|29",
+       "linha": "Grants Moderate Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|1",
+       "linha": "Grants Greater Molten Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 7.1,
+       "defesa": 1.5,
+       "etiqueta": "fire",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+20% to Fire Resistance"
+        },
+        {
+         "conta": true,
+         "texto": "33% reduced Magnitude of Ignite on you"
+        },
+        {
+         "conta": true,
+         "texto": "+1% to Maximum Fire Resistance"
+        },
+        {
+         "conta": true,
+         "texto": "Gain 10% of Damage as Extra Fire Damage"
+        }
+       ],
+       "nome": "Greater Molten Affinity",
+       "pecas": 4,
+       "total": 7,
+       "vale": 0.08112630991533
+      },
+      {
+       "dano": 0,
+       "defesa": 7.9,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 16% of Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +1% of Damage from Deflected Hits"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Evasion Rating from Equipped Body Armour"
+        }
+       ],
+       "nome": "Moderate Elusion Affinity",
+       "pecas": 4,
+       "total": 5,
+       "vale": 0.060618798205365
+      },
+      {
+       "dano": 0,
+       "defesa": 4.7,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "+100 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 12% of Evasion Rating"
+        }
+       ],
+       "nome": "Lesser Elusion Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.036741223025185
+      }
+     ]
+    },
+    {
      "nome": "Prism of Belief",
      "base": "Diamond",
      "espaco": "",
@@ -14836,33 +15327,6 @@
        "id": "explicit.stat_448592698|184",
        "linha": "+2 to Level of all Explosive Spear Skills",
        "min": 2,
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Against the Darkness",
-     "base": "Time-Lost Diamond",
-     "espaco": "",
-     "dano": 7.8,
-     "defesa": 0,
-     "linhas": [
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Cold Damage",
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_833138896",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Cold Damage",
-       "min": 3,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_338620903",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage",
-       "min": 3,
        "versao": true,
        "vezes": 1
       }
@@ -18180,6 +18644,114 @@
        "linha": "Mind Over Matter",
        "versao": true,
        "vezes": 1
+      }
+     ]
+    },
+    {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 0,
+     "defesa": 29.2,
+     "linhas": [
+      "Grants Lesser Elusion Affinity",
+      "Grants Moderate Elusion Affinity",
+      "Grants Greater Elusion Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|10",
+       "linha": "Grants Lesser Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|29",
+       "linha": "Grants Moderate Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|10",
+       "linha": "Grants Greater Elusion Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 10.3,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "30% increased Blind Effect"
+        },
+        {
+         "conta": true,
+         "texto": "+200 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "10% increased Deflection Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +2% of Damage from Deflected Hits"
+        }
+       ],
+       "nome": "Greater Elusion Affinity",
+       "pecas": 4,
+       "total": 7,
+       "vale": 0.078181691744984
+      },
+      {
+       "dano": 0,
+       "defesa": 8.1,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 16% of Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +1% of Damage from Deflected Hits"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Evasion Rating from Equipped Body Armour"
+        }
+       ],
+       "nome": "Moderate Elusion Affinity",
+       "pecas": 4,
+       "total": 5,
+       "vale": 0.062152649828377
+      },
+      {
+       "dano": 0,
+       "defesa": 5.4,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "+100 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 12% of Evasion Rating"
+        }
+       ],
+       "nome": "Lesser Elusion Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.042399119488422
       }
      ]
     },
@@ -21788,6 +22360,114 @@
      ]
     },
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 0,
+     "defesa": 26.2,
+     "linhas": [
+      "Grants Lesser Elusion Affinity",
+      "Grants Moderate Elusion Affinity",
+      "Grants Greater Elusion Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|10",
+       "linha": "Grants Lesser Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|29",
+       "linha": "Grants Moderate Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|10",
+       "linha": "Grants Greater Elusion Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 9,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "30% increased Blind Effect"
+        },
+        {
+         "conta": true,
+         "texto": "+200 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "10% increased Deflection Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +2% of Damage from Deflected Hits"
+        }
+       ],
+       "nome": "Greater Elusion Affinity",
+       "pecas": 4,
+       "total": 7,
+       "vale": 0.069152484653486
+      },
+      {
+       "dano": 0,
+       "defesa": 9,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "+100 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 12% of Evasion Rating"
+        }
+       ],
+       "nome": "Lesser Elusion Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.069152484653486
+      },
+      {
+       "dano": 0,
+       "defesa": 8.3,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 16% of Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +1% of Damage from Deflected Hits"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Evasion Rating from Equipped Body Armour"
+        }
+       ],
+       "nome": "Moderate Elusion Affinity",
+       "pecas": 4,
+       "total": 5,
+       "vale": 0.063877647863187
+      }
+     ]
+    },
+    {
      "nome": "Prism of Belief",
      "base": "Diamond",
      "espaco": "",
@@ -21819,32 +22499,6 @@
      "busca": [
       {
        "linha": "Dance with Death",
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Against the Darkness",
-     "base": "Time-Lost Diamond",
-     "espaco": "",
-     "dano": 0.8,
-     "defesa": 1.9,
-     "linhas": [
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-      "Small Passive Skills in Radius also grant 1% increased maximum Life"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_2603051299",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-       "min": 3,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_1809641701",
-       "linha": "Small Passive Skills in Radius also grant 1% increased maximum Life",
        "versao": true,
        "vezes": 1
       }
@@ -25569,6 +26223,126 @@
    ],
    "joias": [
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 0,
+     "defesa": 30.2,
+     "linhas": [
+      "Grants Lesser Elusion Affinity",
+      "Grants Moderate Elusion Affinity",
+      "Grants Greater Defiance Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|10",
+       "linha": "Grants Lesser Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|29",
+       "linha": "Grants Moderate Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|17",
+       "linha": "Grants Greater Defiance Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 13.2,
+       "etiqueta": "resistance",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+12% to all Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "20% increased Elemental Ailment Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "+1% to all maximum Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "30% reduced duration of Ailments on you"
+        },
+        {
+         "conta": false,
+         "texto": "Your Elemental Resistances cannot be lowered by Curses"
+        },
+        {
+         "conta": true,
+         "texto": "33% increased Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "5% of Physical Damage from Hits taken as Damage of a Random Element"
+        }
+       ],
+       "nome": "Greater Defiance Affinity",
+       "pecas": 7,
+       "total": 7,
+       "vale": 0.099436791600318
+      },
+      {
+       "dano": 0,
+       "defesa": 7.7,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 16% of Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +1% of Damage from Deflected Hits"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Evasion Rating from Equipped Body Armour"
+        }
+       ],
+       "nome": "Moderate Elusion Affinity",
+       "pecas": 4,
+       "total": 5,
+       "vale": 0.059340303134505
+      },
+      {
+       "dano": 0,
+       "defesa": 6.6,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "+100 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 12% of Evasion Rating"
+        }
+       ],
+       "nome": "Lesser Elusion Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.051183166410119
+      }
+     ]
+    },
+    {
      "nome": "Flesh Crucible",
      "base": "Diamond",
      "espaco": "",
@@ -25653,17 +26427,6 @@
        "vezes": 1
       }
      ]
-    },
-    {
-     "nome": "Grand Spectrum",
-     "base": "Sapphire",
-     "espaco": "",
-     "dano": 0,
-     "defesa": 7.5,
-     "linhas": [
-      "+6% to all Elemental Resistances per socketed Grand Spectrum"
-     ],
-     "busca": []
     }
    ],
    "encaixe": {
@@ -29369,6 +30132,126 @@
      ]
     },
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 0,
+     "defesa": 26.2,
+     "linhas": [
+      "Grants Lesser Elusion Affinity",
+      "Grants Moderate Elusion Affinity",
+      "Grants Greater Defiance Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|10",
+       "linha": "Grants Lesser Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|29",
+       "linha": "Grants Moderate Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|17",
+       "linha": "Grants Greater Defiance Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 9.3,
+       "etiqueta": "resistance",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+12% to all Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "20% increased Elemental Ailment Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "+1% to all maximum Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "30% reduced duration of Ailments on you"
+        },
+        {
+         "conta": false,
+         "texto": "Your Elemental Resistances cannot be lowered by Curses"
+        },
+        {
+         "conta": true,
+         "texto": "33% increased Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "5% of Physical Damage from Hits taken as Damage of a Random Element"
+        }
+       ],
+       "nome": "Greater Defiance Affinity",
+       "pecas": 7,
+       "total": 7,
+       "vale": 0.071070015110323
+      },
+      {
+       "dano": 0,
+       "defesa": 7.5,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "+100 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 12% of Evasion Rating"
+        }
+       ],
+       "nome": "Lesser Elusion Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.057738780230157
+      },
+      {
+       "dano": 0,
+       "defesa": 6,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 16% of Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +1% of Damage from Deflected Hits"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Evasion Rating from Equipped Body Armour"
+        }
+       ],
+       "nome": "Moderate Elusion Affinity",
+       "pecas": 4,
+       "total": 5,
+       "vale": 0.046531297717994
+      }
+     ]
+    },
+    {
      "nome": "Flesh Crucible",
      "base": "Diamond",
      "espaco": "",
@@ -29428,17 +30311,6 @@
        "vezes": 1
       }
      ]
-    },
-    {
-     "nome": "Grand Spectrum",
-     "base": "Sapphire",
-     "espaco": "",
-     "dano": 0,
-     "defesa": 7.6,
-     "linhas": [
-      "+6% to all Elemental Resistances per socketed Grand Spectrum"
-     ],
-     "busca": []
     }
    ],
    "encaixe": {
@@ -33089,6 +33961,114 @@
      ]
     },
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 0,
+     "defesa": 25.4,
+     "linhas": [
+      "Grants Lesser Elusion Affinity",
+      "Grants Moderate Elusion Affinity",
+      "Grants Greater Elusion Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|10",
+       "linha": "Grants Lesser Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|29",
+       "linha": "Grants Moderate Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|10",
+       "linha": "Grants Greater Elusion Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 10.9,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 16% of Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +1% of Damage from Deflected Hits"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Evasion Rating from Equipped Body Armour"
+        }
+       ],
+       "nome": "Moderate Elusion Affinity",
+       "pecas": 4,
+       "total": 5,
+       "vale": 0.082873778559811
+      },
+      {
+       "dano": 0,
+       "defesa": 9.4,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "+100 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 12% of Evasion Rating"
+        }
+       ],
+       "nome": "Lesser Elusion Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.072056984901462
+      },
+      {
+       "dano": 0,
+       "defesa": 8.1,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "30% increased Blind Effect"
+        },
+        {
+         "conta": true,
+         "texto": "+200 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "10% increased Deflection Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +2% of Damage from Deflected Hits"
+        }
+       ],
+       "nome": "Greater Elusion Affinity",
+       "pecas": 4,
+       "total": 7,
+       "vale": 0.062069761601666
+      }
+     ]
+    },
+    {
      "nome": "Heart of the Well",
      "base": "Diamond",
      "espaco": "",
@@ -33126,33 +34106,6 @@
        "id": "explicit.stat_795138349",
        "linha": "7% chance to Poison on Hit",
        "min": 7,
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Against the Darkness",
-     "base": "Time-Lost Diamond",
-     "espaco": "",
-     "dano": 8.4,
-     "defesa": 0,
-     "linhas": [
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_2603051299",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-       "min": 3,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_338620903",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage",
-       "min": 3,
        "versao": true,
        "vezes": 1
       }
@@ -36644,6 +37597,122 @@
      ]
     },
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 0,
+     "defesa": 40.4,
+     "linhas": [
+      "Grants Lesser Defiance Affinity",
+      "Grants Moderate Resilience Affinity",
+      "Grants Greater Resilience Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|17",
+       "linha": "Grants Lesser Defiance Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|28",
+       "linha": "Grants Moderate Resilience Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|9",
+       "linha": "Grants Greater Resilience Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 13.5,
+       "etiqueta": "resistance",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+8% to all Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "14% increased Elemental Ailment Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "+11% to Chaos Resistance"
+        }
+       ],
+       "nome": "Lesser Defiance Affinity",
+       "pecas": 7,
+       "total": 3,
+       "vale": 0.10139153441042
+      },
+      {
+       "dano": 0,
+       "defesa": 12.3,
+       "etiqueta": "armour",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+20% of Armour also applies to Chaos Damage"
+        },
+        {
+         "conta": true,
+         "texto": "+200 to Armour"
+        },
+        {
+         "conta": true,
+         "texto": "Ignore all Movement Penalties from Armour"
+        },
+        {
+         "conta": true,
+         "texto": "+300 to Stun Threshold"
+        },
+        {
+         "conta": false,
+         "texto": "20% of Armour also applies to Elemental Damage for each of your Elemental Resistances which is below 50%"
+        }
+       ],
+       "nome": "Greater Resilience Affinity",
+       "pecas": 5,
+       "total": 7,
+       "vale": 0.092782541078002
+      },
+      {
+       "dano": 0,
+       "defesa": 5.9,
+       "etiqueta": "armour",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+12% of Armour also applies to Elemental Damage"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Armour"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Stun Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Armour from Equipped Body Armour"
+        },
+        {
+         "conta": false,
+         "texto": "Defend with 150% of Armour while on Low Life"
+        }
+       ],
+       "nome": "Moderate Resilience Affinity",
+       "pecas": 5,
+       "total": 5,
+       "vale": 0.046013450236703
+      }
+     ]
+    },
+    {
      "nome": "Prism of Belief",
      "base": "Diamond",
      "espaco": "",
@@ -36676,32 +37745,6 @@
       {
        "id": "explicit.stat_3831171903|10",
        "linha": "Mind Over Matter",
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Against the Darkness",
-     "base": "Time-Lost Diamond",
-     "espaco": "",
-     "dano": 0,
-     "defesa": 13.1,
-     "linhas": [
-      "Small Passive Skills in Radius also grant +3% to Chaos Resistance",
-      "Small Passive Skills in Radius also grant +3% to Cold Resistance"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_2264240911",
-       "linha": "Small Passive Skills in Radius also grant +2% to Chaos Resistance",
-       "min": 2,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_2884937919",
-       "linha": "Small Passive Skills in Radius also grant +3% to Cold Resistance",
        "versao": true,
        "vezes": 1
       }
@@ -40176,6 +41219,130 @@
      ]
     },
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 0,
+     "defesa": 22.5,
+     "linhas": [
+      "Grants Lesser Defiance Affinity",
+      "Grants Moderate Resilience Affinity",
+      "Grants Greater Vitae Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|17",
+       "linha": "Grants Lesser Defiance Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|28",
+       "linha": "Grants Moderate Resilience Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|7",
+       "linha": "Grants Greater Vitae Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 8.7,
+       "etiqueta": "life",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+60 to maximum Life"
+        },
+        {
+         "conta": true,
+         "texto": "12% of Damage taken Recouped as Life"
+        },
+        {
+         "conta": true,
+         "texto": "Regenerate 1% of maximum Life per second"
+        },
+        {
+         "conta": false,
+         "texto": "3% increased Life Recovery rate per 5% missing Unreserved Life"
+        },
+        {
+         "conta": true,
+         "texto": "6% increased maximum Life"
+        },
+        {
+         "conta": true,
+         "texto": "2% chance to Recover all Life when you Kill an Enemy"
+        },
+        {
+         "conta": false,
+         "texto": "Recover 100% of your maximum Life on reaching Low Life, no more than once every 30 seconds"
+        }
+       ],
+       "nome": "Greater Vitae Affinity",
+       "pecas": 9,
+       "total": 7,
+       "vale": 0.066732188989747
+      },
+      {
+       "dano": 0,
+       "defesa": 7.1,
+       "etiqueta": "armour",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+12% of Armour also applies to Elemental Damage"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Armour"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Stun Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Armour from Equipped Body Armour"
+        },
+        {
+         "conta": false,
+         "texto": "Defend with 150% of Armour while on Low Life"
+        }
+       ],
+       "nome": "Moderate Resilience Affinity",
+       "pecas": 5,
+       "total": 5,
+       "vale": 0.055092378631823
+      },
+      {
+       "dano": 0,
+       "defesa": 5.2,
+       "etiqueta": "resistance",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+8% to all Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "14% increased Elemental Ailment Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "+11% to Chaos Resistance"
+        }
+       ],
+       "nome": "Lesser Defiance Affinity",
+       "pecas": 7,
+       "total": 3,
+       "vale": 0.040331618315307
+      }
+     ]
+    },
+    {
      "nome": "Heart of the Well",
      "base": "Diamond",
      "espaco": "",
@@ -40236,17 +41403,6 @@
        "vezes": 1
       }
      ]
-    },
-    {
-     "nome": "Grand Spectrum",
-     "base": "Sapphire",
-     "espaco": "",
-     "dano": 0,
-     "defesa": 3.3,
-     "linhas": [
-      "+6% to all Elemental Resistances per socketed Grand Spectrum"
-     ],
-     "busca": []
     }
    ],
    "encaixe": {
@@ -43838,6 +44994,122 @@
    ],
    "joias": [
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 0,
+     "defesa": 34.4,
+     "linhas": [
+      "Grants Lesser Entropy Affinity",
+      "Grants Moderate Resilience Affinity",
+      "Grants Greater Resilience Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|4",
+       "linha": "Grants Lesser Entropy Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|28",
+       "linha": "Grants Moderate Resilience Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|9",
+       "linha": "Grants Greater Resilience Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 19.4,
+       "etiqueta": "armour",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+20% of Armour also applies to Chaos Damage"
+        },
+        {
+         "conta": true,
+         "texto": "+200 to Armour"
+        },
+        {
+         "conta": true,
+         "texto": "Ignore all Movement Penalties from Armour"
+        },
+        {
+         "conta": true,
+         "texto": "+300 to Stun Threshold"
+        },
+        {
+         "conta": false,
+         "texto": "20% of Armour also applies to Elemental Damage for each of your Elemental Resistances which is below 50%"
+        }
+       ],
+       "nome": "Greater Resilience Affinity",
+       "pecas": 5,
+       "total": 7,
+       "vale": 0.14199149255445
+      },
+      {
+       "dano": 0,
+       "defesa": 9.1,
+       "etiqueta": "armour",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+12% of Armour also applies to Elemental Damage"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Armour"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Stun Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Armour from Equipped Body Armour"
+        },
+        {
+         "conta": false,
+         "texto": "Defend with 150% of Armour while on Low Life"
+        }
+       ],
+       "nome": "Moderate Resilience Affinity",
+       "pecas": 5,
+       "total": 5,
+       "vale": 0.06938446853577
+      },
+      {
+       "dano": 0,
+       "defesa": 5.9,
+       "etiqueta": "chaos",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+11% to Chaos Resistance"
+        },
+        {
+         "conta": true,
+         "texto": "+1% to Maximum Chaos Resistance"
+        },
+        {
+         "conta": true,
+         "texto": "5% of Physical Damage from Hits taken as Chaos Damage"
+        }
+       ],
+       "nome": "Lesser Entropy Affinity",
+       "pecas": 3,
+       "total": 3,
+       "vale": 0.045925629043378
+      }
+     ]
+    },
+    {
      "nome": "Heart of the Well",
      "base": "Diamond",
      "espaco": "",
@@ -43912,32 +45184,6 @@
      "busca": [
       {
        "linha": "Dance with Death",
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Against the Darkness",
-     "base": "Time-Lost Diamond",
-     "espaco": "",
-     "dano": 0,
-     "defesa": 7.2,
-     "linhas": [
-      "Small Passive Skills in Radius also grant +3% to Chaos Resistance",
-      "Small Passive Skills in Radius also grant 1% increased maximum Life"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_2264240911",
-       "linha": "Small Passive Skills in Radius also grant +2% to Chaos Resistance",
-       "min": 2,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_1809641701",
-       "linha": "Small Passive Skills in Radius also grant 1% increased maximum Life",
        "versao": true,
        "vezes": 1
       }
@@ -47257,6 +48503,122 @@
      ]
     },
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 2.5,
+     "defesa": 12.2,
+     "linhas": [
+      "Grants Lesser Aegis Affinity",
+      "Grants Moderate Scorching Affinity",
+      "Grants Greater Defiance Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|11",
+       "linha": "Grants Lesser Aegis Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|2",
+       "linha": "Grants Moderate Scorching Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|17",
+       "linha": "Grants Greater Defiance Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 7.3,
+       "etiqueta": "resistance",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+12% to all Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "20% increased Elemental Ailment Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "+1% to all maximum Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "30% reduced duration of Ailments on you"
+        },
+        {
+         "conta": false,
+         "texto": "Your Elemental Resistances cannot be lowered by Curses"
+        },
+        {
+         "conta": true,
+         "texto": "33% increased Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "5% of Physical Damage from Hits taken as Damage of a Random Element"
+        }
+       ],
+       "nome": "Greater Defiance Affinity",
+       "pecas": 7,
+       "total": 7,
+       "vale": 0.14097376408219
+      },
+      {
+       "dano": 0,
+       "defesa": 4.6,
+       "etiqueta": "energy_shield",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased maximum Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "+50 to maximum Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "8% faster start of Energy Shield Recharge"
+        }
+       ],
+       "nome": "Lesser Aegis Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.089470423642165
+      },
+      {
+       "dano": 2.5,
+       "defesa": 0.5,
+       "etiqueta": "fire",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+1% to Maximum Fire Resistance"
+        },
+        {
+         "conta": true,
+         "texto": "20% reduced Magnitude of Ignite on you"
+        },
+        {
+         "conta": true,
+         "texto": "Ignites you inflict deal Damage 12% faster"
+        }
+       ],
+       "nome": "Moderate Scorching Affinity",
+       "pecas": 3,
+       "total": 5,
+       "vale": 0.035368189922359
+      }
+     ]
+    },
+    {
      "nome": "Heart of the Well",
      "base": "Diamond",
      "espaco": "",
@@ -47294,33 +48656,6 @@
        "id": "explicit.stat_795138349",
        "linha": "7% chance to Poison on Hit",
        "min": 7,
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Against the Darkness",
-     "base": "Time-Lost Diamond",
-     "espaco": "",
-     "dano": 7.8,
-     "defesa": 0,
-     "linhas": [
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_2603051299",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-       "min": 3,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_338620903",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage",
-       "min": 3,
        "versao": true,
        "vezes": 1
       }
@@ -50622,15 +51957,120 @@
      ]
     },
     {
-     "nome": "Grand Spectrum",
-     "base": "Sapphire",
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
      "espaco": "",
      "dano": 0,
-     "defesa": 5.5,
+     "defesa": 20.6,
      "linhas": [
-      "+6% to all Elemental Resistances per socketed Grand Spectrum"
+      "Grants Lesser Aegis Affinity",
+      "Grants Moderate Entropy Affinity",
+      "Grants Greater Defiance Affinity"
      ],
-     "busca": []
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|11",
+       "linha": "Grants Lesser Aegis Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|10",
+       "linha": "Grants Moderate Entropy Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|17",
+       "linha": "Grants Greater Defiance Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 11.5,
+       "etiqueta": "resistance",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+12% to all Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "20% increased Elemental Ailment Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "+1% to all maximum Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "30% reduced duration of Ailments on you"
+        },
+        {
+         "conta": false,
+         "texto": "Your Elemental Resistances cannot be lowered by Curses"
+        },
+        {
+         "conta": true,
+         "texto": "33% increased Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "5% of Physical Damage from Hits taken as Damage of a Random Element"
+        }
+       ],
+       "nome": "Greater Defiance Affinity",
+       "pecas": 7,
+       "total": 7,
+       "vale": 0.087129336704141
+      },
+      {
+       "dano": 0,
+       "defesa": 4.9,
+       "etiqueta": "chaos",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+1% to Maximum Chaos Resistance"
+        },
+        {
+         "conta": true,
+         "texto": "+13% to Chaos Resistance"
+        },
+        {
+         "conta": true,
+         "texto": "23% increased Decay inflicted"
+        }
+       ],
+       "nome": "Moderate Entropy Affinity",
+       "pecas": 3,
+       "total": 5,
+       "vale": 0.038291775844208
+      },
+      {
+       "dano": 0,
+       "defesa": 4.4,
+       "etiqueta": "energy_shield",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased maximum Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "+50 to maximum Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "8% faster start of Energy Shield Recharge"
+        }
+       ],
+       "nome": "Lesser Aegis Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.034577598618462
+      }
+     ]
     }
    ],
    "encaixe": {
@@ -57274,6 +58714,126 @@
      ]
     },
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 0,
+     "defesa": 30.1,
+     "linhas": [
+      "Grants Lesser Elusion Affinity",
+      "Grants Moderate Elusion Affinity",
+      "Grants Greater Defiance Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|10",
+       "linha": "Grants Lesser Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|29",
+       "linha": "Grants Moderate Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|17",
+       "linha": "Grants Greater Defiance Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 11.3,
+       "etiqueta": "resistance",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+12% to all Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "20% increased Elemental Ailment Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "+1% to all maximum Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "30% reduced duration of Ailments on you"
+        },
+        {
+         "conta": false,
+         "texto": "Your Elemental Resistances cannot be lowered by Curses"
+        },
+        {
+         "conta": true,
+         "texto": "33% increased Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "5% of Physical Damage from Hits taken as Damage of a Random Element"
+        }
+       ],
+       "nome": "Greater Defiance Affinity",
+       "pecas": 7,
+       "total": 7,
+       "vale": 0.085747906284585
+      },
+      {
+       "dano": 0,
+       "defesa": 7.3,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 16% of Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +1% of Damage from Deflected Hits"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Evasion Rating from Equipped Body Armour"
+        }
+       ],
+       "nome": "Moderate Elusion Affinity",
+       "pecas": 4,
+       "total": 5,
+       "vale": 0.056319474154986
+      },
+      {
+       "dano": 0,
+       "defesa": 5,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "+100 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 12% of Evasion Rating"
+        }
+       ],
+       "nome": "Lesser Elusion Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.03878939718475
+      }
+     ]
+    },
+    {
      "nome": "Heart of the Well",
      "base": "Diamond",
      "espaco": "",
@@ -57334,17 +58894,6 @@
        "vezes": 1
       }
      ]
-    },
-    {
-     "nome": "Grand Spectrum",
-     "base": "Sapphire",
-     "espaco": "",
-     "dano": 0,
-     "defesa": 7.6,
-     "linhas": [
-      "+6% to all Elemental Resistances per socketed Grand Spectrum"
-     ],
-     "busca": []
     }
    ],
    "encaixe": {
@@ -60873,6 +62422,114 @@
    ],
    "joias": [
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 0,
+     "defesa": 48.7,
+     "linhas": [
+      "Grants Lesser Defiance Affinity",
+      "Grants Moderate Elusion Affinity",
+      "Grants Greater Elusion Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|17",
+       "linha": "Grants Lesser Defiance Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|29",
+       "linha": "Grants Moderate Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|10",
+       "linha": "Grants Greater Elusion Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 22.9,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "30% increased Blind Effect"
+        },
+        {
+         "conta": true,
+         "texto": "+200 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "10% increased Deflection Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +2% of Damage from Deflected Hits"
+        }
+       ],
+       "nome": "Greater Elusion Affinity",
+       "pecas": 4,
+       "total": 7,
+       "vale": 0.16524354096905
+      },
+      {
+       "dano": 0,
+       "defesa": 12.2,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 16% of Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +1% of Damage from Deflected Hits"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Evasion Rating from Equipped Body Armour"
+        }
+       ],
+       "nome": "Moderate Elusion Affinity",
+       "pecas": 4,
+       "total": 5,
+       "vale": 0.092242154860092
+      },
+      {
+       "dano": 0,
+       "defesa": 10.7,
+       "etiqueta": "resistance",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+8% to all Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "14% increased Elemental Ailment Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "+11% to Chaos Resistance"
+        }
+       ],
+       "nome": "Lesser Defiance Affinity",
+       "pecas": 7,
+       "total": 3,
+       "vale": 0.08102737673666
+      }
+     ]
+    },
+    {
      "nome": "Heart of the Well",
      "base": "Diamond",
      "espaco": "",
@@ -60957,17 +62614,6 @@
        "vezes": 1
       }
      ]
-    },
-    {
-     "nome": "Grand Spectrum",
-     "base": "Sapphire",
-     "espaco": "",
-     "dano": 0,
-     "defesa": 7.4,
-     "linhas": [
-      "+6% to all Elemental Resistances per socketed Grand Spectrum"
-     ],
-     "busca": []
     }
    ],
    "encaixe": {
@@ -64588,6 +66234,114 @@
    ],
    "joias": [
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 0,
+     "defesa": 30.6,
+     "linhas": [
+      "Grants Lesser Elusion Affinity",
+      "Grants Moderate Elusion Affinity",
+      "Grants Greater Elusion Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|10",
+       "linha": "Grants Lesser Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|29",
+       "linha": "Grants Moderate Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|10",
+       "linha": "Grants Greater Elusion Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 11.6,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 16% of Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +1% of Damage from Deflected Hits"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Evasion Rating from Equipped Body Armour"
+        }
+       ],
+       "nome": "Moderate Elusion Affinity",
+       "pecas": 4,
+       "total": 5,
+       "vale": 0.087514300219834
+      },
+      {
+       "dano": 0,
+       "defesa": 9.4,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "30% increased Blind Effect"
+        },
+        {
+         "conta": true,
+         "texto": "+200 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "10% increased Deflection Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +2% of Damage from Deflected Hits"
+        }
+       ],
+       "nome": "Greater Elusion Affinity",
+       "pecas": 4,
+       "total": 7,
+       "vale": 0.071980292400809
+      },
+      {
+       "dano": 0,
+       "defesa": 9.2,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "+100 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 12% of Evasion Rating"
+        }
+       ],
+       "nome": "Lesser Elusion Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.070511927043185
+      }
+     ]
+    },
+    {
      "nome": "Prism of Belief",
      "base": "Diamond",
      "espaco": "",
@@ -64667,31 +66421,6 @@
        "id": "explicit.stat_314741699",
        "linha": "6% increased Attack Speed while a Rare or Unique Enemy is in your Presence",
        "min": 6,
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Against the Darkness",
-     "base": "Time-Lost Diamond",
-     "espaco": "",
-     "dano": 0,
-     "defesa": 6.3,
-     "linhas": [
-      "Small Passive Skills in Radius also grant +8 to maximum Life",
-      "Small Passive Skills in Radius also grant 1% increased maximum Life"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_1316656343",
-       "linha": "Small Passive Skills in Radius also grant +8 to maximum Life",
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_1809641701",
-       "linha": "Small Passive Skills in Radius also grant 1% increased maximum Life",
        "versao": true,
        "vezes": 1
       }
@@ -68079,6 +69808,126 @@
      ]
     },
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 0,
+     "defesa": 17.8,
+     "linhas": [
+      "Grants Lesser Defiance Affinity",
+      "Grants Moderate Elusion Affinity",
+      "Grants Greater Vitae Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|17",
+       "linha": "Grants Lesser Defiance Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|29",
+       "linha": "Grants Moderate Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|7",
+       "linha": "Grants Greater Vitae Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 8.5,
+       "etiqueta": "life",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+60 to maximum Life"
+        },
+        {
+         "conta": true,
+         "texto": "12% of Damage taken Recouped as Life"
+        },
+        {
+         "conta": true,
+         "texto": "Regenerate 1% of maximum Life per second"
+        },
+        {
+         "conta": false,
+         "texto": "3% increased Life Recovery rate per 5% missing Unreserved Life"
+        },
+        {
+         "conta": true,
+         "texto": "6% increased maximum Life"
+        },
+        {
+         "conta": true,
+         "texto": "2% chance to Recover all Life when you Kill an Enemy"
+        },
+        {
+         "conta": false,
+         "texto": "Recover 100% of your maximum Life on reaching Low Life, no more than once every 30 seconds"
+        }
+       ],
+       "nome": "Greater Vitae Affinity",
+       "pecas": 8,
+       "total": 7,
+       "vale": 0.06502789224648
+      },
+      {
+       "dano": 0,
+       "defesa": 4.3,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 16% of Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +1% of Damage from Deflected Hits"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Evasion Rating from Equipped Body Armour"
+        }
+       ],
+       "nome": "Moderate Elusion Affinity",
+       "pecas": 4,
+       "total": 5,
+       "vale": 0.033874539223547
+      },
+      {
+       "dano": 0,
+       "defesa": 4.1,
+       "etiqueta": "resistance",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+8% to all Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "14% increased Elemental Ailment Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "+11% to Chaos Resistance"
+        }
+       ],
+       "nome": "Lesser Defiance Affinity",
+       "pecas": 7,
+       "total": 3,
+       "vale": 0.032273613106558
+      }
+     ]
+    },
+    {
      "nome": "Prism of Belief",
      "base": "Diamond",
      "espaco": "",
@@ -68092,32 +69941,6 @@
        "id": "explicit.stat_448592698|164",
        "linha": "+2 to Level of all Rolling Slam Skills",
        "min": 2,
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Against the Darkness",
-     "base": "Time-Lost Diamond",
-     "espaco": "",
-     "dano": 0.9,
-     "defesa": 2.9,
-     "linhas": [
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-      "Small Passive Skills in Radius also grant 1% increased maximum Life"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_2603051299",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-       "min": 3,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_1809641701",
-       "linha": "Small Passive Skills in Radius also grant 1% increased maximum Life",
        "versao": true,
        "vezes": 1
       }
@@ -71702,6 +73525,114 @@
      ]
     },
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 0,
+     "defesa": 29.9,
+     "linhas": [
+      "Grants Lesser Elusion Affinity",
+      "Grants Moderate Elusion Affinity",
+      "Grants Greater Elusion Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|10",
+       "linha": "Grants Lesser Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|29",
+       "linha": "Grants Moderate Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|10",
+       "linha": "Grants Greater Elusion Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 11.2,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "+100 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 12% of Evasion Rating"
+        }
+       ],
+       "nome": "Lesser Elusion Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.084817296964751
+      },
+      {
+       "dano": 0,
+       "defesa": 11,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "30% increased Blind Effect"
+        },
+        {
+         "conta": true,
+         "texto": "+200 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "10% increased Deflection Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +2% of Damage from Deflected Hits"
+        }
+       ],
+       "nome": "Greater Elusion Affinity",
+       "pecas": 4,
+       "total": 7,
+       "vale": 0.083252906734867
+      },
+      {
+       "dano": 0,
+       "defesa": 10.2,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 16% of Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +1% of Damage from Deflected Hits"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Evasion Rating from Equipped Body Armour"
+        }
+       ],
+       "nome": "Moderate Elusion Affinity",
+       "pecas": 4,
+       "total": 5,
+       "vale": 0.077638391696031
+      }
+     ]
+    },
+    {
      "nome": "Flesh Crucible",
      "base": "Diamond",
      "espaco": "",
@@ -71739,33 +73670,6 @@
        "id": "explicit.stat_448592698|49",
        "linha": "+2 to Level of all Sunder Skills",
        "min": 2,
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Against the Darkness",
-     "base": "Time-Lost Diamond",
-     "espaco": "",
-     "dano": 0.9,
-     "defesa": 1.5,
-     "linhas": [
-      "Small Passive Skills in Radius also grant +3% to Chaos Resistance",
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_2264240911",
-       "linha": "Small Passive Skills in Radius also grant +2% to Chaos Resistance",
-       "min": 2,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_2603051299",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-       "min": 3,
        "versao": true,
        "vezes": 1
       }
@@ -75157,6 +77061,122 @@
      ]
     },
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 6.1,
+     "defesa": 18.8,
+     "linhas": [
+      "Grants Lesser Elusion Affinity",
+      "Grants Moderate Scorching Affinity",
+      "Grants Greater Vitae Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|10",
+       "linha": "Grants Lesser Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|2",
+       "linha": "Grants Moderate Scorching Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|7",
+       "linha": "Grants Greater Vitae Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 8.8,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "+100 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 12% of Evasion Rating"
+        }
+       ],
+       "nome": "Lesser Elusion Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.067344645171602
+      },
+      {
+       "dano": 0,
+       "defesa": 8.6,
+       "etiqueta": "life",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+60 to maximum Life"
+        },
+        {
+         "conta": true,
+         "texto": "12% of Damage taken Recouped as Life"
+        },
+        {
+         "conta": true,
+         "texto": "Regenerate 1% of maximum Life per second"
+        },
+        {
+         "conta": false,
+         "texto": "3% increased Life Recovery rate per 5% missing Unreserved Life"
+        },
+        {
+         "conta": true,
+         "texto": "6% increased maximum Life"
+        },
+        {
+         "conta": true,
+         "texto": "2% chance to Recover all Life when you Kill an Enemy"
+        },
+        {
+         "conta": false,
+         "texto": "Recover 100% of your maximum Life on reaching Low Life, no more than once every 30 seconds"
+        }
+       ],
+       "nome": "Greater Vitae Affinity",
+       "pecas": 8,
+       "total": 7,
+       "vale": 0.065968379466327
+      },
+      {
+       "dano": 6.1,
+       "defesa": 0.5,
+       "etiqueta": "fire",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+1% to Maximum Fire Resistance"
+        },
+        {
+         "conta": true,
+         "texto": "20% reduced Magnitude of Ignite on you"
+        },
+        {
+         "conta": true,
+         "texto": "Ignites you inflict deal Damage 12% faster"
+        }
+       ],
+       "nome": "Moderate Scorching Affinity",
+       "pecas": 3,
+       "total": 5,
+       "vale": 0.06325839825503
+      }
+     ]
+    },
+    {
      "nome": "Heart of the Well",
      "base": "Diamond",
      "espaco": "",
@@ -75193,32 +77213,6 @@
       {
        "id": "explicit.stat_3509362078",
        "linha": "50% increased Evasion Rating from Equipped Body Armour",
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Against the Darkness",
-     "base": "Time-Lost Diamond",
-     "espaco": "",
-     "dano": 7.2,
-     "defesa": 1.1,
-     "linhas": [
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage",
-      "Notable Passive Skills in Radius also grant +1% to Maximum Lightning Resistance"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_338620903",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage",
-       "min": 3,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_2217513089",
-       "linha": "Notable Passive Skills in Radius also grant +1% to Maximum Lightning Resistance",
        "versao": true,
        "vezes": 1
       }
@@ -78519,29 +80513,110 @@
      ]
     },
     {
-     "nome": "Against the Darkness",
-     "base": "Time-Lost Diamond",
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
      "espaco": "",
-     "dano": 3.2,
-     "defesa": 0,
+     "dano": 0,
+     "defesa": 23.7,
      "linhas": [
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage"
+      "Grants Lesser Elusion Affinity",
+      "Grants Moderate Elusion Affinity",
+      "Grants Greater Elusion Affinity"
      ],
      "busca": [
       {
-       "id": "explicit.stat_2603051299",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-       "min": 3,
-       "versao": true,
-       "vezes": 1
+       "id": "explicit.stat_1867001943|10",
+       "linha": "Grants Lesser Elusion Affinity",
+       "versao": true
       },
       {
-       "id": "explicit.stat_338620903",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage",
-       "min": 3,
-       "versao": true,
-       "vezes": 1
+       "id": "explicit.stat_3850797892|29",
+       "linha": "Grants Moderate Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|10",
+       "linha": "Grants Greater Elusion Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 9.5,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 16% of Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +1% of Damage from Deflected Hits"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Evasion Rating from Equipped Body Armour"
+        }
+       ],
+       "nome": "Moderate Elusion Affinity",
+       "pecas": 4,
+       "total": 5,
+       "vale": 0.072722490785821
+      },
+      {
+       "dano": 0,
+       "defesa": 8.2,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "+100 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 12% of Evasion Rating"
+        }
+       ],
+       "nome": "Lesser Elusion Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.062943529023592
+      },
+      {
+       "dano": 0,
+       "defesa": 6.7,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "30% increased Blind Effect"
+        },
+        {
+         "conta": true,
+         "texto": "+200 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "10% increased Deflection Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +2% of Damage from Deflected Hits"
+        }
+       ],
+       "nome": "Greater Elusion Affinity",
+       "pecas": 4,
+       "total": 7,
+       "vale": 0.051740855506111
       }
      ]
     }
@@ -81712,6 +83787,114 @@
      ]
     },
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 0,
+     "defesa": 22.3,
+     "linhas": [
+      "Grants Lesser Elusion Affinity",
+      "Grants Moderate Elusion Affinity",
+      "Grants Greater Elusion Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|10",
+       "linha": "Grants Lesser Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|29",
+       "linha": "Grants Moderate Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|10",
+       "linha": "Grants Greater Elusion Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 7.7,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 16% of Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +1% of Damage from Deflected Hits"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Evasion Rating from Equipped Body Armour"
+        }
+       ],
+       "nome": "Moderate Elusion Affinity",
+       "pecas": 4,
+       "total": 5,
+       "vale": 0.059271605652327
+      },
+      {
+       "dano": 0,
+       "defesa": 6.8,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "+100 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 12% of Evasion Rating"
+        }
+       ],
+       "nome": "Lesser Elusion Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.05264252022792
+      },
+      {
+       "dano": 0,
+       "defesa": 6.1,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "30% increased Blind Effect"
+        },
+        {
+         "conta": true,
+         "texto": "+200 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "10% increased Deflection Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +2% of Damage from Deflected Hits"
+        }
+       ],
+       "nome": "Greater Elusion Affinity",
+       "pecas": 4,
+       "total": 7,
+       "vale": 0.047602436002478
+      }
+     ]
+    },
+    {
      "nome": "Flesh Crucible",
      "base": "Diamond",
      "espaco": "",
@@ -81767,33 +83950,6 @@
        "id": "explicit.stat_1195319608",
        "linha": "48% increased Energy Shield from Equipped Body Armour",
        "min": 48,
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Against the Darkness",
-     "base": "Time-Lost Diamond",
-     "espaco": "",
-     "dano": 6.1,
-     "defesa": 4.3,
-     "linhas": [
-      "Small Passive Skills in Radius also grant +3% to Chaos Resistance",
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_2264240911",
-       "linha": "Small Passive Skills in Radius also grant +2% to Chaos Resistance",
-       "min": 2,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_2603051299",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-       "min": 3,
        "versao": true,
        "vezes": 1
       }
@@ -85230,6 +87386,126 @@
    ],
    "joias": [
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 0,
+     "defesa": 29.5,
+     "linhas": [
+      "Grants Lesser Elusion Affinity",
+      "Grants Moderate Elusion Affinity",
+      "Grants Greater Defiance Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|10",
+       "linha": "Grants Lesser Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|29",
+       "linha": "Grants Moderate Elusion Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|17",
+       "linha": "Grants Greater Defiance Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 13.6,
+       "etiqueta": "resistance",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+12% to all Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "20% increased Elemental Ailment Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "+1% to all maximum Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "30% reduced duration of Ailments on you"
+        },
+        {
+         "conta": false,
+         "texto": "Your Elemental Resistances cannot be lowered by Curses"
+        },
+        {
+         "conta": true,
+         "texto": "33% increased Elemental Resistances"
+        },
+        {
+         "conta": true,
+         "texto": "5% of Physical Damage from Hits taken as Damage of a Random Element"
+        }
+       ],
+       "nome": "Greater Defiance Affinity",
+       "pecas": 7,
+       "total": 7,
+       "vale": 0.10234261873099
+      },
+      {
+       "dano": 0,
+       "defesa": 7.6,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 16% of Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Prevent +1% of Damage from Deflected Hits"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Evasion Rating from Equipped Body Armour"
+        }
+       ],
+       "nome": "Moderate Elusion Affinity",
+       "pecas": 4,
+       "total": 5,
+       "vale": 0.058229516007493
+      },
+      {
+       "dano": 0,
+       "defesa": 6.3,
+       "etiqueta": "evasion",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "+100 to Evasion Rating"
+        },
+        {
+         "conta": true,
+         "texto": "Gain Deflection Rating equal to 12% of Evasion Rating"
+        }
+       ],
+       "nome": "Lesser Elusion Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.04866175641218
+      }
+     ]
+    },
+    {
      "nome": "Flesh Crucible",
      "base": "Diamond",
      "espaco": "",
@@ -85314,17 +87590,6 @@
        "vezes": 1
       }
      ]
-    },
-    {
-     "nome": "Grand Spectrum",
-     "base": "Sapphire",
-     "espaco": "",
-     "dano": 0,
-     "defesa": 8.7,
-     "linhas": [
-      "+6% to all Elemental Resistances per socketed Grand Spectrum"
-     ],
-     "busca": []
     }
    ],
    "encaixe": {
@@ -88286,6 +90551,118 @@
    ],
    "joias": [
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 0,
+     "defesa": 19.9,
+     "linhas": [
+      "Grants Lesser Aegis Affinity",
+      "Grants Moderate Resilience Affinity",
+      "Grants Greater Aegis Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|11",
+       "linha": "Grants Lesser Aegis Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|28",
+       "linha": "Grants Moderate Resilience Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|11",
+       "linha": "Grants Greater Aegis Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 7.2,
+       "etiqueta": "energy_shield",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "15% of Elemental Damage taken Recouped as Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "+100 to maximum Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "20% increased Energy Shield Recharge Rate"
+        },
+        {
+         "conta": true,
+         "texto": "16% faster start of Energy Shield Recharge"
+        }
+       ],
+       "nome": "Greater Aegis Affinity",
+       "pecas": 4,
+       "total": 7,
+       "vale": 0.13656075491645
+      },
+      {
+       "dano": 0,
+       "defesa": 5.9,
+       "etiqueta": "armour",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+12% of Armour also applies to Elemental Damage"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Armour"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Stun Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Armour from Equipped Body Armour"
+        },
+        {
+         "conta": false,
+         "texto": "Defend with 150% of Armour while on Low Life"
+        }
+       ],
+       "nome": "Moderate Resilience Affinity",
+       "pecas": 5,
+       "total": 5,
+       "vale": 0.11285717403007
+      },
+      {
+       "dano": 0,
+       "defesa": 4.8,
+       "etiqueta": "energy_shield",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased maximum Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "+50 to maximum Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "8% faster start of Energy Shield Recharge"
+        }
+       ],
+       "nome": "Lesser Aegis Affinity",
+       "pecas": 4,
+       "total": 3,
+       "vale": 0.091915328387529
+      }
+     ]
+    },
+    {
      "nome": "Prism of Belief",
      "base": "Diamond",
      "espaco": "",
@@ -88360,33 +90737,6 @@
        "id": "explicit.stat_795138349",
        "linha": "7% chance to Poison on Hit",
        "min": 7,
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Against the Darkness",
-     "base": "Time-Lost Diamond",
-     "espaco": "",
-     "dano": 8.7,
-     "defesa": 0,
-     "linhas": [
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_2603051299",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-       "min": 3,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_338620903",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage",
-       "min": 3,
        "versao": true,
        "vezes": 1
       }
@@ -91685,6 +94035,122 @@
      ]
     },
     {
+     "nome": "Pale Sovereign's Demand",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 0,
+     "defesa": 23.2,
+     "linhas": [
+      "Grants Lesser Aegis Affinity",
+      "Grants Moderate Resilience Affinity",
+      "Grants Greater Resilience Affinity"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1867001943|11",
+       "linha": "Grants Lesser Aegis Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_3850797892|28",
+       "linha": "Grants Moderate Resilience Affinity",
+       "versao": true
+      },
+      {
+       "id": "explicit.stat_2541588780|9",
+       "linha": "Grants Greater Resilience Affinity",
+       "versao": true
+      }
+     ],
+     "affinities": [
+      {
+       "dano": 0,
+       "defesa": 11.5,
+       "etiqueta": "armour",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+20% of Armour also applies to Chaos Damage"
+        },
+        {
+         "conta": true,
+         "texto": "+200 to Armour"
+        },
+        {
+         "conta": true,
+         "texto": "Ignore all Movement Penalties from Armour"
+        },
+        {
+         "conta": true,
+         "texto": "+300 to Stun Threshold"
+        },
+        {
+         "conta": false,
+         "texto": "20% of Armour also applies to Elemental Damage for each of your Elemental Resistances which is below 50%"
+        }
+       ],
+       "nome": "Greater Resilience Affinity",
+       "pecas": 5,
+       "total": 7,
+       "vale": 0.086843631746113
+      },
+      {
+       "dano": 0,
+       "defesa": 7.4,
+       "etiqueta": "armour",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "+12% of Armour also applies to Elemental Damage"
+        },
+        {
+         "conta": true,
+         "texto": "16% increased Armour"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Stun Threshold"
+        },
+        {
+         "conta": true,
+         "texto": "30% increased Armour from Equipped Body Armour"
+        },
+        {
+         "conta": false,
+         "texto": "Defend with 150% of Armour while on Low Life"
+        }
+       ],
+       "nome": "Moderate Resilience Affinity",
+       "pecas": 5,
+       "total": 5,
+       "vale": 0.057211161191958
+      },
+      {
+       "dano": 0,
+       "defesa": 5.3,
+       "etiqueta": "energy_shield",
+       "linhas": [
+        {
+         "conta": true,
+         "texto": "12% increased maximum Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "+50 to maximum Energy Shield"
+        },
+        {
+         "conta": true,
+         "texto": "8% faster start of Energy Shield Recharge"
+        }
+       ],
+       "nome": "Lesser Aegis Affinity",
+       "pecas": 5,
+       "total": 3,
+       "vale": 0.041394087689092
+      }
+     ]
+    },
+    {
      "nome": "Heart of the Well",
      "base": "Diamond",
      "espaco": "",
@@ -91722,33 +94188,6 @@
        "id": "explicit.stat_795138349",
        "linha": "7% chance to Poison on Hit",
        "min": 7,
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Against the Darkness",
-     "base": "Time-Lost Diamond",
-     "espaco": "",
-     "dano": 8.7,
-     "defesa": 0,
-     "linhas": [
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_2603051299",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Chaos Damage",
-       "min": 3,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_338620903",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage",
-       "min": 3,
        "versao": true,
        "vezes": 1
       }

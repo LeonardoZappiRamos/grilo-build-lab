@@ -29,6 +29,7 @@ const SEGURANCA = { 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'no-
 const require = createRequire(import.meta.url);
 const L = require('../otimizador/lista.js'), { noDaClasse } = require('../motor/rota.js'), Cobertura = require('../motor/cobertura.js');
 const { montar, gemasDoApp } = require('../otimizador/montar-guias.js');
+const Affinity = require('../otimizador/affinity.js');
 const MAX_JUNTOS = 2, MAX_FILA = 10, LIMITE_MS = 20 * 60 * 1000, LIMITE_BUILD_MS = 60 * 60 * 1000; // build nova: uns 17 minutos num PC bom, bem mais num lento
 const pares = new Set(JSON.parse(readFileSync(L.ETAPA_A, 'utf8')).resultados.filter(e => e.dps > 0).map(e => e.arma + '|' + e.gema));
 const tarefas = new Map(); // arquivo de saída -> { estado, inicio, erro }
@@ -44,11 +45,12 @@ function validar(q) {
 }
 async function lerGuia(p) {
   const ler = async arq => { try { return JSON.parse(await readFile(arq, 'utf8')); } catch { return null; } };
-  let res = await ler(L.arquivo(p.classe, p.asc, p.arma, p.gema));
+  let arq = L.arquivo(p.classe, p.asc, p.arma, p.gema), res = await ler(arq);
   // a habilidade pedida pode ser justamente a melhor daquela arma, já calculada
-  if (!res && p.gema !== '*') { const m = await ler(L.arquivo(p.classe, p.asc, p.arma, '*')); if (m && m.vencedor && m.vencedor.gema === p.gema) res = m; }
+  if (!res && p.gema !== '*') { const m = await ler(L.arquivo(p.classe, p.asc, p.arma, '*')); if (m && m.vencedor && m.vencedor.gema === p.gema) { res = m; arq = L.arquivo(p.classe, p.asc, p.arma, '*'); } }
   if (!res) return null;
   if (res.erro || !res.vencedor) return { erro: res.erro || 'Nenhuma build calculada.' };
+  await Affinity.completar(res, arq, PERS, rodarLua);
   return { guia: montar({ ...res, ascensao: p.asc, endgame: L.lerEndgame(p.classe, p.asc) }, gemasDoApp()) };
 }
 function andar() {

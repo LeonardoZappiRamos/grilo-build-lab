@@ -148,11 +148,12 @@ function montarConjunto3(c3) {
     itens: (Array.isArray(m.itens) ? m.itens : []).map((it, i) => ({ slot: i ? 'Mão secundária' : 'Arma', o_que: `${it.base}. Procure: ${textoMods(it.raw)}.` })) };
 }
 const SLOT_PT = { Helmet: 'Capacete', 'Body Armour': 'Peitoral', Gloves: 'Luvas', Boots: 'Botas', Amulet: 'Amuleto', 'Ring 1': 'Anel', 'Ring 2': 'Segundo anel', 'Ring 3': 'Terceiro anel (Unfurled Finger)', Belt: 'Cinto', 'Weapon 1': 'Arma', 'Weapon 2': 'Mão secundária' };
+const AFFINITY = require('./affinity.js');
 function montarInteracoes(x) {
   if (!x) return null;
   const lista = v => Array.isArray(v) ? v : [];
   const u = x.unicos || {};
-  const item = i => ({ nome: i.nome, base: i.base, espaco: SLOT_PT[i.slot] || i.slot || '', nivel: i.nivel, dano: i.dano, defesa: i.defesa, linhas: lista(i.linhas), busca: lista(i.busca), ...(i.dpsTotal ? { dpsTotal: Math.round(i.dpsTotal), ehpTotal: Math.round(i.ehpTotal) } : {}) });
+  const item = i => ({ nome: i.nome, base: i.base, espaco: SLOT_PT[i.slot] || i.slot || '', nivel: i.nivel, dano: i.dano, defesa: i.defesa, linhas: lista(i.linhas), busca: lista(i.busca), ...(i.affinities ? { affinities: lista(i.affinities) } : {}), ...(i.dpsTotal ? { dpsTotal: Math.round(i.dpsTotal), ehpTotal: Math.round(i.ehpTotal) } : {}) });
   return { testados: u.testados || 0, combo: lista(u.combo).map(item), porEspaco: lista(u.porSlot).map(item),
     ungidos: lista(x.ungidos).filter(i => i.valor > 0.01).map(i => ({ nome: i.nome, linhas: lista(i.linhas), dano: i.dano, defesa: i.defesa })),
     joias: lista(x.joias).map(item), encaixe: x.encaixe || null };
@@ -474,7 +475,7 @@ function montar(res, G) {
   const armaTipos = [...new Set([...usadas].map(n => G[n] && G[n].arma).filter(Boolean))];
   return {
     id: `calc-${classe}-${ascensao}-${v.arma}-${v.gema}`.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
-    armaId: v.arma, gema: v.gema, conjunto2, conjunto3: montarConjunto3(res.conjunto3), endgame: montarEndgame(res.endgame, v, nosClasse), atributos: v.atributos || null, itensUnicos: montarInteracoes(res.interacoes), prioridades: (Array.isArray(res.prioridades) ? res.prioridades : []).filter(p => !MEC.foraDaArvore(p.linha, arvoreSoma)).map(p => ({ nome: p.nome, onde: p.onde, linha: p.linha, dano: p.dano, defesa: p.defesa })),
+    armaId: v.arma, gema: v.gema, conjunto2, conjunto3: montarConjunto3(res.conjunto3), endgame: montarEndgame(res.endgame, v, nosClasse), atributos: v.atributos || null, itensUnicos: montarInteracoes(AFFINITY.juntar(res)), prioridades: (Array.isArray(res.prioridades) ? res.prioridades : []).filter(p => !MEC.foraDaArvore(p.linha, arvoreSoma)).map(p => ({ nome: p.nome, onde: p.onde, linha: p.linha, dano: p.dano, defesa: p.defesa })),
     classe, ascensao, ascensaoId: ascInfo.id,
     nome: `${v.gema} · ${armaNome}`,
     status: 'calculado', gerado: true, patch: '1.0 (Path of Building 0.26.0)', revisadoEm: res.calculadoEm,

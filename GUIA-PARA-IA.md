@@ -512,6 +512,12 @@ Tudo é aplicado na memória ao abrir o personagem (`abrir` em `pob/grilo-mudar.
 - `Cobertura.leitura(p)` monta os avisos. Número do app diferente do site é pista de linha não lida: rastreie por fonte, nunca acerte constante.
 - Patch novo: rode os dois geradores e `node testes/testar-leitura-completa.js`.
 
+### A joia das Affinities nos guias
+
+- Só a Pale Sovereign's Demand dá Affinity, e o simulador não a tem na lista de únicos. `A.joia` (`pob/grilo-afinidades.lua`) monta a joia medindo todas as opções de cada degrau. `DISPARO.joiaAffinity` (`pob/grilo-otimizar.lua`) mede com `ligar.fixo`, para estado no limite não virar ganho.
+- Builds prontas: `node otimizador/affinity.js 12` (uns 4 minutos) grava `otimizador/affinity.json`. Depois rode `node otimizador/montar-guias.js`. A marca amarra a medição à build. Mudou `dados/afinidades.json`: rode de novo.
+- Defeito conhecido, ainda aberto: "crítico recente" e estados parecidos ligam por inteiro quando a chance passa de um limite. Build encostada no limite mostra ganho exagerado em outras joias e peças (Reap da Blood Mage: Flesh Crucible aparece com 102%). O conserto mexe na regra da busca e pede recálculo.
+
 ## O que combina com a habilidade e espaço vazio
 
 - `pob/grilo-parceiras.lua` coloca no personagem, uma por uma, cada habilidade que ele consegue usar e mede o ganho. Depois desliga cada habilidade da pessoa para provar de onde vem o ganho. Não tem nome de habilidade escrito. O guia do zero usa a mesma conta: a build vira um personagem (`migrar` com `soXml`).

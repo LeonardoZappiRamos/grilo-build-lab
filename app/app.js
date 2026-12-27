@@ -673,8 +673,13 @@
   // Itens: no que focar, únicos que combinam, notável do amuleto e joias.
   function blocosItens(guia) {
     const x = guia.itensUnicos, pr = guia.prioridades || [], n = v => Math.round(v).toLocaleString('pt-BR');
+    // Joia das Affinities: o que cada linha solta com as peças desta build, da que mais ajuda para a que menos ajuda.
+    const affinitiesDe = i => h('div', {}, h('p', {}, 'Cada linha solta bônus conforme quantas peças suas têm aquele tipo de atributo. É raro achar um exemplar com as três: a primeira é a que mais importa.'),
+      h('ul', { class: 'linhas' }, i.affinities.map(a => h('li', {}, h('b', {}, `Grants ${a.nome}`), ` · ${a.pecas === 1 ? '1 peça' : a.pecas + ' peças'} · `, efeito(a), h('br'), h('small', {}, lista(a.linhas).filter(l => l.conta).map(l => l.texto).join(' · ')),
+        lista(a.linhas).some(l => !l.conta) ? h('small', {}, h('br'), 'Também dá, mas fica fora da conta: ', lista(a.linhas).filter(l => !l.conta).map(l => l.texto).join(' · ')) : null))),
+      h('p', {}, h('small', {}, 'Trocar uma peça por outra sem esse atributo tira bônus.')));
     const cartao = (i, k) => h('div', { class: 'gema' }, h('div', {}, h('b', {}, (k !== undefined ? (k + 1) + '. ' : '') + i.nome), i.base ? ` · ${i.base}` : '', i.espaco ? ` · ${i.espaco}` : '', i.nivel > 1 ? ` · nível ${i.nivel}` : '', precoDe(i) !== null ? ` · ${div(precoDe(i))}` : '', ' ', efeito(i)),
-      i.linhas.length ? h('ul', { class: 'linhas' }, i.linhas.map(l => h('li', {}, l))) : null, i.dpsTotal ? h('p', {}, `Com ele a build chega a ${n(i.dpsTotal)} de dano e ${n(i.ehpTotal)} de vida efetiva.`) : null);
+      lista(i.affinities).length ? affinitiesDe(i) : i.linhas.length ? h('ul', { class: 'linhas' }, i.linhas.map(l => h('li', {}, l))) : null, i.dpsTotal ? h('p', {}, `Com ele a build chega a ${n(i.dpsTotal)} de dano e ${n(i.ehpTotal)} de vida efetiva.`) : null);
     return [
       guia.arvoreSoma ? arvoreLida(guia.arvoreSoma, [], 'O que a árvore desta build acumula') : null,
       pr.length ? h('section', { class: 'painel' }, h('h2', {}, 'No que focar nos itens raros'), h('p', {}, 'Quanto uma linha boa de cada tipo aumenta esta build no nível 90, da que mais ajuda para a que menos ajuda.'),

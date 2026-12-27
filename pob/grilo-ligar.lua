@@ -393,6 +393,7 @@ local atual = {}
 -- mede com os estados que a build (com os pontos em teste) consegue manter
 function M.calcular(f, override)
   if M.desligado then return f(override, false) end
+  if M.fixo then listaCom(M.fixo) local o = f(override, false) listaCom(atual) return o end -- os mesmos estados nas duas pontas de uma comparação
   local firme, rajada, usa = estadosDe(build.calcsTab.mainOutput, override)
   listaCom(firme)
   local o = f(override, false)
@@ -417,6 +418,8 @@ function M.depois(rodar)
   end
 end
 function M.zerar() atual = {} cacheFontes = {} alocados = { t = {} } base = nil prontas, minhas = {}, {} end
+-- Os estados que uma conta liga. Serve para comparar duas peças sem que um estado no limite (crítico recente...) vire ganho da peça.
+function M.de(o, override) return (estadosDe(o, override)) end
 function M.ativos() return estadosDe(build.calcsTab.mainOutput) end
 function M.nomes() local f, r = M.ativos() local t = {} for k in pairs(f) do t[#t + 1] = k end for k in pairs(r) do t[#t + 1] = k .. "?" end table.sort(t) return table.concat(t, " ") end
 

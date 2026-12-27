@@ -148,6 +148,13 @@ Conferido em 22 de dezembro de 2026, relendo as mensagens desde 18 de dezembro. 
 - **A escolha da habilidade principal é explicada sem contradição.** Teste: `testes/testar-cobertura.js`.
 - Como os pontos fixos foram ligados às missões: a fonte não dá texto a esses 9 pontos. A ligação foi provada comparando personagens que fizeram missões diferentes com os números do site. Clearfell e Freythorn (pontos 34570 e 46213) são inferidos: todos os personagens testados tinham os dois.
 
+## Affinities nos guias do zero (pedido em 27/12/2026, na branch local)
+
+- **A joia das Affinities disputa com as outras joias únicas do guia**, no mesmo encaixe e com a mesma régua. Cada build escolhe as três linhas dela. Nenhum nome de build no código. Teste: `testes/testar-affinity.js`.
+- **O guia diz qual linha importa mais**, com quantas peças contam e o que fica fora da conta.
+- **Um estado no limite não vira ganho da joia.** As duas pontas da comparação usam os mesmos estados ligados.
+- Build pronta não foi recalculada: só a joia foi medida nela. A medição vale só para aquela build. Build que a própria pessoa calculou é medida ao abrir.
+
 ## Regra de entrega
 
 - Todo trabalho terminado sai com o arquivo da auditoria anexado na conversa e a frase "Está aqui o arquivo da auditoria", além do texto colado. Sem o dono pedir. Regra de atendimento: não tem teste automático.
