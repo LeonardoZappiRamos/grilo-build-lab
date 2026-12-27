@@ -296,6 +296,25 @@ function M.testarSolta(classe, asc, arq, saida)
   table.sort(r.testes, function(a, b) return a.ganhoEstimado > b.ganhoEstimado end) while #r.testes > 5 do r.testes[#r.testes] = nil end
   X.gravar(saida, r)
 end
+---------------------------------------------------------------- fechar as defesas: build pronta com resistência abaixo de 75 troca as peças raras até fechar. A combinação não muda
+function M.fechar(classe, asc, arq, saida)
+  local m = X.ler(arq) M.remontar(classe, asc, m) local o = I.calcular(nil)
+  local function buraco(x) return max(0, 75 - (x.FireResist or 0)) + max(0, 75 - (x.ColdResist or 0)) + max(0, 75 - (x.LightningResist or 0)) end
+  local b0, d0, e0 = buraco(o), I.dps(o), X.ehp(o)
+  if b0 > 0 or X.faltaAtributos(o) > 0.01 then
+    X.trocar({ nota = function(x) return I.nota(x) - 0.06 * buraco(x or {}) end })
+    local it = X.itensTopo() local n = X.acertar() X.trocar({ nota = I.nota }) I.reconstruir() o = I.calcular(nil)
+    local fecha = { faltavaAntes = b0, faltaAgora = buraco(o), dano = 100 * (I.dps(o) / d0 - 1), defesa = 100 * (X.ehp(o) / e0 - 1) }
+    if buraco(o) < b0 and X.faltaAtributos(o) <= 0.01 and (o.SpiritUnreserved or 0) >= 0 then
+      m.itens, m.atributos, m.finalAntes = it, n, m.final m.final = {} for k, v in pairs(m.finalAntes) do m.final[k] = v end
+      m.final.dps, m.final.rajada, m.final.ehp, m.final.nota, m.final.falta, m.final.sustenta, m.final.espiritoLivre, m.final.vida, m.final.escudo = I.dps(o), I.bruto(o), X.ehp(o), I.nota(o), X.faltaAtributos(o), o.GriloSustenta, o.SpiritUnreserved, o.Life, o.EnergyShield
+      m.final.res = { o.FireResist, o.ColdResist, o.LightningResist, o.ChaosResist }
+    else fecha.recusado = true end
+    m.fecho = fecha
+  end
+  X.gravar(saida, m)
+end
+
 ---------------------------------------------------------------- alternar armas: a primeira mata o chefe, a segunda limpa grupos. Árvore, equipamento e atributos são os mesmos
 function M.conjuntos(classe, asc, arq, arqA, saida)
   local m = X.ler(arq) M.remontar(classe, asc, m) local cfg = build.configTab.input

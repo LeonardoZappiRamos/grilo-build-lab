@@ -7,7 +7,7 @@ const no = (script, args) => new Promise(ok => { const p = spawn(process.execPat
 const pasta = (pre, asc) => pre + '-' + asc.replace(/ /g, '');
 async function main() {
   const [pre = 'V3', ...so] = process.argv.slice(2), l = LISTA.filter(x => !so.length || so.includes(x[1])); let antes = Promise.resolve();
-  for (const [c, a] of l) { const d = pasta(pre, a); await no('descobrir.js', [c, a, d, 'busca', '10']); await antes; antes = (async () => { await no('descobrir.js', [c, a, d, 'montar', '8', 'avancado,entrada']); await no('descobrir.js', [c, a, d, 'combate', '4']); console.log('PRONTA', a, new Date().toLocaleTimeString('pt-BR')); })(); }
+  for (const [c, a] of l) { const d = pasta(pre, a); await no('descobrir.js', [c, a, d, 'busca', '10']); await antes; antes = (async () => { await no('descobrir.js', [c, a, d, 'montar', '8', 'avancado,entrada']); await no('descobrir.js', [c, a, d, 'fechar', '6']); await no('descobrir.js', [c, a, d, 'combate', '4']); console.log('PRONTA', a, new Date().toLocaleTimeString('pt-BR')); })(); }
   await antes; console.log('FIM');
 }
 module.exports = { LISTA, pasta };
