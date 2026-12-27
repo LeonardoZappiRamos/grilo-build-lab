@@ -467,7 +467,13 @@ function M.montar(classe, asc, arqSpec, qual, invest, saida)
     X.arvoreGulosa(8, asc, oa) X.arvoreGulosa(pontos, nil, od) gemas()
     oa, od = X.revisar(asc, pontos, oa, od) X.acertar() gemas() X.acertar()
     local it2 = vestir() gemas() X.acertar() fase("árvore refeita com os itens")
-    if nota(calcular(nil)) > n0 then ordemAsc, ordem, itens = oa, od, it2 r.arvoreRefeita = true else voltar(e0) end
+    if nota(calcular(nil)) > n0 then ordemAsc, ordem, itens = oa, od, it2 r.arvoreRefeita = true else
+      voltar(e0)
+      if r.joias and r.joias.raras then -- a árvore antiga venceu, mas ela foi feita sem joias: revisa os pontos fracos dela com as joias já nos encaixes
+        M.joiasEmTodos(r.joias.raw) reconstruir() local oa3, od3 = X.revisar(asc, pontos, ordemAsc, ordem) gemas() X.acertar()
+        if nota(calcular(nil)) > n0 then ordemAsc, ordem, r.arvoreRevista = oa3, od3, true fase("pontos revistos com as joias") else voltar(e0) end
+      end
+    end
   end
   if FOCO then FOCO = nil reconstruir() end -- acabou a escolha: daqui em diante só a medida real
   X.acertar()

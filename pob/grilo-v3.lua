@@ -259,6 +259,7 @@ local function joiaRara(no, cor, marca, antes)
 end
 -- ensaio rápido: que joia sai para uma build pronta
 function M.provaJoias(classe, asc, arq, saida) M.remontar(classe, asc, X.ler(arq)) local r = M.porJoias() local n = 0 for id, s in pairs(build.itemsTab.sockets) do if s.selItemId and s.selItemId > 0 then n = n + 1 end end r.encaixesComJoia = n X.gravar(saida, r) end
+function M.joiasEmTodos(raw) for _, n in ipairs(soquetes()) do porNoEncaixe(n.id, (raw:gsub("Grilo Topo", "Grilo Joia " .. n.id))) end end
 function M.porJoias()
   local s = soquetes() if #s == 0 then return nil end
   local r = { raras = {}, unicas = {} }
@@ -273,7 +274,8 @@ function M.porJoias()
   local livres = {}
   for name, u in pairs(main.uniqueDB.list) do if u.type == "Jewel" then local t = u.raw or "" livres[#livres + 1] = { nome = u.title or name, solta = t:find("can be Allocated without being connected") and true or false } end end
   table.sort(livres, function(x, y) return x.nome < y.nome end) r.unicasNoJogo = livres
-  for _, n in ipairs(s) do if (n.pathDist or 99) <= 12 or n.alloc then porNoEncaixe(n.id, (cores[1].raw:gsub("Grilo Topo", "Grilo Joia " .. n.id))) end end
+  -- em todos: encaixe longe só conta quando a árvore chega perto, e quem chegou perto precisa ver que ele vale alguma coisa
+  r.raw = cores[1].raw M.joiasEmTodos(r.raw)
   build.spec:BuildAllDependsAndPaths() I.reconstruir()
   r.raras = { cor = cores[1].cor, linhas = cores[1].linhas, ganho = cores[1].ganho }
   return r
