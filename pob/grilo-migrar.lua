@@ -17,6 +17,11 @@ return function(X)
   end
 
   function M.rodar(classe, asc, A, eg, saida)
+    if eg.soXml then -- a build do guia como personagem, para passar pelas mesmas contas de quem importa o dele
+      X.montar(classe, asc, A, true)
+      local st = build.skillsTab if st.skillSets and st.skillSets[st.activeSkillSetId] then st.skillSets[st.activeSkillSetId].socketGroupList = st.socketGroupList end -- o motor troca a lista por outra; sem isto o arquivo sai sem habilidade nenhuma
+      local f = assert(io.open(saida, "wb")) f:write(build:SaveDB("pqp")) f:close() return
+    end
     local B, topo = eg.vencedor, {}
     for _, p in ipairs(eg.escada.passos) do for _, t in ipairs(B.itensTopo) do if t.slot == p.slot then topo[#topo + 1] = t end end end
     local res = { classe = classe, ascensao = asc, de = { arma = A.arma, gema = A.gema, vida1 = A.vida1 or nil, pacote = A.pacote }, para = { arma = B.arma, gema = B.gema, vida1 = B.vida1 or nil, pacote = B.pacote }, compras = {}, pendente = {}, conferencias = 0 }

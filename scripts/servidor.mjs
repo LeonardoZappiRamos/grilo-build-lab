@@ -87,9 +87,9 @@ const ID = /^[0-9a-f]{16}$/;
 const resumoHash = t => createHash('sha256').update(t).digest('hex').slice(0, 16);
 const lerJson = async arq => { try { return JSON.parse(await readFile(arq, 'utf8')); } catch { return null; } };
 let importando = false;
-function rodarLua(args, limite) {
+function rodarLua(args, limite, principal) { // principal: a habilidade que a pessoa disse que é a dela
   return new Promise(ok => {
-    const proc = spawn(L.LUAJIT, args, { cwd: L.POB, stdio: 'ignore', windowsHide: true });
+    const proc = spawn(L.LUAJIT, args, { cwd: L.POB, stdio: 'ignore', windowsHide: true, env: { ...process.env, PQP_PRINCIPAL: principal || '' } });
     const tempo = setTimeout(() => proc.kill(), limite);
     proc.on('error', () => { clearTimeout(tempo); ok(false); });
     proc.on('close', c => { clearTimeout(tempo); ok(c === 0); });
@@ -147,11 +147,52 @@ const comCompanheiro = async p => { if (!p || !p.cobertura || !p.cobertura.compa
 // Personagem lido por uma versão antiga do app é lido de novo do mesmo arquivo.
 async function lerPersonagem(id) {
   const saida = join(PERS, id + '.json'), arq = join(PERS, id + '.xml'); let p = await lerJson(saida);
-  if (p && p.v !== 14 && existsSync(arq) && await rodarLua(['grilo-otimizar.lua', 'personagem', arq, saida + '.tmp'], 90e3) && existsSync(saida + '.tmp')) {
-    p = { ...await lerJson(saida + '.tmp'), id, nome: p.nome, liga: p.liga, ...(p.veioDe ? { veioDe: p.veioDe } : {}) };
+  if (p && p.v !== 15 && existsSync(arq) && await rodarLua(['grilo-otimizar.lua', 'personagem', arq, saida + '.tmp'], 90e3, p.escolhida) && existsSync(saida + '.tmp')) {
+    p = { ...await lerJson(saida + '.tmp'), id, nome: p.nome, liga: p.liga, ...(p.veioDe ? { veioDe: p.veioDe } : {}), ...(p.escolhida ? { escolhida: p.escolhida } : {}) };
     await rm(saida + '.tmp', { force: true }); await writeFile(saida, JSON.stringify(p));
   }
   return p;
+}
+// "A minha habilidade é esta": vale mais que a conta. O personagem é lido de novo com ela como principal, e tudo o que vem depois parte dela.
+async function trocarPrincipal(p, hab) {
+  const h = lista(p.habilidades).find(x => x.id === hab && x.estado === 'calculado'); if (!h) return [400, 'Esta habilidade não tem dano calculado neste personagem.'];
+  const saida = join(PERS, p.id + '.json'), tmp = saida + '.tmp';
+  if (!await rodarLua(['grilo-otimizar.lua', 'personagem', join(PERS, p.id + '.xml'), tmp], 90e3, hab) || !existsSync(tmp)) return [500, 'Não consegui ler o personagem de novo.'];
+  const novo = { ...await lerJson(tmp), id: p.id, nome: p.nome, liga: p.liga, escolhida: hab, ...(p.veioDe ? { veioDe: p.veioDe } : {}) };
+  await rm(tmp, { force: true }); await writeFile(saida, JSON.stringify(novo)); return [200, await comCompanheiro(novo)];
+}
+const lista = v => Array.isArray(v) ? v : [];
+// Que outra habilidade rende mais ao lado da sua (pob/grilo-parceiras.lua). Serve para o personagem importado e para a build do guia: a do guia vira
+// um personagem e passa pela mesma conta. Um cálculo por vez, para não pesar.
+const parcerias = new Map(); let filaParcerias = Promise.resolve();
+const VERSAO_PARC = 'p3', vista = t => !t ? { estado: 'nao' } : t.estado === 'erro' ? { estado: 'erro', erro: t.erro } : { estado: t.estado, segundos: t.inicio ? Math.round((Date.now() - t.inicio) / 1000) : 0 };
+async function parceiras(q, calcular) {
+  let arq, xml, ped, antes = null;
+  if (typeof q.id === 'string') {
+    const p = ID.test(q.id) ? await lerPersonagem(q.id) : null; if (!p) return [404, { estado: 'erro', erro: 'Leia o personagem de novo.' }];
+    const d = dona(p); if (!d.principal || !p.ascensao && !p.classe) return [400, { estado: 'erro', erro: 'Não achei a habilidade principal deste personagem.' }];
+    if (!Cobertura.permite(p, 'dano')) return [409, { estado: 'erro', erro: Cobertura.recusa(p) }];
+    xml = join(PERS, p.id + '.xml'); arq = join(PERS, `${p.id}-parc-${resumoHash(VERSAO_PARC + JSON.stringify(d)).slice(0, 8)}.json`);
+    ped = { asc: p.ascensao || '', arma: p.arma, gema: d.principal, foco: 'itens', so: 'parceiras', ...d, precos: {}, ligadas: {} };
+  } else {
+    const c = validar(q); if (!c) return [400, { estado: 'erro', erro: 'Combinação inválida.' }];
+    const g = [L.arquivo(c.classe, c.asc, c.arma, c.gema), L.arquivo(c.classe, c.asc, c.arma, '*')].find(existsSync), r = g && await lerJson(g); if (!r || !r.vencedor) return [404, { estado: 'erro', erro: 'Monte a build primeiro.' }];
+    const v = r.vencedor, raiz = join(PERS, `guia-parc-${resumoHash(VERSAO_PARC + g + (r.calculadoEm || '') + statSync(g).size).slice(0, 12)}`);
+    arq = raiz + '.json'; xml = raiz + '.xml'; ped = { asc: r.ascensao || c.asc, arma: v.arma, gema: v.gema, foco: 'itens', so: 'parceiras', principal: v.gema, precos: {}, ligadas: {} };
+    antes = async () => { const so = raiz + '-xml.pedido'; await writeFile(so, JSON.stringify({ soXml: true })); const ok = await rodarLua(['grilo-otimizar.lua', 'migrar', c.classe, r.ascensao || c.asc, g, so, xml], 180e3); await rm(so, { force: true }); return ok && existsSync(xml); };
+  }
+  const pronto = await lerJson(arq); if (pronto) return [200, { estado: 'pronto', parceiras: pronto }];
+  const t = parcerias.get(arq); if (!calcular || t && t.estado !== 'erro') return [200, vista(t)];
+  const novo = { estado: 'fila', inicio: 0 }; parcerias.set(arq, novo);
+  filaParcerias = filaParcerias.then(async () => {
+    Object.assign(novo, { estado: 'calculando', inicio: Date.now() }); const pedido = arq.replace(/\.json$/, '.pedido'), tmp = arq + '.tmp';
+    try {
+      if (antes && !await antes()) throw new Error('guia'); await writeFile(pedido, JSON.stringify(ped));
+      if (!await rodarLua(['grilo-otimizar.lua', 'mudar', xml, pedido, tmp], LIMITE_MS)) throw new Error('conta');
+      const r = await lerJson(tmp); if (!r || !r.caminho) throw new Error('vazio'); await writeFile(arq, JSON.stringify(r.caminho)); parcerias.delete(arq);
+    } catch { Object.assign(novo, { estado: 'erro', erro: 'O cálculo falhou. Tente de novo.' }); } finally { await rm(pedido, { force: true }); await rm(tmp, { force: true }); }
+  });
+  return [202, vista(novo)];
 }
 async function importar(link) {
   const alvo = typeof link === 'string' ? lerEntrada(link) : null;
@@ -184,8 +225,8 @@ const ofertas = criarOfertas({ PERS, rodarLua, precos });
 async function salvarNovo(p, xml, trocas, r) {
   const id = resumoHash(xml), arq = join(PERS, id + '.xml'), saida = join(PERS, id + '.json');
   await writeFile(arq, xml);
-  if (!await rodarLua(['grilo-otimizar.lua', 'personagem', arq, saida + '.tmp'], 90e3) || !existsSync(saida + '.tmp')) return [500, 'Não consegui ler o personagem depois da troca.'];
-  const novo = { ...await lerJson(saida + '.tmp'), id, nome: p.nome, liga: p.liga, veioDe: { id: p.id, trocas, antes: { dps: r.antes.dps, ehp: r.antes.ehp }, historico: [...((p.veioDe || {}).historico || []), { id: p.id, trocas }].slice(-30) } };
+  if (!await rodarLua(['grilo-otimizar.lua', 'personagem', arq, saida + '.tmp'], 90e3, p.escolhida) || !existsSync(saida + '.tmp')) return [500, 'Não consegui ler o personagem depois da troca.'];
+  const novo = { ...await lerJson(saida + '.tmp'), id, nome: p.nome, liga: p.liga, ...(p.escolhida ? { escolhida: p.escolhida } : {}), veioDe: { id: p.id, trocas, antes: { dps: r.antes.dps, ehp: r.antes.ehp }, historico: [...((p.veioDe || {}).historico || []), { id: p.id, trocas }].slice(-30) } };
   await rm(saida + '.tmp', { force: true }); await writeFile(saida, JSON.stringify(novo));
   if (existsSync(arqCompanheiro(p.id)) && !existsSync(arqCompanheiro(id))) await copyFile(arqCompanheiro(p.id), arqCompanheiro(id)); // o companheiro continua com as peças dele
   return [200, await comCompanheiro(novo)];
@@ -308,7 +349,7 @@ async function validarMudanca(q) {
     if (!c.length) return null;
     m.sec = { arma: q.sec, uso, gema: escolhida, candidatas: c };
   }
-  return { p, m, saida: join(PERS, `${id}-${resumoHash('v32' + JSON.stringify(m) + new Date().toISOString().slice(0, 10)).slice(0, 10)}.json`) };
+  return { p, m, saida: join(PERS, `${id}-${resumoHash('v33' + JSON.stringify(m) + new Date().toISOString().slice(0, 10)).slice(0, 10)}.json`) };
 }
 // Linhas de cada item que dependem de pontos da árvore ou da ascensão: o cálculo não pode tirar.
 const arvoreLida = (() => { let a; return () => { if (!a) { const t = readFileSync(join(RAIZ, 'dados', 'arvore.js'), 'utf8'); a = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); } return a; }; })();
@@ -475,6 +516,15 @@ async function api(req, res, url) {
   if (url.pathname === '/api/personagem' && req.method === 'GET') {
     const id = url.searchParams.get('id') || '', p = ID.test(id) && await lerPersonagem(id);
     return p ? json(200, await comCompanheiro(p)) : json(404, { erro: 'Leia o personagem de novo.' });
+  }
+  if (url.pathname === '/api/parceiras' && req.method === 'GET') return json(...await parceiras(Object.fromEntries(url.searchParams), false));
+  if (req.method === 'POST' && (url.pathname === '/api/parceiras' || url.pathname === '/api/principal')) {
+    if (!ORIGENS.has(req.headers.origin) || !/^application\/json\b/.test(req.headers['content-type'] || '')) return json(403, { estado: 'erro', erro: 'Pedido recusado.' });
+    const corpo = await lerCorpo(req);
+    if (url.pathname === '/api/parceiras') return json(...await parceiras(corpo, true));
+    const p = typeof corpo.id === 'string' && ID.test(corpo.id) ? await lerPersonagem(corpo.id) : null; if (!p) return json(404, { erro: 'Leia o personagem de novo.' });
+    if (importando) return json(429, { erro: 'Já estou lendo um personagem. Espere alguns segundos.' }); importando = true;
+    try { const [cod, r] = await trocarPrincipal(p, corpo.hab); return json(cod, typeof r === 'string' ? { erro: r } : r); } finally { importando = false; }
   }
   if (url.pathname === '/api/mudar' && req.method === 'GET') {
     const v = await validarMudanca(Object.fromEntries(url.searchParams));

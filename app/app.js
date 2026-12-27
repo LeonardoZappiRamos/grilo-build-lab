@@ -1119,6 +1119,7 @@
       lista(x.correntes).length ? h('section', { class: 'painel explica' }, h('h2', {}, 'Como as peças se ajudam'), h('p', {}, 'Uma peça causa um efeito e outra aproveita. Se você tirar uma das pontas, a outra perde força.'),
         h('ul', { class: 'pecas' }, x.correntes.map(c => h('li', { class: 'peca' }, h('b', {}, c.titulo), h('p', {}, c.faz), h('p', {}, h('b', {}, 'Vem de: '), c.quem, '.', c.usa ? [h('br'), h('b', {}, 'Quem aproveita: '), c.usa, '.'] : null),
           c.cuida ? h('p', {}, etiqueta('aviso', 'Atenção'), ' ', c.cuida) : null, c.vale ? h('p', { class: 'sem' }, c.vale) : null)))) : null,
+      guia.gerado && perfil().arma ? blocoParceiras(combinacao(), guia.gema) : null,
       x.grupos.map((g, i) => h('details', { class: 'painel explica', open: i === 0 ? '' : null }, h('summary', {}, `${g.titulo} (${g.pecas.length})`), h('p', {}, g.intro), h('ul', { class: 'pecas' }, g.pecas.map(q => peca(q, /^(Habilidades|Suportes)$/.test(g.titulo)))))),
       x.provado ? h('p', {}, h('small', {}, 'O app mediu "sem ela" tirando uma peça de cada vez da build pronta. As porcentagens não se somam, porque as peças dependem umas das outras.')) : null,
       h('details', { class: 'painel explica' }, h('summary', {}, `Palavras do jogo (${x.palavras.length})`), h('dl', {}, x.palavras.map(w => [h('dt', {}, w.nome), h('dd', {}, w.quer)])))];
@@ -1366,7 +1367,57 @@
   }
 
   // Quando a conta não tem quem usa a habilidade, o aviso vem antes de qualquer número, e as compras por dano ficam travadas (motor/cobertura.js).
+  // Que outra habilidade rende mais ao lado da sua: sai da conta com cada habilidade do jogo, não de uma lista escrita (pob/grilo-parceiras.lua).
+  const parcerias = new Map();
+  async function consultarParceiras(k, q, calcular) {
+    try {
+      const r = calcular ? await fetch('/api/parceiras', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(q) }) : await fetch('/api/parceiras?' + new URLSearchParams(q));
+      const j = await r.json(); parcerias.set(k, ['pronto', 'nao', 'fila', 'calculando', 'erro'].includes(j.estado) ? j : { estado: 'erro', erro: j.erro || 'Tente de novo.' });
+      if (j.estado === 'fila' || j.estado === 'calculando') setTimeout(() => consultarParceiras(k, q, false), 2500);
+    } catch { parcerias.set(k, { estado: 'erro', erro: 'Não consegui falar com o programa de cálculo.' }); }
+    desenhar();
+  }
+  function blocoParceiras(q, gema) {
+    const k = JSON.stringify(q) + gema; if (!parcerias.has(k)) { parcerias.set(k, { estado: 'carregando' }); consultarParceiras(k, q, false); }
+    const d = parcerias.get(k), pedir = () => { parcerias.set(k, { estado: 'fila', segundos: 0 }); desenhar(); consultarParceiras(k, q, true); };
+    const caixa = (...c) => h('section', { class: 'painel', id: 'parceiras' }, h('h2', {}, `O que usar junto com ${gema}`), ...c);
+    if (d.estado === 'carregando') return null;
+    if (d.estado === 'fila' || d.estado === 'calculando') return caixa(h('p', {}, d.estado === 'fila' ? 'Na fila…' : `Testando habilidade por habilidade há ${d.segundos} segundos…`), h('progress', { max: 200, value: Math.min(195, d.segundos || 0), 'aria-label': 'Progresso estimado' }), h('p', {}, h('small', {}, 'Leva de 1 a 4 minutos. Pode continuar mexendo no app.')));
+    if (d.estado !== 'pronto') return caixa(d.estado === 'erro' ? h('p', {}, etiqueta('erro', 'Não deu certo'), ' ', d.erro) : h('p', {}, 'O app coloca na sua build, uma por uma, cada habilidade que você consegue usar, e mede quem aproveita o que a sua já faz.'), h('button', { type: 'button', class: 'principal', onclick: pedir }, 'Achar o que potencializa'), h('small', {}, ' De 1 a 4 minutos.'));
+    const r = d.parceiras, l = lista(r.lista), maldita = lista(r.usa).filter(x => /Curse/.test(x.tags || '')), nada = maldita.filter(x => Math.abs(x.dano) < 0.5 && Math.abs(x.defesa) < 0.5);
+    const QUEM = { totem: 'É um totem: age sozinho enquanto você usa a sua.', lacaio: 'Age sozinho enquanto você usa a sua.', armadilha: 'Você arma e continua usando a sua.' };
+    const cartao = x => h('div', { class: 'gema' }, h('h3', {}, icone(x.gema, true), ' ', x.gema, ' ', etiqueta(x.ganho >= 10 ? 'ok' : 'info', `${sinal(x.ganhoComSuportes || x.ganho)} de dano no total`)),
+      h('p', {}, x.porque === 'sozinha' && x.propria > 0 ? QUEM[x.ator] || QUEM.lacaio : x.porque === 'continua' ? `Deixa um dano no alvo${x.dura ? ` por ${String(x.dura).replace('.', ',')} s` : ''} que continua enquanto você usa a sua.` : `Aumenta o dano da sua ${gema}.`),
+      lista(x.sustenta).length ? h('p', {}, h('b', {}, 'Por que combina: '), `o dano dela vem do que você já aplica. Sem ${juntar(x.sustenta.slice(0, 3).map(s => `${s.gema} ela perde ${Math.round(s.some)}%`))}.`) : null,
+      x.espalha ? h('p', {}, 'Em grupos ela vale mais que este número: quando o alvo morre, passa para os inimigos perto.') : null,
+      lista(x.suportes).length ? h('p', {}, h('b', {}, 'Suportes nela: '), x.suportes.join(', ') + '.') : null,
+      lista(x.condicoes).length ? h('p', {}, etiqueta('aviso', 'Depende'), ' ', juntar(x.condicoes) + '. O número só vale quando isso acontece.') : null,
+      lista(x.alimentam).filter(a => !lista(a.condicoes).length && a.ganho >= 5).length ? h('p', {}, h('b', {}, 'Com as duas, também rende: '), x.alimentam.filter(a => !lista(a.condicoes).length && a.ganho >= 5).map(a => `${a.gema} (${sinal(a.ganho)})`).join(', ') + '.') : null);
+    const livres = l.filter(x => !lista(x.condicoes).length), presas = l.filter(x => lista(x.condicoes).length);
+    return caixa(h('p', {}, `De ${r.jogo} habilidades do jogo, o app mediu na sua build as ${r.testadas} que você consegue usar e que podem ajudar.`),
+      livres.length ? livres.slice(0, 4).map(cartao) : h('p', {}, 'Nenhuma habilidade sem condição especial acrescentou 3% ou mais.'),
+      presas.length ? h('details', {}, h('summary', {}, `${presas.length} que dependem de alguma condição`), presas.map(cartao)) : null,
+      lista(r.usa).some(x => Math.abs(x.dano) >= 0.5 || Math.abs(x.defesa) >= 0.5) ? h('p', {}, h('b', {}, 'O que as suas de hoje já dão: '), r.usa.filter(x => Math.abs(x.dano) >= 0.5).map(x => `${x.gema} ${sinal(x.dano)} de dano`).join(', ') || 'defesa, sem dano', '.') : null,
+      lista(r.usa).filter(x => x.espalha).map(x => h('p', {}, h('b', {}, x.gema + ': '), 'fique com ela. Quando o alvo morre, ela espalha o dano para os inimigos perto. A conta é contra um chefe só e não mostra isso.')),
+      maldita.length > 1 && nada.length ? h('p', {}, etiqueta('aviso', 'Uma maldição só'), ` ${juntar(nada.map(x => x.gema))} não está fazendo nada: o seu limite é de uma maldição por alvo, e a outra ocupa o lugar.`) : null,
+      h('p', {}, h('small', {}, 'Conta do Path of Building, contra um chefe. Um totem por vez, sempre em pé. Ainda não foi medido dentro do jogo.')));
+  }
+  // Quem mata: o app escolhe pelo dano calculado, mas a palavra da pessoa vale mais.
+  function escolherPrincipal() {
+    const l = lista(meu.habilidades).filter(x => x.estado === 'calculado' && x.id && !x.desligada), hp = habPrincipal(meu); if (l.length < 2 || !hp) return null;
+    const saida = h('span', { 'aria-live': 'polite' }), sel = h('select', { id: 'minha-principal' }, [...l].sort((a, b) => b.dps - a.dps).map(x => h('option', { value: x.id, selected: x.id === hp.id ? '' : null }, `${x.gema} (${milhar(x.dps)})`))), dono = meu.id;
+    sel.addEventListener('change', async () => {
+      sel.disabled = true; saida.replaceChildren(' Lendo o personagem com ela… uns 15 segundos.');
+      try { const r = await fetch('/api/principal', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: dono, hab: sel.value }) }), j = await r.json(); if (!r.ok) throw new Error(j.erro); if (meu && meu.id === dono) receberPersonagem(j); }
+      catch (e) { sel.disabled = false; saida.replaceChildren(' ', etiqueta('erro', 'Não deu certo'), ' ' + e.message); }
+    });
+    return h('section', { class: 'painel', id: 'principal' }, h('p', {}, h('label', {}, h('b', {}, 'A habilidade que mata na sua build: '), sel), saida), h('p', {}, h('small', {}, meu.escolhida ? 'Escolhida por você.' : 'O app escolheu pelo dano calculado. Se não é com ela que você joga, troque aqui: itens, árvore e suportes passam a ser feitos para a sua.')));
+  }
   function telaLida() {
+    const t = telaLidaComAviso(), m = estado.modo === 'melhorar';
+    return [escolherPrincipal(), m && habPrincipal(meu) && !Cobertura.ler(meu).bloqueia ? blocoParceiras({ id: meu.id }, habPrincipal(meu).gema) : null, t];
+  }
+  function telaLidaComAviso() {
     const c = Cobertura.ler(meu), a = Cobertura.aviso(meu); if (!a) return telaLidaBase();
     const topo = h('section', { class: 'painel destaque', id: 'cobertura' }, h('p', {}, etiqueta(a.tipo, a.titulo), ' ', a.texto), fontesDeDano());
     if (!c.bloqueia) return [topo, telaLidaBase()];
