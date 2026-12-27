@@ -4,6 +4,8 @@ Planejador de builds de **Path of Exile 2**, em português, para quem acha o Pat
 
 Você escolhe ou cola a sua build. O app lê a árvore, os itens e as habilidades, faz as contas e diz o que procurar.
 
+> **Projeto em obras.** Ainda estamos arrumando tudo e falta muita coisa. As builds não foram testadas dentro do jogo e os números podem mudar. Para usar, baixe a versão publicada em **Releases**; o código daqui pode estar à frente dela. O que já foi feito e o que falta está em **[Onde o projeto está](docs/andamento.md)**.
+
 ## Instalar
 
 O passo a passo completo, com os avisos, está no **[Guia do PQP.pdf](Guia%20do%20PQP.pdf)**.
