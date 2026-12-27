@@ -178,7 +178,8 @@
       if (!ja) { por(faixa, m); continue; }
       cartoes[ja].faixas.push(faixa);
       // a mesma oferta ganhou de novo: procura outra que valha a pena em algum critério
-      const alt = l.find(x => !usados.has(x.id) && !Object.values(cartoes).some(y => domina(y, x)));
+      // Se há alternativa, vai a que mais ajuda: peças de espaços diferentes cabem juntas, então uma não tira a outra. Sem alternativa, a outra posição vira "próxima compra".
+      const livre = noEspaco => l.find(x => !usados.has(x.id) && !Object.values(cartoes).some(y => (!noEspaco || y.slot === x.slot) && domina(y, x))), alt = livre(false) && livre(true);
       if (alt) por(faixa, alt, `A melhor desta faixa é a mesma do cartão "${NOMES[ja]}". Esta é a melhor opção diferente.`);
       else lacunas[faixa] = `A melhor desta faixa é a mesma do cartão "${NOMES[ja]}", e nenhuma outra oferta avaliada compensa.`;
     }

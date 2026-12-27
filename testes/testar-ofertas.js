@@ -32,6 +32,10 @@ const venceu = (r, f) => Object.values(r.cartoes).find(x => x.faixas.includes(f)
   const s = escolher([oferta('so', 50, 1)]); teste('um só: diz por que faltam os outros', Object.keys(s.cartoes).length === 1 && s.lacunas.economica && s.lacunas.intermediaria);
   const v = escolher([{ ...oferta('v', 50, 1), vendida: true }, oferta('w', 9, 1)]); teste('vendida não aparece', v.cartoes.maximo.id === 'w'); teste('substituta indicada', escolher([oferta('a', 9, 1), oferta('b', 8, 1.5), oferta('c', 7, 0.2), oferta('d', 6, 0.1)]).cartoes.maximo.substituta !== undefined);
 }
+{ // joia barata igual ou melhor em tudo não esconde a espada: as duas cabem juntas
+  const l = [oferta('topo', 70, 60, { slot: 'Weapon 1' }), oferta('joia', 42, 0.8, { slot: 'Jewel 1' }), oferta('espada', 38, 4, { slot: 'Weapon 1' }), oferta('anel', 2, 0.1, { ehp: 10100 })], r = escolher(l, { orcamento: 10 });
+  teste('peça forte de outro espaço não perde o lugar para uma fraca', r.cartoes.intermediaria && r.cartoes.intermediaria.id === 'espada', Object.entries(r.cartoes).map(([k, x]) => [k, x.id]));
+}
 { // uma só leva tudo: diz a próxima, noutra posição
   const r = escolher([oferta('joia', 30, 1), oferta('luva', 10, 5, { slot: 'Gloves' }), oferta('mesma', 9, 2)]); teste('próxima compra em outra posição, dentro do que sobra', r.proxima && r.proxima.id === 'luva' && Object.keys(r.cartoes).length === 1, [r.proxima?.id, Object.keys(r.cartoes)]);
   teste('próxima não passa do que sobra', escolher([oferta('joia', 30, 1), oferta('luva', 10, 50, { slot: 'Gloves' })]).proxima === null);

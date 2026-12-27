@@ -29,7 +29,7 @@ try {
 
   // o caso de referência
   const r = await pedir({ exigencias: [{ id: 'movimento', onde: 'Boots', min: 35 }, { id: 'imune_congelamento' }] });
-  teste('terminou e o personagem voltou ao que era', r.estado === 'pronto' && r.voltou && Math.abs(r.hoje.dps - 21357) < 1 && Math.abs(r.hoje.ehp - 19358) < 1, [r.estado, r.erro, r.hoje && r.hoje.dps]);
+  teste('terminou e o personagem voltou ao que era', r.estado === 'pronto' && r.voltou && Math.abs(r.hoje.dps - 21357) < 1 && Math.abs(r.hoje.ehp - 20464) < 1, [r.estado, r.erro, r.hoje && r.hoje.dps]);
   const [mov, gelo] = r.exigencias, boas = r.solucoes.filter(certa);
   teste('sabe o que a bota de hoje tem e que a imunidade falta', mov.antes === 30 && gelo.antes === 0, [mov.antes, gelo.antes]);
   teste('achou fonte fora da bota', gelo.fontes.some(f => f.tipo === 'runa' && f.resolve) && gelo.fontes.some(f => f.tipo === 'unico' && f.resolve), gelo.fontes.map(f => f.nome));

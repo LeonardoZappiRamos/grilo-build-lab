@@ -144,6 +144,7 @@ Conferido em 22 de dezembro de 2026, relendo as mensagens desde 18 de dezembro. 
 - **Peça de base nova entra inteira.** Antes a peça sumia da conta sem aviso. Se nenhuma base parecida existe, o app diz qual peça ficou de fora.
 - **As 97 Affinities contam**, com as peças de cada comparação. O que delas não dá para calcular aparece na tela.
 - **Conjunto de armas sem a habilidade da frente tem conta.** Antes a conta do outro conjunto falhava calada. Teste: `testes/testar-conjuntos.js`.
+- **Oferta forte de um espaço não some por causa de outra de espaço diferente**, porque as duas cabem juntas. Teste: `testes/testar-ofertas.js`.
 - **A escolha da habilidade principal é explicada sem contradição.** Teste: `testes/testar-cobertura.js`.
 - Como os pontos fixos foram ligados às missões: a fonte não dá texto a esses 9 pontos. A ligação foi provada comparando personagens que fizeram missões diferentes com os números do site. Clearfell e Freythorn (pontos 34570 e 46213) são inferidos: todos os personagens testados tinham os dois.
 
