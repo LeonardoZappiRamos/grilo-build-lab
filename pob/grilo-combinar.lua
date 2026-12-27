@@ -74,7 +74,9 @@ local function calcular(ov)
   end
   return o
 end
-local function dps(o) return A0.dps(o) + (o and o.GriloPacote or 0) end
+-- FOCO: segunda largada da montagem. Durante a escolha, o dano da habilidade que age vale pouco e o do disparo vale inteiro; a medida final é sempre a de verdade.
+local FOCO
+local function dps(o) return A0.dps(o) * (FOCO and 0.1 or 1) + (o and o.GriloPacote or 0) end
 local function nota(o) return A0.nota(o) - 3 * max(0, -(o and o.SpiritUnreserved or 0)) / 100 end -- gatilho sem Espírito não liga
 local function anotar() local m = build.calcsTab.mainOutput if not (P and m) then return end if P.conta then m.GriloPacote = P.conta(nil, m) - A0.dps(m) elseif P.grupo then local d = medirDisparo(nil) m.GriloPacote = valorDisparo(d) * (taxaReal(m, d)) end end
 local function reconstruir()
@@ -348,6 +350,7 @@ function M.montar(classe, asc, arqSpec, qual, invest, saida)
   local g, pontos, r = data.gems[spec.id], X.pontosNoNivel(X.nivelFim()), { spec = spec, invest = invest, fases = {} }
   if spec.acertos then porAcertos(spec.gema, spec.acertos) elseif INCERTAS[spec.gema] then porAcertos(spec.gema, 1) end
   FORTE = invest ~= "entrada" and forte() or nil
+  FOCO = spec.foco == "disparo" and spec.gatilho and true or nil
   P = { gatilho = spec.gatilho, disparada = spec.disparada, itens = pinos(regra, spec.itens), suportes = {} } if not spec.gatilho and not P.itens then P = nil end
   X.preparar(classe, asc, X.nivelFim()) X.limparArmas() X.equipar(X.itensArma(spec.arma, X.nivelFim(), X.elementoTags(g.tagString), g.name))
   local s = {} for _, n in ipairs(spec.suportes or {}) do s[#s + 1] = X.gemaPorNome(n) end
@@ -373,6 +376,7 @@ function M.montar(classe, asc, arqSpec, qual, invest, saida)
     local it2 = vestir() gemas() X.acertar() fase("árvore refeita com os itens")
     if nota(calcular(nil)) > n0 then ordemAsc, ordem, itens = oa, od, it2 r.arvoreRefeita = true else voltar(e0) end
   end
+  if FOCO then FOCO = nil reconstruir() end -- acabou a escolha: daqui em diante só a medida real
   X.acertar()
   local ef, at, falta = D.efeitos(3) r.efeitos = {} for _, b in ipairs(ef or {}) do r.efeitos[#r.efeitos + 1] = { gema = b.gema, espirito = b.espirito, nivelGema = b.nivelGema } end
   r.final = fase("com efeitos e maldições")

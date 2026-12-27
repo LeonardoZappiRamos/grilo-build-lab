@@ -143,6 +143,14 @@ Depois de mudar `servidor.mjs`, `ninja.mjs` ou `montar-guias.js`, reinicie o ser
 - Chaos Inoculation (vida 1) é um arquétipo, não um erro. O pacote inteiro é comparado e só vira recomendação se ganhar em dano e em defesa, com folga.
 - A defesa pedida nos itens é a que a árvore fortalece (`lerFamilia` e `Mecanicas.acumula`), nunca uma defesa fixa da classe.
 
+## Segunda via de descoberta (combinações)
+
+- Entrada `pob/grilo-via2.lua`, contas em `pob/grilo-combinar.lua`, condução em `otimizador/combinar.js`. Passos: `cargas`, `varrer`, `sementes`, `fundo`, `finalistas`, `montar`, `campanha`, `resultado`. Exemplo: `node otimizador/combinar.js Sorceress Stormweaver storm varrer 8`. Um 7º argumento em `varrer` pega só uma habilidade a cada N.
+- **Não ponha nada dela em `grilo-otimizar.lua`.** O app reconhece o motor pelo conteúdo desse arquivo: qualquer mudança tira o endgame de todos os guias. Por isso a entrada é separada e acrescenta o modo só na memória.
+- `gemaPorNome` da busca antiga pode devolver outra gema de mesmo nome (existe a Spark comum e a Spark que um item dispara). A nova via usa uma lista fixa. A antiga ainda tem esse defeito.
+- Item que gera energia só aparece se a magia disparada não tiver recarga própria. Compare energia por segundo, não o dano.
+- A montagem escolhe um passo de cada vez e pode parar num caminho pior. Todo pacote precisa das duas largadas (`foco: "disparo"` na especificação) antes de qualquer conclusão.
+
 ## Armadilhas que já custaram caro
 
 1. Se a mesma habilidade ganha em quase toda ascensão, investigue. Pode ser conta errada nossa, falha do Path of Building ou desequilíbrio do próprio jogo. Não é erro por si só: se for do jogo, o resultado fica e o app explica por quê. Nunca troque uma habilidade só para parecer variado. O `testes/testar-habilidades.js` mostra isso como aviso, não como falha.

@@ -92,6 +92,17 @@ Conferido em 22 de dezembro de 2026, relendo as mensagens desde 18 de dezembro. 
 - Guia principal da Amazon é a lança, enquanto ela empatar na nota com a maça. A maça continua na lista de armas. Teste: `testar-caminho.js`.
 - Proibido nesta noite: publicar versão e consultar o mercado real por conta própria.
 
+## Segunda via de descoberta (26/12/2026, na branch, sem publicar)
+
+- Procurar builds por combinação (habilidade, gatilho, magia disparada, item que muda regra, ascensão), sem depender da nota de campanha e para qualquer classe. Teste: `testar-descobrir.js`.
+- Nenhuma build escrita à mão no motor. A do Anime Princess é só referência de teste. Teste: `testar-descobrir.js`.
+- Todo corte tem motivo, e o que é incerto vai para `docs/interacoes-a-testar.md`. Teste: `testar-descobrir.js`.
+- Dano disparado só conta com taxa de disparo calculada; a magia usada à mão nunca entra no lugar. Teste: `testar-descobrir.js`.
+- Mesma exigência para todas: resistências de elemento em 75, atributos e Espírito fechados. Quem não cumpre aparece com a pendência. Teste: `testar-descobrir.js`.
+- A busca antiga não é alterada por esta via. Teste: `testar-descobrir.js`.
+- Não recalcular tudo antes de o dono aprovar o piloto.
+- Com o jogo ou a live abertos, cálculo pesado roda em prioridade baixa e só com memória sobrando. Ainda sem teste próprio.
+
 ## O que não dá para prometer
 
 - O Path of Building não calcula Squire e Impale. Nesses casos o app tem que avisar, não inventar número.

@@ -10,10 +10,10 @@ const ler = f => JSON.parse(fs.readFileSync(f, 'utf8')), gravar = (f, o) => fs.w
 const ROLAR = { 'Cast on Dodge': 'a conta supõe rolar sem parar; ninguém ataca assim' };
 const identidade = p => [p.gema, p.arma, p.gatilho || '', p.disparada || '', ...(p.itens || (p.item ? [p.item] : [])).slice().sort()].join('|');
 function rodar(args, log) {
-  return new Promise(ok => { const f = fs.openSync(log, 'w'); const p = spawn(LUAJIT, ['grilo-otimizar.lua', 'combinar', ...args], { cwd: POB, stdio: ['ignore', f, f], windowsHide: true }); try { os.setPriority(p.pid, os.constants.priority.PRIORITY_LOW); } catch { /* sem permissão: segue normal */ } p.on('exit', c => { fs.closeSync(f); ok(c); }); });
+  return new Promise(ok => { const f = fs.openSync(log, 'w'); const p = spawn(LUAJIT, ['grilo-via2.lua', 'combinar', ...args], { cwd: POB, stdio: ['ignore', f, f], windowsHide: true }); try { os.setPriority(p.pid, os.constants.priority.PRIORITY_LOW); } catch { /* sem permissão: segue normal */ } p.on('exit', c => { fs.closeSync(f); ok(c); }); });
 }
 // O computador é da pessoa: só abre outro cálculo com memória sobrando, e sempre em prioridade baixa.
-const FOLGA = 7 * 2 ** 30, folga = async () => { while (os.freemem() < FOLGA) await new Promise(r => setTimeout(r, 5000)); };
+const FOLGA = 4 * 2 ** 30, folga = async () => { while (os.freemem() < FOLGA) await new Promise(r => setTimeout(r, 5000)); };
 async function fila(tarefas, n) { const erros = []; let i = 0; await Promise.all(Array.from({ length: Math.min(n, tarefas.length) }, async () => { while (i < tarefas.length) { const t = tarefas[i++]; await folga(); const c = await rodar(t.args, t.log); if (c !== 0) erros.push(t.log); } })); return erros; }
 
 // Escolhe o que segue para a conta funda. Quem entra por cota não precisa ganhar da primeira colocada: habilidade fraca sozinha pode ser a chave.
@@ -73,15 +73,21 @@ function campanha(pares, etapa, armas, k = 6, mais = []) {
   return sai;
 }
 // O que cada candidata é, com os nomes em inglês do jogo. "anel" é o anel único do pacote; os outros itens ficam em "itens".
+// Exigência igual para todas: as três resistências de elemento em 75, atributos e Espírito fechados. Quem não cumpre aparece com o motivo e não conta como vencedora.
+const pendencias = f => [...((f.res || []).slice(0, 3).some(x => x < 75) ? ['resistência de elemento abaixo de 75'] : []), ...(f.falta > 0 ? ['falta atributo'] : []), ...(f.espiritoLivre < 0 ? ['falta Espírito'] : [])];
+// Dano que a regeneração de mana paga sozinha, sem frasco: abaixo disso é rajada.
+const semFrasco = f => f.manaPorSegundo > (f.manaRecupera || 0) ? f.dps * (f.manaRecupera || 0) / f.manaPorSegundo : f.dps;
 function candidata(m, slots) {
   const s = m.spec, itens = s.itens || [], f = m.final;
   return { gema: s.gema, ativa: s.gema, gatilho: s.gatilho || null, disparada: s.disparada || null, anel: itens.find(i => /^Ring/.test(slots[i] || '')) || null, itens, arma: s.arma, invest: m.invest, identidade: identidade(s), entrou: s.entrou || 'referência do auditor',
-    dps: f.dps, habilidade: f.habilidade, disparado: f.disparo, disparosPorSegundo: f.disparosPorSegundo || 0, energiaPorSegundo: f.energiaPorSegundo || 0, energiaPorDisparo: f.energiaPorDisparo || null, ehp: f.ehp, nota: f.nota, choque: f.choque || 0, queima: f.queima || 0, gelo: f.gelo || 0, espirito: f.espirito, espiritoLivre: f.espiritoLivre, manaPorSegundo: f.manaPorSegundo, manaRecupera: f.manaRecupera, mana: f.mana, falta: f.falta, res: f.res, comuns: m.comuns, isolado: m.isolado, sensibilidade: m.sensibilidade || null, suportes: m.suportes, suportesDisparo: m.suportesDisparo || [], efeitos: m.efeitos, equipamento: (m.itens || []).map(i => ({ slot: i.slot, nome: i.unico || i.base, unico: !!i.unico })) };
+    dps: f.dps, habilidade: f.habilidade, disparado: f.disparo, disparosPorSegundo: f.disparosPorSegundo || 0, energiaPorSegundo: f.energiaPorSegundo || 0, energiaPorDisparo: f.energiaPorDisparo || null, ehp: f.ehp, nota: f.nota, choque: f.choque || 0, queima: f.queima || 0, gelo: f.gelo || 0, espirito: f.espirito, espiritoLivre: f.espiritoLivre, manaPorSegundo: f.manaPorSegundo, manaRecupera: f.manaRecupera, mana: f.mana, falta: f.falta, res: f.res, pendencias: pendencias(f), dpsSemFrascoDeMana: Math.round(semFrasco(f)) || 0, comuns: m.comuns, isolado: m.isolado, sensibilidade: m.sensibilidade || null, suportes: m.suportes, suportesDisparo: m.suportesDisparo || [], efeitos: m.efeitos, equipamento: (m.itens || []).map(i => ({ slot: i.slot, nome: i.unico || i.base, unico: !!i.unico })) };
 }
 // Um arquivo só com tudo que a auditoria precisa: candidatas montadas, cortes contados por motivo, o que ficou a testar e a campanha.
 const tempo = c => { const u = c && c.porAcerto > 0 && c.velocidade > 0 ? Math.max(1, Math.ceil(c.vidaDoMonstro / c.porAcerto)) / c.velocidade : null; return u && Math.round(u * 100) / 100; };
 function resultado({ classe, asc, montadas, slots, sementes: S, cortesFinais, cargas, campanhas }) {
-  const candidatas = montadas.map(m => { const c = candidata(m, slots); c.segundosPorMonstroComum = tempo(c.comuns); c.manaAguentaSegundos = c.manaPorSegundo > (c.manaRecupera || 0) ? Math.round(c.mana / (c.manaPorSegundo - (c.manaRecupera || 0)) * 10) / 10 : null; return c; }).sort((a, b) => b.nota - a.nota);
+  // cada pacote pode ter sido montado por duas largadas: fica a de maior nota, e a outra é contada
+  const porId = new Map(); for (const m of montadas) { const k = identidade(m.spec) + '|' + m.invest, a = porId.get(k); if (!a) porId.set(k, { ...m, largadas: 1 }); else porId.set(k, { ...(m.final.nota > a.final.nota ? m : a), largadas: a.largadas + 1 }); }
+  const candidatas = [...porId.values()].map(m => { const c = candidata(m, slots); c.largadas = m.largadas; c.largada = m.spec.foco || 'normal'; c.segundosPorMonstroComum = tempo(c.comuns); c.manaAguentaSegundos = c.manaPorSegundo > (c.manaRecupera || 0) ? Math.round(c.mana / (c.manaPorSegundo - (c.manaRecupera || 0)) * 10) / 10 : null; return c; }).sort((a, b) => b.nota - a.nota);
   const conta = {}; for (const c of [...S.cortes, ...S.semDano, ...cortesFinais]) { const k = c.motivo.replace(/\d+/g, 'N').replace(/com \w+$/, 'com outra arma'); conta[k] = (conta[k] || 0) + 1; }
   return { classe, ascensao: asc, unidade: 'dano por segundo contra chefe parado, estimado pelo Path of Building; nada foi testado em jogo', varridas: S.varridas, sementes: S.sementes.length, cortes: conta, itensQueDestravam: S.itensQueDestravam, candidatas,
     aTestar: { gatilhos: cargas.incertos.map(g => ({ gatilho: g.gatilho, motivo: g.motivo })), rolar: Object.keys(ROLAR) }, campanha: campanhas };
@@ -91,10 +97,11 @@ module.exports = { resultado, campanha, candidata, NIVEIS, finalistas, sementes,
 async function main() {
   const [classe, asc, pasta, passo, par] = process.argv.slice(2), d = path.join(RAIZ, pasta), n = Math.min(Number(par) || 8, 12), rel = f => '../otimizador/combina/' + pasta + '/' + f, em = f => path.join(d, f);
   fs.mkdirSync(d, { recursive: true });
-  const partes = async (nome, args, k) => { for (const f of fs.readdirSync(d)) if (f.startsWith(nome + '-')) fs.unlinkSync(em(f)); const e = await fila(Array.from({ length: k }, (_, i) => ({ args: args(i + '/' + k, rel(`${nome}-${i}.json`)), log: em(`${nome}-${i}.txt`) })), n); if (e.length) throw Error('falhou: ' + e.join(', ')); return Array.from({ length: k }, (_, i) => ler(em(`${nome}-${i}.json`))); };
+  const partes = async (nome, args, k, cada = 1) => { for (const f of fs.readdirSync(d)) if (f.startsWith(nome + '-')) fs.unlinkSync(em(f)); const e = await fila(Array.from({ length: k }, (_, i) => i).filter(i => i % cada === 0).map(i => ({ args: args(i + '/' + k, rel(`${nome}-${i}.json`)), log: em(`${nome}-${i}.txt`) })), n); if (e.length) throw Error('falhou: ' + e.join(', ')); };
   const juntar = nome => fs.readdirSync(d).filter(f => f.startsWith(nome + '-') && f.endsWith('.json')).map(f => ler(em(f)));
   if (passo === 'cargas') { const c = await rodar(['cargas', classe, asc, rel('cargas.json')], em('cargas.txt')); if (c) throw Error('cargas falhou'); }
-  else if (passo === 'varrer') await partes('v', (p, s) => ['varrer', classe, asc, '../otimizador/etapaA.json', rel('cargas.json'), s, p], n * 3);
+  else if (passo === 'varrer') await partes( // 7º argumento: só uma habilidade a cada N, para conferir outra classe sem recalcular tudo
+    'v', (p, s) => ['varrer', classe, asc, '../otimizador/etapaA.json', rel('cargas.json'), s, p], n * 3 * (Number(process.argv[7]) || 1), Number(process.argv[7]) || 1);
   else if (passo === 'sementes') { const v = juntar('v').flatMap(x => x.varridas), r = sementes(v); r.varridas = v.length; r.semDano = juntar('v').flatMap(x => x.cortes); gravar(em('sementes.json'), r); console.log('varridas', v.length, 'sementes', r.sementes.length, 'cortes com motivo', r.cortes.length); }
   else if (passo === 'fundo') await partes('f', (p, s) => ['fundo', classe, asc, rel('sementes.json'), rel('cargas.json'), s, p], Math.max(n, 20));
   else if (passo === 'finalistas') { const r = finalistas(juntar('f').flatMap(x => x.feitas), juntar('v').flatMap(x => x.varridas)); gravar(em('specs.json'), r.specs); gravar(em('cortes-finais.json'), r.cortes); r.specs.forEach((s, i) => console.log(i + 1, s.nome, '|', (s.itens || []).join(' + '), '|', Math.round(s.estimado), '|', s.entrou)); }

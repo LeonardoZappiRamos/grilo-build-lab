@@ -1,0 +1,8432 @@
+{
+ "classe": "Sorceress",
+ "ascensao": "Stormweaver",
+ "unidade": "dano por segundo contra chefe parado, estimado pelo Path of Building; nada foi testado em jogo",
+ "varridas": 394,
+ "sementes": 76,
+ "cortes": {
+  "o gatilho não dispara com esta habilidade": 1186,
+  "mesmo pacote rende mais com outra arma": 3292,
+  "fora das cotas: posição N de N em dano junto": 4183,
+  "posição N de N depois da conta funda": 219
+ },
+ "itensQueDestravam": [
+  "Atsak's Sight",
+  "Call of the Brotherhood",
+  "Doedre's Tenure",
+  "Erian's Cobble",
+  "Heatshiver",
+  "Hyrri's Ire",
+  "Leopold's Applause",
+  "Levinstone",
+  "Loreweave",
+  "Ming's Heart",
+  "Nightscale",
+  "Original Sin",
+  "Painter's Servant",
+  "Scold's Bridle",
+  "Sine Aequo",
+  "Temporalis",
+  "The Three Dragons",
+  "The Vertex",
+  "Vestige of Darkness",
+  "Visage of Ayah"
+ ],
+ "candidatas": [
+  {
+   "gema": "Flameblast",
+   "ativa": "Flameblast",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Frost Bomb",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "avancado",
+   "identidade": "Flameblast|staff|Elemental Invocation|Frost Bomb|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 6081666.026165,
+   "habilidade": 6071341.8031888,
+   "disparado": 10324.222976234,
+   "disparosPorSegundo": 0.16650016650017,
+   "energiaPorSegundo": 34.494296577947,
+   "energiaPorDisparo": 80,
+   "ehp": 120738.35484335,
+   "nota": 24.89236102277,
+   "choque": 100,
+   "queima": 100,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 10,
+   "manaPorSegundo": 200,
+   "manaRecupera": 31.9,
+   "mana": 1073,
+   "falta": 0,
+   "res": [
+    40,
+    -5,
+    -5,
+    40
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 970026,
+   "comuns": {
+    "disparo": 12755.593103023,
+    "dps": 6748510.2959586,
+    "habilidade": 6735754.7028556,
+    "porAcerto": 2977271.130677,
+    "porSegundo": 0.16650016650017,
+    "velocidade": 7.88,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 6071341.8031888,
+    "semItem": [
+     {
+      "disparo": 2275.2255910714,
+      "dps": 5142895.001448,
+      "ehp": 185890.58889046,
+      "item": "Ming's Heart",
+      "porSegundo": 0.16650016650017,
+      "slot": "Ring 1"
+     },
+     {
+      "disparo": 4718.6153839121,
+      "dps": 3459686.776989,
+      "ehp": 163481.27533359,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.16650016650017,
+      "slot": "Helmet"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Considered Casting",
+    "Extraction",
+    "Deliberation",
+    "Swift Affliction II"
+   ],
+   "suportesDisparo": [
+    "Blinding Potency",
+    "Living Lightning I",
+    "Bone Shrapnel",
+    "Bursting Plague",
+    "Coursing Current"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Despair",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 30,
+     "gema": "Withering Presence",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Grip of Kulemak",
+     "unico": true
+    },
+    {
+     "slot": "Belt",
+     "nome": "Mageblood",
+     "unico": true
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Perfidy",
+     "unico": true
+    }
+   ],
+   "largadas": 2,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.13,
+   "manaAguentaSegundos": 6.4
+  },
+  {
+   "gema": "Comet",
+   "ativa": "Comet",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Frost Bomb",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "avancado",
+   "identidade": "Comet|staff|Elemental Invocation|Frost Bomb|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 6188628.4917017,
+   "habilidade": 6164164.8838677,
+   "disparado": 24463.607834026,
+   "disparosPorSegundo": 0.16650016650017,
+   "energiaPorSegundo": 60.090882352941,
+   "energiaPorDisparo": 80,
+   "ehp": 109036.07508565,
+   "nota": 24.889406426567,
+   "choque": 100,
+   "queima": 100,
+   "gelo": 16.851771415818,
+   "espirito": 100,
+   "espiritoLivre": 10,
+   "manaPorSegundo": 561.22083333333,
+   "manaRecupera": 26.8,
+   "mana": 880,
+   "falta": 0,
+   "res": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "pendencias": [],
+   "dpsSemFrascoDeMana": 295526,
+   "comuns": {
+    "disparo": 28852.14481309,
+    "dps": 7412399.7433206,
+    "habilidade": 7383547.5985076,
+    "porAcerto": 3916463.0479462,
+    "porSegundo": 0.16650016650017,
+    "velocidade": 0.70416666666667,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 5889143.0882522,
+    "semItem": [
+     {
+      "disparo": 13415.158326007,
+      "dps": 5155814.4562952,
+      "ehp": 133746.02760319,
+      "item": "Ming's Heart",
+      "porSegundo": 0.16650016650017,
+      "slot": "Ring 1"
+     },
+     {
+      "disparo": 18761.923978788,
+      "dps": 4690262.6610351,
+      "ehp": 147311.67443681,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.16650016650017,
+      "slot": "Helmet"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Extraction",
+    "Concentrated Area",
+    "Considered Casting",
+    "Cold Mastery",
+    "Chaos Attunement"
+   ],
+   "suportesDisparo": [
+    "Blinding Potency",
+    "Living Lightning I",
+    "Bone Shrapnel",
+    "Bursting Plague",
+    "Coursing Current"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Despair",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 30,
+     "gema": "Withering Presence",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Grip of Kulemak",
+     "unico": true
+    },
+    {
+     "slot": "Belt",
+     "nome": "Mageblood",
+     "unico": true
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Morior Invictus",
+     "unico": true
+    }
+   ],
+   "largadas": 2,
+   "largada": "normal",
+   "segundosPorMonstroComum": 1.42,
+   "manaAguentaSegundos": 1.6
+  },
+  {
+   "gema": "Comet",
+   "ativa": "Comet",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Frost Bomb",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "avancado",
+   "identidade": "Comet|staff|Cast on Elemental Ailment|Frost Bomb|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 5943238.2779459,
+   "habilidade": 5919498.5187216,
+   "disparado": 23739.759224231,
+   "disparosPorSegundo": 0.16650016650017,
+   "energiaPorSegundo": 62.00803125,
+   "energiaPorDisparo": 80,
+   "ehp": 108112.71349606,
+   "nota": 24.847246195905,
+   "choque": 100,
+   "queima": 100,
+   "gelo": 17.080733897283,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 561.22083333333,
+   "manaRecupera": 29.1,
+   "mana": 953,
+   "falta": 0,
+   "res": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "pendencias": [],
+   "dpsSemFrascoDeMana": 308164,
+   "comuns": {
+    "disparo": 28056.248619241,
+    "dps": 7190818.4309897,
+    "habilidade": 7162762.1823704,
+    "porAcerto": 3968977.9341191,
+    "porSegundo": 0.16650016650017,
+    "velocidade": 0.70416666666667,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 5655729.4610052,
+    "semItem": [
+     {
+      "disparo": 19066.148848776,
+      "dps": 4688089.8163756,
+      "ehp": 144873.15631353,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.16650016650017,
+      "slot": "Helmet"
+     },
+     {
+      "disparo": 13622.919038462,
+      "dps": 4990818.8354745,
+      "ehp": 131686.59835792,
+      "item": "Ming's Heart",
+      "porSegundo": 0.16650016650017,
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Extraction",
+    "Concentrated Area",
+    "Considered Casting",
+    "Cold Mastery",
+    "Chaos Attunement"
+   ],
+   "suportesDisparo": [
+    "Blinding Potency",
+    "Living Lightning I",
+    "Bone Shrapnel",
+    "Bursting Plague",
+    "Coursing Current"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Despair",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Grip of Kulemak",
+     "unico": true
+    },
+    {
+     "slot": "Belt",
+     "nome": "Mageblood",
+     "unico": true
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Morior Invictus",
+     "unico": true
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 1.42,
+   "manaAguentaSegundos": 1.8
+  },
+  {
+   "gema": "Flameblast",
+   "ativa": "Flameblast",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Frost Bomb",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "avancado",
+   "identidade": "Flameblast|staff|Cast on Elemental Ailment|Frost Bomb|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 5283374.2491565,
+   "habilidade": 5273678.1291919,
+   "disparado": 9696.11996467,
+   "disparosPorSegundo": 0.16650016650017,
+   "energiaPorSegundo": 35.315589353612,
+   "energiaPorDisparo": 80,
+   "ehp": 132532.50462533,
+   "nota": 24.770287744777,
+   "choque": 100,
+   "queima": 100,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 200,
+   "manaRecupera": 33.8,
+   "mana": 1136,
+   "falta": 0,
+   "res": [
+    75,
+    35,
+    35,
+    75
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 892890,
+   "comuns": {
+    "disparo": 12231.783331203,
+    "dps": 6005980.7723428,
+    "habilidade": 5993748.9890116,
+    "porAcerto": 3043830.7466453,
+    "porSegundo": 0.16650016650017,
+    "velocidade": 7.88,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 5273678.1291919,
+    "semItem": [
+     {
+      "disparo": 2383.4129707792,
+      "dps": 4428476.816152,
+      "ehp": 228074.25176886,
+      "item": "Ming's Heart",
+      "porSegundo": 0.16650016650017,
+      "slot": "Ring 1"
+     },
+     {
+      "disparo": 4890.1677525142,
+      "dps": 3114307.1216287,
+      "ehp": 200127.06645701,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.16650016650017,
+      "slot": "Helmet"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Considered Casting",
+    "Extraction",
+    "Deliberation",
+    "Swift Affliction II"
+   ],
+   "suportesDisparo": [
+    "Blinding Potency",
+    "Living Lightning I",
+    "Bone Shrapnel",
+    "Bursting Plague",
+    "Coursing Current"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Despair",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Grip of Kulemak",
+     "unico": true
+    },
+    {
+     "slot": "Belt",
+     "nome": "Mageblood",
+     "unico": true
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Morior Invictus",
+     "unico": true
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.13,
+   "manaAguentaSegundos": 6.8
+  },
+  {
+   "gema": "Flameblast",
+   "ativa": "Flameblast",
+   "gatilho": "Cast on Critical",
+   "disparada": "Frost Bomb",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "avancado",
+   "identidade": "Flameblast|staff|Cast on Critical|Frost Bomb|Atsak's Sight|Ming's Heart",
+   "entrou": "melhor deste gatilho",
+   "dps": 5276892.0857234,
+   "habilidade": 5273625.2141469,
+   "disparado": 3266.8715764753,
+   "disparosPorSegundo": 0.070112737642586,
+   "energiaPorSegundo": 5.6090190114068,
+   "energiaPorDisparo": 80,
+   "ehp": 132532.50462533,
+   "nota": 24.76906009335,
+   "choque": 100,
+   "queima": 100,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 9,
+   "manaPorSegundo": 200,
+   "manaRecupera": 33.8,
+   "mana": 1136,
+   "falta": 0,
+   "res": [
+    75,
+    35,
+    35,
+    75
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 891795,
+   "comuns": {
+    "disparo": 4120.4557692519,
+    "dps": 5997914.0006998,
+    "habilidade": 5993793.5449306,
+    "porAcerto": 3043830.7466453,
+    "porSegundo": 0.070112737642586,
+    "velocidade": 7.88,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 5273625.2141469,
+    "semItem": [
+     {
+      "disparo": 1624.8245304292,
+      "dps": 3111010.5791309,
+      "ehp": 200127.06645701,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.06914566539924,
+      "slot": "Helmet"
+     },
+     {
+      "disparo": 859.85989223091,
+      "dps": 4426908.8525263,
+      "ehp": 228074.25176886,
+      "item": "Ming's Heart",
+      "porSegundo": 0.075084981588638,
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Considered Casting",
+    "Extraction",
+    "Deliberation",
+    "Swift Affliction II"
+   ],
+   "suportesDisparo": [
+    "Blinding Potency",
+    "Living Lightning I",
+    "Bone Shrapnel",
+    "Bursting Plague",
+    "Coursing Current"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Despair",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Grip of Kulemak",
+     "unico": true
+    },
+    {
+     "slot": "Belt",
+     "nome": "Mageblood",
+     "unico": true
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Morior Invictus",
+     "unico": true
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.13,
+   "manaAguentaSegundos": 6.8
+  },
+  {
+   "gema": "Flameblast",
+   "ativa": "Flameblast",
+   "gatilho": null,
+   "disparada": null,
+   "anel": null,
+   "itens": [],
+   "arma": "staff",
+   "invest": "avancado",
+   "identidade": "Flameblast|staff||",
+   "entrou": "referência pedida pelo auditor",
+   "dps": 4298974.5701269,
+   "habilidade": 4298974.5701269,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 93925.814463684,
+   "nota": 24.434104263554,
+   "choque": 100,
+   "queima": 100,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 10,
+   "manaPorSegundo": 184,
+   "manaRecupera": 22.8,
+   "mana": 746,
+   "falta": 0,
+   "res": [
+    75,
+    40,
+    75,
+    27
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 532699,
+   "comuns": {
+    "dps": 4897206.1997282,
+    "habilidade": 4897206.1997282,
+    "porAcerto": 1075551.3601312,
+    "velocidade": 7.64,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": [],
+   "sensibilidade": null,
+   "suportes": [
+    "Extraction",
+    "Concentrated Area",
+    "Considered Casting",
+    "Searing Flame III",
+    "Swift Affliction II"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Despair",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 30,
+     "gema": "Withering Presence",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 60,
+     "gema": "Elemental Conflux",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Stitched Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Grip of Kulemak",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Kalandra's Touch",
+     "unico": true
+    },
+    {
+     "slot": "Belt",
+     "nome": "Mageblood",
+     "unico": true
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Ancestral Tiara",
+     "unico": false
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Ornate Ringmail",
+     "unico": false
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.13,
+   "manaAguentaSegundos": 4.6
+  },
+  {
+   "gema": "Comet",
+   "ativa": "Comet",
+   "gatilho": null,
+   "disparada": null,
+   "anel": null,
+   "itens": [],
+   "arma": "staff",
+   "invest": "avancado",
+   "identidade": "Comet|staff||",
+   "entrou": "referência sem gatilho",
+   "dps": 4073714.4687714,
+   "habilidade": 4073714.4687714,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 79651.58488186,
+   "nota": 24.24840984683,
+   "choque": 0,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 40,
+   "manaPorSegundo": 409.725,
+   "manaRecupera": 42.1,
+   "mana": 675,
+   "falta": 0,
+   "res": [
+    75,
+    70,
+    62,
+    27
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 418582,
+   "comuns": {
+    "dps": 5054712.9730398,
+    "habilidade": 5054712.9730398,
+    "porAcerto": 618794.1294766,
+    "velocidade": 0.675,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": [],
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Extraction",
+    "Deadly Poison II",
+    "Considered Casting",
+    "Withering Touch"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Despair",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 60,
+     "gema": "Elemental Conflux",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Plaguefinger",
+     "unico": true
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Grip of Kulemak",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Abyssal Signet",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Mageblood",
+     "unico": true
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Ancestral Tiara",
+     "unico": false
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Perfidy",
+     "unico": true
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 1.48,
+   "manaAguentaSegundos": 1.8
+  },
+  {
+   "gema": "Bone Cage",
+   "ativa": "Bone Cage",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Comet",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "avancado",
+   "identidade": "Bone Cage|staff|Elemental Invocation|Comet|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 1332719.4375963,
+   "habilidade": 1310426.9422286,
+   "disparado": 22292.495367731,
+   "disparosPorSegundo": 0.1904165516494,
+   "energiaPorSegundo": 45.699972395855,
+   "energiaPorDisparo": 240,
+   "ehp": 204409.86329468,
+   "nota": 23.479604730279,
+   "choque": 94.167378300692,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 10,
+   "manaPorSegundo": 494.16,
+   "manaRecupera": 21.7,
+   "mana": 711,
+   "falta": 0,
+   "res": [
+    53,
+    75,
+    75,
+    75
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 58524,
+   "comuns": {
+    "disparo": 28266.44561606,
+    "dps": 1446065.6034249,
+    "habilidade": 1417799.1578088,
+    "porAcerto": 492976.05472644,
+    "porSegundo": 0.17447265700867,
+    "velocidade": 1.74,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 1310426.9422286,
+    "semItem": [
+     {
+      "disparo": 7040.1926045267,
+      "dps": 1074958.3766282,
+      "ehp": 291966.28803851,
+      "item": "Ming's Heart",
+      "porSegundo": 0.18572464963422,
+      "slot": "Ring 1"
+     },
+     {
+      "disparo": 15427.76135182,
+      "dps": 818584.75117557,
+      "ehp": 309218.36953484,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.18972731769502,
+      "slot": "Helmet"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Extraction",
+    "Deliberation",
+    "Considered Casting",
+    "Escalating Poison"
+   ],
+   "suportesDisparo": [
+    "Blinding Potency",
+    "Living Lightning I",
+    "Bone Shrapnel",
+    "Bursting Plague",
+    "Coursing Current"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Despair",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 30,
+     "gema": "Withering Presence",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Grip of Kulemak",
+     "unico": true
+    },
+    {
+     "slot": "Belt",
+     "nome": "Mageblood",
+     "unico": true
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Morior Invictus",
+     "unico": true
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.57,
+   "manaAguentaSegundos": 1.5
+  },
+  {
+   "gema": "Bone Cage",
+   "ativa": "Bone Cage",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Comet",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "avancado",
+   "identidade": "Bone Cage|staff|Cast on Elemental Ailment|Comet|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 1223930.0304207,
+   "habilidade": 1210900.2765064,
+   "disparado": 13029.753914252,
+   "disparosPorSegundo": 0.16662126012242,
+   "energiaPorSegundo": 41.678642007023,
+   "energiaPorDisparo": 240,
+   "ehp": 208688.37225817,
+   "nota": 23.398593267198,
+   "choque": 79.756175915347,
+   "queima": 80.768452928152,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 481.99,
+   "manaRecupera": 44.9,
+   "mana": 673,
+   "falta": 0,
+   "res": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "pendencias": [],
+   "dpsSemFrascoDeMana": 114016,
+   "comuns": {
+    "disparo": 14710.673620256,
+    "dps": 1279883.2338182,
+    "habilidade": 1265172.560198,
+    "porAcerto": 423993.57316936,
+    "porSegundo": 0.14550685325894,
+    "velocidade": 1.57,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 1210900.2765064,
+    "semItem": [
+     {
+      "disparo": 9358.9556649732,
+      "dps": 665436.18363357,
+      "ehp": 257047.48532344,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.16489429525595,
+      "slot": "Helmet"
+     },
+     {
+      "disparo": 5800.1825747228,
+      "dps": 1010038.4144169,
+      "ehp": 258451.38689847,
+      "item": "Ming's Heart",
+      "porSegundo": 0.18318855679555,
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Extraction",
+    "Considered Casting",
+    "Deliberation",
+    "Physical Mastery"
+   ],
+   "suportesDisparo": [
+    "Blinding Potency",
+    "Living Lightning I",
+    "Bone Shrapnel",
+    "Bursting Plague",
+    "Coursing Current"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Despair",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Grip of Kulemak",
+     "unico": true
+    },
+    {
+     "slot": "Belt",
+     "nome": "Mageblood",
+     "unico": true
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Morior Invictus",
+     "unico": true
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.64,
+   "manaAguentaSegundos": 1.5
+  },
+  {
+   "gema": "Flameblast",
+   "ativa": "Flameblast",
+   "gatilho": null,
+   "disparada": null,
+   "anel": null,
+   "itens": [],
+   "arma": "staff",
+   "invest": "medio",
+   "identidade": "Flameblast|staff||",
+   "entrou": "referência pedida pelo auditor",
+   "dps": 2998677.1474503,
+   "habilidade": 2998677.1474503,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 34453.800039223,
+   "nota": 23.271605012207,
+   "choque": 9.114672394219,
+   "queima": 100,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 70,
+   "manaPorSegundo": 221,
+   "manaRecupera": 54.1,
+   "mana": 675,
+   "falta": 0,
+   "res": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "pendencias": [],
+   "dpsSemFrascoDeMana": 734065,
+   "comuns": {
+    "dps": 3445872.1793865,
+    "habilidade": 3445872.1793865,
+    "porAcerto": 2110485.990469,
+    "velocidade": 8.72,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": [],
+   "sensibilidade": null,
+   "suportes": [
+    "Extraction",
+    "Concentrated Area",
+    "Considered Casting",
+    "Deliberation",
+    "Eternal Flame II"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Despair",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 30,
+     "gema": "Withering Presence",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Fine Belt",
+     "unico": false
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Ancestral Tiara",
+     "unico": false
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Vile Robe",
+     "unico": false
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.11,
+   "manaAguentaSegundos": 4
+  },
+  {
+   "gema": "Bone Blast",
+   "ativa": "Bone Blast",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Comet",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "avancado",
+   "identidade": "Bone Blast|staff|Elemental Invocation|Comet|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 1117855.5349592,
+   "habilidade": 1105774.7024635,
+   "disparado": 12080.832495746,
+   "disparosPorSegundo": 0.16897500679754,
+   "energiaPorSegundo": 40.55400163141,
+   "energiaPorDisparo": 240,
+   "ehp": 163540.9167879,
+   "nota": 23.259182699392,
+   "choque": 61.650197278961,
+   "queima": 0,
+   "gelo": 0.073412101706925,
+   "espirito": 100,
+   "espiritoLivre": 10,
+   "manaPorSegundo": 0,
+   "manaRecupera": 44.9,
+   "mana": 673,
+   "falta": 0,
+   "res": [
+    75,
+    67,
+    67,
+    40
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 1117856,
+   "comuns": {
+    "disparo": 20104.931338155,
+    "dps": 1147910.3737371,
+    "habilidade": 1127805.4423989,
+    "porAcerto": 224160.02239547,
+    "porSegundo": 0.21890208267082,
+    "velocidade": 2.3733333333333,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 1105774.7024635,
+    "semItem": [
+     {
+      "disparo": 8316.4129780674,
+      "dps": 643086.59165307,
+      "ehp": 196847.38924354,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.16694073492973,
+      "slot": "Helmet"
+     },
+     {
+      "disparo": 4807.0873473291,
+      "dps": 977921.9369521,
+      "ehp": 230981.40040545,
+      "item": "Ming's Heart",
+      "porSegundo": 0.17565370063495,
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Considered Casting",
+    "Extraction",
+    "Deliberation",
+    "Brutality II"
+   ],
+   "suportesDisparo": [
+    "Blinding Potency",
+    "Living Lightning I",
+    "Bone Shrapnel",
+    "Bursting Plague",
+    "Coursing Current"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Despair",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 30,
+     "gema": "Withering Presence",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Grip of Kulemak",
+     "unico": true
+    },
+    {
+     "slot": "Belt",
+     "nome": "Mageblood",
+     "unico": true
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Hyrri's Ire",
+     "unico": true
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.42,
+   "manaAguentaSegundos": null
+  },
+  {
+   "gema": "Bone Cage",
+   "ativa": "Bone Cage",
+   "gatilho": null,
+   "disparada": null,
+   "anel": null,
+   "itens": [],
+   "arma": "staff",
+   "invest": "avancado",
+   "identidade": "Bone Cage|staff||",
+   "entrou": "referência sem gatilho",
+   "dps": 1076796.7177298,
+   "habilidade": 1076796.7177298,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 118307.79702961,
+   "nota": 23.214323263395,
+   "choque": 79.73642912991,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 70,
+   "manaPorSegundo": 910.74,
+   "manaRecupera": 28.2,
+   "mana": 845,
+   "falta": 0,
+   "res": [
+    75,
+    62,
+    62,
+    0
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 33342,
+   "comuns": {
+    "dps": 1014171.9017198,
+    "habilidade": 1014171.9017198,
+    "porAcerto": 393089.8843875,
+    "velocidade": 2.58,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": [],
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Pure Brutality",
+    "Deliberation",
+    "Heft",
+    "Physical Mastery"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 30,
+     "gema": "Ravenous Swarm",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sine Aequo",
+     "unico": true
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Grip of Kulemak",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Mageblood",
+     "unico": true
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Ancestral Tiara",
+     "unico": false
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Perfidy",
+     "unico": true
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.39,
+   "manaAguentaSegundos": 1
+  },
+  {
+   "gema": "Flameblast",
+   "ativa": "Flameblast",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Frost Bomb",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "medio",
+   "identidade": "Flameblast|staff|Elemental Invocation|Frost Bomb|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 3026200.7363607,
+   "habilidade": 3015910.876813,
+   "disparado": 10289.859547762,
+   "disparosPorSegundo": 0.23310023310023,
+   "energiaPorSegundo": 20.267743588593,
+   "energiaPorDisparo": 80,
+   "ehp": 30870.53744058,
+   "nota": 23.19289077475,
+   "choque": 16.456020530717,
+   "queima": 100,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 10,
+   "manaPorSegundo": 201,
+   "manaRecupera": 28.5,
+   "mana": 957,
+   "falta": 0,
+   "res": [
+    74,
+    75,
+    74,
+    75
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 429088,
+   "comuns": {
+    "disparo": 12456.701624182,
+    "dps": 3459777.4650565,
+    "habilidade": 3447320.7634323,
+    "porAcerto": 2633773.2960026,
+    "porSegundo": 0.23310023310023,
+    "velocidade": 8.44,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 3011361.5165996,
+    "semItem": [
+     {
+      "disparo": 7466.1904689441,
+      "dps": 2269625.2647902,
+      "ehp": 33350.184410151,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.23310023310023,
+      "slot": "Helmet"
+     },
+     {
+      "disparo": 6288.0545348392,
+      "dps": 2627688.1519014,
+      "ehp": 35535.805359911,
+      "item": "Ming's Heart",
+      "porSegundo": 0.23310023310023,
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Extraction",
+    "Considered Casting",
+    "Deliberation",
+    "Fire Mastery"
+   ],
+   "suportesDisparo": [
+    "Cooldown Recovery II",
+    "Chaos Attunement",
+    "Potent Exposure",
+    "Elemental Penetration",
+    "Cold Mastery"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Despair",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 30,
+     "gema": "Withering Presence",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Fine Belt",
+     "unico": false
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Vile Robe",
+     "unico": false
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.12,
+   "manaAguentaSegundos": 5.5
+  },
+  {
+   "gema": "Flameblast",
+   "ativa": "Flameblast",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Frost Bomb",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "medio",
+   "identidade": "Flameblast|staff|Cast on Elemental Ailment|Frost Bomb|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 3029982.4665505,
+   "habilidade": 3020010.0904752,
+   "disparado": 9972.3760752643,
+   "disparosPorSegundo": 0.23310023310023,
+   "energiaPorSegundo": 20.310896541407,
+   "energiaPorDisparo": 80,
+   "ehp": 28758.778234338,
+   "nota": 23.137454201606,
+   "choque": 14.719108714467,
+   "queima": 100,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 201,
+   "manaRecupera": 28.5,
+   "mana": 957,
+   "falta": 0,
+   "res": [
+    74,
+    75,
+    74,
+    75
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 429624,
+   "comuns": {
+    "disparo": 12064.930334407,
+    "dps": 3481371.6391826,
+    "habilidade": 3469306.7088482,
+    "porAcerto": 2695845.5406309,
+    "porSegundo": 0.23310023310023,
+    "velocidade": 8.36,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 3015972.1232471,
+    "semItem": [
+     {
+      "disparo": 5927.7295533986,
+      "dps": 2622952.5750889,
+      "ehp": 33930.250535043,
+      "item": "Ming's Heart",
+      "porSegundo": 0.23310023310023,
+      "slot": "Ring 1"
+     },
+     {
+      "disparo": 7447.0483428765,
+      "dps": 2370207.4603379,
+      "ehp": 31272.215088872,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.23310023310023,
+      "slot": "Helmet"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Extraction",
+    "Considered Casting",
+    "Deliberation",
+    "Fire Mastery"
+   ],
+   "suportesDisparo": [
+    "Cooldown Recovery II",
+    "Chaos Attunement",
+    "Potent Exposure",
+    "Elemental Penetration",
+    "Cold Mastery"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Despair",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Fine Belt",
+     "unico": false
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Vile Robe",
+     "unico": false
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.12,
+   "manaAguentaSegundos": 5.5
+  },
+  {
+   "gema": "Comet",
+   "ativa": "Comet",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Frost Bomb",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "medio",
+   "identidade": "Comet|staff|Elemental Invocation|Frost Bomb|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 2721432.8778348,
+   "habilidade": 2701841.7422289,
+   "disparado": 19591.13560586,
+   "disparosPorSegundo": 0.23310023310023,
+   "energiaPorSegundo": 57.337307017544,
+   "energiaPorDisparo": 80,
+   "ehp": 31903.053141792,
+   "nota": 23.113060131091,
+   "choque": 100,
+   "queima": 100,
+   "gelo": 4.6444054560151,
+   "espirito": 100,
+   "espiritoLivre": 10,
+   "manaPorSegundo": 632.74583333333,
+   "manaRecupera": 41.7,
+   "mana": 1066,
+   "falta": 0,
+   "res": [
+    74,
+    75,
+    74,
+    75
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 179351,
+   "comuns": {
+    "disparo": 21341.789016238,
+    "dps": 3264567.1090351,
+    "habilidade": 3243225.3200189,
+    "porAcerto": 1315739.3716921,
+    "porSegundo": 0.23310023310023,
+    "velocidade": 0.75416666666667,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 2289836.1080748,
+    "semItem": [
+     {
+      "disparo": 10710.597677538,
+      "dps": 2170485.1039195,
+      "ehp": 37134.245378859,
+      "item": "Ming's Heart",
+      "porSegundo": 0.23310023310023,
+      "slot": "Ring 1"
+     },
+     {
+      "disparo": 14049.365825678,
+      "dps": 1700512.1305144,
+      "ehp": 35041.025798693,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.23310023310023,
+      "slot": "Helmet"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Extraction",
+    "Considered Casting",
+    "Concentrated Area",
+    "Chaos Attunement",
+    "Cold Mastery"
+   ],
+   "suportesDisparo": [
+    "Potent Exposure",
+    "Cooldown Recovery II",
+    "Deliberation",
+    "Elemental Penetration",
+    "Cold Attunement"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 30,
+     "gema": "Withering Presence",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Fine Belt",
+     "unico": false
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Vile Robe",
+     "unico": false
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 1.33,
+   "manaAguentaSegundos": 1.8
+  },
+  {
+   "gema": "Flameblast",
+   "ativa": "Flameblast",
+   "gatilho": "Cast on Critical",
+   "disparada": "Frost Bomb",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "medio",
+   "identidade": "Flameblast|staff|Cast on Critical|Frost Bomb|Atsak's Sight|Ming's Heart",
+   "entrou": "melhor deste gatilho",
+   "dps": 2845222.9988182,
+   "habilidade": 2843590.5038414,
+   "disparado": 1632.4949768314,
+   "disparosPorSegundo": 0.061216654235482,
+   "energiaPorSegundo": 4.8973323388386,
+   "energiaPorDisparo": 80,
+   "ehp": 28758.778234338,
+   "nota": 23.074538837369,
+   "choque": 14.719108714467,
+   "queima": 100,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 9,
+   "manaPorSegundo": 201,
+   "manaRecupera": 28.5,
+   "mana": 957,
+   "falta": 0,
+   "res": [
+    74,
+    75,
+    74,
+    75
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 403427,
+   "comuns": {
+    "disparo": 2219.9241043267,
+    "dps": 3258622.5271454,
+    "habilidade": 3256402.6030411,
+    "porAcerto": 2695845.5406309,
+    "porSegundo": 0.061216654235482,
+    "velocidade": 8.36,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 2839788.4220864,
+    "semItem": [
+     {
+      "disparo": 944.93987341503,
+      "dps": 2465091.3420832,
+      "ehp": 33930.250535043,
+      "item": "Ming's Heart",
+      "porSegundo": 0.065122092783505,
+      "slot": "Ring 1"
+     },
+     {
+      "disparo": 1145.7735080083,
+      "dps": 2225881.0787281,
+      "ehp": 31272.215088872,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.059918774640384,
+      "slot": "Helmet"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Extraction",
+    "Considered Casting",
+    "Deliberation",
+    "Fire Mastery"
+   ],
+   "suportesDisparo": [
+    "Potent Exposure",
+    "Boundless Energy II",
+    "Chaos Attunement"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Despair",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Fine Belt",
+     "unico": false
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Vile Robe",
+     "unico": false
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.12,
+   "manaAguentaSegundos": 5.5
+  },
+  {
+   "gema": "Comet",
+   "ativa": "Comet",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Frost Bomb",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "medio",
+   "identidade": "Comet|staff|Cast on Elemental Ailment|Frost Bomb|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 2927445.2712296,
+   "habilidade": 2908059.7892222,
+   "disparado": 19385.482007426,
+   "disparosPorSegundo": 0.23310023310023,
+   "energiaPorSegundo": 67.882918055556,
+   "energiaPorDisparo": 80,
+   "ehp": 26118.122216854,
+   "nota": 23.025979402793,
+   "choque": 100,
+   "queima": 100,
+   "gelo": 6.8517348847633,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 592.08333333333,
+   "manaRecupera": 42.3,
+   "mana": 1215,
+   "falta": 0,
+   "res": [
+    74,
+    75,
+    74,
+    75
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 209144,
+   "comuns": {
+    "disparo": 25288.450287886,
+    "dps": 3912303.5056852,
+    "habilidade": 3887015.0553973,
+    "porAcerto": 1525334.1780521,
+    "porSegundo": 0.23310023310023,
+    "velocidade": 0.84583333333333,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 2665579.2711707,
+    "semItem": [
+     {
+      "disparo": 12643.475550691,
+      "dps": 2321855.5440101,
+      "ehp": 30446.968397859,
+      "item": "Ming's Heart",
+      "porSegundo": 0.23310023310023,
+      "slot": "Ring 1"
+     },
+     {
+      "disparo": 13811.250925692,
+      "dps": 2057915.2210644,
+      "ehp": 28745.501544909,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.23310023310023,
+      "slot": "Helmet"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Extraction",
+    "Concentrated Area",
+    "Considered Casting",
+    "Cold Mastery",
+    "Swift Affliction II"
+   ],
+   "suportesDisparo": [
+    "Potent Exposure",
+    "Cooldown Recovery II",
+    "Chaos Attunement",
+    "Deliberation",
+    "Elemental Penetration"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Elemental Weakness",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Fine Belt",
+     "unico": false
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Vile Robe",
+     "unico": false
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 1.18,
+   "manaAguentaSegundos": 2.2
+  },
+  {
+   "gema": "Bone Blast",
+   "ativa": "Bone Blast",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Comet",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "avancado",
+   "identidade": "Bone Blast|staff|Cast on Elemental Ailment|Comet|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 922530.96892457,
+   "habilidade": 870813.12858788,
+   "disparado": 51717.840336688,
+   "disparosPorSegundo": 0.32706760359115,
+   "energiaPorSegundo": 68.64494864171,
+   "energiaPorDisparo": 240,
+   "ehp": 110772.6839045,
+   "nota": 22.98921980565,
+   "choque": 71.724758173439,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 0,
+   "manaRecupera": 27.5,
+   "mana": 901,
+   "falta": 0,
+   "res": [
+    82,
+    62,
+    82,
+    63
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 922531,
+   "comuns": {
+    "disparo": 47742.350004712,
+    "dps": 866003.4588623,
+    "habilidade": 818261.10885759,
+    "porAcerto": 244579.80935202,
+    "porSegundo": 0.29339987522461,
+    "velocidade": 2.5333333333333,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 870813.12858788,
+    "semItem": [
+     {
+      "disparo": 38394.35914303,
+      "dps": 785570.28400385,
+      "ehp": 145266.36976426,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.32472759991221,
+      "slot": "Helmet"
+     },
+     {
+      "disparo": 38964.380234942,
+      "dps": 841062.07480998,
+      "ehp": 152527.16990113,
+      "item": "Ming's Heart",
+      "porSegundo": 0.33624738511524,
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Deliberation",
+    "Brutality II",
+    "Considered Casting",
+    "Extraction"
+   ],
+   "suportesDisparo": [
+    "Chaos Attunement",
+    "Shock",
+    "Energy Retention",
+    "Boundless Energy I",
+    "Elemental Penetration"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Grip of Kulemak",
+     "unico": true
+    },
+    {
+     "slot": "Belt",
+     "nome": "Mageblood",
+     "unico": true
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Loreweave",
+     "unico": true
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.39,
+   "manaAguentaSegundos": null
+  },
+  {
+   "gema": "Spark",
+   "ativa": "Spark",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Comet",
+   "anel": null,
+   "itens": [],
+   "arma": "staff",
+   "invest": "avancado",
+   "identidade": "Spark|staff|Cast on Elemental Ailment|Comet",
+   "entrou": "referência pedida pelo auditor",
+   "dps": 940370.78635561,
+   "habilidade": 98855.32597751,
+   "disparado": 841515.4603781,
+   "disparosPorSegundo": 0.39487857796249,
+   "energiaPorSegundo": 97.850911619104,
+   "energiaPorDisparo": 240,
+   "ehp": 78041.933484564,
+   "nota": 22.766042100274,
+   "choque": 7.4080093221814,
+   "queima": 100,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 457.02857142857,
+   "manaRecupera": 18.8,
+   "mana": 783,
+   "falta": 0,
+   "res": [
+    78,
+    78,
+    78,
+    82
+   ],
+   "pendencias": [],
+   "dpsSemFrascoDeMana": 38682,
+   "comuns": {
+    "disparo": 918506.91017051,
+    "dps": 1046528.804723,
+    "habilidade": 128021.89455254,
+    "porAcerto": 20588.389675,
+    "porSegundo": 0.35150485957084,
+    "velocidade": 2.6571428571429,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 98855.32597751
+   },
+   "sensibilidade": [
+    {
+     "acertos": 1,
+     "disparo": 841515.4603781,
+     "dps": 940370.78635561,
+     "habilidade": 98855.32597751,
+     "porSegundo": 0.39487857796249
+    },
+    {
+     "acertos": 2,
+     "disparo": 1245006.8144101,
+     "dps": 1378434.3428483,
+     "habilidade": 133427.52843819,
+     "porSegundo": 0.83255942810128
+    }
+   ],
+   "suportes": [
+    "Withering Touch",
+    "Deliberation",
+    "Fire Exposure",
+    "Blinding Potency",
+    "Living Lightning I"
+   ],
+   "suportesDisparo": [
+    "Concentrated Area",
+    "Searing Flame II",
+    "Swift Affliction II",
+    "Fire Attunement",
+    "Ignite III"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Despair",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Torn Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Grip of Kulemak",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "The Taming",
+     "unico": true
+    },
+    {
+     "slot": "Belt",
+     "nome": "Mageblood",
+     "unico": true
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Ancestral Tiara",
+     "unico": false
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Loreweave",
+     "unico": true
+    }
+   ],
+   "largadas": 2,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.75,
+   "manaAguentaSegundos": 1.8
+  },
+  {
+   "gema": "Comet",
+   "ativa": "Comet",
+   "gatilho": null,
+   "disparada": null,
+   "anel": null,
+   "itens": [],
+   "arma": "staff",
+   "invest": "medio",
+   "identidade": "Comet|staff||",
+   "entrou": "referência sem gatilho",
+   "dps": 1063426.8807984,
+   "habilidade": 1063426.8807984,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 45605.14663625,
+   "nota": 22.467509800515,
+   "choque": 100,
+   "queima": 0,
+   "gelo": 19.235116519294,
+   "espirito": 100,
+   "espiritoLivre": 40,
+   "manaPorSegundo": 526.45833333333,
+   "manaRecupera": 23.5,
+   "mana": 789,
+   "falta": 0,
+   "res": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "pendencias": [],
+   "dpsSemFrascoDeMana": 47469,
+   "comuns": {
+    "dps": 1068222.1675592,
+    "habilidade": 1068222.1675592,
+    "porAcerto": 807558.36266889,
+    "velocidade": 0.79166666666667,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": [],
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Cold Attunement",
+    "Considered Casting",
+    "Cold Mastery",
+    "Extraction"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 60,
+     "gema": "Elemental Conflux",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Fine Belt",
+     "unico": false
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Ancestral Tiara",
+     "unico": false
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Vile Robe",
+     "unico": false
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 1.26,
+   "manaAguentaSegundos": 1.6
+  },
+  {
+   "gema": "Bone Cage",
+   "ativa": "Bone Cage",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Comet",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "medio",
+   "identidade": "Bone Cage|staff|Cast on Elemental Ailment|Comet|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 1336944.2555005,
+   "habilidade": 1246982.0270423,
+   "disparado": 89962.228458278,
+   "disparosPorSegundo": 0.45922554500595,
+   "energiaPorSegundo": 94.472797569713,
+   "energiaPorDisparo": 240,
+   "ehp": 32582.886662992,
+   "nota": 22.419156446288,
+   "choque": 80.992446044363,
+   "queima": 100,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 568,
+   "manaRecupera": 36.2,
+   "mana": 1187,
+   "falta": 0,
+   "res": [
+    74,
+    75,
+    74,
+    75
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 85207,
+   "comuns": {
+    "disparo": 85021.865060458,
+    "dps": 1289993.7681586,
+    "habilidade": 1204971.9030982,
+    "porAcerto": 376931.40451146,
+    "porSegundo": 0.41320559368099,
+    "velocidade": 2,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 1246982.0270423,
+    "semItem": [
+     {
+      "disparo": 46188.613495522,
+      "dps": 815904.69365383,
+      "ehp": 34311.794339179,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.45432237318693,
+      "slot": "Helmet"
+     },
+     {
+      "disparo": 60322.012230598,
+      "dps": 1090000.8999856,
+      "ehp": 37686.076513244,
+      "item": "Ming's Heart",
+      "porSegundo": 0.50396911765518,
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Extraction",
+    "Deliberation",
+    "Considered Casting",
+    "Escalating Poison"
+   ],
+   "suportesDisparo": [
+    "Energy Retention",
+    "Chaos Attunement",
+    "Boundless Energy II",
+    "Brutality II",
+    "Cold Mastery"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Fine Belt",
+     "unico": false
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Vile Robe",
+     "unico": false
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.5,
+   "manaAguentaSegundos": 2.2
+  },
+  {
+   "gema": "Bone Cage",
+   "ativa": "Bone Cage",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Comet",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "medio",
+   "identidade": "Bone Cage|staff|Elemental Invocation|Comet|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 1127207.5665457,
+   "habilidade": 1081145.2666944,
+   "disparado": 46062.299851293,
+   "disparosPorSegundo": 0.31862778920682,
+   "energiaPorSegundo": 63.08830226295,
+   "energiaPorDisparo": 240,
+   "ehp": 37244.522540661,
+   "nota": 22.355484452449,
+   "choque": 98.437258071803,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 10,
+   "manaPorSegundo": 551.8,
+   "manaRecupera": 58.1,
+   "mana": 1268,
+   "falta": 0,
+   "res": [
+    74,
+    74,
+    74,
+    75
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 118686,
+   "comuns": {
+    "disparo": 41652.711300709,
+    "dps": 1060730.1733545,
+    "habilidade": 1019077.4620538,
+    "porAcerto": 474306.52661003,
+    "porSegundo": 0.27546543330359,
+    "velocidade": 1.78,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 1081145.2666944,
+    "semItem": [
+     {
+      "disparo": 35445.773487033,
+      "dps": 916256.46631161,
+      "ehp": 41032.925300168,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.31785709986656,
+      "slot": "Helmet"
+     },
+     {
+      "disparo": 29498.678849843,
+      "dps": 998783.74264149,
+      "ehp": 43697.155777667,
+      "item": "Ming's Heart",
+      "porSegundo": 0.32088283817992,
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Extraction",
+    "Deliberation",
+    "Considered Casting",
+    "Brutality II"
+   ],
+   "suportesDisparo": [
+    "Chaos Attunement",
+    "Boundless Energy II",
+    "Shock",
+    "Energy Retention",
+    "Elemental Penetration"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 30,
+     "gema": "Ravenous Swarm",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Fine Belt",
+     "unico": false
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Vile Robe",
+     "unico": false
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.56,
+   "manaAguentaSegundos": 2.6
+  },
+  {
+   "gema": "Bone Blast",
+   "ativa": "Bone Blast",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Comet",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "medio",
+   "identidade": "Bone Blast|staff|Elemental Invocation|Comet|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 1110141.8385323,
+   "habilidade": 1048411.8935897,
+   "disparado": 61729.944942597,
+   "disparosPorSegundo": 0.37971283882113,
+   "energiaPorSegundo": 75.183142086584,
+   "energiaPorDisparo": 240,
+   "ehp": 32492.684195854,
+   "nota": 22.23104006197,
+   "choque": 82.808707094021,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 10,
+   "manaPorSegundo": 0,
+   "manaRecupera": 34.1,
+   "mana": 1118,
+   "falta": 0,
+   "res": [
+    74,
+    75,
+    74,
+    75
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 1110142,
+   "comuns": {
+    "disparo": 56661.03676705,
+    "dps": 1042625.184145,
+    "habilidade": 985964.14737793,
+    "porAcerto": 312711.7729834,
+    "porSegundo": 0.33237623550166,
+    "velocidade": 2.3866666666667,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 1048411.8935897,
+    "semItem": [
+     {
+      "disparo": 47731.627721604,
+      "dps": 955321.834713,
+      "ehp": 34219.969266621,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.37813103865256,
+      "slot": "Helmet"
+     },
+     {
+      "disparo": 40192.069266338,
+      "dps": 1002883.0505975,
+      "ehp": 37583.623862449,
+      "item": "Ming's Heart",
+      "porSegundo": 0.38525968923963,
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Brutality II",
+    "Deliberation",
+    "Considered Casting",
+    "Extraction"
+   ],
+   "suportesDisparo": [
+    "Chaos Attunement",
+    "Shock",
+    "Boundless Energy II",
+    "Energy Retention",
+    "Elemental Penetration"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 30,
+     "gema": "Ravenous Swarm",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Fine Belt",
+     "unico": false
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Vile Robe",
+     "unico": false
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.42,
+   "manaAguentaSegundos": null
+  },
+  {
+   "gema": "Bone Blast",
+   "ativa": "Bone Blast",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Comet",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "medio",
+   "identidade": "Bone Blast|staff|Cast on Elemental Ailment|Comet|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 1087119.7833059,
+   "habilidade": 1028059.5271724,
+   "disparado": 59060.256133536,
+   "disparosPorSegundo": 0.36329106625354,
+   "energiaPorSegundo": 74.449238207338,
+   "energiaPorDisparo": 240,
+   "ehp": 33036.701378261,
+   "nota": 22.223366999598,
+   "choque": 75.102683820251,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 0,
+   "manaRecupera": 34.7,
+   "mana": 1139,
+   "falta": 0,
+   "res": [
+    74,
+    75,
+    74,
+    75
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 1087120,
+   "comuns": {
+    "disparo": 54801.603609677,
+    "dps": 1021814.2538197,
+    "habilidade": 967012.65021006,
+    "porAcerto": 273824.72506855,
+    "porSegundo": 0.32146871547947,
+    "velocidade": 2.6533333333333,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 1028059.5271724,
+    "semItem": [
+     {
+      "disparo": 37983.92753981,
+      "dps": 956571.12270138,
+      "ehp": 38632.45188839,
+      "item": "Ming's Heart",
+      "porSegundo": 0.3640936231254,
+      "slot": "Ring 1"
+     },
+     {
+      "disparo": 45588.141906902,
+      "dps": 932310.35319954,
+      "ehp": 33674.749077186,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.36115029535637,
+      "slot": "Helmet"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Brutality II",
+    "Deliberation",
+    "Considered Casting",
+    "Extraction"
+   ],
+   "suportesDisparo": [
+    "Chaos Attunement",
+    "Shock",
+    "Elemental Penetration",
+    "Energy Retention",
+    "Boundless Energy I"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Ming's Heart",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Fine Belt",
+     "unico": false
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Atsak's Sight",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Vile Robe",
+     "unico": false
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.38,
+   "manaAguentaSegundos": null
+  },
+  {
+   "gema": "Bone Cage",
+   "ativa": "Bone Cage",
+   "gatilho": null,
+   "disparada": null,
+   "anel": null,
+   "itens": [],
+   "arma": "staff",
+   "invest": "medio",
+   "identidade": "Bone Cage|staff||",
+   "entrou": "referência sem gatilho",
+   "dps": 773917.10006879,
+   "habilidade": 773917.10006879,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 40785.309810178,
+   "nota": 22.052102741282,
+   "choque": 70.284519401358,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 70,
+   "manaPorSegundo": 764.8,
+   "manaRecupera": 48,
+   "mana": 676,
+   "falta": 0,
+   "res": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "pendencias": [],
+   "dpsSemFrascoDeMana": 48572,
+   "comuns": {
+    "dps": 702956.416381,
+    "habilidade": 702956.416381,
+    "porAcerto": 294124.02359037,
+    "velocidade": 2.39,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": [],
+   "sensibilidade": null,
+   "suportes": [
+    "Extraction",
+    "Concentrated Area",
+    "Brutality II",
+    "Deliberation",
+    "Physical Mastery"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 30,
+     "gema": "Ravenous Swarm",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Fine Belt",
+     "unico": false
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Ancestral Tiara",
+     "unico": false
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Vile Robe",
+     "unico": false
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.42,
+   "manaAguentaSegundos": 0.9
+  },
+  {
+   "gema": "Spark",
+   "ativa": "Spark",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Comet",
+   "anel": null,
+   "itens": [
+    "Painter's Servant"
+   ],
+   "arma": "staff",
+   "invest": "avancado",
+   "identidade": "Spark|staff|Cast on Elemental Ailment|Comet|Painter's Servant",
+   "entrou": "melhor item da varredura para esta habilidade",
+   "dps": 631747.0774174,
+   "habilidade": 120967.06767266,
+   "disparado": 510780.00974474,
+   "disparosPorSegundo": 0.88946113279283,
+   "energiaPorSegundo": 186.76815920271,
+   "energiaPorDisparo": 240,
+   "ehp": 45526.869083553,
+   "nota": 21.937109921792,
+   "choque": 40.958701015315,
+   "queima": 100,
+   "gelo": 0.16792631833167,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 788.35714285714,
+   "manaRecupera": 16.9,
+   "mana": 845,
+   "falta": 0,
+   "res": [
+    70,
+    75,
+    70,
+    75
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 13543,
+   "comuns": {
+    "disparo": 866297.7386489,
+    "dps": 1065734.1183789,
+    "habilidade": 199436.37972998,
+    "porAcerto": 46076.935512797,
+    "porSegundo": 0.93111242712582,
+    "velocidade": 2.7857142857143,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 120967.06767266,
+    "semItem": [
+     {
+      "disparo": 326205.05349268,
+      "dps": 421818.45525634,
+      "ehp": 53293.729411092,
+      "item": "Painter's Servant",
+      "porSegundo": 0.64507751982519,
+      "slot": "Gloves"
+     }
+    ]
+   },
+   "sensibilidade": [
+    {
+     "acertos": 1,
+     "disparo": 510780.00974474,
+     "dps": 631747.0774174,
+     "habilidade": 120967.06767266,
+     "porSegundo": 0.88946113279283
+    },
+    {
+     "acertos": 2,
+     "disparo": 908156.68110422,
+     "dps": 1120648.3294468,
+     "habilidade": 212491.64834256,
+     "porSegundo": 1.7788070424538
+    }
+   ],
+   "suportes": [
+    "Eternal Flame II",
+    "Searing Flame II",
+    "Deliberation",
+    "Shock",
+    "Unleash"
+   ],
+   "suportesDisparo": [
+    "Energy Retention",
+    "Elemental Penetration",
+    "Concentrated Area",
+    "Boundless Energy I",
+    "Cold Mastery"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Elemental Weakness",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Painter's Servant",
+     "unico": true
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Grip of Kulemak",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Mageblood",
+     "unico": true
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Ancestral Tiara",
+     "unico": false
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Morior Invictus",
+     "unico": true
+    }
+   ],
+   "largadas": 2,
+   "largada": "disparo",
+   "segundosPorMonstroComum": 0.36,
+   "manaAguentaSegundos": 1.1
+  },
+  {
+   "gema": "Spark",
+   "ativa": "Spark",
+   "gatilho": null,
+   "disparada": null,
+   "anel": null,
+   "itens": [],
+   "arma": "staff",
+   "invest": "avancado",
+   "identidade": "Spark|staff||",
+   "entrou": "referência pedida pelo auditor",
+   "dps": 298213.4348573,
+   "habilidade": 298213.4348573,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 100330.76666162,
+   "nota": 21.81855819899,
+   "choque": 53.49543592433,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 40,
+   "manaPorSegundo": 824.51428571429,
+   "manaRecupera": 72.8,
+   "mana": 770,
+   "falta": 0,
+   "res": [
+    75,
+    75,
+    70,
+    75
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 26331,
+   "comuns": {
+    "dps": 367796.56965733,
+    "habilidade": 367796.56965733,
+    "porAcerto": 136945.53125539,
+    "velocidade": 2.6857142857143,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": [],
+   "sensibilidade": [
+    {
+     "acertos": 1,
+     "dps": 298213.4348573,
+     "habilidade": 298213.4348573
+    },
+    {
+     "acertos": 2,
+     "dps": 596426.86971459,
+     "habilidade": 596426.86971459
+    }
+   ],
+   "suportes": [
+    "Elemental Penetration",
+    "Lightning Attunement",
+    "Deliberation",
+    "Heavy Projectiles II",
+    "Considered Casting"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 60,
+     "gema": "Elemental Conflux",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 0,
+     "gema": "Elemental Weakness",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Leopold's Applause",
+     "unico": true
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Grip of Kulemak",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Mageblood",
+     "unico": true
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Ancestral Tiara",
+     "unico": false
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Morior Invictus",
+     "unico": true
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.37,
+   "manaAguentaSegundos": 1
+  },
+  {
+   "gema": "Spark",
+   "ativa": "Spark",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Comet",
+   "anel": "Call of the Brotherhood",
+   "itens": [
+    "Call of the Brotherhood"
+   ],
+   "arma": "staff",
+   "invest": "avancado",
+   "identidade": "Spark|staff|Cast on Elemental Ailment|Comet|Call of the Brotherhood",
+   "entrou": "referência pedida pelo auditor",
+   "dps": 415057.43642787,
+   "habilidade": 60095.792381204,
+   "disparado": 354961.64404667,
+   "disparosPorSegundo": 0.73022201333352,
+   "energiaPorSegundo": 125.34552947675,
+   "energiaPorDisparo": 240,
+   "ehp": 60126.720154371,
+   "nota": 21.740769543492,
+   "choque": 27.741386195507,
+   "queima": 100,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 504,
+   "manaRecupera": 51.4,
+   "mana": 673,
+   "falta": 0,
+   "res": [
+    75,
+    75,
+    75,
+    27
+   ],
+   "pendencias": [],
+   "dpsSemFrascoDeMana": 42329,
+   "comuns": {
+    "disparo": 595368.93419171,
+    "dps": 701102.31520634,
+    "habilidade": 105733.38101463,
+    "porAcerto": 29581.559814694,
+    "porSegundo": 0.6526429805924,
+    "velocidade": 2.0571428571429,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 60095.792381204,
+    "semItem": [
+     {
+      "disparo": 203195.02971169,
+      "dps": 258478.0377095,
+      "ehp": 62307.535615382,
+      "item": "Call of the Brotherhood",
+      "porSegundo": 0.28923075595935,
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": [
+    {
+     "acertos": 1,
+     "disparo": 354961.64404667,
+     "dps": 415057.43642787,
+     "habilidade": 60095.792381204,
+     "porSegundo": 0.73022201333352
+    },
+    {
+     "acertos": 2,
+     "disparo": 538196.44485369,
+     "dps": 641088.50085348,
+     "habilidade": 102892.0559998,
+     "porSegundo": 1.4515592619114
+    }
+   ],
+   "suportes": [
+    "Eternal Flame II",
+    "Deliberation",
+    "Considered Casting",
+    "Unleash",
+    "Shock"
+   ],
+   "suportesDisparo": [
+    "Concentrated Area",
+    "Cold Mastery",
+    "Energy Retention",
+    "Boundless Energy I",
+    "Cold Attunement"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Elemental Weakness",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Doedre's Tenure",
+     "unico": true
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Call of the Brotherhood",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Grip of Kulemak",
+     "unico": true
+    },
+    {
+     "slot": "Belt",
+     "nome": "Mageblood",
+     "unico": true
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "The Three Dragons",
+     "unico": true
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Ornate Ringmail",
+     "unico": false
+    }
+   ],
+   "largadas": 2,
+   "largada": "disparo",
+   "segundosPorMonstroComum": 0.97,
+   "manaAguentaSegundos": 1.5
+  },
+  {
+   "gema": "Spark",
+   "ativa": "Spark",
+   "gatilho": null,
+   "disparada": null,
+   "anel": "Call of the Brotherhood",
+   "itens": [
+    "Call of the Brotherhood"
+   ],
+   "arma": "staff",
+   "invest": "avancado",
+   "identidade": "Spark|staff|||Call of the Brotherhood",
+   "entrou": "referência pedida pelo auditor",
+   "dps": 168968.9032941,
+   "habilidade": 168968.9032941,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 130795.17940383,
+   "nota": 21.325048862697,
+   "choque": 0,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 40,
+   "manaPorSegundo": 873.47142857143,
+   "manaRecupera": 57,
+   "mana": 682,
+   "falta": 0,
+   "res": [
+    75,
+    75,
+    73,
+    32
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 11026,
+   "comuns": {
+    "dps": 154260.69169485,
+    "habilidade": 154260.69169485,
+    "porAcerto": 47153.9232255,
+    "velocidade": 3.2714285714286,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semItem": [
+     {
+      "dps": 126472.32931125,
+      "ehp": 142887.14394238,
+      "item": "Call of the Brotherhood",
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": [
+    {
+     "acertos": 1,
+     "dps": 168968.9032941,
+     "habilidade": 168968.9032941
+    },
+    {
+     "acertos": 2,
+     "dps": 337937.8065882,
+     "habilidade": 337937.8065882
+    }
+   ],
+   "suportes": [
+    "Extraction",
+    "Elemental Penetration",
+    "Elemental Focus",
+    "Deliberation",
+    "Cold Attunement"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 60,
+     "gema": "Elemental Conflux",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Call of the Brotherhood",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Grip of Kulemak",
+     "unico": true
+    },
+    {
+     "slot": "Belt",
+     "nome": "Mageblood",
+     "unico": true
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Ancestral Tiara",
+     "unico": false
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Morior Invictus",
+     "unico": true
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.31,
+   "manaAguentaSegundos": 0.8
+  },
+  {
+   "gema": "Spark",
+   "ativa": "Spark",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Comet",
+   "anel": null,
+   "itens": [
+    "Painter's Servant"
+   ],
+   "arma": "staff",
+   "invest": "medio",
+   "identidade": "Spark|staff|Cast on Elemental Ailment|Comet|Painter's Servant",
+   "entrou": "melhor item da varredura para esta habilidade",
+   "dps": 452124.58644096,
+   "habilidade": 104440.18455851,
+   "disparado": 347684.40188246,
+   "disparosPorSegundo": 0.69713010487133,
+   "energiaPorSegundo": 146.13136688797,
+   "energiaPorDisparo": 240,
+   "ehp": 26952.770573747,
+   "nota": 21.183218047549,
+   "choque": 33.601815702401,
+   "queima": 100,
+   "gelo": 0.13054944129081,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 582.8,
+   "manaRecupera": 47.8,
+   "mana": 673,
+   "falta": 0,
+   "res": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "pendencias": [],
+   "dpsSemFrascoDeMana": 37082,
+   "comuns": {
+    "disparo": 601430.16756297,
+    "dps": 773661.64960434,
+    "habilidade": 172231.48204137,
+    "porAcerto": 42544.813265919,
+    "porSegundo": 0.7352574803139,
+    "velocidade": 3.1,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 104440.18455851,
+    "semItem": [
+     {
+      "disparo": 211468.48773235,
+      "dps": 290102.17799103,
+      "ehp": 28901.350500477,
+      "item": "Painter's Servant",
+      "porSegundo": 0.48611102882539,
+      "slot": "Gloves"
+     }
+    ]
+   },
+   "sensibilidade": [
+    {
+     "acertos": 1,
+     "disparo": 347684.40188246,
+     "dps": 452124.58644096,
+     "habilidade": 104440.18455851,
+     "porSegundo": 0.69713010487133
+    },
+    {
+     "acertos": 2,
+     "disparo": 599588.64513714,
+     "dps": 785936.07218612,
+     "habilidade": 186347.42704897,
+     "porSegundo": 1.3933894553269
+    }
+   ],
+   "suportes": [
+    "Eternal Flame II",
+    "Deliberation",
+    "Searing Flame I",
+    "Shock",
+    "Heavy Projectiles II"
+   ],
+   "suportesDisparo": [
+    "Concentrated Area",
+    "Boundless Energy I",
+    "Cold Mastery",
+    "Energy Retention",
+    "Overamplification"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Elemental Weakness",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Painter's Servant",
+     "unico": true
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Fine Belt",
+     "unico": false
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Ancestral Tiara",
+     "unico": false
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Vile Robe",
+     "unico": false
+    }
+   ],
+   "largadas": 2,
+   "largada": "disparo",
+   "segundosPorMonstroComum": 0.32,
+   "manaAguentaSegundos": 1.3
+  },
+  {
+   "gema": "Spark",
+   "ativa": "Spark",
+   "gatilho": null,
+   "disparada": null,
+   "anel": null,
+   "itens": [],
+   "arma": "staff",
+   "invest": "medio",
+   "identidade": "Spark|staff||",
+   "entrou": "referência pedida pelo auditor",
+   "dps": 228597.95258353,
+   "habilidade": 228597.95258353,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 43347.416158755,
+   "nota": 20.881344804787,
+   "choque": 32.133823254891,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 40,
+   "manaPorSegundo": 903,
+   "manaRecupera": 66.5,
+   "mana": 673,
+   "falta": 0,
+   "res": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "pendencias": [],
+   "dpsSemFrascoDeMana": 16835,
+   "comuns": {
+    "dps": 218089.47122312,
+    "habilidade": 218089.47122312,
+    "porAcerto": 59171.56195976,
+    "velocidade": 3.6857142857143,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": [],
+   "sensibilidade": [
+    {
+     "acertos": 1,
+     "dps": 228597.95258353,
+     "habilidade": 228597.95258353
+    },
+    {
+     "acertos": 2,
+     "dps": 457195.90516705,
+     "habilidade": 457195.90516705
+    }
+   ],
+   "suportes": [
+    "Extraction",
+    "Elemental Penetration",
+    "Deliberation",
+    "Lightning Attunement",
+    "Heavy Projectiles II"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 60,
+     "gema": "Elemental Conflux",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Fine Belt",
+     "unico": false
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Ancestral Tiara",
+     "unico": false
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Vile Robe",
+     "unico": false
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.27,
+   "manaAguentaSegundos": 0.8
+  },
+  {
+   "gema": "Spark",
+   "ativa": "Spark",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Comet",
+   "anel": "Call of the Brotherhood",
+   "itens": [
+    "Call of the Brotherhood"
+   ],
+   "arma": "staff",
+   "invest": "medio",
+   "identidade": "Spark|staff|Cast on Elemental Ailment|Comet|Call of the Brotherhood",
+   "entrou": "referência pedida pelo auditor",
+   "dps": 220607.61469637,
+   "habilidade": 178217.38867762,
+   "disparado": 42390.226018749,
+   "disparosPorSegundo": 0.25182758165718,
+   "energiaPorSegundo": 52.57278508466,
+   "energiaPorDisparo": 240,
+   "ehp": 37439.148198958,
+   "nota": 20.728544547358,
+   "choque": 41.470877224473,
+   "queima": 0,
+   "gelo": 1.1918484124131,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 861,
+   "manaRecupera": 30.2,
+   "mana": 792,
+   "falta": 0,
+   "res": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "pendencias": [],
+   "dpsSemFrascoDeMana": 7738,
+   "comuns": {
+    "disparo": 47492.567069286,
+    "dps": 209460.19314231,
+    "habilidade": 161967.62607302,
+    "porAcerto": 55306.01865908,
+    "porSegundo": 0.31954454933216,
+    "velocidade": 2.9285714285714,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 178217.38867762,
+    "semItem": [
+     {
+      "disparo": 30470.153723967,
+      "dps": 175689.61569695,
+      "ehp": 38757.038620946,
+      "item": "Call of the Brotherhood",
+      "porSegundo": 0.18085079481022,
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": [
+    {
+     "acertos": 1,
+     "disparo": 42390.226018749,
+     "dps": 220607.61469637,
+     "habilidade": 178217.38867762,
+     "porSegundo": 0.25182758165718
+    },
+    {
+     "acertos": 2,
+     "disparo": 73351.598728993,
+     "dps": 429786.37608423,
+     "habilidade": 356434.77735524,
+     "porSegundo": 0.43575978364541
+    }
+   ],
+   "suportes": [
+    "Extraction",
+    "Deliberation",
+    "Heavy Projectiles II",
+    "Considered Casting",
+    "Lightning Mastery"
+   ],
+   "suportesDisparo": [
+    "Shock",
+    "Concentrated Area",
+    "Cold Attunement",
+    "Energy Retention",
+    "Boundless Energy I"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Call of the Brotherhood",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Fine Belt",
+     "unico": false
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Ancestral Tiara",
+     "unico": false
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Vile Robe",
+     "unico": false
+    }
+   ],
+   "largadas": 2,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.34,
+   "manaAguentaSegundos": 1
+  },
+  {
+   "gema": "Spark",
+   "ativa": "Spark",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Comet",
+   "anel": null,
+   "itens": [],
+   "arma": "staff",
+   "invest": "medio",
+   "identidade": "Spark|staff|Cast on Elemental Ailment|Comet",
+   "entrou": "referência pedida pelo auditor",
+   "dps": 207263.73032646,
+   "habilidade": 184708.56310979,
+   "disparado": 22555.167216664,
+   "disparosPorSegundo": 0.22467818733144,
+   "energiaPorSegundo": 45.226595718882,
+   "energiaPorDisparo": 240,
+   "ehp": 38015.149910012,
+   "nota": 20.678365222473,
+   "choque": 24.800352258254,
+   "queima": 100,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 786.51428571429,
+   "manaRecupera": 40.2,
+   "mana": 675,
+   "falta": 0,
+   "res": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "pendencias": [],
+   "dpsSemFrascoDeMana": 10594,
+   "comuns": {
+    "disparo": 14305.815980755,
+    "dps": 182761.80428829,
+    "habilidade": 168455.98830754,
+    "porAcerto": 50357.0869956,
+    "porSegundo": 0.13404503943814,
+    "velocidade": 3.1714285714286,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 184708.56310979
+   },
+   "sensibilidade": [
+    {
+     "acertos": 1,
+     "disparo": 22555.167216664,
+     "dps": 206071.72686807,
+     "habilidade": 183516.5596514,
+     "porSegundo": 0.22467818733144
+    },
+    {
+     "acertos": 2,
+     "disparo": 47091.390273655,
+     "dps": 408171.72996457,
+     "habilidade": 361080.33969091,
+     "porSegundo": 0.44935637466288
+    }
+   ],
+   "suportes": [
+    "Elemental Penetration",
+    "Deliberation",
+    "Considered Casting",
+    "Heavy Projectiles II",
+    "Lightning Mastery"
+   ],
+   "suportesDisparo": [
+    "Concentrated Area",
+    "Boundless Energy I",
+    "Energy Retention",
+    "Cold Mastery",
+    "Ignite III"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Fine Belt",
+     "unico": false
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Ancestral Tiara",
+     "unico": false
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Vile Robe",
+     "unico": false
+    }
+   ],
+   "largadas": 2,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.32,
+   "manaAguentaSegundos": 0.9
+  },
+  {
+   "gema": "Spark",
+   "ativa": "Spark",
+   "gatilho": null,
+   "disparada": null,
+   "anel": "Call of the Brotherhood",
+   "itens": [
+    "Call of the Brotherhood"
+   ],
+   "arma": "staff",
+   "invest": "medio",
+   "identidade": "Spark|staff|||Call of the Brotherhood",
+   "entrou": "referência pedida pelo auditor",
+   "dps": 171458.74028335,
+   "habilidade": 171458.74028335,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 42512.975550158,
+   "nota": 20.578174277361,
+   "choque": 0,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 40,
+   "manaPorSegundo": 763.71428571429,
+   "manaRecupera": 51.5,
+   "mana": 675,
+   "falta": 0,
+   "res": [
+    75,
+    75,
+    75,
+    75
+   ],
+   "pendencias": [],
+   "dpsSemFrascoDeMana": 11562,
+   "comuns": {
+    "dps": 152360.97285703,
+    "habilidade": 152360.97285703,
+    "porAcerto": 53864.990404,
+    "velocidade": 2.8285714285714,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semItem": [
+     {
+      "dps": 97360.395921939,
+      "ehp": 43709.541247894,
+      "item": "Call of the Brotherhood",
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": [
+    {
+     "acertos": 1,
+     "dps": 171458.74028335,
+     "habilidade": 171458.74028335
+    },
+    {
+     "acertos": 2,
+     "dps": 342917.4805667,
+     "habilidade": 342917.4805667
+    }
+   ],
+   "suportes": [
+    "Elemental Focus",
+    "Deliberation",
+    "Cold Attunement",
+    "Heavy Projectiles II",
+    "Considered Casting"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 60,
+     "gema": "Elemental Conflux",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [
+    {
+     "slot": "Weapon 1",
+     "nome": "Ravenous Staff",
+     "unico": false
+    },
+    {
+     "slot": "Amulet",
+     "nome": "Corona Amulet",
+     "unico": false
+    },
+    {
+     "slot": "Gloves",
+     "nome": "Sirenscale Gloves",
+     "unico": false
+    },
+    {
+     "slot": "Ring 1",
+     "nome": "Call of the Brotherhood",
+     "unico": true
+    },
+    {
+     "slot": "Ring 2",
+     "nome": "Biostatic Ring",
+     "unico": false
+    },
+    {
+     "slot": "Belt",
+     "nome": "Fine Belt",
+     "unico": false
+    },
+    {
+     "slot": "Boots",
+     "nome": "Sekhema Sandals",
+     "unico": false
+    },
+    {
+     "slot": "Helmet",
+     "nome": "Ancestral Tiara",
+     "unico": false
+    },
+    {
+     "slot": "Body Armour",
+     "nome": "Vile Robe",
+     "unico": false
+    }
+   ],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.35,
+   "manaAguentaSegundos": 0.9
+  },
+  {
+   "gema": "Flameblast",
+   "ativa": "Flameblast",
+   "gatilho": null,
+   "disparada": null,
+   "anel": null,
+   "itens": [],
+   "arma": "staff",
+   "invest": "entrada",
+   "identidade": "Flameblast|staff||",
+   "entrou": "referência pedida pelo auditor",
+   "dps": 162928.74208171,
+   "habilidade": 162928.74208171,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 25797.389549541,
+   "nota": 20.11814035766,
+   "choque": 84.496471935262,
+   "queima": 100,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 10,
+   "manaPorSegundo": 111,
+   "manaRecupera": 24.2,
+   "mana": 680,
+   "falta": 0,
+   "res": [
+    75,
+    75,
+    75,
+    60
+   ],
+   "pendencias": [],
+   "dpsSemFrascoDeMana": 35521,
+   "comuns": {
+    "dps": 215738.6288187,
+    "habilidade": 215738.6288187,
+    "porAcerto": 205816.053492,
+    "velocidade": 7.88,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": [],
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Elemental Penetration",
+    "Fire Attunement",
+    "Considered Casting",
+    "Deliberation"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 60,
+     "gema": "Elemental Conflux",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 30,
+     "gema": "Withering Presence",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.13,
+   "manaAguentaSegundos": 7.8
+  },
+  {
+   "gema": "Comet",
+   "ativa": "Comet",
+   "gatilho": null,
+   "disparada": null,
+   "anel": null,
+   "itens": [],
+   "arma": "staff",
+   "invest": "entrada",
+   "identidade": "Comet|staff||",
+   "entrou": "referência sem gatilho",
+   "dps": 112629.12486686,
+   "habilidade": 112629.12486686,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 23315.690757966,
+   "nota": 19.546640300195,
+   "choque": 67.315366809777,
+   "queima": 100,
+   "gelo": 1.2281690486606,
+   "espirito": 100,
+   "espiritoLivre": 10,
+   "manaPorSegundo": 271.33333333333,
+   "manaRecupera": 48.3,
+   "mana": 680,
+   "falta": 0,
+   "res": [
+    75,
+    73,
+    73,
+    73
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 20049,
+   "comuns": {
+    "dps": 116449.87243484,
+    "habilidade": 116449.87243484,
+    "porAcerto": 147953.52053475,
+    "velocidade": 0.73333333333333,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": [],
+   "sensibilidade": null,
+   "suportes": [
+    "Elemental Penetration",
+    "Concentrated Area",
+    "Considered Casting",
+    "Cold Mastery",
+    "Extraction"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 60,
+     "gema": "Elemental Conflux",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 30,
+     "gema": "Withering Presence",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 1.36,
+   "manaAguentaSegundos": 3
+  },
+  {
+   "gema": "Flameblast",
+   "ativa": "Flameblast",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Frost Bomb",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "entrada",
+   "identidade": "Flameblast|staff|Elemental Invocation|Frost Bomb|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 321294.34165931,
+   "habilidade": 318917.0367337,
+   "disparado": 2377.3049256137,
+   "disparosPorSegundo": 0.1984602515048,
+   "energiaPorSegundo": 15.876820120384,
+   "energiaPorDisparo": 80,
+   "ehp": 12660.357446686,
+   "nota": 19.373618912323,
+   "choque": 8.4820088244074,
+   "queima": 100,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 10,
+   "manaPorSegundo": 80,
+   "manaRecupera": 24.2,
+   "mana": 680,
+   "falta": 0,
+   "res": [
+    -5,
+    30,
+    70,
+    53
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 97192,
+   "comuns": {
+    "disparo": 2922.7581009089,
+    "dps": 331644.47319986,
+    "habilidade": 328721.71509895,
+    "porAcerto": 301711.46549544,
+    "porSegundo": 0.20607105998455,
+    "velocidade": 6.4,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 316229.09720567,
+    "semItem": [
+     {
+      "disparo": 1556.1765479298,
+      "dps": 268084.0336736,
+      "ehp": 20477.377071428,
+      "item": "Ming's Heart",
+      "porSegundo": 0.1984602515048,
+      "slot": "Ring 1"
+     },
+     {
+      "disparo": 1730.1071831754,
+      "dps": 250726.31021521,
+      "ehp": 19792.850826707,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.19786380824579,
+      "slot": "Helmet"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Lightning Attunement",
+    "Extraction",
+    "Considered Casting",
+    "Deliberation"
+   ],
+   "suportesDisparo": [
+    "Potent Exposure",
+    "Chaos Attunement",
+    "Elemental Penetration",
+    "Cooldown Recovery I",
+    "Cold Mastery"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 30,
+     "gema": "Withering Presence",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.16,
+   "manaAguentaSegundos": 12.2
+  },
+  {
+   "gema": "Comet",
+   "ativa": "Comet",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Frost Bomb",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "entrada",
+   "identidade": "Comet|staff|Elemental Invocation|Frost Bomb|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 269838.33369477,
+   "habilidade": 265720.95960345,
+   "disparado": 4117.374091317,
+   "disparosPorSegundo": 0.23310023310023,
+   "energiaPorSegundo": 41.552851692999,
+   "energiaPorDisparo": 80,
+   "ehp": 13462.083527449,
+   "nota": 19.321884014496,
+   "choque": 79.974198874539,
+   "queima": 100,
+   "gelo": 1.0563540151352,
+   "espirito": 100,
+   "espiritoLivre": 10,
+   "manaPorSegundo": 271.33333333333,
+   "manaRecupera": 24,
+   "mana": 676,
+   "falta": 0,
+   "res": [
+    18,
+    33,
+    73,
+    66
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 23868,
+   "comuns": {
+    "disparo": 5608.3973219697,
+    "dps": 460686.61272274,
+    "habilidade": 455078.21540077,
+    "porAcerto": 244656.46880832,
+    "porSegundo": 0.23310023310023,
+    "velocidade": 0.66666666666667,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 241874.96379898,
+    "semItem": [
+     {
+      "disparo": 3709.8662008625,
+      "dps": 231275.92085205,
+      "ehp": 20323.495722153,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.23310023310023,
+      "slot": "Helmet"
+     },
+     {
+      "disparo": 3117.7312708042,
+      "dps": 215960.12685599,
+      "ehp": 22572.692470212,
+      "item": "Ming's Heart",
+      "porSegundo": 0.23310023310023,
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Extraction",
+    "Considered Casting",
+    "Cold Mastery",
+    "Elemental Penetration"
+   ],
+   "suportesDisparo": [
+    "Potent Exposure",
+    "Cooldown Recovery II",
+    "Deliberation",
+    "Elemental Focus",
+    "Cold Attunement"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 30,
+     "gema": "Withering Presence",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 1.5,
+   "manaAguentaSegundos": 2.7
+  },
+  {
+   "gema": "Flameblast",
+   "ativa": "Flameblast",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Frost Bomb",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "entrada",
+   "identidade": "Flameblast|staff|Cast on Elemental Ailment|Frost Bomb|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 289362.47477267,
+   "habilidade": 286464.37371107,
+   "disparado": 2898.1010615928,
+   "disparosPorSegundo": 0.22546628265257,
+   "energiaPorSegundo": 18.037302612206,
+   "energiaPorDisparo": 80,
+   "ehp": 12997.202662147,
+   "nota": 19.321457110873,
+   "choque": 7.9489332960044,
+   "queima": 100,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 80,
+   "manaRecupera": 24.8,
+   "mana": 680,
+   "falta": 0,
+   "res": [
+    -5,
+    30,
+    70,
+    66
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 89702,
+   "comuns": {
+    "disparo": 3328.6647048368,
+    "dps": 282289.56152078,
+    "habilidade": 278960.89681595,
+    "porAcerto": 304284.95972028,
+    "porSegundo": 0.23310023310023,
+    "velocidade": 7.4,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 283265.14209249,
+    "semItem": [
+     {
+      "disparo": 2384.4031003533,
+      "dps": 238105.4365691,
+      "ehp": 19205.831285871,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.22536734610283,
+      "slot": "Helmet"
+     },
+     {
+      "disparo": 1930.5164552492,
+      "dps": 240663.26819645,
+      "ehp": 21288.006405253,
+      "item": "Ming's Heart",
+      "porSegundo": 0.22546628265257,
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Lightning Attunement",
+    "Extraction",
+    "Considered Casting",
+    "Deliberation"
+   ],
+   "suportesDisparo": [
+    "Potent Exposure",
+    "Cooldown Recovery II",
+    "Chaos Attunement",
+    "Elemental Penetration",
+    "Cold Mastery"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.14,
+   "manaAguentaSegundos": 12.3
+  },
+  {
+   "gema": "Flameblast",
+   "ativa": "Flameblast",
+   "gatilho": "Cast on Critical",
+   "disparada": "Frost Bomb",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "entrada",
+   "identidade": "Flameblast|staff|Cast on Critical|Frost Bomb|Atsak's Sight|Ming's Heart",
+   "entrou": "melhor deste gatilho",
+   "dps": 286892.09027797,
+   "habilidade": 286464.37371107,
+   "disparado": 427.71656689624,
+   "disparosPorSegundo": 0.041597451523546,
+   "energiaPorSegundo": 3.3277961218837,
+   "energiaPorDisparo": 80,
+   "ehp": 12997.202662147,
+   "nota": 19.312883153444,
+   "choque": 7.9489332960044,
+   "queima": 100,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 9,
+   "manaPorSegundo": 80,
+   "manaRecupera": 24.8,
+   "mana": 680,
+   "falta": 0,
+   "res": [
+    -5,
+    30,
+    70,
+    66
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 88937,
+   "comuns": {
+    "disparo": 475.17872497333,
+    "dps": 279436.07554092,
+    "habilidade": 278960.89681595,
+    "porAcerto": 304284.95972028,
+    "porSegundo": 0.041597451523546,
+    "velocidade": 7.4,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 283265.14209249,
+    "semItem": [
+     {
+      "disparo": 284.90477868992,
+      "dps": 239017.65651989,
+      "ehp": 21288.006405253,
+      "item": "Ming's Heart",
+      "porSegundo": 0.041597451523546,
+      "slot": "Ring 1"
+     },
+     {
+      "disparo": 342.00279172448,
+      "dps": 236063.03626047,
+      "ehp": 19205.831285871,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.040408952908587,
+      "slot": "Helmet"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Lightning Attunement",
+    "Extraction",
+    "Considered Casting",
+    "Deliberation"
+   ],
+   "suportesDisparo": [
+    "Potent Exposure",
+    "Boundless Energy II",
+    "Chaos Attunement",
+    "Elemental Penetration",
+    "Cold Mastery"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.14,
+   "manaAguentaSegundos": 12.3
+  },
+  {
+   "gema": "Bone Cage",
+   "ativa": "Bone Cage",
+   "gatilho": null,
+   "disparada": null,
+   "anel": null,
+   "itens": [],
+   "arma": "staff",
+   "invest": "entrada",
+   "identidade": "Bone Cage|staff||",
+   "entrou": "referência sem gatilho",
+   "dps": 62562.567215,
+   "habilidade": 62562.567215,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 22912.923014723,
+   "nota": 18.946329083015,
+   "choque": 0,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 70,
+   "manaPorSegundo": 229.4,
+   "manaRecupera": 48.3,
+   "mana": 680,
+   "falta": 0,
+   "res": [
+    73,
+    75,
+    73,
+    60
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 13173,
+   "comuns": {
+    "dps": 58725.296105,
+    "habilidade": 58725.296105,
+    "porAcerto": 39679.254125,
+    "velocidade": 1.48,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": [],
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Extraction",
+    "Brutality II",
+    "Deliberation",
+    "Considered Casting"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 30,
+     "gema": "Ravenous Swarm",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.68,
+   "manaAguentaSegundos": 3.8
+  },
+  {
+   "gema": "Comet",
+   "ativa": "Comet",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Frost Bomb",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "entrada",
+   "identidade": "Comet|staff|Cast on Elemental Ailment|Frost Bomb|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 166537.68744659,
+   "habilidade": 162439.6210896,
+   "disparado": 4098.066356993,
+   "disparosPorSegundo": 0.23310023310023,
+   "energiaPorSegundo": 34.931062206137,
+   "energiaPorDisparo": 80,
+   "ehp": 13426.801799519,
+   "nota": 18.834036563398,
+   "choque": 66.502324379732,
+   "queima": 83.700172628939,
+   "gelo": 1.2601147896481,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 284.35,
+   "manaRecupera": 24,
+   "mana": 676,
+   "falta": 0,
+   "res": [
+    18,
+    33,
+    73,
+    66
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 14056,
+   "comuns": {
+    "disparo": 5624.8110564103,
+    "dps": 196801.4159158,
+    "habilidade": 191176.60485939,
+    "porAcerto": 221221.95903558,
+    "porSegundo": 0.23310023310023,
+    "velocidade": 0.5875,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 148651.16540385,
+    "semItem": [
+     {
+      "disparo": 3173.4254828671,
+      "dps": 133643.02343999,
+      "ehp": 22572.692470212,
+      "item": "Ming's Heart",
+      "porSegundo": 0.23310023310023,
+      "slot": "Ring 1"
+     },
+     {
+      "disparo": 3763.3443651748,
+      "dps": 145703.40700889,
+      "ehp": 20249.777432357,
+      "item": "Atsak's Sight",
+      "porSegundo": 0.23310023310023,
+      "slot": "Helmet"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Extraction",
+    "Considered Casting",
+    "Unleash",
+    "Elemental Penetration"
+   ],
+   "suportesDisparo": [
+    "Potent Exposure",
+    "Cooldown Recovery II",
+    "Deliberation",
+    "Elemental Focus",
+    "Cold Attunement"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 1.7,
+   "manaAguentaSegundos": 2.6
+  },
+  {
+   "gema": "Bone Cage",
+   "ativa": "Bone Cage",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Comet",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "entrada",
+   "identidade": "Bone Cage|staff|Elemental Invocation|Comet|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 88943.974045966,
+   "habilidade": 88943.974045966,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 15090.954722034,
+   "nota": 18.440505654658,
+   "choque": 0,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 10,
+   "manaPorSegundo": 174.15,
+   "manaRecupera": 24,
+   "mana": 676,
+   "falta": 0,
+   "res": [
+    -5,
+    35,
+    75,
+    74
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 12258,
+   "comuns": {
+    "disparo": 0,
+    "dps": 83096.450123606,
+    "habilidade": 83096.450123606,
+    "porAcerto": 49517.37,
+    "velocidade": 1.29,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 88943.974045966,
+    "semItem": [
+     {
+      "disparo": 0,
+      "dps": 66749.307984,
+      "ehp": 22497.391626984,
+      "item": "Atsak's Sight",
+      "slot": "Helmet"
+     },
+     {
+      "disparo": 0,
+      "dps": 73505.216313362,
+      "ehp": 24769.777813562,
+      "item": "Ming's Heart",
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Extraction",
+    "Deliberation",
+    "Considered Casting",
+    "Brutality II"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 30,
+     "gema": "Ravenous Swarm",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.78,
+   "manaAguentaSegundos": 4.5
+  },
+  {
+   "gema": "Bone Cage",
+   "ativa": "Bone Cage",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Comet",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "entrada",
+   "identidade": "Bone Cage|staff|Cast on Elemental Ailment|Comet|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 78929.271517409,
+   "habilidade": 78929.271517409,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 15223.632977588,
+   "nota": 18.338559071497,
+   "choque": 0,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 174.15,
+   "manaRecupera": 24,
+   "mana": 676,
+   "falta": 0,
+   "res": [
+    -5,
+    35,
+    75,
+    74
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 10877,
+   "comuns": {
+    "disparo": 0,
+    "dps": 73808.176277063,
+    "habilidade": 73808.176277063,
+    "porAcerto": 42317.157715859,
+    "velocidade": 1.29,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 78929.271517409,
+    "semItem": [
+     {
+      "disparo": 0,
+      "dps": 56875.141557611,
+      "ehp": 22697.901415397,
+      "item": "Atsak's Sight",
+      "slot": "Helmet"
+     },
+     {
+      "disparo": 0,
+      "dps": 63490.513784804,
+      "ehp": 25006.206124597,
+      "item": "Ming's Heart",
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Extraction",
+    "Deliberation",
+    "Considered Casting",
+    "Brutality II"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.78,
+   "manaAguentaSegundos": 4.5
+  },
+  {
+   "gema": "Bone Blast",
+   "ativa": "Bone Blast",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Comet",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "entrada",
+   "identidade": "Bone Blast|staff|Elemental Invocation|Comet|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 110545.315491,
+   "habilidade": 110545.315491,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 12492.165423587,
+   "nota": 18.279945635364,
+   "choque": 0,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 10,
+   "manaPorSegundo": 0,
+   "manaRecupera": 49.2,
+   "mana": 676,
+   "falta": 0,
+   "res": [
+    -5,
+    30,
+    70,
+    53
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 110545,
+   "comuns": {
+    "disparo": 0,
+    "dps": 103109.84331608,
+    "habilidade": 103109.84331608,
+    "porAcerto": 35283.01045,
+    "velocidade": 2.0266666666667,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 110545.315491,
+    "semItem": [
+     {
+      "disparo": 0,
+      "dps": 96035.288043416,
+      "ehp": 20308.830572466,
+      "item": "Ming's Heart",
+      "slot": "Ring 1"
+     },
+     {
+      "disparo": 0,
+      "dps": 86630.920642863,
+      "ehp": 19553.73944998,
+      "item": "Atsak's Sight",
+      "slot": "Helmet"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Brutality II",
+    "Considered Casting",
+    "Deliberation",
+    "Heft"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 30,
+     "gema": "Ravenous Swarm",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.49,
+   "manaAguentaSegundos": null
+  },
+  {
+   "gema": "Bone Blast",
+   "ativa": "Bone Blast",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Comet",
+   "anel": "Ming's Heart",
+   "itens": [
+    "Ming's Heart",
+    "Atsak's Sight"
+   ],
+   "arma": "staff",
+   "invest": "entrada",
+   "identidade": "Bone Blast|staff|Cast on Elemental Ailment|Comet|Atsak's Sight|Ming's Heart",
+   "entrou": "entre as mais fortes, até duas por habilidade",
+   "dps": 96153.084753673,
+   "habilidade": 96153.084753673,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 12634.715425618,
+   "nota": 18.16315536168,
+   "choque": 0,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 0,
+   "manaRecupera": 49.2,
+   "mana": 676,
+   "falta": 0,
+   "res": [
+    -5,
+    30,
+    70,
+    53
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 96153,
+   "comuns": {
+    "disparo": 0,
+    "dps": 89779.575361855,
+    "habilidade": 89779.575361855,
+    "porAcerto": 28705.575604164,
+    "velocidade": 2.0266666666667,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 96153.084753673,
+    "semItem": [
+     {
+      "disparo": 0,
+      "dps": 73482.790243261,
+      "ehp": 19769.814644696,
+      "item": "Atsak's Sight",
+      "slot": "Helmet"
+     },
+     {
+      "disparo": 0,
+      "dps": 81643.057306084,
+      "ehp": 20563.882446744,
+      "item": "Ming's Heart",
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": null,
+   "suportes": [
+    "Concentrated Area",
+    "Brutality II",
+    "Considered Casting",
+    "Deliberation",
+    "Heft"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 0.99,
+   "manaAguentaSegundos": null
+  },
+  {
+   "gema": "Spark",
+   "ativa": "Spark",
+   "gatilho": null,
+   "disparada": null,
+   "anel": null,
+   "itens": [],
+   "arma": "staff",
+   "invest": "entrada",
+   "identidade": "Spark|staff||",
+   "entrou": "referência pedida pelo auditor",
+   "dps": 16861.1058125,
+   "habilidade": 16861.1058125,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 26181.672784116,
+   "nota": 17.871106625145,
+   "choque": 0,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 40,
+   "manaPorSegundo": 216.71428571429,
+   "manaRecupera": 55.3,
+   "mana": 686,
+   "falta": 0,
+   "res": [
+    73,
+    73,
+    73,
+    73
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 4303,
+   "comuns": {
+    "dps": 16134.7995125,
+    "habilidade": 16134.7995125,
+    "porAcerto": 6105.059275,
+    "velocidade": 2.6428571428571,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": [],
+   "sensibilidade": [
+    {
+     "acertos": 1,
+     "dps": 16861.1058125,
+     "habilidade": 16861.1058125
+    },
+    {
+     "acertos": 2,
+     "dps": 33722.211625,
+     "habilidade": 33722.211625
+    }
+   ],
+   "suportes": [
+    "Elemental Focus",
+    "Lightning Attunement",
+    "Deliberation",
+    "Elemental Penetration",
+    "Heavy Projectiles II"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 60,
+     "gema": "Elemental Conflux",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 2.27,
+   "manaAguentaSegundos": 4.2
+  },
+  {
+   "gema": "Spark",
+   "ativa": "Spark",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Comet",
+   "anel": null,
+   "itens": [],
+   "arma": "staff",
+   "invest": "entrada",
+   "identidade": "Spark|staff|Cast on Elemental Ailment|Comet",
+   "entrou": "referência pedida pelo auditor",
+   "dps": 13975.933634613,
+   "habilidade": 13841.616282143,
+   "disparado": 134.31735246964,
+   "disparosPorSegundo": 0.0067037397412719,
+   "energiaPorSegundo": 1.3721214502435,
+   "energiaPorDisparo": 240,
+   "ehp": 25525.664399171,
+   "nota": 17.641052156365,
+   "choque": 1.7568338989944,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 267.22857142857,
+   "manaRecupera": 27.7,
+   "mana": 686,
+   "falta": 0,
+   "res": [
+    73,
+    73,
+    73,
+    73
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 1449,
+   "comuns": {
+    "disparo": 200.78749895742,
+    "dps": 13446.164529672,
+    "habilidade": 13245.377030714,
+    "porAcerto": 4659.17785,
+    "porSegundo": 0.0057199425129763,
+    "velocidade": 2.8428571428571,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 13841.616282143
+   },
+   "sensibilidade": [
+    {
+     "acertos": 1,
+     "disparo": 134.31735246964,
+     "dps": 13975.933634613,
+     "habilidade": 13841.616282143,
+     "porSegundo": 0.0067037397412719
+    },
+    {
+     "acertos": 2,
+     "disparo": 268.63470493928,
+     "dps": 27951.867269225,
+     "habilidade": 27683.232564286,
+     "porSegundo": 0.013407479482544
+    }
+   ],
+   "suportes": [
+    "Elemental Penetration",
+    "Lightning Attunement",
+    "Deliberation",
+    "Extraction",
+    "Heavy Projectiles II"
+   ],
+   "suportesDisparo": [
+    "Concentrated Area",
+    "Chaos Attunement",
+    "Cold Attunement",
+    "Elemental Focus",
+    "Energy Retention"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 2.81,
+   "manaAguentaSegundos": 2.9
+  },
+  {
+   "gema": "Spark",
+   "ativa": "Spark",
+   "gatilho": null,
+   "disparada": null,
+   "anel": "Call of the Brotherhood",
+   "itens": [
+    "Call of the Brotherhood"
+   ],
+   "arma": "staff",
+   "invest": "entrada",
+   "identidade": "Spark|staff|||Call of the Brotherhood",
+   "entrou": "referência pedida pelo auditor",
+   "dps": 13240.369371429,
+   "habilidade": 13240.369371429,
+   "disparado": 0,
+   "disparosPorSegundo": 0,
+   "energiaPorSegundo": 0,
+   "energiaPorDisparo": null,
+   "ehp": 22931.275722759,
+   "nota": 17.372627976347,
+   "choque": 0,
+   "queima": 0,
+   "gelo": 0,
+   "espirito": 100,
+   "espiritoLivre": 40,
+   "manaPorSegundo": 219.05714285714,
+   "manaRecupera": 30.4,
+   "mana": 676,
+   "falta": 0,
+   "res": [
+    38,
+    73,
+    75,
+    53
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 1837,
+   "comuns": {
+    "dps": 13240.369371429,
+    "habilidade": 13240.369371429,
+    "porAcerto": 4956.288,
+    "velocidade": 2.6714285714286,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semItem": [
+     {
+      "dps": 9024.7864435714,
+      "ehp": 29804.785393682,
+      "item": "Call of the Brotherhood",
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": [
+    {
+     "acertos": 1,
+     "dps": 13240.369371429,
+     "habilidade": 13240.369371429
+    },
+    {
+     "acertos": 2,
+     "dps": 26480.738742857,
+     "habilidade": 26480.738742857
+    }
+   ],
+   "suportes": [
+    "Extraction",
+    "Elemental Penetration",
+    "Deliberation",
+    "Cold Attunement",
+    "Elemental Focus"
+   ],
+   "suportesDisparo": [],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    },
+    {
+     "espirito": 60,
+     "gema": "Elemental Conflux",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 2.62,
+   "manaAguentaSegundos": 3.6
+  },
+  {
+   "gema": "Spark",
+   "ativa": "Spark",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Comet",
+   "anel": "Call of the Brotherhood",
+   "itens": [
+    "Call of the Brotherhood"
+   ],
+   "arma": "staff",
+   "invest": "entrada",
+   "identidade": "Spark|staff|Cast on Elemental Ailment|Comet|Call of the Brotherhood",
+   "entrou": "referência pedida pelo auditor",
+   "dps": 11690.162960929,
+   "habilidade": 11647.691667857,
+   "disparado": 42.471293071386,
+   "disparosPorSegundo": 0.0015429492592308,
+   "energiaPorSegundo": 0.54003224073079,
+   "energiaPorDisparo": 240,
+   "ehp": 22246.713786293,
+   "nota": 17.187501475448,
+   "choque": 0,
+   "queima": 0,
+   "gelo": 0.066690344924287,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 280.65714285714,
+   "manaRecupera": 30.4,
+   "mana": 676,
+   "falta": 0,
+   "res": [
+    38,
+    73,
+    75,
+    53
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 1266,
+   "comuns": {
+    "disparo": 1406.1390572114,
+    "dps": 13053.830725068,
+    "habilidade": 11647.691667857,
+    "porAcerto": 3901.14075,
+    "porSegundo": 0.039334637964775,
+    "velocidade": 2.9857142857143,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 11647.691667857,
+    "semItem": [
+     {
+      "disparo": 48.909022801087,
+      "dps": 8207.0715460868,
+      "ehp": 28624.680615315,
+      "item": "Call of the Brotherhood",
+      "porSegundo": 0.0017768270058037,
+      "slot": "Ring 1"
+     }
+    ]
+   },
+   "sensibilidade": [
+    {
+     "acertos": 1,
+     "disparo": 42.471293071386,
+     "dps": 11690.162960929,
+     "habilidade": 11647.691667857,
+     "porSegundo": 0.0015429492592308
+    },
+    {
+     "acertos": 2,
+     "disparo": 83.374553170728,
+     "dps": 23378.757888885,
+     "habilidade": 23295.383335714,
+     "porSegundo": 0.0030289330922242
+    }
+   ],
+   "suportes": [
+    "Extraction",
+    "Elemental Penetration",
+    "Cold Attunement",
+    "Deliberation",
+    "Heavy Projectiles II"
+   ],
+   "suportesDisparo": [
+    "Concentrated Area",
+    "Elemental Focus",
+    "Cold Mastery",
+    "Chaos Attunement",
+    "Embitter"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 3.01,
+   "manaAguentaSegundos": 2.7
+  },
+  {
+   "gema": "Spark",
+   "ativa": "Spark",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Comet",
+   "anel": null,
+   "itens": [
+    "Painter's Servant"
+   ],
+   "arma": "staff",
+   "invest": "entrada",
+   "identidade": "Spark|staff|Cast on Elemental Ailment|Comet|Painter's Servant",
+   "entrou": "melhor item da varredura para esta habilidade",
+   "dps": 12250.898061131,
+   "habilidade": 12149.794758837,
+   "disparado": 101.10330229378,
+   "disparosPorSegundo": 0.0038795837918137,
+   "energiaPorSegundo": 0.77225443126327,
+   "energiaPorDisparo": 240,
+   "ehp": 18404.973224974,
+   "nota": 16.855209814749,
+   "choque": 0.46702186443768,
+   "queima": 7.5171375898349,
+   "gelo": 0.017086535766522,
+   "espirito": 100,
+   "espiritoLivre": 0,
+   "manaPorSegundo": 341.88571428571,
+   "manaRecupera": 48.7,
+   "mana": 686,
+   "falta": 0,
+   "res": [
+    73,
+    33,
+    33,
+    73
+   ],
+   "pendencias": [
+    "resistência de elemento abaixo de 75"
+   ],
+   "dpsSemFrascoDeMana": 1745,
+   "comuns": {
+    "disparo": 1363.8179946604,
+    "dps": 13617.076662969,
+    "habilidade": 12253.258668309,
+    "porAcerto": 3895.3326,
+    "porSegundo": 0.036633148936973,
+    "velocidade": 2.7571428571429,
+    "vidaDoMonstro": 32956
+   },
+   "isolado": {
+    "semGatilho": 12149.794758837,
+    "semItem": [
+     {
+      "disparo": 114.89239434388,
+      "dps": 9742.7936164239,
+      "ehp": 29743.666719248,
+      "item": "Painter's Servant",
+      "porSegundo": 0.0054110920784922,
+      "slot": "Gloves"
+     }
+    ]
+   },
+   "sensibilidade": [
+    {
+     "acertos": 1,
+     "disparo": 101.10330229378,
+     "dps": 12250.898061131,
+     "habilidade": 12149.794758837,
+     "porSegundo": 0.0038795837918137
+    },
+    {
+     "acertos": 2,
+     "disparo": 227.17519998345,
+     "dps": 24555.172420673,
+     "habilidade": 24327.997220689,
+     "porSegundo": 0.008717274349723
+    }
+   ],
+   "suportes": [
+    "Elemental Penetration",
+    "Deliberation",
+    "Extraction",
+    "Heavy Projectiles II",
+    "Unleash"
+   ],
+   "suportesDisparo": [
+    "Concentrated Area",
+    "Boundless Energy II",
+    "Elemental Focus",
+    "Energy Retention",
+    "Cold Mastery"
+   ],
+   "efeitos": [
+    {
+     "espirito": 0,
+     "gema": "Enfeeble",
+     "nivelGema": 20
+    }
+   ],
+   "equipamento": [],
+   "largadas": 1,
+   "largada": "normal",
+   "segundosPorMonstroComum": 3.26,
+   "manaAguentaSegundos": 2.3
+  }
+ ],
+ "aTestar": {
+  "gatilhos": [
+   {
+    "gatilho": "Ancestral Warrior Totem",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Animus Splinters",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Barrier Invocation",
+    "motivo": "sem taxa no cálculo"
+   },
+   {
+    "gatilho": "Blasphemy",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Called Shots",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Cast on Block",
+    "motivo": "sem taxa no cálculo"
+   },
+   {
+    "gatilho": "Cast on Charm Use",
+    "motivo": "sem taxa no cálculo"
+   },
+   {
+    "gatilho": "Cast on Melee Kill",
+    "motivo": "sem taxa no cálculo"
+   },
+   {
+    "gatilho": "Cast on Melee Stun",
+    "motivo": "sem taxa no cálculo"
+   },
+   {
+    "gatilho": "Cast on Minion Death",
+    "motivo": "sem taxa no cálculo"
+   },
+   {
+    "gatilho": "Curse on Block",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Dead Ringer",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Demon Magus",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Enduring Legacy",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Ezomyte Standard",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Feral Invocation",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Ferocious Roar",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Fire Spell on Hit",
+    "motivo": "sem taxa no cálculo"
+   },
+   {
+    "gatilho": "Hand of Chayula",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Hollow Form",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Keeper of the Flame",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Mirage Deadeye",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Mortar Cannon",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Pounce",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Projected Mirage",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Reaper's Invocation",
+    "motivo": "sem taxa no cálculo"
+   },
+   {
+    "gatilho": "Spell Totem",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Spellslinger",
+    "motivo": "sem taxa no cálculo"
+   },
+   {
+    "gatilho": "Spirit Vessel",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Summon Squire",
+    "motivo": "não dispara magia de dano nesta conta"
+   },
+   {
+    "gatilho": "Thundergod's Wrath",
+    "motivo": "sem taxa no cálculo"
+   },
+   {
+    "gatilho": "Weaver's Trap",
+    "motivo": "não dispara magia de dano nesta conta"
+   }
+  ],
+  "rolar": [
+   "Cast on Dodge"
+  ]
+ },
+ "campanha": [
+  {
+   "critico": 0,
+   "disparo": -97.954623358564,
+   "dps": 53.891164312668,
+   "ehp": 414.59736604001,
+   "escudo": 175,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 14",
+   "gelo": 0.0031916173036057,
+   "habilidade": 151.84578767123,
+   "mana": 158,
+   "manaCusto": 15,
+   "manaPorSegundo": 16.05,
+   "manaRecupera": 6.3,
+   "nivel": 14,
+   "nota": 7.4609059317285,
+   "spec": {
+    "arma": "staff",
+    "criadora": "Frost Bomb",
+    "entrou": "par de infusão lido das regras",
+    "gema": "Ice Nova",
+    "id": "Metadata/Items/Gems/SkillGemIceNova",
+    "nome": "Ice Nova + Frost Bomb"
+   },
+   "suportes": [
+    "Concentrated Area",
+    "Cold Attunement",
+    "Controlled Destruction"
+   ],
+   "suportesDisparo": [
+    "Overabundance I"
+   ],
+   "velocidade": 1.07,
+   "vida": 428,
+   "volta": {
+    "criadora": 10.258381293801,
+    "tempo": 6.9345794392523,
+    "usos": 1
+   }
+  },
+  {
+   "critico": 17.16,
+   "disparo": -293.85636764793,
+   "dps": 452.41977132046,
+   "ehp": 1287.5247358006,
+   "escudo": 570,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 30",
+   "gelo": 0.016430058801443,
+   "habilidade": 746.2761389684,
+   "mana": 238,
+   "manaCusto": 30,
+   "manaPorSegundo": 31.8,
+   "manaRecupera": 6.4,
+   "nivel": 30,
+   "nota": 10.679027776983,
+   "spec": {
+    "arma": "staff",
+    "criadora": "Frost Bomb",
+    "entrou": "par de infusão lido das regras",
+    "gema": "Ice Nova",
+    "id": "Metadata/Items/Gems/SkillGemIceNova",
+    "nome": "Ice Nova + Frost Bomb"
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Concentrated Area",
+    "Cold Attunement",
+    "Considered Casting"
+   ],
+   "suportesDisparo": [
+    "Spell Echo",
+    "Potent Exposure",
+    "Controlled Destruction",
+    "Overabundance I"
+   ],
+   "velocidade": 1.06,
+   "vida": 867,
+   "volta": {
+    "criadora": 46.312586872587,
+    "tempo": 4.8867924528302,
+    "usos": 2
+   }
+  },
+  {
+   "critico": 18,
+   "disparo": -745.28705536065,
+   "dps": 1355.4837015436,
+   "ehp": 2800.4207965447,
+   "escudo": 1797,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 44",
+   "gelo": 0.037873867472866,
+   "habilidade": 2100.7707569042,
+   "mana": 342,
+   "manaCusto": 43,
+   "manaPorSegundo": 58.48,
+   "manaRecupera": 22.3,
+   "nivel": 44,
+   "nota": 12.467828449464,
+   "spec": {
+    "arma": "staff",
+    "criadora": "Frost Bomb",
+    "entrou": "par de infusão lido das regras",
+    "gema": "Ice Nova",
+    "id": "Metadata/Items/Gems/SkillGemIceNova",
+    "nome": "Ice Nova + Frost Bomb"
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Concentrated Area",
+    "Cold Attunement",
+    "Deliberation"
+   ],
+   "suportesDisparo": [
+    "Spell Echo",
+    "Cooldown Recovery I",
+    "Potent Exposure",
+    "Considered Casting"
+   ],
+   "velocidade": 1.36,
+   "vida": 1113,
+   "volta": {
+    "criadora": 157.30893366549,
+    "tempo": 4.5158823529412,
+    "usos": 3
+   }
+  },
+  {
+   "critico": 18.72,
+   "disparo": -1381.6283612746,
+   "dps": 3369.0250153582,
+   "ehp": 6416.2450590879,
+   "escudo": 3653,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 58",
+   "gelo": 0.085042047928792,
+   "habilidade": 4750.6533766328,
+   "mana": 452,
+   "manaCusto": 61,
+   "manaPorSegundo": 71.98,
+   "manaRecupera": 32.1,
+   "nivel": 58,
+   "nota": 14.44815519026,
+   "spec": {
+    "arma": "staff",
+    "criadora": "Frost Bomb",
+    "entrou": "par de infusão lido das regras",
+    "gema": "Ice Nova",
+    "id": "Metadata/Items/Gems/SkillGemIceNova",
+    "nome": "Ice Nova + Frost Bomb"
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Concentrated Area",
+    "Extraction",
+    "Considered Casting",
+    "Cold Attunement"
+   ],
+   "suportesDisparo": [
+    "Spell Echo",
+    "Cooldown Recovery II",
+    "Potent Exposure",
+    "Elemental Focus",
+    "Deliberation"
+   ],
+   "velocidade": 1.18,
+   "vida": 1406,
+   "volta": {
+    "criadora": 331.13471458046,
+    "tempo": 4.6873728813559,
+    "usos": 3
+   }
+  },
+  {
+   "fechada": 31,
+   "nivel": 14,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Lightning Warp",
+    "id": "Metadata/Items/Gems/SkillGemLightningWarp",
+    "nome": "Lightning Warp"
+   }
+  },
+  {
+   "fechada": 31,
+   "nivel": 30,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Lightning Warp",
+    "id": "Metadata/Items/Gems/SkillGemLightningWarp",
+    "nome": "Lightning Warp"
+   }
+  },
+  {
+   "choque": 0.61142423881183,
+   "critico": 16.5,
+   "disparo": 0,
+   "dps": 7600.454628,
+   "ehp": 3328.1656168926,
+   "escudo": 1905,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 44",
+   "gelo": 0,
+   "habilidade": 7600.454628,
+   "mana": 338,
+   "manaCusto": 44,
+   "manaPorSegundo": 143.44,
+   "manaRecupera": 9.1,
+   "nivel": 44,
+   "nota": 14.536530147171,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Lightning Warp",
+    "id": "Metadata/Items/Gems/SkillGemLightningWarp",
+    "nome": "Lightning Warp"
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Extraction",
+    "Concentrated Area",
+    "Deliberation"
+   ],
+   "velocidade": 3.26,
+   "vida": 1103
+  },
+  {
+   "critico": 17.16,
+   "disparo": 0,
+   "dps": 22879.925968,
+   "ehp": 6130.3573956443,
+   "escudo": 3124,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 58",
+   "gelo": 0,
+   "habilidade": 22879.925968,
+   "mana": 456,
+   "manaCusto": 60,
+   "manaPorSegundo": 186,
+   "manaRecupera": 16.2,
+   "nivel": 58,
+   "nota": 16.272384445215,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Lightning Warp",
+    "id": "Metadata/Items/Gems/SkillGemLightningWarp",
+    "nome": "Lightning Warp"
+   },
+   "suportes": [
+    "Extraction",
+    "Concentrated Area",
+    "Elemental Penetration",
+    "Deliberation",
+    "Elemental Focus"
+   ],
+   "velocidade": 3.1,
+   "vida": 1376
+  },
+  {
+   "critico": 9.52,
+   "disparo": 0,
+   "dps": 256.07399107655,
+   "ehp": 411.78244696894,
+   "escudo": 210,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 14",
+   "gelo": 0,
+   "habilidade": 256.07399107655,
+   "mana": 158,
+   "manaCusto": 11,
+   "manaPorSegundo": 1.0964912280702,
+   "manaRecupera": 6.3,
+   "nivel": 14,
+   "nota": 8.7352860121298,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Essence Drain",
+    "id": "Metadata/Items/Gems/SkillGemEssenceDrain",
+    "nome": "Essence Drain"
+   },
+   "suportes": [
+    "Hourglass",
+    "Swift Affliction I",
+    "Withering Touch"
+   ],
+   "velocidade": 0.099681020733652,
+   "vida": 407
+  },
+  {
+   "critico": 10.01,
+   "disparo": 0,
+   "dps": 1044.3409667273,
+   "ehp": 1546.1778956676,
+   "escudo": 910,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 30",
+   "gelo": 0,
+   "habilidade": 1044.3409667273,
+   "mana": 263,
+   "manaCusto": 17,
+   "manaPorSegundo": 1.6945773524721,
+   "manaRecupera": 5.3,
+   "nivel": 30,
+   "nota": 11.75542874301,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Essence Drain",
+    "id": "Metadata/Items/Gems/SkillGemEssenceDrain",
+    "nome": "Essence Drain"
+   },
+   "suportes": [
+    "Considered Casting",
+    "Hourglass",
+    "Swift Affliction I",
+    "Withering Touch"
+   ],
+   "velocidade": 0.099681020733652,
+   "vida": 794
+  },
+  {
+   "critico": 10.5,
+   "disparo": 0,
+   "dps": 2113.5361405758,
+   "ehp": 2833.701234874,
+   "escudo": 1354,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 44",
+   "gelo": 0,
+   "habilidade": 2113.5361405758,
+   "mana": 374,
+   "manaCusto": 31,
+   "manaPorSegundo": 3.0901116427432,
+   "manaRecupera": 7.5,
+   "nivel": 44,
+   "nota": 12.93539277445,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Essence Drain",
+    "id": "Metadata/Items/Gems/SkillGemEssenceDrain",
+    "nome": "Essence Drain"
+   },
+   "suportes": [
+    "Considered Casting",
+    "Hourglass",
+    "Swift Affliction I",
+    "Withering Touch"
+   ],
+   "velocidade": 0.099681020733652,
+   "vida": 1134
+  },
+  {
+   "critico": 10.92,
+   "disparo": 0,
+   "dps": 7129.0525401332,
+   "ehp": 6433.7836224365,
+   "escudo": 3447,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 58",
+   "gelo": 0,
+   "habilidade": 7129.0525401332,
+   "mana": 491,
+   "manaCusto": 39,
+   "manaPorSegundo": 3.8875598086124,
+   "manaRecupera": 15,
+   "nivel": 58,
+   "nota": 15.203012752591,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Essence Drain",
+    "id": "Metadata/Items/Gems/SkillGemEssenceDrain",
+    "nome": "Essence Drain"
+   },
+   "suportes": [
+    "Considered Casting",
+    "Derange",
+    "Hourglass",
+    "Swift Affliction I",
+    "Withering Touch"
+   ],
+   "velocidade": 0.099681020733652,
+   "vida": 1347
+  },
+  {
+   "fechada": 41,
+   "nivel": 14,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Comet",
+    "id": "Metadata/Items/Gems/SkillGemComet",
+    "nome": "Comet"
+   }
+  },
+  {
+   "fechada": 41,
+   "nivel": 30,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Comet",
+    "id": "Metadata/Items/Gems/SkillGemComet",
+    "nome": "Comet"
+   }
+  },
+  {
+   "critico": 19.5,
+   "disparo": 0,
+   "dps": 4181.2124539242,
+   "ehp": 2800.4207965447,
+   "escudo": 1797,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 44",
+   "gelo": 0.040087801684435,
+   "habilidade": 4181.2124539242,
+   "mana": 342,
+   "manaCusto": 151,
+   "manaPorSegundo": 85.566666666667,
+   "manaRecupera": 22.3,
+   "nivel": 44,
+   "nota": 13.593773013206,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Comet",
+    "id": "Metadata/Items/Gems/SkillGemComet",
+    "nome": "Comet"
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Concentrated Area",
+    "Extraction",
+    "Unleash"
+   ],
+   "velocidade": 0.56666666666667,
+   "vida": 1113
+  },
+  {
+   "critico": 20.28,
+   "disparo": 0,
+   "dps": 10369.908733332,
+   "ehp": 6380.5751844823,
+   "escudo": 3648,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 58",
+   "gelo": 0.11282357061228,
+   "habilidade": 10369.908733332,
+   "mana": 452,
+   "manaCusto": 202,
+   "manaPorSegundo": 115.30833333333,
+   "manaRecupera": 32.1,
+   "nivel": 58,
+   "nota": 15.561090734819,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Comet",
+    "id": "Metadata/Items/Gems/SkillGemComet",
+    "nome": "Comet"
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Concentrated Area",
+    "Extraction",
+    "Cold Mastery",
+    "Considered Casting"
+   ],
+   "velocidade": 0.57083333333333,
+   "vida": 1387
+  },
+  {
+   "critico": 0,
+   "disparo": 0,
+   "dps": 175.04986544122,
+   "ehp": 406.55474012265,
+   "escudo": 175,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 14",
+   "gelo": 0,
+   "habilidade": 175.04986544122,
+   "mana": 158,
+   "manaCusto": 0,
+   "manaPorSegundo": 12,
+   "manaRecupera": 6.3,
+   "nivel": 14,
+   "nota": 8.331161094124,
+   "queima": 0.14959632367035,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Bonestorm",
+    "id": "Metadata/Items/Gems/SkillGemBonestorm",
+    "nome": "Bonestorm"
+   },
+   "suportes": [
+    "Fire Attunement",
+    "Heavy Projectiles I",
+    "Controlled Destruction"
+   ],
+   "velocidade": 8.96,
+   "vida": 418
+  },
+  {
+   "critico": 21.45,
+   "disparo": 0,
+   "dps": 872.08094052317,
+   "ehp": 1266.4423055871,
+   "escudo": 629,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 30",
+   "gelo": 0,
+   "habilidade": 872.08094052317,
+   "mana": 263,
+   "manaCusto": 0,
+   "manaPorSegundo": 23,
+   "manaRecupera": 6.8,
+   "nivel": 30,
+   "nota": 11.176324065354,
+   "queima": 0.2755979411806,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Bonestorm",
+    "id": "Metadata/Items/Gems/SkillGemBonestorm",
+    "nome": "Bonestorm"
+   },
+   "suportes": [
+    "Considered Casting",
+    "Brutality II",
+    "Heavy Projectiles I",
+    "Fire Attunement"
+   ],
+   "velocidade": 9.68,
+   "vida": 773
+  },
+  {
+   "critico": 22.5,
+   "disparo": 0,
+   "dps": 4362.7043689221,
+   "ehp": 3408.158515164,
+   "escudo": 2087,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 44",
+   "gelo": 0,
+   "habilidade": 4362.7043689221,
+   "mana": 348,
+   "manaCusto": 0,
+   "manaPorSegundo": 36,
+   "manaRecupera": 8.6,
+   "nivel": 44,
+   "nota": 14.02900787047,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Bonestorm",
+    "id": "Metadata/Items/Gems/SkillGemBonestorm",
+    "nome": "Bonestorm"
+   },
+   "suportes": [
+    "Extraction",
+    "Considered Casting",
+    "Brutality II",
+    "Deliberation"
+   ],
+   "velocidade": 9.68,
+   "vida": 1103
+  },
+  {
+   "critico": 23.4,
+   "disparo": 0,
+   "dps": 12413.235625093,
+   "ehp": 6381.4334054473,
+   "escudo": 3838,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 58",
+   "gelo": 0,
+   "habilidade": 12413.235625093,
+   "mana": 456,
+   "manaCusto": 0,
+   "manaPorSegundo": 50,
+   "manaRecupera": 16.2,
+   "nivel": 58,
+   "nota": 15.741198909418,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Bonestorm",
+    "id": "Metadata/Items/Gems/SkillGemBonestorm",
+    "nome": "Bonestorm"
+   },
+   "suportes": [
+    "Extraction",
+    "Considered Casting",
+    "Brutality II",
+    "Deliberation",
+    "Heavy Projectiles II"
+   ],
+   "velocidade": 11.04,
+   "vida": 1347
+  },
+  {
+   "fechada": 41,
+   "nivel": 14,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Firestorm",
+    "id": "Metadata/Items/Gems/SkillGemFirestorm",
+    "nome": "Firestorm"
+   }
+  },
+  {
+   "fechada": 41,
+   "nivel": 30,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Firestorm",
+    "id": "Metadata/Items/Gems/SkillGemFirestorm",
+    "nome": "Firestorm"
+   }
+  },
+  {
+   "critico": 10.5,
+   "disparo": 0,
+   "dps": 3615.3356370473,
+   "ehp": 3344.0575070554,
+   "escudo": 1893,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 44",
+   "gelo": 0,
+   "habilidade": 3615.3356370473,
+   "mana": 348,
+   "manaCusto": 49,
+   "manaPorSegundo": 31.85,
+   "manaRecupera": 8.6,
+   "nivel": 44,
+   "nota": 13.803177847496,
+   "queima": 3.3223926127122,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Firestorm",
+    "id": "Metadata/Items/Gems/SkillGemFirestorm",
+    "nome": "Firestorm"
+   },
+   "suportes": [
+    "Concentrated Area",
+    "Considered Casting",
+    "Extraction",
+    "Elemental Penetration"
+   ],
+   "velocidade": 0.65,
+   "vida": 1166
+  },
+  {
+   "critico": 10.92,
+   "disparo": 0,
+   "dps": 8462.4325988734,
+   "ehp": 6590.2611751127,
+   "escudo": 3207,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 58",
+   "gelo": 0,
+   "habilidade": 8462.4325988734,
+   "mana": 456,
+   "manaCusto": 68,
+   "manaPorSegundo": 53.914285714286,
+   "manaRecupera": 32.4,
+   "nivel": 58,
+   "nota": 15.422506396944,
+   "queima": 9.4142842851066,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Firestorm",
+    "id": "Metadata/Items/Gems/SkillGemFirestorm",
+    "nome": "Firestorm"
+   },
+   "suportes": [
+    "Concentrated Area",
+    "Considered Casting",
+    "Extraction",
+    "Elemental Penetration",
+    "Fire Attunement"
+   ],
+   "velocidade": 0.79285714285714,
+   "vida": 1470
+  },
+  {
+   "critico": 16.32,
+   "disparo": -40.008249852772,
+   "dps": 79.115048,
+   "ehp": 414.59736604001,
+   "escudo": 175,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 14",
+   "gelo": 0.0021959817034604,
+   "habilidade": 119.12329785277,
+   "mana": 158,
+   "manaCusto": 15,
+   "manaPorSegundo": 18.3,
+   "manaRecupera": 6.3,
+   "nivel": 14,
+   "nota": 7.684261714369,
+   "spec": {
+    "arma": "staff",
+    "entrou": "a mesma habilidade sem a parceira",
+    "gema": "Ice Nova",
+    "id": "Metadata/Items/Gems/SkillGemIceNova",
+    "nome": "Ice Nova",
+    "volta": true
+   },
+   "suportes": [
+    "Concentrated Area",
+    "Cold Attunement",
+    "Rapid Casting I"
+   ],
+   "suportesDisparo": [],
+   "velocidade": 1.22,
+   "vida": 428,
+   "volta": {
+    "criadora": 0,
+    "tempo": 0.81967213114754,
+    "usos": 1
+   }
+  },
+  {
+   "critico": 17.16,
+   "disparo": -202.97197605829,
+   "dps": 396.5866,
+   "ehp": 1287.5247358006,
+   "escudo": 570,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 30",
+   "gelo": 0.011193529122937,
+   "habilidade": 599.55857605829,
+   "mana": 238,
+   "manaCusto": 34,
+   "manaPorSegundo": 42.5,
+   "manaRecupera": 6.4,
+   "nivel": 30,
+   "nota": 10.525829948413,
+   "spec": {
+    "arma": "staff",
+    "entrou": "a mesma habilidade sem a parceira",
+    "gema": "Ice Nova",
+    "id": "Metadata/Items/Gems/SkillGemIceNova",
+    "nome": "Ice Nova",
+    "volta": true
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Concentrated Area",
+    "Cold Attunement",
+    "Considered Casting"
+   ],
+   "suportesDisparo": [],
+   "velocidade": 1.25,
+   "vida": 867,
+   "volta": {
+    "criadora": 0,
+    "tempo": 0.8,
+    "usos": 1
+   }
+  },
+  {
+   "critico": 18,
+   "disparo": -499.52342220847,
+   "dps": 968.043149,
+   "ehp": 3271.779607047,
+   "escudo": 1893,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 44",
+   "gelo": 0.023639896227507,
+   "habilidade": 1467.5665712085,
+   "mana": 348,
+   "manaCusto": 43,
+   "manaPorSegundo": 54.61,
+   "manaRecupera": 11.4,
+   "nivel": 44,
+   "nota": 12.546507303564,
+   "spec": {
+    "arma": "staff",
+    "entrou": "a mesma habilidade sem a parceira",
+    "gema": "Ice Nova",
+    "id": "Metadata/Items/Gems/SkillGemIceNova",
+    "nome": "Ice Nova",
+    "volta": true
+   },
+   "suportes": [
+    "Extraction",
+    "Concentrated Area",
+    "Elemental Penetration",
+    "Cold Attunement"
+   ],
+   "suportesDisparo": [],
+   "velocidade": 1.27,
+   "vida": 1166,
+   "volta": {
+    "criadora": 0,
+    "tempo": 0.78740157480315,
+    "usos": 1
+   }
+  },
+  {
+   "critico": 18.72,
+   "disparo": -1451.4804118636,
+   "dps": 2841.6619792,
+   "ehp": 6388.0058270677,
+   "escudo": 3291,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 58",
+   "gelo": 0.059710247191689,
+   "habilidade": 4293.1423910636,
+   "mana": 456,
+   "manaCusto": 66,
+   "manaPorSegundo": 104.28,
+   "manaRecupera": 32.4,
+   "nivel": 58,
+   "nota": 14.372282391675,
+   "spec": {
+    "arma": "staff",
+    "entrou": "a mesma habilidade sem a parceira",
+    "gema": "Ice Nova",
+    "id": "Metadata/Items/Gems/SkillGemIceNova",
+    "nome": "Ice Nova",
+    "volta": true
+   },
+   "suportes": [
+    "Concentrated Area",
+    "Elemental Penetration",
+    "Cold Attunement",
+    "Deliberation",
+    "Extraction"
+   ],
+   "suportesDisparo": [],
+   "velocidade": 1.58,
+   "vida": 1491,
+   "volta": {
+    "criadora": 0,
+    "tempo": 0.63291139240506,
+    "usos": 1
+   }
+  },
+  {
+   "choque": 0.0077486220776124,
+   "critico": 0,
+   "disparo": -12.233780435693,
+   "dps": 36.070505278592,
+   "ehp": 406.55474012265,
+   "escudo": 175,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 14",
+   "gelo": 0.00017404168135139,
+   "habilidade": 48.304285714286,
+   "mana": 158,
+   "manaCusto": 11,
+   "manaPorSegundo": 16.028571428571,
+   "manaRecupera": 6.3,
+   "nivel": 14,
+   "nota": 6.7732154603053,
+   "spec": {
+    "arma": "staff",
+    "criadora": "Frost Bomb",
+    "entrou": "par de infusão lido das regras",
+    "gema": "Spark",
+    "id": "Metadata/Items/Gems/SkillGemSpark",
+    "nome": "Spark + Frost Bomb"
+   },
+   "suportes": [
+    "Controlled Destruction",
+    "Heavy Projectiles I",
+    "Cold Attunement"
+   ],
+   "suportesDisparo": [
+    "Concentrated Area",
+    "Overabundance I"
+   ],
+   "velocidade": 1.4571428571429,
+   "vida": 418,
+   "volta": {
+    "criadora": 14.586194428152,
+    "tempo": 6.6862745098039,
+    "usos": 1
+   }
+  },
+  {
+   "choque": 0.074802252359648,
+   "critico": 0,
+   "disparo": -12.82919223358,
+   "dps": 298.04495062356,
+   "ehp": 1418.1394979448,
+   "escudo": 1021,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 30",
+   "gelo": 0,
+   "habilidade": 310.87414285714,
+   "mana": 234,
+   "manaCusto": 23,
+   "manaPorSegundo": 33.514285714286,
+   "manaRecupera": 15.3,
+   "nivel": 30,
+   "nota": 10.33109050531,
+   "spec": {
+    "arma": "staff",
+    "criadora": "Frost Bomb",
+    "entrou": "par de infusão lido das regras",
+    "gema": "Spark",
+    "id": "Metadata/Items/Gems/SkillGemSpark",
+    "nome": "Spark + Frost Bomb"
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Considered Casting",
+    "Controlled Destruction",
+    "Heavy Projectiles I"
+   ],
+   "suportesDisparo": [
+    "Spell Echo",
+    "Concentrated Area",
+    "Cold Attunement",
+    "Potent Exposure"
+   ],
+   "velocidade": 1.4571428571429,
+   "vida": 794,
+   "volta": {
+    "criadora": 81.629822886092,
+    "tempo": 4.3755490196078,
+    "usos": 2
+   }
+  },
+  {
+   "choque": 0.17617228587857,
+   "critico": 13.5,
+   "disparo": 71.246273862829,
+   "dps": 999.04067386283,
+   "ehp": 3413.3375609487,
+   "escudo": 1893,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 44",
+   "gelo": 0,
+   "habilidade": 927.7944,
+   "mana": 348,
+   "manaCusto": 34,
+   "manaPorSegundo": 50.514285714286,
+   "manaRecupera": 11.4,
+   "nivel": 44,
+   "nota": 12.558763762822,
+   "spec": {
+    "arma": "staff",
+    "criadora": "Frost Bomb",
+    "entrou": "par de infusão lido das regras",
+    "gema": "Spark",
+    "id": "Metadata/Items/Gems/SkillGemSpark",
+    "nome": "Spark + Frost Bomb"
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Extraction",
+    "Considered Casting",
+    "Deliberation"
+   ],
+   "suportesDisparo": [
+    "Spell Echo",
+    "Cooldown Recovery I",
+    "Concentrated Area",
+    "Cold Attunement"
+   ],
+   "velocidade": 1.4857142857143,
+   "vida": 1113,
+   "volta": {
+    "criadora": 207.67849369225,
+    "tempo": 4.3292307692308,
+    "usos": 3
+   }
+  },
+  {
+   "critico": 14.04,
+   "disparo": 62.373591342853,
+   "dps": 2216.0353642286,
+   "ehp": 6343.8924692753,
+   "escudo": 2997,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 58",
+   "gelo": 0,
+   "habilidade": 2153.6617728857,
+   "mana": 456,
+   "manaCusto": 46,
+   "manaPorSegundo": 72.942857142857,
+   "manaRecupera": 32.4,
+   "nivel": 58,
+   "nota": 14.006726265408,
+   "spec": {
+    "arma": "staff",
+    "criadora": "Frost Bomb",
+    "entrou": "par de infusão lido das regras",
+    "gema": "Spark",
+    "id": "Metadata/Items/Gems/SkillGemSpark",
+    "nome": "Spark + Frost Bomb"
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Elemental Focus",
+    "Considered Casting",
+    "Deliberation",
+    "Extraction"
+   ],
+   "suportesDisparo": [
+    "Spell Echo",
+    "Cooldown Recovery II",
+    "Potent Exposure",
+    "Concentrated Area",
+    "Cold Attunement"
+   ],
+   "velocidade": 1.5857142857143,
+   "vida": 1418,
+   "volta": {
+    "criadora": 403.77262796505,
+    "tempo": 4.0368918918919,
+    "usos": 3
+   }
+  },
+  {
+   "choque": 0.011395032467077,
+   "critico": 0,
+   "disparo": -7.105427357601e-15,
+   "dps": 61.75,
+   "ehp": 387.28506366763,
+   "escudo": 175,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 14",
+   "gelo": 0,
+   "habilidade": 61.75,
+   "mana": 158,
+   "manaCusto": 11,
+   "manaPorSegundo": 20.9,
+   "manaRecupera": 6.3,
+   "nivel": 14,
+   "nota": 7.2025349289218,
+   "spec": {
+    "arma": "staff",
+    "entrou": "a mesma habilidade sem a parceira",
+    "gema": "Spark",
+    "id": "Metadata/Items/Gems/SkillGemSpark",
+    "nome": "Spark",
+    "volta": true
+   },
+   "suportes": [
+    "Lightning Attunement",
+    "Controlled Destruction",
+    "Rapid Casting I"
+   ],
+   "suportesDisparo": [],
+   "velocidade": 1.9,
+   "vida": 386,
+   "volta": {
+    "criadora": 0,
+    "tempo": 0.52631578947368,
+    "usos": 1
+   }
+  },
+  {
+   "choque": 0.060289764280605,
+   "critico": 12.87,
+   "disparo": 0,
+   "dps": 321.79895953571,
+   "ehp": 1171.640898505,
+   "escudo": 771,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 30",
+   "gelo": 0,
+   "habilidade": 321.79895953571,
+   "mana": 238,
+   "manaCusto": 23,
+   "manaPorSegundo": 43.042857142857,
+   "manaRecupera": 12.8,
+   "nivel": 30,
+   "nota": 10.025763798662,
+   "spec": {
+    "arma": "staff",
+    "entrou": "a mesma habilidade sem a parceira",
+    "gema": "Spark",
+    "id": "Metadata/Items/Gems/SkillGemSpark",
+    "nome": "Spark",
+    "volta": true
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Lightning Attunement",
+    "Considered Casting",
+    "Rapid Casting I"
+   ],
+   "suportesDisparo": [],
+   "velocidade": 1.8714285714286,
+   "vida": 783,
+   "volta": {
+    "criadora": 0,
+    "tempo": 0.53435114503817,
+    "usos": 1
+   }
+  },
+  {
+   "critico": 13.5,
+   "disparo": 0,
+   "dps": 1000.3186142857,
+   "ehp": 2586.5449867114,
+   "escudo": 1659,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 44",
+   "gelo": 0,
+   "habilidade": 1000.3186142857,
+   "mana": 348,
+   "manaCusto": 32,
+   "manaPorSegundo": 62.171428571429,
+   "manaRecupera": 22.7,
+   "nivel": 44,
+   "nota": 12.005380595604,
+   "spec": {
+    "arma": "staff",
+    "entrou": "a mesma habilidade sem a parceira",
+    "gema": "Spark",
+    "id": "Metadata/Items/Gems/SkillGemSpark",
+    "nome": "Spark",
+    "volta": true
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Elemental Focus",
+    "Lightning Attunement",
+    "Deliberation"
+   ],
+   "suportesDisparo": [],
+   "velocidade": 1.9428571428571,
+   "vida": 1050,
+   "volta": {
+    "criadora": 0,
+    "tempo": 0.51470588235294,
+    "usos": 1
+   }
+  },
+  {
+   "critico": 14.04,
+   "disparo": 0,
+   "dps": 2347.6778433429,
+   "ehp": 6391.9135830319,
+   "escudo": 3753,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 58",
+   "gelo": 0,
+   "habilidade": 2347.6778433429,
+   "mana": 452,
+   "manaCusto": 38,
+   "manaPorSegundo": 75.457142857143,
+   "manaRecupera": 32.1,
+   "nivel": 58,
+   "nota": 14.079489295471,
+   "spec": {
+    "arma": "staff",
+    "entrou": "a mesma habilidade sem a parceira",
+    "gema": "Spark",
+    "id": "Metadata/Items/Gems/SkillGemSpark",
+    "nome": "Spark",
+    "volta": true
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Elemental Focus",
+    "Lightning Attunement",
+    "Deliberation",
+    "Extraction"
+   ],
+   "suportesDisparo": [],
+   "velocidade": 1.9857142857143,
+   "vida": 1347,
+   "volta": {
+    "criadora": 0,
+    "tempo": 0.50359712230216,
+    "usos": 1
+   }
+  },
+  {
+   "critico": 0,
+   "disparo": 143.96113210278,
+   "dps": 277.2368463361,
+   "ehp": 387.28506366763,
+   "escudo": 175,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 14",
+   "gelo": 0,
+   "habilidade": 133.27571423332,
+   "mana": 158,
+   "manaCusto": 7,
+   "manaPorSegundo": 20.65,
+   "manaRecupera": 6.3,
+   "nivel": 14,
+   "nota": 8.6918490671219,
+   "queima": 0.59210970974292,
+   "spec": {
+    "arma": "staff",
+    "criadora": "Orb of Storms",
+    "entrou": "par de infusão lido das regras",
+    "gema": "Ember Fusillade",
+    "id": "Metadata/Items/Gems/SkillGemEmberFusillade",
+    "nome": "Ember Fusillade + Orb of Storms"
+   },
+   "suportes": [
+    "Swift Affliction I",
+    "Concentrated Area",
+    "Controlled Destruction"
+   ],
+   "suportesDisparo": [
+    "Lightning Attunement"
+   ],
+   "velocidade": 2.95,
+   "vida": 386,
+   "volta": {
+    "base": 149.45171031477,
+    "criadora": 51.175435775935,
+    "infusao": 76.609700245388,
+    "tempo": 3.2048813559322,
+    "usos": 7
+   }
+  },
+  {
+   "critico": 0,
+   "disparo": 562.98624937586,
+   "dps": 1250.6248182259,
+   "ehp": 1446.4726702942,
+   "escudo": 1051,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 30",
+   "gelo": 0,
+   "habilidade": 687.63856885003,
+   "mana": 234,
+   "manaCusto": 15,
+   "manaPorSegundo": 38.25,
+   "manaRecupera": 15.3,
+   "nivel": 30,
+   "nota": 11.802247708869,
+   "queima": 1.8984342602381,
+   "spec": {
+    "arma": "staff",
+    "criadora": "Orb of Storms",
+    "entrou": "par de infusão lido das regras",
+    "gema": "Ember Fusillade",
+    "id": "Metadata/Items/Gems/SkillGemEmberFusillade",
+    "nome": "Ember Fusillade + Orb of Storms"
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Considered Casting",
+    "Controlled Destruction",
+    "Concentrated Area"
+   ],
+   "suportesDisparo": [
+    "Lightning Attunement"
+   ],
+   "velocidade": 2.55,
+   "vida": 794,
+   "volta": {
+    "base": 745.87561803199,
+    "criadora": 118.67697527872,
+    "infusao": 386.07222491517,
+    "tempo": 4.0450980392157,
+    "usos": 7
+   }
+  },
+  {
+   "critico": 10.5,
+   "disparo": 1218.2078465705,
+   "dps": 3025.7890456942,
+   "ehp": 3681.364132514,
+   "escudo": 2242,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 44",
+   "gelo": 0,
+   "habilidade": 1807.5811991237,
+   "mana": 348,
+   "manaCusto": 24,
+   "manaPorSegundo": 62.4,
+   "manaRecupera": 11.4,
+   "nivel": 44,
+   "nota": 13.817393971719,
+   "queima": 3.7834827891877,
+   "spec": {
+    "arma": "staff",
+    "criadora": "Orb of Storms",
+    "entrou": "par de infusão lido das regras",
+    "gema": "Ember Fusillade",
+    "id": "Metadata/Items/Gems/SkillGemEmberFusillade",
+    "nome": "Ember Fusillade + Orb of Storms"
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Extraction",
+    "Deliberation",
+    "Considered Casting"
+   ],
+   "suportesDisparo": [
+    "Chaos Attunement",
+    "Elemental Focus",
+    "Lightning Attunement",
+    "Controlled Destruction"
+   ],
+   "velocidade": 2.6,
+   "vida": 1134,
+   "volta": {
+    "base": 1601.386973638,
+    "criadora": 354.35852372583,
+    "infusao": 1070.0435483304,
+    "tempo": 4.3769230769231,
+    "usos": 8
+   }
+  },
+  {
+   "critico": 10.92,
+   "disparo": 5829.0694542423,
+   "dps": 11293.189288757,
+   "ehp": 6438.5025754715,
+   "escudo": 3102,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 58",
+   "gelo": 0,
+   "habilidade": 5464.1198345142,
+   "mana": 456,
+   "manaCusto": 25,
+   "manaPorSegundo": 81.875,
+   "manaRecupera": 32.4,
+   "nivel": 58,
+   "nota": 15.664448821064,
+   "queima": 9.8200448064876,
+   "spec": {
+    "arma": "staff",
+    "criadora": "Orb of Storms",
+    "entrou": "par de infusão lido das regras",
+    "gema": "Ember Fusillade",
+    "id": "Metadata/Items/Gems/SkillGemEmberFusillade",
+    "nome": "Ember Fusillade + Orb of Storms"
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Acute Affliction",
+    "Extraction",
+    "Deliberation",
+    "Concentrated Area"
+   ],
+   "suportesDisparo": [
+    "Elemental Focus",
+    "Lightning Attunement",
+    "Lightning Mastery",
+    "Considered Casting",
+    "Rapid Casting II"
+   ],
+   "velocidade": 3.275,
+   "vida": 1428,
+   "volta": {
+    "base": 6383.9229348028,
+    "criadora": 1891.0968705134,
+    "infusao": 3018.1694834404,
+    "tempo": 3.0797480916031,
+    "usos": 8
+   }
+  },
+  {
+   "critico": 0,
+   "disparo": 15.330809737284,
+   "dps": 176.61809258362,
+   "ehp": 406.55474012265,
+   "escudo": 175,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 14",
+   "gelo": 0,
+   "habilidade": 161.28728284633,
+   "mana": 158,
+   "manaCusto": 7,
+   "manaPorSegundo": 17.85,
+   "manaRecupera": 6.3,
+   "nivel": 14,
+   "nota": 8.3400295108695,
+   "queima": 0.71584606774172,
+   "spec": {
+    "arma": "staff",
+    "entrou": "a mesma habilidade sem a parceira",
+    "gema": "Ember Fusillade",
+    "id": "Metadata/Items/Gems/SkillGemEmberFusillade",
+    "nome": "Ember Fusillade",
+    "volta": true
+   },
+   "suportes": [
+    "Concentrated Area",
+    "Fire Attunement",
+    "Controlled Destruction"
+   ],
+   "suportesDisparo": [],
+   "velocidade": 2.55,
+   "vida": 418,
+   "volta": {
+    "base": 176.61809258362,
+    "criadora": 0,
+    "infusao": 0,
+    "tempo": 4.0450980392157,
+    "usos": 7
+   }
+  },
+  {
+   "critico": 10.01,
+   "disparo": 53.888685745975,
+   "dps": 685.0068596546,
+   "ehp": 1260.262557366,
+   "escudo": 838,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 30",
+   "gelo": 0,
+   "habilidade": 631.11817390862,
+   "mana": 234,
+   "manaCusto": 15,
+   "manaPorSegundo": 43.5,
+   "manaRecupera": 12.6,
+   "nivel": 30,
+   "nota": 10.925403406501,
+   "queima": 1.7439403398525,
+   "spec": {
+    "arma": "staff",
+    "entrou": "a mesma habilidade sem a parceira",
+    "gema": "Ember Fusillade",
+    "id": "Metadata/Items/Gems/SkillGemEmberFusillade",
+    "nome": "Ember Fusillade",
+    "volta": true
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Concentrated Area",
+    "Fire Attunement",
+    "Considered Casting"
+   ],
+   "suportesDisparo": [],
+   "velocidade": 2.9,
+   "vida": 836,
+   "volta": {
+    "base": 685.0068596546,
+    "criadora": 0,
+    "infusao": 0,
+    "tempo": 3.7137931034483,
+    "usos": 7
+   }
+  },
+  {
+   "critico": 10.5,
+   "disparo": 283.44652407832,
+   "dps": 2456.7956243754,
+   "ehp": 2800.4207965447,
+   "escudo": 1797,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 44",
+   "gelo": 0,
+   "habilidade": 2173.349100297,
+   "mana": 342,
+   "manaCusto": 21,
+   "manaPorSegundo": 79.275,
+   "manaRecupera": 22.3,
+   "nivel": 44,
+   "nota": 13.062197472065,
+   "queima": 4.4163211044585,
+   "spec": {
+    "arma": "staff",
+    "entrou": "a mesma habilidade sem a parceira",
+    "gema": "Ember Fusillade",
+    "id": "Metadata/Items/Gems/SkillGemEmberFusillade",
+    "nome": "Ember Fusillade",
+    "volta": true
+   },
+   "suportes": [
+    "Elemental Penetration",
+    "Extraction",
+    "Concentrated Area",
+    "Rapid Casting I"
+   ],
+   "suportesDisparo": [],
+   "velocidade": 3.775,
+   "vida": 1113,
+   "volta": {
+    "base": 2456.7956243754,
+    "criadora": 0,
+    "infusao": 0,
+    "tempo": 3.4192052980132,
+    "usos": 8
+   }
+  },
+  {
+   "critico": 10.92,
+   "disparo": 671.17367550625,
+   "dps": 4851.4181665498,
+   "ehp": 6266.9893943453,
+   "escudo": 3427,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 58",
+   "gelo": 0,
+   "habilidade": 4180.2444910435,
+   "mana": 456,
+   "manaCusto": 34,
+   "manaPorSegundo": 111.35,
+   "manaRecupera": 32.4,
+   "nivel": 58,
+   "nota": 14.765641191938,
+   "queima": 13.833454423052,
+   "spec": {
+    "arma": "staff",
+    "entrou": "a mesma habilidade sem a parceira",
+    "gema": "Ember Fusillade",
+    "id": "Metadata/Items/Gems/SkillGemEmberFusillade",
+    "nome": "Ember Fusillade",
+    "volta": true
+   },
+   "suportes": [
+    "Extraction",
+    "Ignite III",
+    "Concentrated Area",
+    "Elemental Penetration",
+    "Acute Affliction"
+   ],
+   "suportesDisparo": [],
+   "velocidade": 3.275,
+   "vida": 1481,
+   "volta": {
+    "base": 4851.4181665498,
+    "criadora": 0,
+    "infusao": 0,
+    "tempo": 3.0797480916031,
+    "usos": 8
+   }
+  },
+  {
+   "fechada": 31,
+   "nivel": 14,
+   "spec": {
+    "arma": "staff",
+    "criadora": "Orb of Storms",
+    "entrou": "par de infusão lido das regras",
+    "gema": "Frost Wall",
+    "id": "Metadata/Items/Gems/SkillGemFrostWall",
+    "nome": "Frost Wall + Orb of Storms"
+   }
+  },
+  {
+   "fechada": 31,
+   "nivel": 30,
+   "spec": {
+    "arma": "staff",
+    "criadora": "Orb of Storms",
+    "entrou": "par de infusão lido das regras",
+    "gema": "Frost Wall",
+    "id": "Metadata/Items/Gems/SkillGemFrostWall",
+    "nome": "Frost Wall + Orb of Storms"
+   }
+  },
+  {
+   "critico": 16.5,
+   "disparo": -290.56653372653,
+   "dps": 1076.350355001,
+   "ehp": 3333.7967284815,
+   "escudo": 1821,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 44",
+   "gelo": 0.025076838971056,
+   "habilidade": 1366.9168887275,
+   "mana": 348,
+   "manaCusto": 71,
+   "manaPorSegundo": 28.309409888357,
+   "manaRecupera": 8.6,
+   "nivel": 44,
+   "nota": 12.645771922109,
+   "spec": {
+    "arma": "staff",
+    "criadora": "Orb of Storms",
+    "entrou": "par de infusão lido das regras",
+    "gema": "Frost Wall",
+    "id": "Metadata/Items/Gems/SkillGemFrostWall",
+    "nome": "Frost Wall + Orb of Storms"
+   },
+   "suportes": [
+    "Spell Echo",
+    "Elemental Penetration",
+    "Considered Casting",
+    "Concentrated Area"
+   ],
+   "suportesDisparo": [
+    "Extraction",
+    "Deliberation",
+    "Chaos Attunement",
+    "Elemental Focus"
+   ],
+   "velocidade": 0.79744816586922,
+   "vida": 1113,
+   "volta": {
+    "criadora": 306.42445552206,
+    "tempo": 8.2716635514019,
+    "usos": 6
+   }
+  },
+  {
+   "critico": 17.16,
+   "disparo": -622.08660845347,
+   "dps": 3454.2380849186,
+   "ehp": 5819.3647837056,
+   "escudo": 2887,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 58",
+   "gelo": 0.059902224836952,
+   "habilidade": 4076.324693372,
+   "mana": 456,
+   "manaCusto": 130,
+   "manaPorSegundo": 65,
+   "manaRecupera": 32.4,
+   "nivel": 58,
+   "nota": 14.319242692989,
+   "spec": {
+    "arma": "staff",
+    "criadora": "Orb of Storms",
+    "entrou": "par de infusão lido das regras",
+    "gema": "Frost Wall",
+    "id": "Metadata/Items/Gems/SkillGemFrostWall",
+    "nome": "Frost Wall + Orb of Storms"
+   },
+   "suportes": [
+    "Spell Echo",
+    "Cooldown Recovery II",
+    "Elemental Penetration",
+    "Concentrated Area",
+    "Considered Casting"
+   ],
+   "suportesDisparo": [
+    "Extraction",
+    "Embitter",
+    "Elemental Focus",
+    "Deliberation",
+    "Chaos Attunement"
+   ],
+   "velocidade": 1,
+   "vida": 1376,
+   "volta": {
+    "criadora": 1148.2105673077,
+    "tempo": 6.5970149253731,
+    "usos": 6
+   }
+  },
+  {
+   "fechada": 31,
+   "nivel": 14,
+   "spec": {
+    "arma": "staff",
+    "entrou": "a mesma habilidade sem a parceira",
+    "gema": "Frost Wall",
+    "id": "Metadata/Items/Gems/SkillGemFrostWall",
+    "nome": "Frost Wall",
+    "volta": true
+   }
+  },
+  {
+   "fechada": 31,
+   "nivel": 30,
+   "spec": {
+    "arma": "staff",
+    "entrou": "a mesma habilidade sem a parceira",
+    "gema": "Frost Wall",
+    "id": "Metadata/Items/Gems/SkillGemFrostWall",
+    "nome": "Frost Wall",
+    "volta": true
+   }
+  },
+  {
+   "critico": 16.5,
+   "disparo": -418.38233202989,
+   "dps": 680.39282695375,
+   "ehp": 3271.779607047,
+   "escudo": 1893,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 44",
+   "gelo": 0.015162076687017,
+   "habilidade": 1098.7751589836,
+   "mana": 348,
+   "manaCusto": 65,
+   "manaPorSegundo": 25.91706539075,
+   "manaRecupera": 8.6,
+   "nivel": 44,
+   "nota": 12.210084420657,
+   "spec": {
+    "arma": "staff",
+    "entrou": "a mesma habilidade sem a parceira",
+    "gema": "Frost Wall",
+    "id": "Metadata/Items/Gems/SkillGemFrostWall",
+    "nome": "Frost Wall",
+    "volta": true
+   },
+   "suportes": [
+    "Spell Echo",
+    "Considered Casting",
+    "Extraction",
+    "Concentrated Area"
+   ],
+   "suportesDisparo": [],
+   "velocidade": 0.79744816586922,
+   "vida": 1166,
+   "volta": {
+    "criadora": 0,
+    "tempo": 1.254,
+    "usos": 1
+   }
+  },
+  {
+   "critico": 17.16,
+   "disparo": -1323.4177885908,
+   "dps": 2177.7079964115,
+   "ehp": 6292.5407925956,
+   "escudo": 3413,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 58",
+   "gelo": 0.064517782714417,
+   "habilidade": 3501.1257850022,
+   "mana": 456,
+   "manaCusto": 109,
+   "manaPorSegundo": 43.460925039872,
+   "manaRecupera": 32.4,
+   "nivel": 58,
+   "nota": 14.091692772538,
+   "spec": {
+    "arma": "staff",
+    "entrou": "a mesma habilidade sem a parceira",
+    "gema": "Frost Wall",
+    "id": "Metadata/Items/Gems/SkillGemFrostWall",
+    "nome": "Frost Wall",
+    "volta": true
+   },
+   "suportes": [
+    "Spell Echo",
+    "Considered Casting",
+    "Elemental Penetration",
+    "Concentrated Area",
+    "Cold Attunement"
+   ],
+   "suportesDisparo": [],
+   "velocidade": 0.79744816586922,
+   "vida": 1439,
+   "volta": {
+    "criadora": 0,
+    "tempo": 1.254,
+    "usos": 1
+   }
+  },
+  {
+   "fechada": 52,
+   "nivel": 14,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Flameblast",
+    "id": "Metadata/Items/Gems/SkillGemFlameblast",
+    "nome": "Flameblast"
+   }
+  },
+  {
+   "fechada": 52,
+   "nivel": 30,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Flameblast",
+    "id": "Metadata/Items/Gems/SkillGemFlameblast",
+    "nome": "Flameblast"
+   }
+  },
+  {
+   "fechada": 52,
+   "nivel": 44,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Flameblast",
+    "id": "Metadata/Items/Gems/SkillGemFlameblast",
+    "nome": "Flameblast"
+   }
+  },
+  {
+   "critico": 12.48,
+   "disparo": 0,
+   "dps": 30697.688889419,
+   "ehp": 6146.2036687412,
+   "escudo": 3536,
+   "espirito": 100,
+   "espiritoLivre": 100,
+   "falta": 0,
+   "fase": "nível 58",
+   "gelo": 0,
+   "habilidade": 30697.688889419,
+   "mana": 456,
+   "manaCusto": 0,
+   "manaPorSegundo": 44,
+   "manaRecupera": 32.4,
+   "nivel": 58,
+   "nota": 16.571463520226,
+   "queima": 100,
+   "spec": {
+    "arma": "staff",
+    "entrou": "entre as mais fortes sozinhas",
+    "gema": "Flameblast",
+    "id": "Metadata/Items/Gems/SkillGemFlameblast",
+    "nome": "Flameblast"
+   },
+   "suportes": [
+    "Extraction",
+    "Concentrated Area",
+    "Considered Casting",
+    "Deliberation",
+    "Fire Mastery"
+   ],
+   "velocidade": 6.2,
+   "vida": 1418
+  }
+ ]
+}

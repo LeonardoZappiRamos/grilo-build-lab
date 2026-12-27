@@ -39,8 +39,18 @@ teste('campanha compara o par, a mesma sozinha e as fortes', c.map(x => x.nome).
 const cand = D.candidata({ spec: { gema: 'Spark', gatilho: 'G', disparada: 'Comet', itens: ['Luva', 'Anel'], arma: 'staff' }, invest: 'medio', final: { dps: 1 } }, { Luva: 'Gloves', Anel: 'Ring 1' });
 teste('campos ativa, gatilho, disparada e anel', cand.ativa === 'Spark' && cand.gatilho === 'G' && cand.disparada === 'Comet' && cand.anel === 'Anel'); teste('sem anel único o campo fica vazio', D.candidata({ spec: { gema: 'S', itens: ['Luva'] }, final: {} }, { Luva: 'Gloves' }).anel === null);
 
+// exigências iguais e mana
+const fecha = f => D.candidata({ spec: { gema: 'S' }, final: { dps: 100, espiritoLivre: 0, falta: 0, res: [75, 75, 75, 0], ...f } }, {});
+teste('resistência aberta vira pendência', fecha({}).pendencias.length === 0 && fecha({ res: [40, -5, -5, 40] }).pendencias.length === 1); teste('falta de atributo e de Espírito viram pendência', fecha({ falta: 3, espiritoLivre: -10 }).pendencias.length === 2);
+teste('dano sem frasco segue a mana', fecha({ manaPorSegundo: 100, manaRecupera: 25 }).dpsSemFrascoDeMana === 25 && fecha({ manaPorSegundo: 0, manaRecupera: 5 }).dpsSemFrascoDeMana === 100);
+// duas largadas do mesmo pacote viram uma candidata, a de maior nota
+const m2 = (nota, foco) => ({ spec: { ...a, foco }, invest: 'medio', final: { dps: nota, nota } }), res2 = D.resultado({ classe: 'C', asc: 'A', montadas: [m2(1), m2(2, 'disparo')], slots: {}, sementes: { cortes: [], semDano: [], sementes: [] }, cortesFinais: [], cargas: { incertos: [] }, campanhas: [] });
+teste('duas largadas, uma candidata', res2.candidatas.length === 1 && res2.candidatas[0].largada === 'disparo' && res2.candidatas[0].largadas === 2);
+// o motor de sempre não muda por causa desta via
+teste('o motor de sempre não tem o modo novo', !fs.readFileSync(path.join(RAIZ, 'pob/grilo-otimizar.lua'), 'utf8').includes('modo == "combinar"'));
+
 // prova no motor: a mesma Spark com e sem o anel que converte raio em frio. O teste escolhe o caso; o motor não conhece nenhum.
-const sonda = (...x) => new Promise(res => { const p = spawn(LUAJIT, ['grilo-otimizar.lua', 'combinar', 'sonda', 'Sorceress', 'Stormweaver', ...x], { cwd: path.join(RAIZ, 'pob'), windowsHide: true }); let t = ''; p.stdout.on('data', d => t += d); p.stderr.on('data', d => t += d); p.on('exit', () => { const l = t.split(/\r?\n/).find(l => l.startsWith('R\t')); const q = l ? l.split('\t') : [], n = k => Number(q[q.indexOf(k) + 1]); res({ dps: n('dps'), sem: n('sem'), disparos: n('disparos'), energia: n('energia/s'), max: n('max'), uso: n('uso real') }); }); });
+const sonda = (...x) => new Promise(res => { const p = spawn(LUAJIT, ['grilo-via2.lua', 'combinar', 'sonda', 'Sorceress', 'Stormweaver', ...x], { cwd: path.join(RAIZ, 'pob'), windowsHide: true }); let t = ''; p.stdout.on('data', d => t += d); p.stderr.on('data', d => t += d); p.on('exit', () => { const l = t.split(/\r?\n/).find(l => l.startsWith('R\t')); const q = l ? l.split('\t') : [], n = k => Number(q[q.indexOf(k) + 1]); res({ dps: n('dps'), sem: n('sem'), disparos: n('disparos'), energia: n('energia/s'), max: n('max'), uso: n('uso real') }); }); });
 (async () => {
   const E = 'Cast on Elemental Ailment', [semAnel, comAnel, deNovo, canal] = await Promise.all([sonda('staff', 'Spark', E, 'Comet', ''), sonda('staff', 'Spark', E, 'Comet', 'Call of the Brotherhood'), sonda('staff', 'Spark', E, 'Comet', 'Call of the Brotherhood'), sonda('staff', 'Flameblast', E, 'Comet', '')]);
   teste('motor: o disparo soma dano à Spark', semAnel.dps > semAnel.sem && semAnel.disparos > 0, semAnel);
