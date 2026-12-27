@@ -476,6 +476,7 @@ function M.montar(classe, asc, arqSpec, qual, invest, saida)
   local nomes = {} for k, x in ipairs(X.grupo().gemList) do if k > 1 then nomes[#nomes + 1] = x.gemData.name end end
   r.suportes, r.suportesDisparo, r.itens, r.ordem, r.ordemAsc, r.atributos = nomes, P and P.suportes, itens, ordem, ordemAsc, at
   r.principal, r.ascensaoNos = X.nosAlocados(false), X.nosAlocados(true)
+  r.joiasPostas = {} for id, n in pairs(build.spec.allocNodes) do local sl = n.type == "Socket" and build.itemsTab.sockets[id] local it = sl and build.itemsTab.items[sl.selItemId] if it then r.joiasPostas[#r.joiasPostas + 1] = { id = id, raw = it.raw } end end table.sort(r.joiasPostas, function(a, b) return a.id < b.id end)
   -- o que cada parte vale: tira uma de cada vez, com o resto da build no lugar
   r.isolado = {}
   local cheio = r.final.dps
@@ -615,6 +616,7 @@ function M.remontar(classe, asc, m)
   local nos = {} for _, l in ipairs({ m.principal or {}, m.ascensaoNos or {} }) do for _, id in ipairs(l) do nos[#nos + 1] = id end end
   local tree = build.spec.tree local ai = tree.ascendNameMap[asc]
   build.spec:ImportFromNodeList(nil, tree.classNameMap[classe], ai and ai.ascendClassId or 0, 0, nos, {}, X.comVariantes(m.variantes), {}, "1_0")
+  for _, j in ipairs(m.joiasPostas or {}) do M.porNoEncaixe(j.id, j.raw) end
   local s = {} for _, n in ipairs(m.suportes or {}) do s[#s + 1] = X.gemaPorNome(n) end
   montarGrupo(g, 20, s) X.melhorParte()
   local lista = build.skillsTab.socketGroupList

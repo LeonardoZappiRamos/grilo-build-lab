@@ -39,12 +39,17 @@ function defeito(eg) {
   if ((f.espiritoLivre || 0) < 0) return 'a build reserva mais Espírito do que tem';
   return null;
 }
+// A gema aparece como nome inteiro em algum lugar da build? As listas de candidatas testadas e descartadas não contam.
+const FORA = new Set(['testadas', 'candidatas', 'disputa', 'recusadas', 'cortes', 'decisoes', 'perdedoras', 'historico']);
+function usaGema(o, nome) { if (typeof o === 'string') return o === nome; if (!o || typeof o !== 'object') return false; return Array.isArray(o) ? o.some(x => usaGema(x, nome)) : Object.entries(o).some(([k, x]) => !FORA.has(k) && usaGema(x, nome)); }
 // Mudou uma regra da busca, mas o resultado antigo ainda vale? Só com declaração escrita (otimizador/compativel.json), que amarra o motor de antes ao de
 // agora, e só para o resultado que passa, um a um, nas regras novas. Qualquer outra mudança no motor fecha tudo de novo. Quem não passa continua fechado.
 function aproveita(e, a, eg, raiz, novas) {
   let l; try { l = JSON.parse(fs.readFileSync(path.join(raiz, 'otimizador/compativel.json'), 'utf8')).pares; } catch { return null; }
   const c = (l || []).find(x => x.de === e.motor.regras && x.para === a.regras); if (!c || !eg || !eg.vencedor) return null;
   const estranha = novas.find(([f, h]) => (c.entradas || {})[f] !== h); if (estranha) return { nao: 'uma build por arma foi recalculada depois: ' + estranha[0] };
+  // correção que mexe na conta de algumas gemas: fecha só o resultado que usa uma delas, em qualquer papel (principal, suporte, segundo conjunto, efeito)
+  const usa = (c.fecha || []).find(n => usaGema(eg, n)); if (usa) return { nao: `esta build usa ${usa}, e a conta dessa gema foi corrigida depois deste resultado` };
   const O = require('./ordem.js'), v = eg.vencedor, asc = Array.isArray(v.ascensao) ? v.ascensao : [];
   if (!O.fimLegal(v)) return { nao: 'a árvore deste resultado tem um ponto trancado' };
   const ordem = O.religar(v.ordem || [], asc); if (!ordem) return { nao: 'a ordem de subida deste resultado não fecha com as regras de agora' };

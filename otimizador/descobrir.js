@@ -29,14 +29,16 @@ const SUPOE = { 'Cast on Dodge': 'supõe um quinto do tempo rolando', Spellsling
 const nomeDe = c => c.gema + (c.gatilho ? ` + ${c.gatilho} + ${c.disparada}` : '') + ' (' + c.arma + ')';
 // Finalistas: a melhor de cada família, a melhor com gatilho, a melhor com dependência encadeada, e o resto por dano. Uma habilidade só entra duas vezes se o mecanismo for outro.
 function finalistas(feitas, k = 8) {
-  const l = feitas.filter(f => !f.erro).flatMap(f => f.melhores.map(m => ({ gema: f.gema, id: f.id, arma: f.arma, tipo: f.tipo, familia: familia(f.tipo), suportes: f.suportes, itens: m.itens, nos: m.nos.map(n => n.id), nomesDosNos: m.nos.map(n => n.nome), linhagem: m.linhagem || undefined, gatilho: m.gatilho || undefined, disparada: m.disparada || undefined, estimado: m.total, sustenta: m.sustenta, encadeada: (m.dependencias || []).filter(d => d.encadeada).map(d => d.peca), supoe: SUPOE[m.gatilho], passos: m.passos }))).sort((a, b) => b.estimado - a.estimado);
+  // vale o número da conferência, feita do zero; se ele não repetir o da busca, a combinação não passa e fica registrada
+  const bate = m => m.conferido === undefined || Math.abs(m.conferido - m.total) <= 0.02 * m.total, naoRepete = feitas.filter(f => !f.erro).flatMap(f => f.melhores.filter(m => !bate(m)).map(m => ({ nome: f.gema + ' (' + f.arma + ')', estimado: m.total, conferido: m.conferido, motivo: 'a conferência não repetiu o número da busca' })));
+  const l = feitas.filter(f => !f.erro).flatMap(f => f.melhores.filter(bate).map(m => ({ gema: f.gema, id: f.id, arma: f.arma, tipo: f.tipo, familia: familia(f.tipo), suportes: f.suportes, itens: m.itens, nos: m.nos.map(n => n.id), nomesDosNos: m.nos.map(n => n.nome), linhagem: m.linhagem || undefined, gatilho: m.gatilho || undefined, disparada: m.disparada || undefined, estimado: m.total, sustenta: m.sustenta, encadeada: (m.dependencias || []).filter(d => d.encadeada).map(d => d.peca), supoe: SUPOE[m.gatilho], passos: m.passos }))).sort((a, b) => b.estimado - a.estimado);
   const sai = [], ids = new Set(), cortes = [];
   const poe = (c, porque) => { if (!c) return; const id = c.gema + '|' + (c.gatilho || ''); if (ids.has(id)) return; ids.add(id); sai.push({ nome: nomeDe(c), ...c, entrou: porque }); };
   for (const f of ['ataque', 'magia', 'lacaio']) poe(l.find(c => c.familia === f), 'melhor ' + f);
   poe(l.find(c => c.gatilho && !c.supoe), 'melhor com gatilho'); poe(l.find(c => c.encadeada.length && !ids.has(c.gema + '|' + (c.gatilho || ''))), 'melhor com peças que só rendem juntas');
   for (const c of l) if (sai.length < k && sai.filter(x => x.gema === c.gema).length < 2) poe(c, 'entre as maiores');
   for (const c of l) if (!sai.some(x => x.gema === c.gema && x.gatilho === c.gatilho)) cortes.push({ nome: nomeDe(c), estimado: c.estimado, motivo: 'abaixo das finalistas no contexto da busca' });
-  return { specs: sai, cortes: cortes.slice(0, 60), total: l.length };
+  return { specs: sai, cortes: [...naoRepete, ...cortes.slice(0, 60)], total: l.length, naoRepete: naoRepete.length };
 }
 module.exports = { partidas, finalistas, familia, COTAS, SUPOE, nomeDe, fila, RAIZ, ler, gravar, rodar };
 

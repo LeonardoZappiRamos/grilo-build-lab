@@ -18,6 +18,17 @@ const fin = D.finalistas([...Array.from({ length: 12 }, (_, i) => f('M' + i, 'Sp
 teste('finalistas guardam ataque, magia e lacaio', ['Golpe', 'Lacaio', 'M0'].every(g => fin.specs.some(s => s.gema === g)) && fin.specs.length === 8, fin.specs.map(s => s.gema));
 teste('finalistas guardam a combinação que só rende junta', fin.specs.some(s => s.gema === 'Liga'));
 teste('gatilho com frequência suposta sai marcado', fin.specs.filter(s => s.gatilho === 'Cast on Dodge').every(s => s.supoe));
+const torto = D.finalistas([f('Falsa', 'Spell', [m(9e6, { conferido: 7000 })]), f('Certa', 'Spell', [m(10, { conferido: 10 })])]);
+teste('número que a conferência não repete não vira finalista, e fica registrado', torto.specs.length === 1 && torto.specs[0].gema === 'Certa' && torto.naoRepete === 1);
+// Regressão com o Path of Building: habilidade concedida pela arma (a Bone Blast perdia o grupo de gemas quando a busca trocava a arma, e saía com um número que não existia)
+const { spawnSync } = require('child_process'), { LUAJIT } = require('../otimizador/lista.js'), tmp = path.join(__dirname, 'ficha', 'tmp-limpeza');
+const spec = { partidas: [{ gema: 'Bone Blast', id: null, arma: 'wand', suportes: ['Considered Casting', 'Extraction'] }] }, etapa = JSON.parse(fs.readFileSync(path.join(R, 'otimizador/etapaA.json'), 'utf8'));
+const acha = o => { if (!o || typeof o !== 'object') return null; if (o.gema === 'Bone Blast' && o.id && o.arma === 'wand') return o; for (const k in o) { const r = acha(o[k]); if (r) return r; } return null; }, bb = acha(etapa);
+if (bb) { spec.partidas[0].id = bb.id; spec.partidas[0].suportes = bb.suportes || spec.partidas[0].suportes; }
+try { fs.writeFileSync(tmp + '-s.json', JSON.stringify(spec)); fs.writeFileSync(tmp + '-c.json', JSON.stringify({ gatilhos: [], incertos: [] }));
+  const r = spawnSync(LUAJIT, ['grilo-via2.lua', 'combinar', 'limpeza', 'Sorceress', 'Stormweaver', '../testes/ficha/tmp-limpeza-s.json', '../testes/ficha/tmp-limpeza-c.json', '../testes/ficha/tmp-limpeza-r.json', 'Bone Blast'], { cwd: path.join(R, 'pob'), encoding: 'utf8', windowsHide: true, timeout: 170000 });
+  const s = fs.existsSync(tmp + '-r.json') ? JSON.parse(fs.readFileSync(tmp + '-r.json', 'utf8')) : null; teste('vestir e tirar cada peça devolve o mesmo dano', s && s.testadas > 100 && s.base > 0 && s.sujas.length === 0, s ? s.sujas : (r.stderr || r.stdout || '').slice(-300));
+} finally { for (const x of ['s', 'c', 'r']) fs.rmSync(`${tmp}-${x}.json`, { force: true }); }
 // luta
 const base = { velocidade: 4, custo: 50, danoPorUso: 100, mana: 500, manaPorSegundo: 0, frasco: {} }, seca = L.simular(base), cheia = L.simular({ ...base, custo: 0 });
 teste('sem custo, o dano é o mesmo em 3 e em 60 s', Math.abs(cheia[3].dps - 400) < 1 && Math.abs(cheia[60].dps - 400) < 1);

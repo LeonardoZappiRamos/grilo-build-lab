@@ -50,12 +50,15 @@ local function copia(m) return { itens = { unpack(m.itens) }, nos = { unpack(m.n
 local raros = {} -- o raro que estava em cada espaço, para devolver
 local ligados = {} -- pontos ligados por esta busca
 local lin -- suporte de linhagem encaixado
+local daArma -- habilidade concedida pela arma: trocar a arma apaga o grupo de gemas, e ele precisa ser montado de novo
 local function vestir(m)
   for id, n in pairs(ligados) do n.alloc = false build.spec.allocNodes[id] = nil ligados[id] = nil end
   for _, n in ipairs(m.nos) do n.no.alloc = true build.spec.allocNodes[n.id] = n.no ligados[n.id] = n.no end
   local it = {} for _, u in ipairs(m.itens) do local s = I.vaga(it, u) if s then it[s] = I.pino(u, s) end end
   for s, id in pairs(raros) do if not it[s] and build.itemsTab.slots[s].selItemId ~= id then build.itemsTab.slots[s]:SetSelItemId(id) end end
   for s, u in pairs(it) do if not raros[s] then raros[s] = build.itemsTab.slots[s].selItemId end X.equipar({ { slot = s, raw = u.raw } }) end
+  local w = build.itemsTab.slots["Weapon 1"].selItemId
+  if daArma and daArma.arma ~= w then daArma.arma = w lin = nil I.P(nil, true) X.montar1(daArma.gema, daArma.suportes) X.melhorParte() end
   local gl = X.grupo().gemList if lin then for k = #gl, 1, -1 do if gl[k] == lin then table.remove(gl, k) end end lin = nil end
   if m.linhagem then local g = X.gemaPorNome(m.linhagem) lin = X.instancia(g, g.naturalMaxLevel or 1, 0) gl[#gl + 1] = lin end
   local p = P() if not (p and p.gatilho == m.gatilho and p.disparada == m.disparada) then local q = p or {} q.itens = nil I.P(p, true) I.porPacote(m.gatilho, m.disparada) end
@@ -134,15 +137,16 @@ local function subir(comeco, pool, fundo, soItens, anota)
         if mexe then INERTE[ps.peca] = false elseif INERTE[ps.peca] == nil then INERTE[ps.peca] = true end end end
     end end
     local f nivel, f = escolher(l, vistos) frentes[prof] = { testadas = #l, frente = f, seguem = #nivel }
-    for _, m in ipairs(l) do if #todos < 40 or m.r.total > todos[#todos].r.total then local id, ja = identidade(m), false for _, t in ipairs(todos) do if t.id == id then ja = true break end end
-      if not ja then m.id = id todos[#todos + 1] = m table.sort(todos, function(a, b) return a.r.total > b.r.total end) if #todos > 40 then todos[#todos] = nil end end end end
+    for _, m in ipairs(l) do if #todos < 80 or m.r.total > todos[#todos].r.total then local id, ja = identidade(m), false for _, t in ipairs(todos) do if t.id == id then ja = true break end end
+      if not ja then m.id = id todos[#todos + 1] = m table.sort(todos, function(a, b) return a.r.total > b.r.total end) if #todos > 80 then todos[#todos] = nil end end end end
     if #nivel == 0 then break end
   end
   return todos, frentes
 end
 local function abrir(classe, asc, e) -- palco limpo para uma habilidade
   I.P(nil, true) raros, ligados, lin = {}, {}, nil
-  I.palco(classe, asc, e.arma, data.gems[e.id], e.suportes)
+  I.palco(classe, asc, e.arma, data.gems[e.id], e.suportes) daArma = nil
+  local g = data.gems[e.id] if g.grantedEffect.fromItem then local s = {} for _, n in ipairs(e.suportes or {}) do s[#s + 1] = X.gemaPorNome(n) end daArma = { gema = g, suportes = s, arma = build.itemsTab.slots["Weapon 1"].selItemId } end
   return { itens = {}, nos = {}, passos = {} }
 end
 -- 1ª etapa: toda habilidade com toda arma, uma peça de cada vez. Guarda a melhor de cada tipo para escolher as partidas.
@@ -178,8 +182,13 @@ function M.explorar(classe, asc, arqS, arqC, saida, parte)
       vestir(m) local solo = medida(I.calcular(nil), m)
       local melhores, frentes = subir(comeco, pool, 4)
       -- encadeamento: tira uma peça de cada vez, e mede cada uma sozinha. Peça que sozinha perde e no conjunto ganha é dependência de verdade.
+      -- conferidas: as quatro maiores, mais a melhor com ponto que muda regra e a melhor com outro gatilho
+      local ver = { unpack(melhores, 1, 4) } local function mais(f) for q = 5, #melhores do if f(melhores[q]) then ver[#ver + 1] = melhores[q] return end end end
+      local function algum(f) for q = 1, min(4, #melhores) do if f(melhores[q]) then return true end end end
+      local comPonto = function(x) return #x.nos > 0 end local outro = function(x) return x.gatilho ~= melhores[1].gatilho end
+      if not algum(comPonto) then mais(comPonto) end if #melhores > 0 and not algum(outro) then mais(outro) end
       local top = {}
-      for q = 1, min(6, #melhores) do local x = melhores[q] local f = ficha(x) f.dependencias = {}
+      for q = 1, #ver do local x = ver[q] local f = ficha(x) f.dependencias = {}
         local function sem(tira) local c = copia(x) tira(c) vestir(c) contas = contas + 1 return medida(I.calcular(nil), c).total end
         local function so(poe) local c = copia(m) poe(c) vestir(c) contas = contas + 1 return medida(I.calcular(nil), c).total end
         local function anota(nome, a, b) f.dependencias[#f.dependencias + 1] = { peca = nome, semEla = a / x.r.total, sozinha = solo.total > 0 and b / solo.total or nil, encadeada = b < solo.total * 1.005 and a < x.r.total * 0.97 or nil } end
@@ -217,9 +226,21 @@ function M.exaustivo(classe, asc, arqS, arqC, saida, qual, quantas)
   X.gravar(saida, { gema = s.gema, arma = s.arma, gatilho = m.gatilho, pecas = #tudo, exaustiva = { combinacoes = n, segundos = tE, melhor = ficha(lista[1]) }, etapas = { contas = cB, segundos = tB, melhor = ficha(achou[1]), conferido = real }, perda = 1 - real / lista[1].r.total, posicao = posto + 1 })
 end
 
+-- Prova de limpeza: veste cada peça, tira, e o resultado tem de voltar ao mesmo número. Peça que deixa resto no estado estraga todas as contas seguintes.
+function M.limpeza(classe, asc, arqS, arqC, saida, gema)
+  local C, r = X.ler(arqC), { sujas = {}, testadas = 0 } local s for _, x in ipairs(X.ler(arqS).partidas) do if x.gema == gema then s = x break end end
+  local m = abrir(classe, asc, s) local pool = piscina(s, C) vestir(m) local base = medida(I.calcular(nil), m).total r.base = base r.gema = gema
+  local function prova(nome, c) local ok, e = pcall(vestir, c) local com = ok and medida(I.calcular(nil), c).total vestir(m) local v = medida(I.calcular(nil), m).total r.testadas = r.testadas + 1 if not ok or math.abs(v - base) > 0.002 * base then r.sujas[#r.sujas + 1] = { peca = nome, com = com, depois = v, erro = not ok and tostring(e) or nil } base = v end end
+  for _, u in ipairs(pool.itens) do local c = copia(m) c.itens = { u } prova(u.slot .. " " .. u.nome, c) end
+  for _, n in ipairs(pool.linhagens) do local c = copia(m) c.linhagem = n prova(n, c) end
+  for _, g in ipairs(pool.gatilhos) do if g.magias[1] then local c = copia(m) c.gatilho, c.disparada = g.gatilho, g.magias[1] prova(g.gatilho, c) end end
+  X.gravar(saida, r)
+end
+
 ---------------------------------------------------------------- joias: raras em todo encaixe e a única que solta pontos da árvore
 local function soquetes() local l = {} for id, n in pairs(build.spec.nodes) do if n.type == "Socket" and build.itemsTab.sockets[id] and not n.ascendancyName then l[#l + 1] = n end end table.sort(l, function(a, b) if (a.pathDist or 99) ~= (b.pathDist or 99) then return (a.pathDist or 99) < (b.pathDist or 99) end return a.id < b.id end) return l end
 local function porNoEncaixe(id, raw) local it = new("Item"):Item(raw) if not it.base then return nil end it:BuildModList() build.itemsTab:AddItem(it, true) build.itemsTab.sockets[id]:SetSelItemId(it.id) return it end
+M.porNoEncaixe = porNoEncaixe
 function M.porJoias()
   local s = soquetes() if #s == 0 then return nil end
   local r = { raras = {}, unicas = {} }
