@@ -1,6 +1,6 @@
 # Segunda via de descoberta: piloto da Stormweaver
 
-26/12/2026. Branch `mercado-e-migracao`, só no computador. Nada publicado, nenhum recálculo geral. Todo dano é por segundo, contra chefe, estimado pelo Path of Building. Nada foi testado em jogo.
+26/12/2026. Branch `mercado-e-migracao`, código no commit `4197b47`, só no computador (o GitHub ainda está em `d33dd48`). Nada publicado, nenhum recálculo geral. Todo dano é por segundo, contra chefe, estimado pelo Path of Building. Nada foi testado em jogo.
 
 ## 1. Veredito
 

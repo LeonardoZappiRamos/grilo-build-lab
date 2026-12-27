@@ -103,6 +103,10 @@ Conferido em 22 de dezembro de 2026, relendo as mensagens desde 18 de dezembro. 
 - Não recalcular tudo antes de o dono aprovar o piloto.
 - Com o jogo ou a live abertos, cálculo pesado roda em prioridade baixa e só com memória sobrando. Ainda sem teste próprio.
 
+## Regra de entrega
+
+- Todo trabalho terminado sai com o arquivo da auditoria anexado na conversa e a frase "Está aqui o arquivo da auditoria", além do texto colado. Sem o dono pedir. Regra de atendimento: não tem teste automático.
+
 ## O que não dá para prometer
 
 - O Path of Building não calcula Squire e Impale. Nesses casos o app tem que avisar, não inventar número.
