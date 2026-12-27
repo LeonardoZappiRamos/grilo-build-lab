@@ -36,6 +36,11 @@ teste('dez usos de mana: rajada cheia em 3 s, um sexto em 60 s', seca[3].dps > 3
 teste('frasco de mana devolve ataque', L.simular({ ...base, frasco: { mana: 300, dura: 3, usos: 5 } })[60].dps > seca[60].dps * 2);
 const g = { fontes: [{ porUso: 1, energia: 100 }], custo: 200, maximo: 200, dano: 1000 }, com = L.simular({ ...base, custo: 0, manaPorSegundo: 10, gatilho: { ...g, custoMana: 100 } }), sem = L.simular({ ...base, custo: 0, manaPorSegundo: 10, gatilho: g });
 teste('magia disparada que paga mana dispara menos na luta longa', com[60].disparosPorSegundo < sem[60].disparosPorSegundo * 0.3 && sem[60].disparosPorSegundo > 1.9, [com[60].disparosPorSegundo, sem[60].disparosPorSegundo]);
+const { conferir } = require('../otimizador/conferir-v3.js'), boa = JSON.parse(fs.readFileSync(path.join(__dirname, 'ficha/migra-base.json'), 'utf8'));
+teste('conferidor aceita a build certa', conferir(boa, 'Sorceress').erro.length === 0, conferir(boa, 'Sorceress').erro);
+teste('conferidor acha ponto solto', /soltos/.test(conferir({ ...boa, principal: boa.principal.slice(12) }, 'Sorceress').erro.join()));
+teste('conferidor acha começo de outra classe', /soltos/.test(conferir(boa, 'Warrior').erro.join()));
+teste('conferidor acha cajado com foco', /duas mãos/.test(conferir({ ...boa, itens: [{ slot: 'Weapon 1', base: 'Reaping Staff' }, { slot: 'Weapon 2', base: 'Tasalian Focus' }] }, 'Sorceress').erro.join()));
 const Av = require('../otimizador/avaliar.js'), lenta = Av.fichaDeLuta({ velocidade: 0.5, custo: 0, habilidade: 1000, rajada: 1000, mana: 100, manaPorSegundo: 1, frasco: {} }), lr = L.simular(lenta);
 teste('habilidade carregada não bate no instante zero', lr[3].dps <= 1000 && lr[60].dps > 900, [lr[3].dps, lr[60].dps]);
 const cand = (rajada, longo, limpa, ehp) => ({ rajada, sustentado: { 60: longo }, limpeza: { dps: limpa }, sobrevivencia: { ehp }, mobilidade: { velocidade: 1 } });
