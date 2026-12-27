@@ -34,6 +34,7 @@ const joia = linhas => item(71, 'Ring 2', ['Anel de teste', 'Ruby Ring', 'Item L
   teste('peça sem base parecida é declarada perdida', sumido && sumido.pecasBase && sumido.pecasBase.perdidas.length === 1 && Cob.leitura(sumido)[0].grave, sumido && sumido.pecasBase);
   const af = jv && jv.afinidades && jv.afinidades[0];
   teste('Affinity conta as peças com a etiqueta', af && af.etiqueta === 'life' && af.pecas >= 1, jv && jv.afinidades);
+  teste('Affinity contada não aparece como linha sem conta', jv && !(jv.naoMede || []).some(x => (x.linhas || []).some(l => /Affinity/.test(l))), jv && jv.naoMede);
   teste('Affinity soma o mesmo que a linha escrita', af && a(jv).vida === a(jt).vida && a(jv).vida > a(b).vida, [a(jv).vida, a(jt).vida, a(b).vida]);
   teste('sem peça da etiqueta a Affinity vale zero', jt2 && a(jt2).vida === a(b).vida && (jt2.afinidades || [{ pecas: 0 }])[0].pecas === 0, jt2 && jt2.afinidades);
   teste('as 97 Affinities têm todos os degraus', Object.keys(A.lista).length === 97 && Object.entries(A.lista).every(([k, v]) => v.efeitos.length === { L: 3, M: 5, G: 7 }[k[0]]));

@@ -220,7 +220,8 @@ end
 -- Retrato do personagem: quem é, o que usa e quanto rende hoje.
 -- Linhas que o Path of Building não entende (em itens, joias e árvore): o cálculo ignora, então a pessoa precisa saber.
 local SEM_PESO = { "^Bonded:", "Destroys all Augment Sockets", "Experience gain", "additional Crafted Modifier", "^You discovered", "^You infiltrated", "Light Radius", "Rarity of Items" } -- não muda dano nem defesa
-local function ignorada(l) if l:find("Impale") and X.IMPALE.ligado then return false end for _, t in ipairs(SEM_PESO) do if l:find(t) then return false end end return not X.traduzida(l) end
+-- Affinity é contada à parte (grilo-afinidades.lua), e o que falta dela aparece no aviso de leitura.
+local function ignorada(l) if X.AFIN and X.AFIN.lista[l:match("Grants (%a+ %a+ Affinity)") or ""] then return false end if l:find("Impale") and X.IMPALE.ligado then return false end for _, t in ipairs(SEM_PESO) do if l:find(t) then return false end end return not X.traduzida(l) end
 local function naoMede()
   local out = {}
   local function doItem(it, slot)
