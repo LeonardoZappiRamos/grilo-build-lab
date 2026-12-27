@@ -113,6 +113,10 @@ Conferido em 22 de dezembro de 2026, relendo as mensagens desde 18 de dezembro. 
 - Migração entre duas builds quaisquer sem desligar nada: peças que só funcionam juntas são compradas antes da troca. Astramentis é a regressão. Teste: `testar-migrar-v3.js`.
 - Três opções por espaço com preço público, sem inventar vendedor. Teste: `testar-exploracao.js`.
 - Correção de uma gema fecha só os guias que usam aquela gema. Teste: `testar-validade.js`.
+- O dano de uma habilidade de várias partes com gatilho tem de fechar: a magia disparada nunca multiplica a principal. Teste: `testar-exploracao.js`.
+- O efeito da magia disparada (Exposure, Decay) conta só pelo tempo que fica no alvo, e a ficha diz quanto o gatilho acrescenta. Teste: `testar-exploracao.js`.
+- Build que não tem atributo para vestir o próprio equipamento não disputa e sai marcada. Teste: `testar-exploracao.js`.
+- Migração recusada mostra quanto o dano e a defesa mudam, para o jogador decidir. Teste: `testar-migrar-v3.js`.
 
 ## Regra de entrega
 
