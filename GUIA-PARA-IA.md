@@ -151,6 +151,13 @@ Depois de mudar `servidor.mjs`, `ninja.mjs` ou `montar-guias.js`, reinicie o ser
 - Item que gera energia só aparece se a magia disparada não tiver recarga própria. Compare energia por segundo, não o dano.
 - A montagem escolhe um passo de cada vez e pode parar num caminho pior. Todo pacote precisa das duas largadas (`foco: "disparo"` na especificação) antes de qualquer conclusão.
 
+## Descoberta em etapas (V3)
+
+- Condução em `otimizador/descobrir.js`, contas em `pob/grilo-v3.lua` e `pob/grilo-caminho.lua`. Exemplo: `node otimizador/descobrir.js Warrior Titan V3-Titan busca 10`, depois `montar` e `combate`. Repetir o comando continua de onde parou. Antes de tudo, uma vez só: `node otimizador/descobrir.js x x kits kits 10`.
+- `otimizador/pilotos.js` roda as seis ascensões em esteira, `avaliar.js` simula as lutas, `plano.js` faz começo, progressão, migração e orçamento, `conferir-v3.js` confere cada build sem o Path of Building e `relatorio-v3.js` junta tudo.
+- Peça que a busca veste tem de sair sem deixar resto (`limpeza`). Habilidade concedida pela arma perde o grupo de gemas quando a arma muda: `vestir` refaz o grupo.
+- Resultados ficam em `otimizador/combina/`, fora do Git. O ponto de retomada é `docs/continuidade-v3.md`.
+
 ## Armadilhas que já custaram caro
 
 1. Se a mesma habilidade ganha em quase toda ascensão, investigue. Pode ser conta errada nossa, falha do Path of Building ou desequilíbrio do próprio jogo. Não é erro por si só: se for do jogo, o resultado fica e o app explica por quê. Nunca troque uma habilidade só para parecer variado. O `testes/testar-habilidades.js` mostra isso como aviso, não como falha.

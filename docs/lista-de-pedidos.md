@@ -103,6 +103,17 @@ Conferido em 22 de dezembro de 2026, relendo as mensagens desde 18 de dezembro. 
 - Não recalcular tudo antes de o dono aprovar o piloto.
 - Com o jogo ou a live abertos, cálculo pesado roda em prioridade baixa e só com memória sobrando. Ainda sem teste próprio.
 
+## Motor de descoberta V3
+
+- Energia do gatilho com reembolso, sobra perdida, recarga e frequência de cada estado, conferida por simulação independente. Teste: `testar-energia.js`.
+- Dano sustentado separado da rajada, em lutas de 3, 10, 30 e 60 segundos. Teste: `testar-exploracao.js`.
+- Sem níveis fictícios de amuleto e sem corte fixo de 25% de energia. Testes: `testar-exploracao.js` e `testar-descobrir.js`.
+- Ataque, magia, lacaio, cada arma e cada gatilho têm vaga garantida na exploração, e nenhum corte some calado. Teste: `testar-exploracao.js`.
+- O número da busca só vale depois de conferido com as peças vestidas. Teste: `testar-exploracao.js`.
+- Migração entre duas builds quaisquer sem desligar nada: peças que só funcionam juntas são compradas antes da troca. Astramentis é a regressão. Teste: `testar-migrar-v3.js`.
+- Três opções por espaço com preço público, sem inventar vendedor. Teste: `testar-exploracao.js`.
+- Correção de uma gema fecha só os guias que usam aquela gema. Teste: `testar-validade.js`.
+
 ## Regra de entrega
 
 - Todo trabalho terminado sai com o arquivo da auditoria anexado na conversa e a frase "Está aqui o arquivo da auditoria", além do texto colado. Sem o dono pedir. Regra de atendimento: não tem teste automático.

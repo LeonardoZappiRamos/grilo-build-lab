@@ -126,7 +126,11 @@ function M.orcamento(classe, asc, arq, arqPrecos, saida, arqAlvo)
       for _, u in ipairs(uni) do local volta = ocupa[u.slot] and ocupa[u.slot].preco or 0 if u.preco + gasto - volta <= lim and not (ocupa[u.slot] and ocupa[u.slot].nome == u.nome) then local rep = false for s, c in pairs(ocupa) do if c.nome == u.nome then rep = true end end
         if not rep then local ok, o = pcall(I.calcular, { repSlotName = u.slot, repItem = u.item }) if ok then local g = I.nota(o) - n0 if g > 0.01 then l[#l + 1] = { u = u, g = g / (1 + max(0, u.preco - volta) / max(1, min(lim, 1000))), puro = g } end end end end end
       table.sort(l, function(a, b) if a.g ~= b.g then return a.g > b.g end return a.u.nome < b.u.nome end)
-      for k = 1, min(8, #l) do local u = l[k].u local antes = ocupa[u.slot] X.equipar({ { slot = u.slot, raw = u.item.raw } }) I.reconstruir() acerta() local p = foto()
+      -- confere os que mais rendem pelo preço e, depois, os que mais rendem sem olhar preço: senão a peça cara e forte nunca é nem testada
+      local fila, visto = {}, {} for k = 1, min(8, #l) do if lim < 1e9 then fila[#fila + 1] = l[k] visto[l[k]] = true end end
+      table.sort(l, function(a, b) if a.puro ~= b.puro then return a.puro > b.puro end return a.u.nome < b.u.nome end)
+      for k = 1, min(8, #l) do if not visto[l[k]] then fila[#fila + 1] = l[k] end end
+      for k = 1, #fila do local u = fila[k].u local antes = ocupa[u.slot] X.equipar({ { slot = u.slot, raw = u.item.raw } }) I.reconstruir() acerta() local p = foto()
         if #motivos(p, f) == 0 and p.nota > f.nota + 0.01 and p.ehp >= 0.8 * f.ehp then
           gasto = gasto + u.preco - (antes and antes.preco or 0) ocupa[u.slot] = u
           comprados[#comprados + 1] = { orcamento = lim, slot = u.slot, nome = u.nome, base = u.item.baseName, preco = u.preco, sai = antes and antes.nome or it0[u.slot].nome, linhas = u.linhas, dano = 100 * (p.dps / f.dps - 1), defesa = 100 * (p.ehp / f.ehp - 1), atributos = { Str = p.atr.Str - f.atr.Str, Dex = p.atr.Dex - f.atr.Dex, Int = p.atr.Int - f.atr.Int }, res = { p.res[1] - f.res[1], p.res[2] - f.res[2], p.res[3] - f.res[3], p.res[4] - f.res[4] }, espirito = p.espiritoLivre - f.espiritoLivre }
