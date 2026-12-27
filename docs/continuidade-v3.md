@@ -24,3 +24,15 @@ Regras da busca congeladas no commit 9877ea8. Depois dele só houve conserto na 
 
 ## Hipóteses em aberto
 - Magia disparada paga mana? A conta usa a versão cautelosa (paga). Nenhuma fonte lida prova.
+
+## Atualização 27/12, 06:10
+
+- Prontas: Stormweaver (plano refeito), Master at Arms, Lich (a montagem 5 avançada foi refeita). Em curso: Titan, Invoker, Deadeye.
+- **Efeito da magia disparada** (Exposure, Decay): conta só pelo tempo que cobre (`M.cobertura` em `pob/grilo-v3.lua`). Muda menos de 0,2% nas prontas. O campo `vale` diz quanto o gatilho acrescenta: 0,2% a 1,9% nas avançadas, 8,8% na Spear of Solaris da Stormweaver.
+- **Armadilha:** nunca chamar `X.ligar.zerar()` sem `build.configTab:BuildModList()` antes. Os estados entram repetidos (Wither 5 vira 15).
+- **Build sem atributo não disputa** (`ordenar` em `otimizador/avaliar.js`). Cinco entradas em 48 builds: Stormweaver 1 e 8, Master at Arms 1 e 4, Lich 6.
+- **Conferidor:** opção de cultura e Weapon Mastery da Master at Arms são pontos grátis.
+- **Montagem presa em ótimo local:** Hammer of the Gods com Fire Spell on Hit deu 333 mil (Master at Arms) e 320 mil (Lich); a mesma habilidade com Thundergod's Wrath deu 2,0 e 2,1 milhões. Falha conhecida, sem conserto.
+- **Flameblast da Lich conferida à mão:** golpe 3.542.844 × 0,5047 = 1,79 mi; Ignite 3,13 mi; Poison 5,85 mi (um acúmulo); soma 10,77 mi, igual ao motor.
+- **Bone Blast + Elemental Invocation com joias:** motor 1.510.157; 3 s 1.443.155; 10 s 1.496.473; 30 s 1.502.956; 60 s 1.489.019; o gatilho rende perto de 1%.
+- Testar mudança no motor só na cópia `../sonda` (script `../ljs.sh`): as faixas leem os arquivos de `pob/` enquanto rodam.
