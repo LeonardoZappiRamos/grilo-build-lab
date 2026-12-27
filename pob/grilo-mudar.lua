@@ -401,7 +401,7 @@ local function entregar(arq, obj) X.gravar(arq .. ".tmp", obj) os.rename(arq .. 
 -- Uma tentativa de trocar pontos da árvore, na build como o processo principal a deixou.
 function M.refino(pedido, saida)
   local e = X.ler(pedido.refino)
-  loadBuildFromXML(e.xml, "personagem") X.travas(build.spec)
+  loadBuildFromXML(e.xml, "personagem") X.AFIN = assert(loadfile("grilo-afinidades.lua"))()(build.calcsTab.calcs, X.ler("../dados/afinidades.json")) X.travas(build.spec)
   X.nivelFim(build.characterLevel) X.danoPrimeiro() if e.vida1 then X.vida1(true) end
   build.mainSocketGroup = e.grupo
   local cfg = build.configTab.input for k in pairs(cfg) do cfg[k] = nil end for k, v in pairs(e.cfg) do cfg[k] = v end
