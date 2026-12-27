@@ -22,6 +22,12 @@ do -- quem já tinha falta hoje: igual ou menor passa, maior não, e Força não
 end
 do montar(false) contas = 0 local h = novo(calc(T)).guarda() teste("com um conjunto só não gasta conta", h({ repItem = "soI" }) == true and contas == 0) end
 do montar(true) local C = novo(calc(T)) teste("inteiro: hoje sim, soI não, falha não", C.inteiro(C.falta(nil)) and not C.inteiro(C.falta({ repItem = "soI" })) and not C.inteiro(C.falta({ repItem = "quebra" }))) end
+do -- a habilidade da frente não existe no conjunto II (esqueletos presos ao I): a conta sai a partir de outra que ele usa, e a escolha de quem está na frente volta ao que era
+  montar(true) build.mainSocketGroup = 1 build.skillsTab = { socketGroupList = { { displaySkillList = { 1 }, set2 = false }, { displaySkillList = { 1 }, enabled = false }, { displaySkillList = { 1 } } } }
+  local function conta(ov) if (ov or {}).weaponSet == 2 and build.mainSocketGroup ~= 3 then error("sem lacaio") end return s(1, 1, 5, (ov or {}).weaponSet == 2 and 9 or 5) end
+  local C = novo(conta) local o = C.conta(nil, 2) teste("conjunto sem a habilidade da frente tem conta", o and o.Dex == 9 and build.mainSocketGroup == 1)
+  build.skillsTab.socketGroupList[3].enabled = false local p, erro = novo(conta).conta(nil, 2) teste("sem nenhuma habilidade no conjunto, declara falha", p == nil and tostring(erro):find("sem lacaio") and build.mainSocketGroup == 1)
+end
 -- quem recomenda troca tem de chamar a conferência
 for _, f in ipairs({ "joias", "alcance", "planos", "apice", "mudar", "migrar" }) do local a = io.open("grilo-" .. f .. ".lua", "rb") local t = a:read("*a") a:close() teste("grilo-" .. f .. " confere todos os conjuntos", t:find('grilo-conjuntos.lua', 1, true) and (t:find("segura(", 1, true) or t:find("CONJ.inteiro", 1, true)) and true) end
 print("conjuntos: " .. ok .. " ok, " .. falhas .. " falhas") os.exit(falhas > 0 and 1 or 0)

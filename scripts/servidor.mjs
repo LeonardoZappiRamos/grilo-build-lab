@@ -147,7 +147,7 @@ const comCompanheiro = async p => { if (!p || !p.cobertura || !p.cobertura.compa
 // Personagem lido por uma versão antiga do app é lido de novo do mesmo arquivo.
 async function lerPersonagem(id) {
   const saida = join(PERS, id + '.json'), arq = join(PERS, id + '.xml'); let p = await lerJson(saida);
-  if (p && p.v !== 15 && existsSync(arq) && await rodarLua(['grilo-otimizar.lua', 'personagem', arq, saida + '.tmp'], 90e3, p.escolhida) && existsSync(saida + '.tmp')) {
+  if (p && p.v !== 16 && existsSync(arq) && await rodarLua(['grilo-otimizar.lua', 'personagem', arq, saida + '.tmp'], 90e3, p.escolhida) && existsSync(saida + '.tmp')) {
     p = { ...await lerJson(saida + '.tmp'), id, nome: p.nome, liga: p.liga, ...(p.veioDe ? { veioDe: p.veioDe } : {}), ...(p.escolhida ? { escolhida: p.escolhida } : {}) };
     await rm(saida + '.tmp', { force: true }); await writeFile(saida, JSON.stringify(p));
   }
@@ -165,7 +165,7 @@ const lista = v => Array.isArray(v) ? v : [];
 // Que outra habilidade rende mais ao lado da sua (pob/grilo-parceiras.lua). Serve para o personagem importado e para a build do guia: a do guia vira
 // um personagem e passa pela mesma conta. Um cálculo por vez, para não pesar.
 const parcerias = new Map(); let filaParcerias = Promise.resolve();
-const VERSAO_PARC = 'p3', vista = t => !t ? { estado: 'nao' } : t.estado === 'erro' ? { estado: 'erro', erro: t.erro } : { estado: t.estado, segundos: t.inicio ? Math.round((Date.now() - t.inicio) / 1000) : 0 };
+const VERSAO_PARC = 'p4', vista = t => !t ? { estado: 'nao' } : t.estado === 'erro' ? { estado: 'erro', erro: t.erro } : { estado: t.estado, segundos: t.inicio ? Math.round((Date.now() - t.inicio) / 1000) : 0 };
 async function parceiras(q, calcular) {
   let arq, xml, ped, antes = null;
   if (typeof q.id === 'string') {
@@ -349,7 +349,7 @@ async function validarMudanca(q) {
     if (!c.length) return null;
     m.sec = { arma: q.sec, uso, gema: escolhida, candidatas: c };
   }
-  return { p, m, saida: join(PERS, `${id}-${resumoHash('v33' + JSON.stringify(m) + new Date().toISOString().slice(0, 10)).slice(0, 10)}.json`) };
+  return { p, m, saida: join(PERS, `${id}-${resumoHash('v34' + JSON.stringify(m) + new Date().toISOString().slice(0, 10)).slice(0, 10)}.json`) };
 }
 // Linhas de cada item que dependem de pontos da árvore ou da ascensão: o cálculo não pode tirar.
 const arvoreLida = (() => { let a; return () => { if (!a) { const t = readFileSync(join(RAIZ, 'dados', 'arvore.js'), 'utf8'); a = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); } return a; }; })();

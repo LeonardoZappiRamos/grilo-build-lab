@@ -1413,9 +1413,14 @@
     });
     return h('section', { class: 'painel', id: 'principal' }, h('p', {}, h('label', {}, h('b', {}, 'A habilidade que mata na sua build: '), sel), saida), h('p', {}, h('small', {}, meu.escolhida ? 'Escolhida por você.' : 'O app escolheu pelo dano calculado. Se não é com ela que você joga, troque aqui: itens, árvore e suportes passam a ser feitos para a sua.')));
   }
+  // O que o cálculo não leu do personagem vem antes de qualquer recomendação.
+  function avisoLeitura() {
+    const l = Cobertura.leitura(meu, slotPt); if (!l.length) return null; const grave = l.some(x => x.grave), itens = h('ul', {}, l.map(x => h('li', {}, x.texto)));
+    return h('section', { class: 'painel' + (grave ? ' destaque' : ''), id: 'leitura' }, grave ? [h('p', {}, etiqueta('erro', 'Falta uma peça na conta')), itens] : h('details', {}, h('summary', {}, l.length === 1 ? 'Uma coisa que o cálculo não leu por inteiro' : `${l.length} coisas que o cálculo não leu por inteiro`), itens));
+  }
   function telaLida() {
     const t = telaLidaComAviso(), m = estado.modo === 'melhorar';
-    return [escolherPrincipal(), m && habPrincipal(meu) && !Cobertura.ler(meu).bloqueia ? blocoParceiras({ id: meu.id }, habPrincipal(meu).gema) : null, t];
+    return [avisoLeitura(), escolherPrincipal(), m && habPrincipal(meu) && !Cobertura.ler(meu).bloqueia ? blocoParceiras({ id: meu.id }, habPrincipal(meu).gema) : null, t];
   }
   function telaLidaComAviso() {
     const c = Cobertura.ler(meu), a = Cobertura.aviso(meu); if (!a) return telaLidaBase();

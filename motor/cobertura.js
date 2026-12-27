@@ -23,8 +23,17 @@
     }
     return { tipo: 'aviso', titulo: 'Parte do dano ficou fora', texto: `O cálculo não sabe quanto rende ${juntar(unicos(c.leves.map(x => x.gema)))}. O número principal não inclui essa parte.` };
   }
+  // O que veio no arquivo e o cálculo não leu, ou leu por aproximação. grave = a conta está sem uma peça inteira. slot traduz o nome da posição para a tela.
+  function leitura(p, slot = s => s) {
+    const pb = p && p.pecasBase || {}, r = [], onde = x => x.slot && x.slot !== 'joia' ? slot(x.slot) : 'joia';
+    for (const x of lista(pb.perdidas)) r.push({ grave: true, texto: `${x.nome} (${onde(x)}) ficou fora da conta: o cálculo não conhece ${x.base}. O dano e a defesa daqui estão sem essa peça.` });
+    for (const x of lista(pb.trocadas)) r.push({ grave: false, texto: `${x.nome} (${onde(x)}) é de uma base nova, ${x.base}. Todas as linhas dela contam; só o nível e a defesa da base foram lidos pela ${x.lida}.` });
+    const m = lista(p && p.missoes && p.missoes.semLeitura).length; if (m) r.push({ grave: false, texto: `${m === 1 ? 'Uma recompensa de missão não foi reconhecida' : m + ' recompensas de missão não foram reconhecidas'} e não ${m === 1 ? 'entra' : 'entram'} na conta.` });
+    for (const a of lista(p && p.afinidades)) { const fora = lista(a.linhas).filter(l => !l.conta).map(l => l.texto); if (fora.length) r.push({ grave: false, texto: `${a.nome}: você tem ${a.pecas} ${a.pecas === 1 ? 'peça que conta' : 'peças que contam'} para ela. Fica fora da conta: ${fora.join('; ')}.` }); }
+    return r;
+  }
   // O que se pode pedir com a leitura incompleta: só o que não depende do dano.
   const permite = (p, objetivo) => !ler(p).bloqueia || objetivo === 'defesa';
   const recusa = p => { const a = aviso(p); return `${a ? a.titulo + '. ' : ''}Sem esse número, o app não sabe dizer se uma troca melhora ou piora o seu dano. Use o objetivo "Sobreviver mais".`; };
-  return { ATOR, ESTADO, ler, fontes, aviso, permite, recusa };
+  return { ATOR, ESTADO, ler, fontes, aviso, leitura, permite, recusa };
 });

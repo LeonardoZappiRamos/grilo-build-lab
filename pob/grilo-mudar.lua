@@ -17,10 +17,23 @@ local SLOTS = { "Weapon 1", "Weapon 2", "Helmet", "Body Armour", "Gloves", "Boot
 local M_colheita -- só se sabe quem colhe Impale depois de ler as habilidades
 local function abrir(arq)
   local f = assert(io.open(arq, "rb")) local xml = f:read("*a") f:close()
-  loadBuildFromXML(xml, "personagem") X.travas(build.spec)
+  loadBuildFromXML(xml, "personagem")
+  X.AFIN = assert(loadfile("grilo-afinidades.lua"))()(build.calcsTab.calcs, X.ler("../dados/afinidades.json"))
+  -- peça de base que o simulador não conhece some inteira da conta: ver grilo-pecas.lua
+  local ler = assert(loadfile("grilo-pecas.lua"))()
+  local function existe(id) local it = build.itemsTab.items[id] return it and it.base and true or false end
+  local certo, pecas = ler(xml, existe, data.itemBases)
+  if certo then xml = certo loadBuildFromXML(xml, "personagem") local _, sobra = ler(xml, existe, data.itemBases) for _, p in ipairs(sobra.perdidas) do pecas.perdidas[#pecas.perdidas + 1] = p end end
+  X.PECAS = (#pecas.trocadas > 0 or #pecas.perdidas > 0) and pecas or nil
+  X.travas(build.spec)
+  local ok, r = pcall(function() return assert(loadfile("grilo-missoes.lua"))()(xml, X.ler("../dados/missoes-arvore.json"), build.configTab.input) end)
+  X.MISSOES = ok and r or nil if not ok then log("missões não lidas", r) end
+  if X.MISSOES then build.configTab:BuildModList() end
   reconstruir()
   M_colheita()
 end
+-- As Affinities em uso hoje, com quantas peças contam e o que ficou sem conta.
+function X.afinidades() local env = build.calcsTab.mainEnv local l = X.AFIN and env and env.player and X.AFIN.usa(env.player.itemList) or {} return #l > 0 and l or nil end
 -- Quem executa cada habilidade, o que se sabe do dano dela e os requisitos por conjunto: regras em grilo-atores.lua.
 local ATORES = assert(loadfile("grilo-atores.lua"))()
 -- O Impale só vira dano quando um golpe de ATAQUE o tira do alvo, e quem crava não tira. Sem ninguém que faça isso na build, a estimativa do app contaria
@@ -296,7 +309,7 @@ function M.personagem(arq, saida)
   local pts, ptsAsc = pontosComuns()
   local certoR, rot = pcall(function() return assert(loadfile("grilo-rotacao.lua"))(X, { itemNoSlot = itemNoSlot }).medir() end) if not certoR then log("parried", tostring(rot)) rot = nil end
   local certoE, eco = pcall(function() return assert(loadfile("grilo-rotacao.lua"))(X, { itemNoSlot = itemNoSlot }).eco() end) if not certoE then log("eco", tostring(eco)) eco = nil end
-  X.gravar(saida, { v = 15, porque = porque, cobertura = cobertura, pecasSemAtributo = M.pecasSemAtributo, suportesSemAtributo = M.suportesSemAtributo, eco = eco, estimado = estimado, desligadas = desl, parried = rot, atributos = atributosDasPecas(build.calcsTab.mainOutput), naoMede = naoMede(), itens2 = itens2, joias = joias, classe = build.spec.curClassName, ascensao = build.spec.curAscendClassName, nivel = build.characterLevel, atual = resumo(build.calcsTab.mainOutput),
+  X.gravar(saida, { v = 16, missoes = X.MISSOES, pecasBase = X.PECAS, afinidades = X.afinidades(), porque = porque, cobertura = cobertura, pecasSemAtributo = M.pecasSemAtributo, suportesSemAtributo = M.suportesSemAtributo, eco = eco, estimado = estimado, desligadas = desl, parried = rot, atributos = atributosDasPecas(build.calcsTab.mainOutput), naoMede = naoMede(), itens2 = itens2, joias = joias, classe = build.spec.curClassName, ascensao = build.spec.curAscendClassName, nivel = build.characterLevel, atual = resumo(build.calcsTab.mainOutput),
     arma = armaDoItem(itemNoSlot("Weapon 1")), habilidades = habs, impale = impale, itens = itens, nos = comum, ascensaoNos = asc, pontos = pts, pontosAsc = ptsAsc })
 end
 
@@ -437,7 +450,8 @@ function M.estados()
   local env, l = build.calcsTab and build.calcsTab.mainEnv, {}
   local function tem(k) return env and env.modDB and env.modDB:Flag(nil, k) and true or false end
   local regras = { ignora = tem("IgnoreAttributeRequirements"), maior = tem("GemAttributeRequirementsSatisfiedByHighestAttribute"), forca = tem("StrengthSatisfiesMeleeWeaponsAndSkills") }
-  for _, n in ipairs(sets) do local ok, o = pcall(calcular, { weaponSet = n }) if ok and o then l[#l + 1] = { conjunto = n, o = o, regras = regras } else log("conjunto sem conta", n, tostring(o)) end end
+  local C = assert(loadfile("grilo-conjuntos.lua"))()(calcular)
+  for _, n in ipairs(sets) do local o, erro = C.conta(nil, n) if o then l[#l + 1] = { conjunto = n, o = o, regras = regras } else log("conjunto sem conta", n, tostring(erro)) end end
   return l, env
 end
 -- Gema que não cumpre todos os requisitos ao mesmo tempo em nenhum conjunto em que pode ser usada está desligada no jogo, mas o Path of Building continua contando

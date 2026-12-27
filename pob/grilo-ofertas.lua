@@ -33,13 +33,13 @@ local function conjuntos()
   end
   return t
 end
-local function com(ov, set) local t = {} for k, v in pairs(ov or {}) do t[k] = v end t.weaponSet = set return t end
+local CONJ = assert(loadfile("grilo-conjuntos.lua"))()(calcular)
 -- Falta de atributo em cada conjunto de armas (a arma de preparo também tem de continuar ligada).
 local function faltas(ov, sets)
   local r = {}
   for _, n in ipairs(sets) do
-    local ok, o = pcall(calcular, com(ov, n))
-    if ok and o then local f = {} for _, k in ipairs(ATR) do local v = (o["Req" .. k] or 0) - (o[k] or 0) if v > 0.01 then f[k] = math.ceil(v) end end r[tostring(n)] = { falta = f, espirito = num(o.SpiritUnreserved) } end
+    local o = CONJ.conta(ov, n)
+    if o then local f = {} for _, k in ipairs(ATR) do local v = (o["Req" .. k] or 0) - (o[k] or 0) if v > 0.01 then f[k] = math.ceil(v) end end r[tostring(n)] = { falta = f, espirito = num(o.SpiritUnreserved) } end
   end
   return r
 end
