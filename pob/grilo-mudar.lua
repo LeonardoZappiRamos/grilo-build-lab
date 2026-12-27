@@ -666,6 +666,7 @@ function M.mudar(arq, pedido, saida)
   -- 5) itens: troca só o que melhora, com únicos dentro do investimento
   local gasto = 0
   local falta0 = X.faltaAtributos(calcular(nil))
+  local segura = assert(loadfile("grilo-conjuntos.lua"))()(calcular).guarda() -- em todos os conjuntos de armas
   local esp0 = calcular(nil).SpiritUnreserved or 0
   local cands = {}
   do -- a defesa das raras é a que a árvore nova fortalece, não a da classe; testa cada tipo e as misturas
@@ -731,7 +732,7 @@ function M.mudar(arq, pedido, saida)
         if ok and o and X.faltaAtributos(o) <= falta0 + 0.01 and faltaRes(o) <= res0 and ((o.SpiritUnreserved or 0) >= 0 or (o.SpiritUnreserved or 0) >= esp0) then
           local v = nota(o) - n0
           local atual = itemNoSlot(c.slot)
-          if not (mesmaGema and dps(o) < 0.99 * d0) and v > ((mesmaGema and atual and atual.rarity == "UNIQUE") and 0.1 or 0.03) then -- único do jogador pode ter efeito que o número não mostra
+          if not (mesmaGema and dps(o) < 0.99 * d0) and v > ((mesmaGema and atual and atual.rarity == "UNIQUE") and 0.1 or 0.03) and segura({ repSlotName = c.slot, repItem = c.item }) then -- único do jogador pode ter efeito que o número não mostra
             local m = { c = c, v = v, dano = r1(100 * (dps(o) / max(d0, 1) - 1)), defesa = r1(100 * (ehp(o) / max(e0, 1) - 1)) }
             if c.tipo == "raro" or c.preco <= porItem then
               local s = v * (c.tipo == "raro" and 1 or 1 - 0.3 * c.preco / max(porItem, 0.01))
@@ -836,7 +837,7 @@ function M.mudar(arq, pedido, saida)
       local ok, o = pcall(calcular, { repSlotName = s, repItem = c.item })
       if ok and o and X.faltaAtributos(o) <= faltaMax and faltaRes(o) <= resMax and (o.SpiritUnreserved or 0) >= espMin then
         local v = nota(o) - nB
-        if v > 0.03 then l[#l + 1] = { c = c, v = v, preco = c.preco or 0, dano = r1(100 * (dps(o) / max(dB, 1) - 1)), defesa = r1(100 * (ehp(o) / max(eB, 1) - 1)) } end
+        if v > 0.03 and segura({ repSlotName = s, repItem = c.item }) then l[#l + 1] = { c = c, v = v, preco = c.preco or 0, dano = r1(100 * (dps(o) / max(dB, 1) - 1)), defesa = r1(100 * (ehp(o) / max(eB, 1) - 1)) } end
       end
     end end
     table.sort(l, function(a, b) if a.preco ~= b.preco then return a.preco < b.preco end return a.v > b.v end)

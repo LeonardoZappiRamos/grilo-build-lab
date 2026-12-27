@@ -13,6 +13,7 @@ return function(precos)
   local o0 = calcular(nil)
   local n0, d0, e0, f0 = nota(o0), dps(o0), ehp(o0), X.faltaAtributos(o0)
   local res = { hoje = { dps = d0, ehp = e0 }, testadas = 0, joias = {} }
+  local segura = assert(loadfile("grilo-conjuntos.lua"))()(calcular).guarda() -- em todos os conjuntos de armas
   -- o que sai para pagar: ramos inteiros, do que menos rende por ponto
   local ramos = {}
   for _, n in pairs(build.spec.allocNodes) do if not n.ascendancyName and (n.type == "Normal" or n.type == "Notable") and n.depends and #n.depends > 0 and #n.depends <= 4 then
@@ -72,7 +73,7 @@ return function(precos)
         local ok, o = pcall(calcular, { addNodes = entra, removeNodes = sai, repSlotName = "Jewel " .. enc.n.id, repItem = it })
         if ok and o and X.faltaAtributos(o) <= f0 + 0.01 then
           local v = nota(o) - n0
-          if not melhor or v > melhor.v then melhor = { v = v, k = k, custo = custo, sai = sai, dps = dps(o), ehp = ehp(o) } end
+          if (not melhor or v > melhor.v) and (v <= 0 or segura({ addNodes = entra, removeNodes = sai, repSlotName = "Jewel " .. enc.n.id, repItem = it })) then melhor = { v = v, k = k, custo = custo, sai = sai, dps = dps(o), ehp = ehp(o) } end
         end
       end
     end
