@@ -92,6 +92,20 @@ function M.progresso(classe, asc, arqSpec, qual, saida)
   X.gravar(saida, { spec = spec, abre = X.nivelDoTier(g), etapas = out })
 end
 
+-- Com que habilidade começar: todas as que abrem até o nível 9, com arma comum daquele nível, dois suportes e nenhum ponto na árvore
+function M.comecos(classe, asc, arqA, saida, parte)
+  local i, n = parte:match("(%d+)/(%d+)") i, n = tonumber(i), tonumber(n) local fim, L, out = X.nivelFim(), 9, {}
+  X.nivelFim(L) local fr = frascoDoNivel(L) if fr then I.FRASCO.mana, I.FRASCO.dura, I.FRASCO.usos = fr.mana, fr.dura, fr.usos end
+  for k, e in ipairs(X.habilidades(arqA, asc, true)) do local g = data.gems[e.id] if k % n == i and X.nivelDoTier(g) <= L then
+    local ok, erro = pcall(function()
+      I.P(nil, true) I.kit(nil, true) X.vida1(false) X.preparar(classe, asc, L) I.armar(e.arma, L, g) if I.INCERTAS[g.name] then I.porAcertos(g.name, 1) end
+      X.montarNivel(g, X.nivelGema(g, L), {}) X.melhorParte() X.suportesGulosos(2, L) X.melhorParte() acerta()
+      local f = foto() if #motivos(f) == 0 then out[#out + 1] = { gema = e.gema, id = e.id, arma = e.arma, tipo = e.tipo, tags = e.tags, suportes = {}, dps = f.dps, ehp = f.ehp, nota = f.nota, sustenta = f.sustenta, abre = X.nivelDoTier(g) } end
+    end) if not ok then X.log("erro começo", e.gema, erro) end
+  end end
+  X.nivelFim(fim) X.gravar(saida, { comecos = out })
+end
+
 ---------------------------------------------------------------- orçamentos: o que cada bolso compra, com preço público dos únicos. Raro não tem preço público e entra sem valor
 function M.orcamento(classe, asc, arq, arqPrecos, saida, arqAlvo)
   local m, pr = X.ler(arq), X.ler(arqPrecos) local limites = { 1, 5, 10, 25, 50, 100, 1e9 }
@@ -99,7 +113,10 @@ function M.orcamento(classe, asc, arq, arqPrecos, saida, arqAlvo)
   local r = { base = f0, orcamentos = {}, unidade = "Divine", mercadoEm = pr.em, semPreco = {} } local uni = {}
   for _, s in ipairs(ESP) do local at = it0[s] if at then local slotDb = s == "Ring 2" and "Ring 1" or s
     for _, u in ipairs(X.unicosDoEspaco(slotDb, build.itemsTab.items[at.id])) do local p = pr.itens[u.nome .. "|" .. (u.item.baseName or "")] or pr.itens[u.nome] if p then uni[#uni + 1] = { slot = s, nome = u.nome, item = u.item, preco = p, linhas = X.linhasDoItem(u.item) } elseif s ~= "Ring 2" then r.semPreco[#r.semPreco + 1] = u.nome end end end end
-  local ob = X.obriga()
+  -- cada único sozinho na build de hoje: é daqui que saem as três opções por espaço
+  r.testes = {} for _, u in ipairs(uni) do X.equipar({ { slot = u.slot, raw = u.item.raw } }) I.reconstruir() local ok, p = pcall(foto) if ok then local g = p.nota - f0.nota if g > 0.005 then acerta() p = foto() end
+      r.testes[#r.testes + 1] = { slot = u.slot, nome = u.nome, base = u.item.baseName, preco = u.preco, linhas = u.linhas, nota = p.nota - f0.nota, dano = 100 * (p.dps / f0.dps - 1), defesa = 100 * (p.ehp / f0.ehp - 1), atributos = { Str = p.atr.Str - f0.atr.Str, Dex = p.atr.Dex - f0.atr.Dex, Int = p.atr.Int - f0.atr.Int }, res = { p.res[1] - f0.res[1], p.res[2] - f0.res[2], p.res[3] - f0.res[3], p.res[4] - f0.res[4] }, espirito = p.espiritoLivre - f0.espiritoLivre, sai = it0[u.slot].nome, desliga = motivos(p, f0) } end
+    por(u.slot, it0[u.slot]) end I.reconstruir() acerta()
   local gasto, comprados, f, ocupa = 0, {}, f0, {}
   for _, lim in ipairs(limites) do
     local seguir = true while seguir do seguir = false
