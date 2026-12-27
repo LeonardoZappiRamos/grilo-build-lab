@@ -342,6 +342,26 @@ function M.conjuntos(classe, asc, arq, arqA, saida)
   X.gravar(saida, r)
 end
 
+---------------------------------------------------------------- por quanto tempo o efeito da magia disparada fica no alvo
+-- O Path of Building liga o efeito (Exposure, Decay...) o tempo inteiro, mesmo quando a magia sai uma vez a cada 20 segundos.
+-- Aqui o dano da habilidade vira a média entre o alvo com o efeito e sem o efeito, pelo tempo que cada disparo cobre.
+local function duracaoDoEfeito(d, nome)
+  local g = X.gemaPorNome(nome) local s = g and g.grantedEffect.statSets and g.grantedEffect.statSets[1] local fixo = {}
+  for _, c in ipairs(s and s.constantStats or {}) do fixo[c[1]] = c[2] end
+  local mult = (fixo.base_skill_effect_duration or 0) > 0 and (d.Duration or 0) > 0 and d.Duration * 1000 / fixo.base_skill_effect_duration or 1
+  if not (fixo.base_skill_effect_duration or fixo.base_secondary_skill_effect_duration) then return d.Duration or 0 end
+  return ((fixo.base_skill_detonation_time or 0) + max(fixo.base_skill_effect_duration or 0, fixo.base_secondary_skill_effect_duration or 0) * mult) / 1000
+end
+function M.cobertura(o, d, porSegundo) -- devolve nil quando não há efeito a contar; I.dps e os números de "o" continuam os do efeito ligado
+  local p = P() if not (p and p.grupo and d and porSegundo and porSegundo > 0) then return nil end
+  local com, k = I.A0.dps(o), nil for q, x in ipairs(p.grupo.gemList) do if x.gemData and x.gemData.name == p.disparada then k = q end end if not k then return nil end
+  local dura = duracaoDoEfeito(d, p.disparada)
+  local function conta(liga) -- refaz a lista de base antes de limpar: sem isso os estados entram repetidos (Wither 5 virava 15)
+    p.grupo.gemList[k].enabled = liga build.configTab:BuildModList() X.ligar.zerar() D.guardado = {} I.A0.reconstruir() build.mainSocketGroup = X.indiceGrupo() return I.A0.dps(I.A0.calcular(nil))
+  end
+  local sem, volta = conta(false), conta(true) I.reconstruir()
+  local parte = dura > 0 and min(1, porSegundo * dura) or 1 return { dura = dura, porSegundo = porSegundo, parte = parte, com = com, sem = sem, volta = volta, vale = (com + (o.GriloPacote or 0)) / max(1, sem) - 1, fica = com > 0 and (sem + (com - sem) * parte) / com or 1 }
+end
 ---------------------------------------------------------------- a ficha de combate: o que motor/luta.js precisa para simular a luta
 function M.combate(classe, asc, arq, saida)
   local m = X.ler(arq) local o = M.remontar(classe, asc, m) local p, d = P(), nil if p and p.grupo then d = I.medirDisparo(nil) end
@@ -352,6 +372,8 @@ function M.combate(classe, asc, arq, saida)
     vida = o.Life, escudo = o.EnergyShield, ehp = X.ehp(o), armadura = o.Armour, evasao = o.Evasion, movimento = o.MovementSpeedMod, bloqueio = o.EffectiveBlockChance, res = { o.FireResist, o.ColdResist, o.LightningResist, o.ChaosResist }, regenVida = o.LifeRegenRecovery, recargaEscudo = o.EnergyShieldRecharge,
     canaliza = (o.ChannelTime or 0) > 0 and o.ChannelTime or nil, estagios = D.ESTAGIOS and D.ESTAGIOS[m.spec.gema] or nil, rajadaCondicional = o.GriloRajada, estados = {} }
   if X.ligar.atuais then r.estados = X.ligar.atuais() end
+  local cob = d and M.cobertura(o, d, o.GriloDisparos or (d.SkillTriggerRate or 0) * q) or nil
+  if cob then r.cobertura = cob if cob.sem < cob.com then local perde = r.habilidade * (1 - cob.fica) r.dpsEfeitoFixo = r.dps r.dps = r.dps - perde * (o.GriloSustenta or 1) r.rajada = r.rajada - perde r.habilidade = r.habilidade - perde end end
   if d and (d.SkillTriggerRate or 0) > 0 then
     local mult = (d.GriloBase or 0) > 0 and d.GriloPorEvento / d.GriloBase or 1 local fontes = {}
     if d.GriloFontes then for k, x in ipairs(d.GriloFontes) do if x[1] > 0 then fontes[#fontes + 1] = { nome = ({ "Shock", "Ignite", "Freeze" })[k], porUso = x[1] * f / v, energia = x[2] * mult } end end elseif d.GriloEventos then fontes[1] = { nome = "evento", porUso = d.GriloEventos * f / v, energia = d.GriloPorEvento } end
@@ -371,7 +393,7 @@ function M.salto(classe, asc, arqA, arqC, saida, qual)
   for _, e in ipairs(X.habilidades(arqA, asc, true)) do if e.gema == gema and e.arma == arma then
     local m = abrir(classe, asc, e)
     for k = 1, 2 do local c = copia(m) if k == 2 then c.gatilho, c.disparada = gat, disp end vestir(c) local o = I.calcular(nil)
-      local f = { estados = X.ligar.atuais and X.ligar.atuais() or {}, saida = {} } for n, v in pairs(o) do if type(v) == "number" or type(v) == "boolean" then f.saida[n] = v end end r[k] = f end
+      local f = { estados = X.ligar.nomes(), saida = {} } for n, v in pairs(o) do if type(v) == "number" or type(v) == "boolean" then f.saida[n] = v end end r[k] = f end
     vestir(m) r.sem = medida(I.calcular(nil), m) do local c = copia(m) c.gatilho, c.disparada = gat, disp vestir(c) r.com = medida(I.calcular(nil), c) end
     if qual:find("|so$") then break end
     -- e se a conta vier depois das outras peças?

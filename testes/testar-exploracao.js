@@ -31,12 +31,15 @@ try { fs.writeFileSync(tmp + '-s.json', JSON.stringify(spec)); fs.writeFileSync(
   // Joia rara tem tabela de atributos própria: pela tabela das outras peças ela saía sem nenhuma linha, e a árvore nunca pegava encaixe
   spawnSync(LUAJIT, ['grilo-via2.lua', 'combinar', 'provaJoias', 'Sorceress', 'Stormweaver', '../testes/ficha/migra-base.json', '../testes/ficha/tmp-limpeza-j.json'], { cwd: path.join(R, 'pob'), encoding: 'utf8', windowsHide: true, timeout: 170000 });
   const jo = fs.existsSync(tmp + '-j.json') ? JSON.parse(fs.readFileSync(tmp + '-j.json', 'utf8')) : null; teste('joia rara sai com atributos, melhora a build e vai para os encaixes', jo && jo.raras.linhas.length >= 2 && jo.raras.ganho > 0 && jo.encaixesComJoia > 5, jo && jo.raras);
+  // Efeito da magia disparada: desligar e religar tem de devolver o mesmo dano (Wither 5 já virou 15), e Frost Bomb a cada 12 s ou menos fica sempre no alvo
+  spawnSync(LUAJIT, ['grilo-via2.lua', 'combinar', 'combate', 'Sorceress', 'Stormweaver', '../testes/ficha/migra-base.json', '../testes/ficha/tmp-limpeza-b.json'], { cwd: path.join(R, 'pob'), encoding: 'utf8', windowsHide: true, timeout: 170000 });
+  const cb = fs.existsSync(tmp + '-b.json') ? JSON.parse(fs.readFileSync(tmp + '-b.json', 'utf8')).cobertura : null; teste('efeito da magia disparada: vai e volta com o mesmo dano e cobre pelo tempo do jogo', cb && Math.abs(cb.volta / cb.com - 1) < 0.001 && cb.dura === 12 && Math.abs(cb.parte - Math.min(1, cb.porSegundo * 12)) < 1e-6, cb);
   // Habilidade de várias partes com gatilho: a soma tem de fechar. Já saiu 196 vezes maior, porque o motor dividia as partes pela magia disparada
   for (const q of ['Solar Orb|sceptre|Cast on Critical|Comet|so', 'Spear of Solaris|spear|Cast on Block|Frost Bomb|so', 'Haemorrhage|sword1d|Elemental Invocation|Comet|so']) {
     fs.rmSync(tmp + '-x.json', { force: true }); spawnSync(LUAJIT, ['grilo-via2.lua', 'combinar', 'salto', 'Warrior', 'Titan', '../otimizador/etapaA.json', '-', '../testes/ficha/tmp-limpeza-x.json', q], { cwd: path.join(R, 'pob'), encoding: 'utf8', windowsHide: true, timeout: 170000 });
     const s = fs.existsSync(tmp + '-x.json') ? JSON.parse(fs.readFileSync(tmp + '-x.json', 'utf8')) : null; teste('a soma fecha com gatilho: ' + q.split('|').slice(0, 1), s && s.com && s.com.total >= s.sem.total * 0.9 && s.com.total - s.com.disparo < 1.4 * s.sem.total, s && [s.sem, s.com]);
   }
-} finally { for (const x of ['s', 'c', 'r', 'j', 'x']) fs.rmSync(`${tmp}-${x}.json`, { force: true }); }
+} finally { for (const x of ['s', 'c', 'r', 'j', 'x', 'b']) fs.rmSync(`${tmp}-${x}.json`, { force: true }); }
 // luta
 const base = { velocidade: 4, custo: 50, danoPorUso: 100, mana: 500, manaPorSegundo: 0, frasco: {} }, seca = L.simular(base), cheia = L.simular({ ...base, custo: 0 });
 teste('sem custo, o dano é o mesmo em 3 e em 60 s', Math.abs(cheia[3].dps - 400) < 1 && Math.abs(cheia[60].dps - 400) < 1);
