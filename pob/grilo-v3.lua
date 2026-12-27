@@ -241,15 +241,31 @@ end
 local function soquetes() local l = {} for id, n in pairs(build.spec.nodes) do if n.type == "Socket" and build.itemsTab.sockets[id] and not n.ascendancyName then l[#l + 1] = n end end table.sort(l, function(a, b) if (a.pathDist or 99) ~= (b.pathDist or 99) then return (a.pathDist or 99) < (b.pathDist or 99) end return a.id < b.id end) return l end
 local function porNoEncaixe(id, raw) local it = new("Item"):Item(raw) if not it.base then return nil end it:BuildModList() build.itemsTab:AddItem(it, true) build.itemsTab.sockets[id]:SetSelItemId(it.id) return it end
 M.porNoEncaixe = porNoEncaixe
+-- joia rara boa e que existe à venda: três atributos em valor mediano (joia perfeita quase não aparece). Os atributos de joia têm tabela própria no jogo.
+local MEDIANA, valorJoia = 0.6, nil
+local function linhaMediana(m) return (m[1]:gsub("%((%-?[%d%.]+)%-(%-?[%d%.]+)%)", function(x, y) x, y = tonumber(x), tonumber(y) local v = x + (y - x) * MEDIANA return tostring(x == floor(x) and y == floor(y) and floor(v) or floor(v * 10 + 0.5) / 10) end)) end
+local function serve(m, marca) for i, k in ipairs(m.weightKey or {}) do if k == marca or k == "jewel" or k == "default" then return (m.weightVal[i] or 0) > 0 end end return false end
+local function rawJoia(cor, l) return table.concat({ "Rarity: RARE", "Grilo Topo", cor, "Item Level: 82", "Implicits: 0", table.concat(l, "\n") }, "\n") end
+local function joiaRara(no, cor, marca, antes)
+  local slot, l = "Jewel " .. no, {}
+  for nome, m in pairs(data.itemMods.Jewel) do if type(m[1]) == "string" and not m[2] and (m.type == "Prefix" or m.type == "Suffix") and serve(m, marca) then
+    local linha = linhaMediana(m) local ok, v = pcall(function() local it = new("Item"):Item(rawJoia(cor, { linha })) it:BuildModList() return I.nota(I.calcular({ repSlotName = slot, repItem = it })) - antes end)
+    if ok and v > 0.002 then l[#l + 1] = { nome = nome, m = m, linha = linha, v = v } end end end
+  table.sort(l, function(x, y) if x.v ~= y.v then return x.v > y.v end return x.nome < y.nome end)
+  local linhas, n, g = {}, { Prefix = 0, Suffix = 0 }, {}
+  for _, x in ipairs(l) do if #linhas < 3 and n[x.m.type] < 2 and not g[x.m.group] then linhas[#linhas + 1] = x.linha n[x.m.type] = n[x.m.type] + 1 g[x.m.group] = true end end
+  if #linhas == 0 then return nil end
+  local it = new("Item"):Item(rawJoia(cor, linhas)) it:BuildModList() return { raw = it.raw, cor = cor, linhas = linhas, ganho = I.nota(I.calcular({ repSlotName = slot, repItem = it })) - antes }
+end
+-- ensaio rápido: que joia sai para uma build pronta
+function M.provaJoias(classe, asc, arq, saida) M.remontar(classe, asc, X.ler(arq)) local r = M.porJoias() local n = 0 for id, s in pairs(build.itemsTab.sockets) do if s.selItemId and s.selItemId > 0 then n = n + 1 end end r.encaixesComJoia = n X.gravar(saida, r) end
 function M.porJoias()
   local s = soquetes() if #s == 0 then return nil end
   local r = { raras = {}, unicas = {} }
   -- a melhor joia rara de cada cor, medida num encaixe já ligado
   local a = s[1] local era = a.alloc a.alloc = true build.spec.allocNodes[a.id] = a I.reconstruir()
   local antes, cores = I.nota(I.calcular(nil)), {}
-  for _, cor in ipairs({ "Ruby", "Emerald", "Sapphire" }) do
-    local ok, t = pcall(I.A0.topoDoEspaco, "Jewel " .. a.id, cor) if ok and t and #t.linhas > 0 then local o = I.calcular({ repSlotName = "Jewel " .. a.id, repItem = new("Item"):Item(t.raw) }) cores[#cores + 1] = { raw = t.raw, cor = cor, linhas = t.linhas, ganho = I.nota(o) - antes } else X.log("joia", cor, tostring(t)) end
-  end
+  for _, c in ipairs({ { "Ruby", "strjewel" }, { "Emerald", "dexjewel" }, { "Sapphire", "intjewel" } }) do local t = joiaRara(a.id, c[1], c[2], antes) if t then cores[#cores + 1] = t end end
   table.sort(cores, function(x, y) return x.ganho > y.ganho end)
   if not era then a.alloc = false build.spec.allocNodes[a.id] = nil end
   if not cores[1] then I.reconstruir() return r end

@@ -28,7 +28,10 @@ if (bb) { spec.partidas[0].id = bb.id; spec.partidas[0].suportes = bb.suportes |
 try { fs.writeFileSync(tmp + '-s.json', JSON.stringify(spec)); fs.writeFileSync(tmp + '-c.json', JSON.stringify({ gatilhos: [], incertos: [] }));
   const r = spawnSync(LUAJIT, ['grilo-via2.lua', 'combinar', 'limpeza', 'Sorceress', 'Stormweaver', '../testes/ficha/tmp-limpeza-s.json', '../testes/ficha/tmp-limpeza-c.json', '../testes/ficha/tmp-limpeza-r.json', 'Bone Blast'], { cwd: path.join(R, 'pob'), encoding: 'utf8', windowsHide: true, timeout: 170000 });
   const s = fs.existsSync(tmp + '-r.json') ? JSON.parse(fs.readFileSync(tmp + '-r.json', 'utf8')) : null; teste('vestir e tirar cada peça devolve o mesmo dano', s && s.testadas > 100 && s.base > 0 && s.sujas.length === 0, s ? s.sujas : (r.stderr || r.stdout || '').slice(-300));
-} finally { for (const x of ['s', 'c', 'r']) fs.rmSync(`${tmp}-${x}.json`, { force: true }); }
+  // Joia rara tem tabela de atributos própria: pela tabela das outras peças ela saía sem nenhuma linha, e a árvore nunca pegava encaixe
+  spawnSync(LUAJIT, ['grilo-via2.lua', 'combinar', 'provaJoias', 'Sorceress', 'Stormweaver', '../testes/ficha/migra-base.json', '../testes/ficha/tmp-limpeza-j.json'], { cwd: path.join(R, 'pob'), encoding: 'utf8', windowsHide: true, timeout: 170000 });
+  const jo = fs.existsSync(tmp + '-j.json') ? JSON.parse(fs.readFileSync(tmp + '-j.json', 'utf8')) : null; teste('joia rara sai com atributos, melhora a build e vai para os encaixes', jo && jo.raras.linhas.length >= 2 && jo.raras.ganho > 0 && jo.encaixesComJoia > 5, jo && jo.raras);
+} finally { for (const x of ['s', 'c', 'r', 'j']) fs.rmSync(`${tmp}-${x}.json`, { force: true }); }
 // luta
 const base = { velocidade: 4, custo: 50, danoPorUso: 100, mana: 500, manaPorSegundo: 0, frasco: {} }, seca = L.simular(base), cheia = L.simular({ ...base, custo: 0 });
 teste('sem custo, o dano é o mesmo em 3 e em 60 s', Math.abs(cheia[3].dps - 400) < 1 && Math.abs(cheia[60].dps - 400) < 1);
