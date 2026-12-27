@@ -126,7 +126,7 @@ function M.orcamento(classe, asc, arq, arqPrecos, saida, arqAlvo)
   local gasto, comprados, f, ocupa
   local function voltaTudo(oc) for s in pairs(it0) do if oc and oc[s] then X.equipar({ { slot = s, raw = oc[s].item.raw } }) else por(s, it0[s]) end end I.reconstruir() acerta() end
   -- compra enquanto melhorar. porPreco: primeiro o que mais rende por Divine; senão, primeiro o que mais rende, custe o que custar dentro do limite
-  local reparos = 0
+  local reparos, barrou = 0, {}
   local function linhaCompra(lim, u, antes, p, f, par)
     return { orcamento = lim < 1e9 and lim or "ilimitado", slot = u.slot, nome = u.nome, base = u.item.baseName, preco = u.preco, sai = antes and antes.nome or it0[u.slot].nome, linhas = u.linhas, dano = 100 * (p.dps / f.dps - 1), defesa = 100 * (p.ehp / f.ehp - 1), atributos = { Str = p.atr.Str - f.atr.Str, Dex = p.atr.Dex - f.atr.Dex, Int = p.atr.Int - f.atr.Int }, res = { p.res[1] - f.res[1], p.res[2] - f.res[2], p.res[3] - f.res[3], p.res[4] - f.res[4] }, espirito = p.espiritoLivre - f.espiritoLivre, junto = par and par.nome or nil }
   end
@@ -148,7 +148,8 @@ function M.orcamento(classe, asc, arq, arqPrecos, saida, arqAlvo)
           comprados[#comprados + 1] = linhaCompra(lim, u, antes, p, f, par) if par then comprados[#comprados + 1] = linhaCompra(lim, par, antes2, p, f, u) ocupa[par.slot] = par end
           ocupa[u.slot] = u
           f = p seguir = true break
-        else if antes then X.equipar({ { slot = u.slot, raw = antes.item.raw } }) else por(u.slot, it0[u.slot]) end if par then if antes2 then X.equipar({ { slot = par.slot, raw = antes2.item.raw } }) else por(par.slot, it0[par.slot]) end end I.reconstruir() acerta() end end
+        else if p.nota > f.nota + 0.05 or p.dps > 1.03 * f.dps then barrou[u.nome] = { orcamento = lim < 1e9 and lim or "ilimitado", slot = u.slot, nome = u.nome, preco = u.preco, daria = 100 * (p.dps / f.dps - 1), impede = motivos(p, f) } end
+          if antes then X.equipar({ { slot = u.slot, raw = antes.item.raw } }) else por(u.slot, it0[u.slot]) end if par then if antes2 then X.equipar({ { slot = par.slot, raw = antes2.item.raw } }) else por(par.slot, it0[par.slot]) end end I.reconstruir() acerta() end end
     end
   end
   local tem = { gasto = 0, comprados = {}, f = f0, ocupa = {} } -- o que o orçamento menor já comprou
@@ -166,6 +167,8 @@ function M.orcamento(classe, asc, arq, arqPrecos, saida, arqAlvo)
     local c = {} for s, u in pairs(ocupa) do c[#c + 1] = { slot = s, nome = u.nome, preco = u.preco } end table.sort(c, function(a, b) return a.slot < b.slot end)
     r.orcamentos[#r.orcamentos + 1] = { limite = lim < 1e9 and lim or "ilimitado", caminho = melhor.modo, gasto = gasto, dps = f.dps, ehp = f.ehp, falta = f.falta, espiritoLivre = f.espiritoLivre, res = f.res, pecas = c, compras = comprados }
   end
+  -- a peça boa que ficou de fora, e o que falta para poder usar
+  r.barradas = {} for _, x in pairs(barrou) do local tenho = false for _, c in pairs(ocupa) do if c.nome == x.nome then tenho = true end end if not tenho then r.barradas[#r.barradas + 1] = x end end table.sort(r.barradas, function(a, b) if a.daria ~= b.daria then return a.daria > b.daria end return a.nome < b.nome end)
   r.compras = tem.comprados X.gravar(saida, r)
 end
 
