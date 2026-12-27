@@ -10,12 +10,17 @@ Para retomar exatamente daqui. Ramo local `mercado-e-migracao`. Sem push, sem me
 - `motor/luta.js`: simulador independente de 3, 10, 30 e 60 s.
 - Testes: `testar-energia.js`, `testar-exploracao.js`, `testar-descobrir.js`.
 
+## Onde está (27/12, 02:20)
+Regras da busca congeladas no commit 9877ea8. Depois dele só houve conserto na montagem: joia rara sem atributo (a99743b), joias em todos os encaixes (570cfc3), fechar resistências (3b34d72) e compra em par no orçamento. Todos valem igual para as seis.
+- Busca pronta: Stormweaver, Master at Arms. Titan no meio. Depois Invoker, Deadeye e Lich.
+- Os avançados da Stormweaver estão sendo refeitos com joias. Os antigos ficaram como `semjoia-m-*` para comparar.
+- Bone Blast + Elemental Invocation: pasta `BB`. O 1,1 milhão antigo usava cajado que não concede a habilidade. Com varinha, sem joias, sustenta 1,49 milhão em 60 s.
+
 ## Ordem que falta
-1. Conferir a exploração de ensaio (pasta T1, Stormweaver) e a montagem com pontos obrigatórios e joias.
-2. Congelar as regras num commit e só então rodar Stormweaver, Master at Arms, Invoker, Titan, Deadeye e Lich.
-3. Combate, orçamento e migração em cada piloto; Astramentis como regressão.
-4. Spark em `etapaA.json` e pares em `compativel.json`, para fechar só os guias afetados.
-5. Bateria completa e entrega de `AUDITORIA-MOTOR-DESCOBERTA-V3.md` com o JSON.
+1. Por ascensão: `busca`, `montar`, `fechar`, `combate`, `avaliar.js`, `plano.js ... tudo`.
+2. `conferir-v3.js` e `relatorio-v3.js` com as seis, comparação com as builds de referência e investigação do que se repete.
+3. Refazer a Bone Blast com joias.
+4. Bateria completa e entrega de `AUDITORIA-MOTOR-DESCOBERTA-V3.md` com o JSON.
 
 ## Hipóteses em aberto
 - Magia disparada paga mana? A conta usa a versão cautelosa (paga). Nenhuma fonte lida prova.
