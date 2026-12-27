@@ -148,7 +148,7 @@ function montarConjunto3(c3) {
     itens: (Array.isArray(m.itens) ? m.itens : []).map((it, i) => ({ slot: i ? 'Mão secundária' : 'Arma', o_que: `${it.base}. Procure: ${textoMods(it.raw)}.` })) };
 }
 const SLOT_PT = { Helmet: 'Capacete', 'Body Armour': 'Peitoral', Gloves: 'Luvas', Boots: 'Botas', Amulet: 'Amuleto', 'Ring 1': 'Anel', 'Ring 2': 'Segundo anel', 'Ring 3': 'Terceiro anel (Unfurled Finger)', Belt: 'Cinto', 'Weapon 1': 'Arma', 'Weapon 2': 'Mão secundária' };
-const AFFINITY = require('./affinity.js');
+const AFFINITY = require('./affinity.js'), ESTADOS = require('./estados.js');
 function montarInteracoes(x) {
   if (!x) return null;
   const lista = v => Array.isArray(v) ? v : [];
@@ -240,7 +240,7 @@ function tirarLinhasInuteis(res) {
 }
 function montar(res, G) {
   if (!res || !res.vencedor || !res.fases) return null; // um arquivo _endgame.json não é guia por si
-  tirarLinhasInuteis(res);
+  res = ESTADOS.corrigir(res); tirarLinhasInuteis(res);
   const { classe, ascensao } = res;
   const cls = A.classes.find(c => c.nome === classe);
   const ascInfo = cls && cls.ascensoes.find(a => a.nome === ascensao);

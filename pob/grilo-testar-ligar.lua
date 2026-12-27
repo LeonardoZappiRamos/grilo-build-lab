@@ -17,8 +17,8 @@ for i, c in ipairs(casos) do
   local M = assert(loadfile("grilo-ligar.lua"))({ log = function() end, grupo = function() return grupo end, dps = function() return 0 end })
   M.lerAlocados()
   local rem = c.tira and {} for _, k in ipairs(c.tira or {}) do rem[nos[k]] = true end
-  local firme, rajada = M.estadosDe(o, { removeNodes = rem, repSlotName = c.troca and c.troca.slot, repItem = c.troca and item(c.troca.linhas) })
+  local firme, rajada, _, _, tempo = M.estadosDe(o, { removeNodes = rem, repSlotName = c.troca and c.troca.slot, repItem = c.troca and item(c.troca.linhas) })
   firme._, rajada._ = false, false -- garante objeto mesmo vazio
-  sai[i] = { firme = firme, rajada = rajada }
+  tempo._ = false sai[i] = { firme = firme, rajada = rajada, tempo = tempo }
 end
 print(json.encode(sai))

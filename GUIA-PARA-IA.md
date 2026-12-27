@@ -514,9 +514,16 @@ Tudo é aplicado na memória ao abrir o personagem (`abrir` em `pob/grilo-mudar.
 
 ### A joia das Affinities nos guias
 
-- Só a Pale Sovereign's Demand dá Affinity, e o simulador não a tem na lista de únicos. `A.joia` (`pob/grilo-afinidades.lua`) monta a joia medindo todas as opções de cada degrau. `DISPARO.joiaAffinity` (`pob/grilo-otimizar.lua`) mede com `ligar.fixo`, para estado no limite não virar ganho.
+- Só a Pale Sovereign's Demand dá Affinity, e o simulador não a tem na lista de únicos. `A.joia` (`pob/grilo-afinidades.lua`) monta a joia medindo todas as opções de cada degrau. `DISPARO.joiaAffinity` (`pob/grilo-otimizar.lua`) mede com a mesma conta das outras joias.
 - Builds prontas: `node otimizador/affinity.js 12` (uns 4 minutos) grava `otimizador/affinity.json`. Depois rode `node otimizador/montar-guias.js`. A marca amarra a medição à build. Mudou `dados/afinidades.json`: rode de novo.
-- Defeito conhecido, ainda aberto: "crítico recente" e estados parecidos ligam por inteiro quando a chance passa de um limite. Build encostada no limite mostra ganho exagerado em outras joias e peças (Reap da Blood Mage: Flesh Crucible aparece com 102%). O conserto mexe na regra da busca e pede recálculo.
+
+### Estado que fica ligado só em parte da luta
+
+- `estadosDe` (`pob/grilo-ligar.lua`) devolve `tempo[id]`, a fração do tempo de cada estado parcial. `pesar` mede o dano com e sem o estado e guarda o peso em `o.GriloTempo`, que `dps(o)` já multiplica. **Nunca volte a usar um corte** ("se passar de 80%, liga"): 1% de velocidade virava 41% de dano.
+- Estado que ajuda a si mesmo (crítico recente dá velocidade, que dá mais crítico) usa a fração do equilíbrio, `sem / (1 - com + sem)`.
+- Estado que ninguém aproveita não é medido de novo (`semEfeito`). Para conferir o atalho: `GRILO_SEM_ATALHO=1` tem de dar o mesmo resultado.
+- Continuam sendo sim ou não: Chill e Freeze (pela parte de frio no golpe) e o Rage que some sozinho quando se ganha a cada mais de 4 s. São regras de quantidade, não de tempo.
+- `otimizador/estados.json`: listas medidas de novo nas builds em que a regra antiga errava. A marca amarra à build; recalculou, ela sai sozinha.
 
 ## O que combina com a habilidade e espaço vazio
 

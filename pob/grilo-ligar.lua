@@ -7,13 +7,14 @@ local M, log = {}, G.log
 local max, min, floor = math.max, math.min, math.floor
 
 -- cfg: opções do Path of Building que o estado liga. no: texto de ponto que cria. sup: suportes que criam. hab: texto da habilidade que cria.
--- saida: lê no resultado do cálculo se o golpe mantém o estado. usa: texto de quem aproveita. outra: precisa de uma segunda habilidade (dita no guia).
+-- saida: lê no resultado do cálculo que fração do tempo o golpe mantém o estado (ou sim e não, quando não é questão de tempo).
+-- usa: texto de quem aproveita. outra: precisa de uma segunda habilidade (dita no guia).
 local function chance(campo, dur)
   return function(o)
     local x = o.MainHand and o.MainHand[campo .. "OnHit"] and o.MainHand or o
     local crit = min(100, x.CritChance or o.CritChance or 0) / 100
     local c = max(0, x[campo .. "OnHit"] or 0) * (1 - crit) + max(0, x[campo .. "OnCrit"] or 0) * crit
-    return 1 - (1 - min(1, c / 100)) ^ max(1, (x.HitSpeed or x.Speed or o.Speed or 1) * dur) >= 0.7
+    return 1 - (1 - min(1, c / 100)) ^ max(1, (x.HitSpeed or x.Speed or o.Speed or 1) * dur)
   end
 end
 local function parte(tipo, minimo)
@@ -53,7 +54,7 @@ local ESTADOS = {
     usa = { "Endurance Charge" }, porque = "ganha e gasta cargas de resistência" },
   { id = "critico", nome = "Crítico constante", cfg = { conditionCritRecently = true }, ligaEu = { "CritInPast8Sec" }, saida = function(o)
       local x = o.MainHand and o.MainHand.CritChance and o.MainHand or o
-      return 1 - (1 - min(100, x.CritChance or 0) / 100) ^ max(1, (x.Speed or 1) * 4) >= 0.8
+      return 1 - (1 - min(100, x.CritChance or 0) / 100) ^ max(1, (x.Speed or 1) * 4)
     end, usa = { "dealt a Critical Hit" }, porque = "a build dá crítico o tempo todo" },
   { id = "rouba", nome = "Leech", cfg = { conditionLeechingLife = true, conditionLeeching = true }, saida = function(o) return (o.LifeLeechGainRate or o.LifeLeechRate or 0) > 0 end, usa = { "while Leeching" }, porque = "a build rouba vida batendo" },
   { id = "marca", nome = "Mark", ligaInimigo = { "Marked" }, gemaTag = "Mark", outra = "uma marca (Mark)", serve = function(c) return c.ataque end, usa = { "Enem%a+ you Mark", "Marked" }, porque = "o chefe fica marcado" },
@@ -317,35 +318,48 @@ local function gastoDeRage(c, o)
   local rec = DISPARO and DISPARO.recarga and DISPARO.recarga() if rec and rec > 0 then u = min(u, 1 / rec) end
   return k * u
 end
-function M.rageCheia(z, c, o) return z.v >= 0.25 and z.r >= 1 + gastoDeRage(c, o) end
+-- Quanto da Rage a build mantém, de 0 a 1. Com um ganho a cada mais de 4 s ela some sozinha e não vale nada.
+function M.rageParte(z, c, o) return z.v >= 0.25 and min(1, z.r / (1 + gastoDeRage(c, o))) or 0 end
 local RAGE_SUP = { ["Rage I"] = 3, ["Rage II"] = 5, ["Rage III"] = 5 }
 local function rageDaFonte(q, c, o) -- fonte fixa: suporte ou a própria habilidade, um tanto por golpe
-  if not o then return true end
-  if q.tipo == "habilidade" and q.nome ~= c.gema then return gastoDeRage(c, o) == 0 end
+  if not o then return 1 end
+  if q.tipo == "habilidade" and q.nome ~= c.gema then return gastoDeRage(c, o) == 0 and 1 or 0 end
   local v = min(2, (ritmo({ x = {} }, o)))
-  return M.rageCheia({ v = v, r = v * (RAGE_SUP[q.nome] or 3) }, c, o)
+  return M.rageParte({ v = v, r = v * (RAGE_SUP[q.nome] or 3) }, c, o)
+end
+-- Um estado conta pela fração do tempo em que fica ligado (tempo[id], só quando não é o tempo todo). Nunca por inteiro ou nada: com um corte, 1% de
+-- velocidade a mais ligava o crítico recente inteiro e parecia render 41% de dano. O que depende dele herda a fração.
+local QUASE_NADA, QUASE_TUDO = 0.02, 0.98
+local function por(firme, tempo, id, u) -- devolve se mudou algo
+  if u < QUASE_NADA then return false end
+  local antes = firme[id] and (tempo[id] or 1) or 0
+  if u >= QUASE_TUDO then u = 1 end
+  if u <= antes + 1e-6 then return false end
+  firme[id] = true tempo[id] = u < 1 and u or nil
+  return true
 end
 -- acrescenta a firme/rajada o que as fontes criam, seguindo a corrente até o fim (envenena -> aleija -> ...). falha[id]: chance de NÃO ter o efeito nos últimos 4 s
-local function seguirCorrente(fontes, c, o, firme, rajada)
+local function seguirCorrente(fontes, c, o, firme, rajada, tempo)
+  local function t(s) return tempo[s] or 1 end
   local de, trocas = {}, {}
   repeat
     local mudou, falha = false, {}
     for _, q in ipairs(fontes) do
       local x = q.f.x
       if x.troca then trocas[x.id] = q
-      elseif not firme[x.id] and valeFonte(q.f, c, o) then
-        local ok, ins = true, false
-        for _, s in ipairs(x.se or {}) do if not firme[s] then if rajada[s] then ins = true else ok = false end end end
-        if x.seUm then local um, r = false, false for _, s in ipairs(x.seUm) do if firme[s] then um = true elseif rajada[s] then r = true end end if not um then if r then ins = true else ok = false end end end
+      elseif (not firme[x.id] or tempo[x.id]) and valeFonte(q.f, c, o) then
+        local ok, ins, w = true, false, 1 -- w: fração do tempo em que a condição da fonte está cumprida
+        for _, s in ipairs(x.se or {}) do if firme[s] then w = w * t(s) elseif rajada[s] then ins = true else ok = false end end
+        if x.seUm then local um, r = 0, false for _, s in ipairs(x.seUm) do if firme[s] then um = max(um, t(s)) elseif rajada[s] then r = true end end if um > 0 then w = w * um elseif r then ins = true else ok = false end end
         if ok then
           local certo = not x.chance and not x.critico
           if x.id == "rage" then -- Rage some sozinha: ter uma fonte não basta, ela precisa juntar mais rápido do que se perde
             local z = falha.rage or { f = 1, r = 0, v = 0 } falha.rage = z
             if not ins then M.juntarRage(z, q.f, o) z.q = z.q or q end
           elseif ins then if certo and not rajada[x.id] then rajada[x.id] = true de[x.id] = q mudou = true end
-          elseif certo then firme[x.id] = true de[x.id] = q mudou = true
+          elseif certo then if por(firme, tempo, x.id, w) then de[x.id] = q mudou = true end
           else
-            local v, p = ritmo(q.f, o)
+            local v, p = ritmo(q.f, o) p = p * w
             local z = falha[x.id] or { f = 1, r = 0 } falha[x.id] = z
             z.f, z.r = z.f * (1 - p) ^ max(1, v * 4), z.r + v * p
             z.q = z.q or q
@@ -354,14 +368,17 @@ local function seguirCorrente(fontes, c, o, firme, rajada)
       end
     end
     -- carga dura 15 s: com uma a cada 5 s a build fica no máximo; os outros efeitos duram uns 4 s
-    for id, z in pairs(falha) do if not firme[id] and (id == "rage" and M.rageCheia(z, c, o) or GASTA[id] and z.r >= 0.2 or id ~= "rage" and not GASTA[id] and 1 - z.f >= 0.7) then firme[id] = true de[id] = z.q mudou = true end end
+    for id, z in pairs(falha) do
+      local u = id == "rage" and M.rageParte(z, c, o) or GASTA[id] and min(1, z.r / 0.2) or id ~= "rage" and not GASTA[id] and 1 - z.f or 0
+      if por(firme, tempo, id, u) then de[id] = z.q mudou = true end
+    end
   until not mudou
   if next(trocas) then -- Resonance: uma carga vira outra, não soma
-    local antes, vira = {}, {}
-    for id in pairs(GASTA) do antes[id] = firme[id] end
+    local antes, vira, tp = {}, {}, {}
+    for id in pairs(GASTA) do antes[id] = firme[id] tp[id] = tempo[id] end
     for id, q in pairs(trocas) do vira[q.f.x.se[1]] = { id = id, q = q } end
-    for id in pairs(GASTA) do if vira[id] and antes[id] then firme[id] = nil end end
-    for id in pairs(GASTA) do if antes[id] then local y = vira[id] if y then firme[y.id] = true de[y.id] = y.q else firme[id] = true end end end
+    for id in pairs(GASTA) do if vira[id] and antes[id] then firme[id] = nil tempo[id] = nil end end
+    for id in pairs(GASTA) do if antes[id] then local y = vira[id] if y then por(firme, tempo, y.id, tp[id] or 1) de[y.id] = y.q else por(firme, tempo, id, tp[id] or 1) end end end
   end
   return de
 end
@@ -369,7 +386,7 @@ local SUP_RAJADA = { ["Biting Frost I"] = true, ["Biting Frost II"] = true, ["Pi
 local function estadosDe(o, override)
   local add, rem = override and override.addNodes, override and override.removeNodes
   local f, c = fontesFixas()
-  local firme, rajada, usaRajada = {}, {}, alocados.usaRajada
+  local firme, rajada, usaRajada, tempo = {}, {}, alocados.usaRajada, {}
   for s in pairs(c.sup) do if SUP_RAJADA[s] then usaRajada = true end end
   local cria, fontes = {}, fontesDosItens(override and override.repSlotName, override and override.repItem)
   for _, q in ipairs(alocados.fontes or {}) do if not (rem and rem[q.n]) then fontes[#fontes + 1] = q end end
@@ -379,47 +396,109 @@ local function estadosDe(o, override)
     if not alocados.quais or not alocados.quais[n] then for _, x in ipairs(p.fontes) do fontes[#fontes + 1] = { n = n, f = x } end end if p.rajada then usaRajada = true end end end
   for _, e in ipairs(ESTADOS) do
     local on = f[e.id] ~= nil or (cria[e.id] and not c.lacaio and not c.anula[e.id] and (not e.corpo or (c.ataque and c.corpo)))
-    if not on and e.saida and o and not c.lacaio and not c.anula[e.id] and e.saida(o) then on = true end
-    if on and e.id == "rage" and f.rage and not rageDaFonte(f.rage, c, o) then on = false end -- golpe lento demais, ou suporte que gasta mais do que se ganha
-    if on then if e.rajada then rajada[e.id] = true else firme[e.id] = true end end
+    local u = on and 1 or 0
+    if not on and e.saida and o and not c.lacaio and not c.anula[e.id] then u = e.saida(o) u = u == true and 1 or u or 0 end
+    if on and e.id == "rage" and f.rage then u = rageDaFonte(f.rage, c, o) end -- golpe lento demais, ou suporte que gasta mais do que se ganha
+    if e.rajada then if u > 0 then rajada[e.id] = true end else por(firme, tempo, e.id, u) end
   end
-  local de = seguirCorrente(fontes, c, o, firme, rajada)
+  local de = seguirCorrente(fontes, c, o, firme, rajada, tempo)
+  -- a base da conta leva só o que fica ligado a maior parte do tempo; o peso certo entra depois, em pesar()
+  for id, u in pairs(tempo) do if u < 0.5 then firme[id] = nil end end
   for id in pairs(firme) do rajada[id] = nil end
-  return firme, rajada, usaRajada and next(rajada) ~= nil, de
+  return firme, rajada, usaRajada and next(rajada) ~= nil, de, tempo
 end
 M.estadosDe = estadosDe
 local function igual(a, b) for k in pairs(a) do if not b[k] then return false end end for k in pairs(b) do if not a[k] then return false end end return true end
 local atual = {}
+-- Estado que ninguém nesta build aproveita não precisa ser medido em toda conta. Vale até a build mudar, e só se a peça em teste também não lê o estado.
+local semEfeito, SEM_ATALHO = {}, os.getenv("GRILO_SEM_ATALHO") and true or false
+local function nomesDoEstado(e)
+  if not e.nomes then e.nomes = {} for _, l in pairs(modsDoEstado(e)) do for _, m in ipairs(l) do local n = tostring(m.name) e.nomes[n] = true e.nomes[n:gsub("^%a+:", "")] = true end end end
+  return e.nomes
+end
+local function leEstado(lista, nomes)
+  for _, m in ipairs(lista or {}) do
+    if nomes[m.name] or type(m.value) == "table" then return true end -- modificador dentro de outro: na dúvida, mede
+    for _, x in ipairs(m) do if type(x) == "table" then
+      if x.var and nomes[x.var] then return true end
+      for _, v in ipairs(x.varList or {}) do if nomes[v] then return true end end
+    end end
+  end
+  return false
+end
+local function testeLe(override, id)
+  if not override then return false end
+  local nomes = nomesDoEstado(POR_ID[id])
+  for k in pairs(override) do if k ~= "addNodes" and k ~= "removeNodes" and k ~= "repSlotName" and k ~= "repItem" then return true end end
+  for n in pairs(override.addNodes or {}) do if type(n) ~= "table" or leEstado(n.modList, nomes) then return true end end
+  local it = override.repItem
+  if it then if it.modList and leEstado(it.modList, nomes) then return true end for _, l in pairs(it.slotModList or {}) do if leEstado(l, nomes) then return true end end end
+  return false
+end
+-- O dano de cada estado parcial pesa pelo tempo ligado: u com ele e 1 - u sem ele. Devolve por quanto multiplicar o dano medido com a lista "firme".
+local function pesar(f, override, o, firme, tempo)
+  local a = assinatura() .. (build.mainSocketGroup or 1) .. "/" .. tostring(G.grupo() and G.grupo().mainActiveSkill)
+  if semEfeito.a ~= a then semEfeito = { a = a } end
+  local l = {} for id in pairs(tempo) do if SEM_ATALHO or not semEfeito[id] or testeLe(override, id) then l[#l + 1] = id end end
+  if #l == 0 then return nil end
+  table.sort(l)
+  local cheio = G.dps(o) if not (cheio > 0) then return nil end
+  local function com(ids) local s = {} for k in pairs(firme) do s[k] = true end for _, id in ipairs(ids) do s[id] = not firme[id] or nil end listaCom(s) local x = f(override, false, nil, true) return G.dps(x), x end
+  local fator = 1
+  -- O estado pode ajudar a si mesmo (crítico recente dá velocidade, e velocidade dá mais crítico). A fração certa é a do equilíbrio:
+  -- o tempo ligado, medido com ele e sem ele, tem de dar a mesma fração. Assim não importa por qual lado a conta começou.
+  local function junta(id, v, x)
+    local u = tempo[id]
+    if v == cheio then if not override then semEfeito[id] = true end return end
+    local f2, _, _, _, t2 = estadosDe(x, override)
+    local outro = t2[id] or f2[id] and 1 or 0
+    local com1, sem = firme[id] and u or outro, firme[id] and outro or u
+    u = com1 >= 1 and sem <= 0 and u or sem / max(1e-6, 1 - com1 + sem)
+    if not firme[id] then u = 1 - u end
+    fator = fator * max(0, u + (1 - u) * v / cheio)
+  end
+  -- a maioria não muda o dano desta habilidade: uma conta com todos trocados separa em metades até achar quais mudam
+  local function ve(ids)
+    local v, x = com(ids)
+    if #ids == 1 then return junta(ids[1], v, x) end
+    if math.abs(v / cheio - 1) < 1e-6 then if not override then for _, id in ipairs(ids) do semEfeito[id] = true end end return end
+    local m = floor(#ids / 2) local a, b = {}, {} for i, id in ipairs(ids) do if i <= m then a[#a + 1] = id else b[#b + 1] = id end end
+    ve(a) ve(b)
+  end
+  ve(l)
+  return fator
+end
 -- mede com os estados que a build (com os pontos em teste) consegue manter
 function M.calcular(f, override)
   if M.desligado then return f(override, false) end
-  if M.fixo then listaCom(M.fixo) local o = f(override, false) listaCom(atual) return o end -- os mesmos estados nas duas pontas de uma comparação
   local firme, rajada, usa = estadosDe(build.calcsTab.mainOutput, override)
   listaCom(firme)
   local o = f(override, false)
-  local f2, r2, u2 = estadosDe(o, override)
-  if not igual(f2, firme) then firme, rajada, usa = f2, r2, u2 listaCom(firme) o = f(override, false) else rajada, usa = r2, u2 end
+  local f2, r2, u2, _, tempo = estadosDe(o, override)
+  if not igual(f2, firme) then firme, rajada, usa = f2, r2, u2 listaCom(firme) o = f(override, false) tempo = select(5, estadosDe(o, override)) else rajada, usa = r2, u2 end
+  local peso = pesar(f, override, o, firme, tempo)
   if usa then
     local tudo = {} for k in pairs(firme) do tudo[k] = true end for k in pairs(rajada) do tudo[k] = true end
     listaCom(tudo)
-    o.GriloRajada = G.dps(f(override, false, nil, true)) -- true: aqui só o dano interessa, pula a conta de defesa
+    o.GriloRajada = G.dps(f(override, false, nil, true)) * (peso or 1) -- true: aqui só o dano interessa, pula a conta de defesa
   end
+  o.GriloTempo = peso
   listaCom(atual)
   return o
 end
 -- depois de mexer na build: refaz o resultado principal com os estados certos
 function M.depois(rodar)
   if M.desligado then return end
-  lerAlocados()
+  lerAlocados() semEfeito = {}
   for _ = 1, 2 do
     local firme = estadosDe(build.calcsTab.mainOutput)
     if igual(firme, atual) and minhas[build.configTab.modList] then break end
     atual = firme listaCom(atual) rodar()
   end
+  local o = build.calcsTab.mainOutput local _, _, _, _, tempo = estadosDe(o)
+  if o and next(tempo) then o.GriloTempo = nil o.GriloTempo = pesar(build.calcsTab:GetMiscCalculator(), nil, o, atual, tempo) listaCom(atual) end
 end
-function M.zerar() atual = {} cacheFontes = {} alocados = { t = {} } base = nil prontas, minhas = {}, {} end
--- Os estados que uma conta liga. Serve para comparar duas peças sem que um estado no limite (crítico recente...) vire ganho da peça.
-function M.de(o, override) return (estadosDe(o, override)) end
+function M.zerar() atual = {} semEfeito = {} cacheFontes = {} alocados = { t = {} } base = nil prontas, minhas = {}, {} end
 function M.ativos() return estadosDe(build.calcsTab.mainOutput) end
 function M.nomes() local f, r = M.ativos() local t = {} for k in pairs(f) do t[#t + 1] = k end for k in pairs(r) do t[#t + 1] = k .. "?" end table.sort(t) return table.concat(t, " ") end
 
@@ -540,7 +619,7 @@ end
 
 ---------------------------------------------------------------- relatório: quem liga com quem na build pronta
 function M.relatorio(f, dps, nota, calcular)
-  local firme, rajada = M.ativos()
+  local firme, rajada, _, _, tempo = M.ativos()
   local fixas, c = fontesFixas()
   local sai, todos = {}, {}
   for _, n in pairs(build.spec.allocNodes) do if n.type ~= "ClassStart" and n.type ~= "AscendClassStart" then todos[#todos + 1] = n end end
@@ -548,11 +627,11 @@ function M.relatorio(f, dps, nota, calcular)
   local function item(n) return { tipo = n.ascendancyName and "ascensao" or "ponto", nome = n.dn, id = n.id } end
   local function conjunto(...) local t = {} for _, l in ipairs({ ... }) do for _, n in ipairs(l) do t[n] = true end end return t end
   local function semGanho(id, liga) -- dps com a lista de estados mexida
-    local s = copia(firme) s[id] = liga or nil
+    local s = copia(firme) if id then s[id] = liga or nil end
     listaCom(s) local v = dps(f(nil, false)) listaCom(atual) return v
   end
   local o0 = calcular(nil)
-  local cheio, b = dps(o0), nota(o0)
+  local cheio, b = semGanho(nil), nota(o0) -- sem o peso do tempo, para comparar com as contas de semGanho
   -- fontes que valem de verdade agora: a condição de cada uma está cumprida. "precisa" diz qual é, para o guia mostrar a corrente
   local function cumprida(x)
     local nomes = {}
@@ -578,9 +657,9 @@ function M.relatorio(f, dps, nota, calcular)
       if w and not ja then cria[#cria + 1] = comPrecisa({ tipo = "suporte", nome = s }, w) end
     end end end
     if #cria == 0 then cria[1] = { tipo = "habilidade", nome = c.gema } end
-    local ganho = e.rajada and semGanho(e.id, true) / max(1, cheio) - 1 or cheio / max(1, semGanho(e.id)) - 1
+    local ganho = e.rajada and semGanho(e.id, true) / max(1, cheio) - 1 or (cheio / max(1, semGanho(e.id)) - 1) * (tempo[e.id] or 1)
     if ganho >= 0.02 or #usa > 0 and ganho > -0.005 then -- estado que piora o dano não é ligação
-      sai[#sai + 1] = { id = e.id, nome = e.nome, porque = e.porque, rajada = e.rajada, cria = cria, usa = usa, ganho = floor(ganho * 100 + 0.5), outra = fixas[e.id] and fixas[e.id].tipo == "outra" and e.outra or nil }
+      sai[#sai + 1] = { id = e.id, nome = e.nome, porque = e.porque, rajada = e.rajada, cria = cria, usa = usa, ganho = floor(ganho * 100 + 0.5), tempo = tempo[e.id] and floor(tempo[e.id] * 100 + 0.5) or nil, outra = fixas[e.id] and fixas[e.id].tipo == "outra" and e.outra or nil }
     end
   end end
   for _, e in ipairs(RECURSOS) do

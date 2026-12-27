@@ -679,7 +679,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -695,20 +695,20 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 0,
-     "defesa": 118.7,
+     "dano": 19.4,
+     "defesa": 79.2,
      "linhas": [
       "Has 2 Charm Slot",
       "20% of Flask Recovery applied Instantly",
       "All Mage's Legacies have 38% increased effect per duplicate Mage's Legacy you have",
-      "Legacy of Granite",
+      "Legacy of Diamond",
       "Legacy of Jade",
       "Legacy of Stibnite"
      ],
      "busca": [
       {
-       "id": "explicit.stat_264262054|6",
-       "linha": "Legacy of Granite",
+       "id": "explicit.stat_264262054|4",
+       "linha": "Legacy of Diamond",
        "versao": true,
        "vezes": 2
       },
@@ -730,16 +730,16 @@
        "min": 35
       }
      ],
-     "dpsTotal": 254348,
-     "ehpTotal": 58231
+     "dpsTotal": 275412,
+     "ehpTotal": 40079
     },
     {
      "nome": "Fireflower",
      "base": "Solar Amulet",
      "espaco": "Amuleto",
      "nivel": 52,
-     "dano": 51.6,
-     "defesa": -14.2,
+     "dano": 53.5,
+     "defesa": -13.7,
      "linhas": [
       "+13 to Spirit",
       "13% increased Rarity of Items found",
@@ -750,12 +750,12 @@
      "busca": [
       {
        "id": "explicit.stat_599749213",
-       "linha": "+3 to Level of all Fire Skills",
-       "min": 3
+       "linha": "+2 to Level of all Fire Skills",
+       "min": 2
       }
      ],
-     "dpsTotal": 385701,
-     "ehpTotal": 49939
+     "dpsTotal": 422733,
+     "ehpTotal": 34588
     },
     {
      "nome": "Morior Invictus",
@@ -763,7 +763,7 @@
      "espaco": "Peitoral",
      "nivel": 65,
      "dano": 0,
-     "defesa": 44.6,
+     "defesa": 45.8,
      "linhas": [
       "350% increased Armour, Evasion and Energy Shield",
       "+53 to maximum Life per Socket filled",
@@ -798,16 +798,16 @@
        "min": 340
       }
      ],
-     "dpsTotal": 385701,
-     "ehpTotal": 72199
+     "dpsTotal": 422733,
+     "ehpTotal": 50444
     },
     {
      "nome": "Grip of Kulemak",
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 14.1,
-     "defesa": 12,
+     "dano": 13.1,
+     "defesa": 10.8,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
       "35% increased maximum Energy Shield",
@@ -845,8 +845,8 @@
        "vezes": 1
       }
      ],
-     "dpsTotal": 439898,
-     "ehpTotal": 80854
+     "dpsTotal": 478308,
+     "ehpTotal": 55874
     }
    ],
    "porEspaco": [
@@ -855,20 +855,20 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 0,
-     "defesa": 118.7,
+     "dano": 19.4,
+     "defesa": 79.2,
      "linhas": [
       "Has 2 Charm Slot",
       "20% of Flask Recovery applied Instantly",
       "All Mage's Legacies have 38% increased effect per duplicate Mage's Legacy you have",
-      "Legacy of Granite",
+      "Legacy of Diamond",
       "Legacy of Jade",
       "Legacy of Stibnite"
      ],
      "busca": [
       {
-       "id": "explicit.stat_264262054|6",
-       "linha": "Legacy of Granite",
+       "id": "explicit.stat_264262054|4",
+       "linha": "Legacy of Diamond",
        "versao": true,
        "vezes": 2
       },
@@ -896,8 +896,8 @@
      "base": "Knight Armour",
      "espaco": "Peitoral",
      "nivel": 45,
-     "dano": 7.4,
-     "defesa": 22,
+     "dano": 8.5,
+     "defesa": 20.4,
      "linhas": [
       "375% increased Armour and Evasion",
       "20% chance to Avoid Physical Damage from Hits",
@@ -931,7 +931,7 @@
      "espaco": "Peitoral",
      "nivel": 65,
      "dano": 0,
-     "defesa": 29.9,
+     "defesa": 26.9,
      "linhas": [
       "350% increased Armour, Evasion and Energy Shield",
       "+53 to maximum Life per Socket filled",
@@ -971,8 +971,8 @@
      "base": "Solar Amulet",
      "espaco": "Amuleto",
      "nivel": 52,
-     "dano": 51.6,
-     "defesa": -14.1,
+     "dano": 54.6,
+     "defesa": -14,
      "linhas": [
       "+13 to Spirit",
       "13% increased Rarity of Items found",
@@ -983,8 +983,8 @@
      "busca": [
       {
        "id": "explicit.stat_599749213",
-       "linha": "+3 to Level of all Fire Skills",
-       "min": 3
+       "linha": "+2 to Level of all Fire Skills",
+       "min": 2
       }
      ]
     },
@@ -993,8 +993,8 @@
      "base": "Bloodstone Amulet",
      "espaco": "Amuleto",
      "nivel": 18,
-     "dano": 19.8,
-     "defesa": -4.4,
+     "dano": 23.4,
+     "defesa": -4.2,
      "linhas": [
       "+35 to maximum Life",
       "+13% to all Elemental Resistances",
@@ -1023,22 +1023,13 @@
    ],
    "ungidos": [
     {
-     "nome": "First Sting",
-     "linhas": [
-      "50% chance to Poison on Hit against Enemies that are not Poisoned",
-      "30% increased Magnitude of Poison you inflict on targets that are not Poisoned"
-     ],
-     "dano": 33.1,
-     "defesa": 0
-    },
-    {
      "nome": "Lasting Trauma",
      "linhas": [
       "5% reduced Attack Speed",
       "30% increased Magnitude of Ailments you inflict",
       "20% increased Duration of Damaging Ailments on Enemies"
      ],
-     "dano": 20.9,
+     "dano": 19.7,
      "defesa": 0
     },
     {
@@ -1051,22 +1042,33 @@
      "defesa": 0
     },
     {
+     "nome": "First Principle of the Hollow",
+     "linhas": [
+      "20% increased Evasion Rating",
+      "20% increased maximum Energy Shield",
+      "+5% to Cold Resistance",
+      "+5% to Lightning Resistance"
+     ],
+     "dano": 0,
+     "defesa": 5.9
+    },
+    {
+     "nome": "Patient Barrier",
+     "linhas": [
+      "50% increased maximum Energy Shield",
+      "20% slower start of Energy Shield Recharge"
+     ],
+     "dano": 0,
+     "defesa": 5.4
+    },
+    {
      "nome": "Slow Burn",
      "linhas": [
       "20% increased Ignite Magnitude",
       "20% increased Ignite Duration on Enemies"
      ],
-     "dano": 11.6,
+     "dano": 10.4,
      "defesa": 0
-    },
-    {
-     "nome": "Immolation",
-     "linhas": [
-      "25% increased Ignite Magnitude",
-      "+10 to Strength"
-     ],
-     "dano": 10,
-     "defesa": 0.3
     }
    ],
    "joias": [
@@ -1182,7 +1184,7 @@
        "nome": "Moderate Scorching Affinity",
        "pecas": 3,
        "total": 5,
-       "vale": 0.029965194365936
+       "vale": 0.02996567465059
       }
      ]
     },
@@ -1190,7 +1192,7 @@
      "nome": "Prism of Belief",
      "base": "Diamond",
      "espaco": "",
-     "dano": 31.9,
+     "dano": 33.5,
      "defesa": 0,
      "linhas": [
       "+2 to Level of all Flameblast Skills"
@@ -1209,7 +1211,7 @@
      "nome": "Flesh Crucible",
      "base": "Diamond",
      "espaco": "",
-     "dano": 29,
+     "dano": 30,
      "defesa": 0,
      "linhas": [
       "Dance with Death",
@@ -1227,22 +1229,15 @@
      "nome": "Heart of the Well",
      "base": "Diamond",
      "espaco": "",
-     "dano": 17,
-     "defesa": 0,
+     "dano": 15,
+     "defesa": 1.8,
      "linhas": [
-      "Gain 12% of Damage as Extra Fire Damage",
       "Gain 12% of Damage as Extra Lightning Damage",
       "Gain 10% of Damage as Extra Chaos Damage",
-      "8% chance to Poison on Hit"
+      "8% chance to Poison on Hit",
+      "50% increased Energy Shield from Equipped Body Armour"
      ],
      "busca": [
-      {
-       "id": "explicit.stat_3015669065",
-       "linha": "Gain 11% of Damage as Extra Fire Damage",
-       "min": 11,
-       "versao": true,
-       "vezes": 1
-      },
       {
        "id": "explicit.stat_3278136794",
        "linha": "Gain 11% of Damage as Extra Lightning Damage",
@@ -1261,6 +1256,13 @@
        "id": "explicit.stat_795138349",
        "linha": "7% chance to Poison on Hit",
        "min": 7,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_1195319608",
+       "linha": "48% increased Energy Shield from Equipped Body Armour",
+       "min": 48,
        "versao": true,
        "vezes": 1
       }
@@ -3399,15 +3401,15 @@
   ],
   "alcance": {
    "hoje": {
-    "dps": 235284.96142744,
+    "dps": 230716.85709603,
     "ehp": 22371.216525336
    },
    "joias": [
     {
      "caminho": 5,
-     "dano": -11.8,
+     "dano": -12.3,
      "defesa": 11.6,
-     "dps": 207630.41413405,
+     "dps": 202361.52829594,
      "ehp": 24965.135725555,
      "encaixe": 13511,
      "nome": "From Nothing",
@@ -3493,14 +3495,14 @@
        "nome": "Entropy"
       }
      ],
-     "valor": 0.094369362529207,
+     "valor": 0.088271750946078,
      "versao": "Primal Hunger"
     },
     {
      "caminho": 5,
-     "dano": -6.1,
+     "dano": -6.5,
      "defesa": 7.4,
-     "dps": 220931.40762774,
+     "dps": 215612.56647758,
      "ehp": 24029.732828229,
      "encaixe": 13511,
      "nome": "From Nothing",
@@ -3590,14 +3592,14 @@
        "nome": "Entropy"
       }
      ],
-     "valor": 0.080086258153454,
+     "valor": 0.07532327796001,
      "versao": "Oasis"
     },
     {
      "caminho": 5,
-     "dano": 3.4,
+     "dano": 3,
      "defesa": -0.2,
-     "dps": 243221.29525749,
+     "dps": 237635.68589052,
      "ehp": 22321.301915325,
      "encaixe": 13511,
      "nome": "From Nothing",
@@ -3638,19 +3640,19 @@
        "nome": "Elemental Damage"
       }
      ],
-     "valor": 0.028706887576895,
+     "valor": 0.025080109930911,
      "versao": "Resonance"
     }
    ],
    "melhor": {
-    "dano": -11.8,
+    "dano": -12.3,
     "defesa": 11.6,
     "nome": "From Nothing",
     "pontos": 10,
-    "valor": 0.094369362529207,
+    "valor": 0.088271750946078,
     "versao": "Primal Hunger"
    },
-   "testadas": 138,
+   "testadas": 157,
    "entrada": "48fac3234e8d455d44d3b2209be1c382",
    "gema": "Flameblast",
    "arma": "staff"
@@ -4032,7 +4034,7 @@
      "ehp": 110363
     }
    ],
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -4048,8 +4050,8 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 23.4,
-     "defesa": 79.8,
+     "dano": 25.1,
+     "defesa": 69.6,
      "linhas": [
       "Has 2 Charm Slot",
       "20% of Flask Recovery applied Instantly",
@@ -4083,16 +4085,16 @@
        "min": 35
       }
      ],
-     "dpsTotal": 363324,
-     "ehpTotal": 51340
+     "dpsTotal": 263396,
+     "ehpTotal": 43211
     },
     {
      "nome": "Eventide Petals",
      "base": "Veridical Chain",
      "espaco": "Amuleto",
      "nivel": 55,
-     "dano": 6.3,
-     "defesa": 35.9,
+     "dano": 6.8,
+     "defesa": 35.6,
      "linhas": [
       "Grants Skill: Level 11 Midnight Zenith",
       "+35 to maximum Runic Ward",
@@ -4113,8 +4115,8 @@
        "min": 29
       }
      ],
-     "dpsTotal": 386362,
-     "ehpTotal": 69773
+     "dpsTotal": 281346,
+     "ehpTotal": 58610
     },
     {
      "nome": "Morior Invictus",
@@ -4157,16 +4159,16 @@
        "min": 340
       }
      ],
-     "dpsTotal": 386362,
-     "ehpTotal": 95414
+     "dpsTotal": 281346,
+     "ehpTotal": 80149
     },
     {
      "nome": "Grip of Kulemak",
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 19.2,
-     "defesa": 5.4,
+     "dano": 18.1,
+     "defesa": 5.9,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
       "33% increased Critical Hit Chance",
@@ -4203,8 +4205,8 @@
        "vezes": 1
       }
      ],
-     "dpsTotal": 460381,
-     "ehpTotal": 100523
+     "dpsTotal": 332213,
+     "ehpTotal": 84887
     }
    ],
    "porEspaco": [
@@ -4213,8 +4215,8 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 23.4,
-     "defesa": 79.8,
+     "dano": 25.1,
+     "defesa": 69.6,
      "linhas": [
       "Has 2 Charm Slot",
       "20% of Flask Recovery applied Instantly",
@@ -4254,8 +4256,8 @@
      "base": "Veridical Chain",
      "espaco": "Amuleto",
      "nivel": 55,
-     "dano": 9.7,
-     "defesa": 41.9,
+     "dano": 10.3,
+     "defesa": 33.6,
      "linhas": [
       "Grants Skill: Level 11 Midnight Zenith",
       "+35 to maximum Runic Ward",
@@ -4278,78 +4280,12 @@
      ]
     },
     {
-     "nome": "Fireflower",
-     "base": "Solar Amulet",
-     "espaco": "Amuleto",
-     "nivel": 52,
-     "dano": 51.6,
-     "defesa": -15.5,
-     "linhas": [
-      "+13 to Spirit",
-      "13% increased Rarity of Items found",
-      "+3 to Level of all Fire Skills",
-      "35% increased Mana Regeneration Rate",
-      "Take 100 Fire Damage when you Ignite an Enemy"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_599749213",
-       "linha": "+3 to Level of all Fire Skills",
-       "min": 3
-      }
-     ]
-    },
-    {
-     "nome": "Grip of Kulemak",
-     "base": "Abyssal Signet",
-     "espaco": "Anel",
-     "nivel": 0,
-     "dano": 23.9,
-     "defesa": -5.9,
-     "linhas": [
-      "Inflict Abyssal Wasting on Hit",
-      "33% increased Critical Hit Chance",
-      "35% increased Ignite Magnitude",
-      "Targets affected by Abyssal Wasting you inflict are Debilitated",
-      "You and Allies in your Presence have +20% to Chaos Resistance"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_2375316951",
-       "linha": "31% increased Critical Hit Chance",
-       "min": 31,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_3791899485",
-       "linha": "34% increased Ignite Magnitude",
-       "min": 34,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_2668499289",
-       "linha": "Targets affected by Abyssal Wasting you inflict are Debilitated",
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_1404134612",
-       "linha": "You and Allies in your Presence have +19% to Chaos Resistance",
-       "min": 19,
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
      "nome": "Perfidy",
      "base": "Knight Armour",
      "espaco": "Peitoral",
      "nivel": 45,
-     "dano": 7.3,
-     "defesa": 12.4,
+     "dano": 8.6,
+     "defesa": 3.6,
      "linhas": [
       "375% increased Armour and Evasion",
       "20% chance to Avoid Physical Damage from Hits",
@@ -4383,7 +4319,7 @@
      "espaco": "Peitoral",
      "nivel": 65,
      "dano": 0,
-     "defesa": 21.3,
+     "defesa": 13.2,
      "linhas": [
       "350% increased Armour, Evasion and Energy Shield",
       "+53 to maximum Life per Socket filled",
@@ -4421,22 +4357,13 @@
    ],
    "ungidos": [
     {
-     "nome": "First Sting",
-     "linhas": [
-      "50% chance to Poison on Hit against Enemies that are not Poisoned",
-      "30% increased Magnitude of Poison you inflict on targets that are not Poisoned"
-     ],
-     "dano": 34.5,
-     "defesa": 0
-    },
-    {
      "nome": "Lasting Trauma",
      "linhas": [
       "5% reduced Attack Speed",
       "30% increased Magnitude of Ailments you inflict",
       "20% increased Duration of Damaging Ailments on Enemies"
      ],
-     "dano": 21.8,
+     "dano": 20.4,
      "defesa": 0
     },
     {
@@ -4445,17 +4372,17 @@
       "Gain 21% of Damage as Extra Chaos Damage",
       "53% increased Life Cost of Skills"
      ],
-     "dano": 15.1,
+     "dano": 15,
      "defesa": 0
     },
     {
-     "nome": "Immolation",
+     "nome": "Honed Blade",
      "linhas": [
-      "25% increased Ignite Magnitude",
-      "+10 to Strength"
+      "15% increased Accuracy Rating",
+      "50% increased Damage with Hits against Rare and Unique Enemies"
      ],
-     "dano": 10.5,
-     "defesa": 0.3
+     "dano": 10.8,
+     "defesa": 0
     },
     {
      "nome": "Event Horizon",
@@ -4463,7 +4390,16 @@
       "53% increased Chaos Damage",
       "Lose 3% of maximum Life and Energy Shield when you use a Chaos Skill"
      ],
-     "dano": 10.4,
+     "dano": 10.3,
+     "defesa": 0
+    },
+    {
+     "nome": "Wasting",
+     "linhas": [
+      "15% increased Duration of Damaging Ailments on Enemies",
+      "30% increased Damage with Hits against Enemies affected by Ailments"
+     ],
+     "dano": 8.9,
      "defesa": 0
     }
    ],
@@ -4472,7 +4408,7 @@
      "nome": "Flesh Crucible",
      "base": "Diamond",
      "espaco": "",
-     "dano": 32.7,
+     "dano": 35.3,
      "defesa": 0,
      "linhas": [
       "Dance with Death",
@@ -4490,7 +4426,7 @@
      "nome": "Prism of Belief",
      "base": "Diamond",
      "espaco": "",
-     "dano": 31.9,
+     "dano": 33.7,
      "defesa": 0,
      "linhas": [
       "+2 to Level of all Flameblast Skills"
@@ -4509,25 +4445,25 @@
      "nome": "Heart of the Well",
      "base": "Diamond",
      "espaco": "",
-     "dano": 17,
+     "dano": 18.1,
      "defesa": 0,
      "linhas": [
-      "6% increased Skill Speed",
       "Gain 12% of Damage as Extra Fire Damage",
+      "Gain 12% of Damage as Extra Lightning Damage",
       "Gain 10% of Damage as Extra Chaos Damage",
       "8% chance to Poison on Hit"
      ],
      "busca": [
       {
-       "id": "explicit.stat_970213192",
-       "linha": "6% increased Skill Speed",
-       "min": 6,
+       "id": "explicit.stat_3015669065",
+       "linha": "Gain 11% of Damage as Extra Fire Damage",
+       "min": 11,
        "versao": true,
        "vezes": 1
       },
       {
-       "id": "explicit.stat_3015669065",
-       "linha": "Gain 11% of Damage as Extra Fire Damage",
+       "id": "explicit.stat_3278136794",
+       "linha": "Gain 11% of Damage as Extra Lightning Damage",
        "min": 11,
        "versao": true,
        "vezes": 1
@@ -4552,7 +4488,7 @@
      "nome": "Pale Sovereign's Demand",
      "base": "Diamond",
      "espaco": "",
-     "dano": 6.1,
+     "dano": 6.5,
      "defesa": 9.5,
      "linhas": [
       "Grants Lesser Aegis Affinity",
@@ -4617,7 +4553,7 @@
        "vale": 0.11899439077639
       },
       {
-       "dano": 6.1,
+       "dano": 6.5,
        "defesa": 1.1,
        "etiqueta": "life",
        "linhas": [
@@ -4645,7 +4581,7 @@
        "nome": "Moderate Hunger Affinity",
        "pecas": 8,
        "total": 5,
-       "vale": 0.067590824816474
+       "vale": 0.07161942968024
       },
       {
        "dano": 0,
@@ -6975,15 +6911,15 @@
   ],
   "alcance": {
    "hoje": {
-    "dps": 215927.52163562,
+    "dps": 210595.08056497,
     "ehp": 25476
    },
    "joias": [
     {
      "caminho": 1,
-     "dano": 4.4,
+     "dano": 4.1,
      "defesa": 0,
-     "dps": 225416.3957227,
+     "dps": 219238.04029275,
      "ehp": 25476,
      "encaixe": 25970,
      "nome": "From Nothing",
@@ -7008,19 +6944,19 @@
        "nome": "Spell Critical Damage"
       }
      ],
-     "valor": 0.043006341182,
+     "valor": 0.04022065401654,
      "versao": "Resonance"
     }
    ],
    "melhor": {
-    "dano": 4.4,
+    "dano": 4.1,
     "defesa": 0,
     "nome": "From Nothing",
     "pontos": 2,
-    "valor": 0.043006341182,
+    "valor": 0.04022065401654,
     "versao": "Resonance"
    },
-   "testadas": 115,
+   "testadas": 139,
    "entrada": "122def53f8c5edb303bdbf4765ed7e62",
    "gema": "Flameblast",
    "arma": "staff"
@@ -7661,7 +7597,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -7677,7 +7613,7 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 14.3,
+     "dano": 14.5,
      "defesa": 79,
      "linhas": [
       "Has 2 Charm Slot",
@@ -7712,8 +7648,8 @@
        "min": 35
       }
      ],
-     "dpsTotal": 277304,
-     "ehpTotal": 54903
+     "dpsTotal": 197979,
+     "ehpTotal": 46150
     },
     {
      "nome": "Fireflower",
@@ -7721,7 +7657,7 @@
      "espaco": "Amuleto",
      "nivel": 52,
      "dano": 51.7,
-     "defesa": -14.1,
+     "defesa": -13.9,
      "linhas": [
       "+13 to Spirit",
       "13% increased Rarity of Items found",
@@ -7736,8 +7672,8 @@
        "min": 3
       }
      ],
-     "dpsTotal": 420773,
-     "ehpTotal": 47165
+     "dpsTotal": 300409,
+     "ehpTotal": 39755
     },
     {
      "nome": "Morior Invictus",
@@ -7745,7 +7681,7 @@
      "espaco": "Peitoral",
      "nivel": 65,
      "dano": 0,
-     "defesa": 42.9,
+     "defesa": 39.3,
      "linhas": [
       "350% increased Armour, Evasion and Energy Shield",
       "+53 to maximum Life per Socket filled",
@@ -7780,28 +7716,29 @@
        "min": 340
       }
      ],
-     "dpsTotal": 420773,
-     "ehpTotal": 67389
+     "dpsTotal": 300409,
+     "ehpTotal": 55360
     },
     {
      "nome": "Grip of Kulemak",
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 18.6,
-     "defesa": 7.5,
+     "dano": 12.6,
+     "defesa": 13.4,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
-      "33% increased Critical Hit Chance",
+      "35% increased maximum Energy Shield",
+      "20% faster start of Energy Shield Recharge",
       "35% increased Ignite Magnitude",
       "Targets affected by Abyssal Wasting you inflict are Debilitated",
       "You and Allies in your Presence have +20% to Chaos Resistance"
      ],
      "busca": [
       {
-       "id": "explicit.stat_2375316951",
-       "linha": "31% increased Critical Hit Chance",
-       "min": 31,
+       "id": "explicit.stat_2482852589",
+       "linha": "34% increased maximum Energy Shield",
+       "min": 34,
        "versao": true,
        "vezes": 1
       },
@@ -7826,8 +7763,8 @@
        "vezes": 1
       }
      ],
-     "dpsTotal": 499195,
-     "ehpTotal": 72456
+     "dpsTotal": 338274,
+     "ehpTotal": 62786
     }
    ],
    "porEspaco": [
@@ -7836,7 +7773,7 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 14.3,
+     "dano": 14.5,
      "defesa": 79,
      "linhas": [
       "Has 2 Charm Slot",
@@ -7873,34 +7810,12 @@
      ]
     },
     {
-     "nome": "Fireflower",
-     "base": "Solar Amulet",
-     "espaco": "Amuleto",
-     "nivel": 52,
-     "dano": 51.7,
-     "defesa": -15.2,
-     "linhas": [
-      "+13 to Spirit",
-      "13% increased Rarity of Items found",
-      "+3 to Level of all Fire Skills",
-      "35% increased Mana Regeneration Rate",
-      "Take 100 Fire Damage when you Ignite an Enemy"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_599749213",
-       "linha": "+3 to Level of all Fire Skills",
-       "min": 3
-      }
-     ]
-    },
-    {
      "nome": "Perfidy",
      "base": "Knight Armour",
      "espaco": "Peitoral",
      "nivel": 45,
-     "dano": 9,
-     "defesa": 15.3,
+     "dano": 10,
+     "defesa": 13.2,
      "linhas": [
       "375% increased Armour and Evasion",
       "20% chance to Avoid Physical Damage from Hits",
@@ -7934,7 +7849,7 @@
      "espaco": "Peitoral",
      "nivel": 65,
      "dano": 0,
-     "defesa": 22.6,
+     "defesa": 21.3,
      "linhas": [
       "350% increased Armour, Evasion and Energy Shield",
       "+53 to maximum Life per Socket filled",
@@ -7974,20 +7889,21 @@
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 19.3,
-     "defesa": -5.7,
+     "dano": 12.3,
+     "defesa": -1.1,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
-      "33% increased Critical Hit Chance",
+      "35% increased maximum Energy Shield",
+      "20% faster start of Energy Shield Recharge",
       "35% increased Ignite Magnitude",
       "Targets affected by Abyssal Wasting you inflict are Debilitated",
       "You and Allies in your Presence have +20% to Chaos Resistance"
      ],
      "busca": [
       {
-       "id": "explicit.stat_2375316951",
-       "linha": "31% increased Critical Hit Chance",
-       "min": 31,
+       "id": "explicit.stat_2482852589",
+       "linha": "34% increased maximum Energy Shield",
+       "min": 34,
        "versao": true,
        "vezes": 1
       },
@@ -8014,43 +7930,29 @@
      ]
     },
     {
-     "nome": "Yoke of Suffering",
-     "base": "Bloodstone Amulet",
+     "nome": "Fireflower",
+     "base": "Solar Amulet",
      "espaco": "Amuleto",
-     "nivel": 18,
-     "dano": 8.7,
-     "defesa": -6.7,
+     "nivel": 52,
+     "dano": 51.7,
+     "defesa": -15.7,
      "linhas": [
-      "+35 to maximum Life",
-      "+13% to all Elemental Resistances",
-      "23% increased Elemental Damage",
-      "Enemies take 18% increased Damage for each Elemental Ailment type among\nyour Ailments on them",
-      "35% reduced Duration of Ignite, Shock and Chill on Enemies"
+      "+13 to Spirit",
+      "13% increased Rarity of Items found",
+      "+3 to Level of all Fire Skills",
+      "35% increased Mana Regeneration Rate",
+      "Take 100 Fire Damage when you Ignite an Enemy"
      ],
      "busca": [
       {
-       "id": "explicit.stat_1062710370",
-       "linha": "34% reduced Duration of Ignite, Shock and Chill on Enemies",
-       "max": -34
-      },
-      {
-       "id": "explicit.stat_2901986750",
-       "linha": "+12% to all Elemental Resistances",
-       "min": 12
+       "id": "explicit.stat_599749213",
+       "linha": "+3 to Level of all Fire Skills",
+       "min": 3
       }
      ]
     }
    ],
    "ungidos": [
-    {
-     "nome": "First Sting",
-     "linhas": [
-      "50% chance to Poison on Hit against Enemies that are not Poisoned",
-      "30% increased Magnitude of Poison you inflict on targets that are not Poisoned"
-     ],
-     "dano": 33,
-     "defesa": 0
-    },
     {
      "nome": "Lasting Trauma",
      "linhas": [
@@ -8058,7 +7960,7 @@
       "30% increased Magnitude of Ailments you inflict",
       "20% increased Duration of Damaging Ailments on Enemies"
      ],
-     "dano": 16,
+     "dano": 14.2,
      "defesa": 0
     },
     {
@@ -8076,7 +7978,7 @@
       "20% increased Ignite Magnitude",
       "20% increased Ignite Duration on Enemies"
      ],
-     "dano": 11.8,
+     "dano": 10.5,
      "defesa": 0
     },
     {
@@ -8085,8 +7987,17 @@
       "25% increased Ignite Magnitude",
       "+10 to Strength"
      ],
-     "dano": 9.9,
+     "dano": 8.8,
      "defesa": 0.2
+    },
+    {
+     "nome": "Event Horizon",
+     "linhas": [
+      "53% increased Chaos Damage",
+      "Lose 3% of maximum Life and Energy Shield when you use a Chaos Skill"
+     ],
+     "dano": 8.9,
+     "defesa": 0
     }
    ],
    "joias": [
@@ -8110,10 +8021,53 @@
      ]
     },
     {
+     "nome": "Heart of the Well",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 24.8,
+     "defesa": 0,
+     "linhas": [
+      "Gain 12% of Damage as Extra Fire Damage",
+      "Gain 12% of Damage as Extra Lightning Damage",
+      "Gain 10% of Damage as Extra Chaos Damage",
+      "8% chance to Poison on Hit"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_3015669065",
+       "linha": "Gain 11% of Damage as Extra Fire Damage",
+       "min": 11,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3278136794",
+       "linha": "Gain 11% of Damage as Extra Lightning Damage",
+       "min": 11,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3398787959",
+       "linha": "Gain 9% of Damage as Extra Chaos Damage",
+       "min": 9,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_795138349",
+       "linha": "7% chance to Poison on Hit",
+       "min": 7,
+       "versao": true,
+       "vezes": 1
+      }
+     ]
+    },
+    {
      "nome": "Flesh Crucible",
      "base": "Diamond",
      "espaco": "",
-     "dano": 22.1,
+     "dano": 22.4,
      "defesa": 0,
      "linhas": [
       "Dance with Death",
@@ -8193,7 +8147,7 @@
        "nome": "Greater Defiance Affinity",
        "pecas": 7,
        "total": 7,
-       "vale": 0.085022098919865
+       "vale": 0.085022098919868
       },
       {
        "dano": 0,
@@ -8216,7 +8170,7 @@
        "nome": "Lesser Aegis Affinity",
        "pecas": 4,
        "total": 3,
-       "vale": 0.036368471818818
+       "vale": 0.036368471818822
       },
       {
        "dano": 2.9,
@@ -8239,50 +8193,7 @@
        "nome": "Moderate Scorching Affinity",
        "pecas": 3,
        "total": 5,
-       "vale": 0.033026948917069
-      }
-     ]
-    },
-    {
-     "nome": "Heart of the Well",
-     "base": "Diamond",
-     "espaco": "",
-     "dano": 14.3,
-     "defesa": 2.6,
-     "linhas": [
-      "Gain 12% of Damage as Extra Fire Damage",
-      "Gain 10% of Damage as Extra Chaos Damage",
-      "8% chance to Poison on Hit",
-      "50% increased Energy Shield from Equipped Body Armour"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_3015669065",
-       "linha": "Gain 11% of Damage as Extra Fire Damage",
-       "min": 11,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_3398787959",
-       "linha": "Gain 9% of Damage as Extra Chaos Damage",
-       "min": 9,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_795138349",
-       "linha": "7% chance to Poison on Hit",
-       "min": 7,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_1195319608",
-       "linha": "48% increased Energy Shield from Equipped Body Armour",
-       "min": 48,
-       "versao": true,
-       "vezes": 1
+       "vale": 0.033037898564054
       }
      ]
     }
@@ -10477,16 +10388,16 @@
   ],
   "alcance": {
    "hoje": {
-    "dps": 173620.23906646,
+    "dps": 172887.60607187,
     "ehp": 25775.688615146
    },
    "joias": [],
    "melhor": {
-    "dano": -3.3,
+    "dano": -3.4,
     "defesa": 0,
     "nome": "From Nothing",
     "pontos": 8,
-    "valor": -0.034016648620614,
+    "valor": -0.034140783001039,
     "versao": "Resonance"
    },
    "testadas": 108,
@@ -11130,7 +11041,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -11146,7 +11057,7 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 14.3,
+     "dano": 14.5,
      "defesa": 79,
      "linhas": [
       "Has 2 Charm Slot",
@@ -11181,8 +11092,8 @@
        "min": 35
       }
      ],
-     "dpsTotal": 277304,
-     "ehpTotal": 54903
+     "dpsTotal": 197979,
+     "ehpTotal": 46150
     },
     {
      "nome": "Fireflower",
@@ -11190,7 +11101,7 @@
      "espaco": "Amuleto",
      "nivel": 52,
      "dano": 51.7,
-     "defesa": -14.1,
+     "defesa": -13.9,
      "linhas": [
       "+13 to Spirit",
       "13% increased Rarity of Items found",
@@ -11205,8 +11116,8 @@
        "min": 3
       }
      ],
-     "dpsTotal": 420773,
-     "ehpTotal": 47165
+     "dpsTotal": 300409,
+     "ehpTotal": 39755
     },
     {
      "nome": "Morior Invictus",
@@ -11214,7 +11125,7 @@
      "espaco": "Peitoral",
      "nivel": 65,
      "dano": 0,
-     "defesa": 42.9,
+     "defesa": 39.3,
      "linhas": [
       "350% increased Armour, Evasion and Energy Shield",
       "+53 to maximum Life per Socket filled",
@@ -11249,28 +11160,29 @@
        "min": 340
       }
      ],
-     "dpsTotal": 420773,
-     "ehpTotal": 67389
+     "dpsTotal": 300409,
+     "ehpTotal": 55360
     },
     {
      "nome": "Grip of Kulemak",
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 18.6,
-     "defesa": 7.5,
+     "dano": 12.6,
+     "defesa": 13.4,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
-      "33% increased Critical Hit Chance",
+      "35% increased maximum Energy Shield",
+      "20% faster start of Energy Shield Recharge",
       "35% increased Ignite Magnitude",
       "Targets affected by Abyssal Wasting you inflict are Debilitated",
       "You and Allies in your Presence have +20% to Chaos Resistance"
      ],
      "busca": [
       {
-       "id": "explicit.stat_2375316951",
-       "linha": "31% increased Critical Hit Chance",
-       "min": 31,
+       "id": "explicit.stat_2482852589",
+       "linha": "34% increased maximum Energy Shield",
+       "min": 34,
        "versao": true,
        "vezes": 1
       },
@@ -11295,8 +11207,8 @@
        "vezes": 1
       }
      ],
-     "dpsTotal": 499195,
-     "ehpTotal": 72456
+     "dpsTotal": 338274,
+     "ehpTotal": 62786
     }
    ],
    "porEspaco": [
@@ -11305,7 +11217,7 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 14.3,
+     "dano": 14.5,
      "defesa": 79,
      "linhas": [
       "Has 2 Charm Slot",
@@ -11342,34 +11254,12 @@
      ]
     },
     {
-     "nome": "Fireflower",
-     "base": "Solar Amulet",
-     "espaco": "Amuleto",
-     "nivel": 52,
-     "dano": 51.7,
-     "defesa": -15.2,
-     "linhas": [
-      "+13 to Spirit",
-      "13% increased Rarity of Items found",
-      "+3 to Level of all Fire Skills",
-      "35% increased Mana Regeneration Rate",
-      "Take 100 Fire Damage when you Ignite an Enemy"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_599749213",
-       "linha": "+3 to Level of all Fire Skills",
-       "min": 3
-      }
-     ]
-    },
-    {
      "nome": "Perfidy",
      "base": "Knight Armour",
      "espaco": "Peitoral",
      "nivel": 45,
-     "dano": 9,
-     "defesa": 15.3,
+     "dano": 10,
+     "defesa": 13.2,
      "linhas": [
       "375% increased Armour and Evasion",
       "20% chance to Avoid Physical Damage from Hits",
@@ -11403,7 +11293,7 @@
      "espaco": "Peitoral",
      "nivel": 65,
      "dano": 0,
-     "defesa": 22.6,
+     "defesa": 21.3,
      "linhas": [
       "350% increased Armour, Evasion and Energy Shield",
       "+53 to maximum Life per Socket filled",
@@ -11443,20 +11333,21 @@
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 19.3,
-     "defesa": -5.7,
+     "dano": 12.3,
+     "defesa": -1.1,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
-      "33% increased Critical Hit Chance",
+      "35% increased maximum Energy Shield",
+      "20% faster start of Energy Shield Recharge",
       "35% increased Ignite Magnitude",
       "Targets affected by Abyssal Wasting you inflict are Debilitated",
       "You and Allies in your Presence have +20% to Chaos Resistance"
      ],
      "busca": [
       {
-       "id": "explicit.stat_2375316951",
-       "linha": "31% increased Critical Hit Chance",
-       "min": 31,
+       "id": "explicit.stat_2482852589",
+       "linha": "34% increased maximum Energy Shield",
+       "min": 34,
        "versao": true,
        "vezes": 1
       },
@@ -11483,43 +11374,29 @@
      ]
     },
     {
-     "nome": "Yoke of Suffering",
-     "base": "Bloodstone Amulet",
+     "nome": "Fireflower",
+     "base": "Solar Amulet",
      "espaco": "Amuleto",
-     "nivel": 18,
-     "dano": 8.7,
-     "defesa": -6.7,
+     "nivel": 52,
+     "dano": 51.7,
+     "defesa": -15.7,
      "linhas": [
-      "+35 to maximum Life",
-      "+13% to all Elemental Resistances",
-      "23% increased Elemental Damage",
-      "Enemies take 18% increased Damage for each Elemental Ailment type among\nyour Ailments on them",
-      "35% reduced Duration of Ignite, Shock and Chill on Enemies"
+      "+13 to Spirit",
+      "13% increased Rarity of Items found",
+      "+3 to Level of all Fire Skills",
+      "35% increased Mana Regeneration Rate",
+      "Take 100 Fire Damage when you Ignite an Enemy"
      ],
      "busca": [
       {
-       "id": "explicit.stat_1062710370",
-       "linha": "34% reduced Duration of Ignite, Shock and Chill on Enemies",
-       "max": -34
-      },
-      {
-       "id": "explicit.stat_2901986750",
-       "linha": "+12% to all Elemental Resistances",
-       "min": 12
+       "id": "explicit.stat_599749213",
+       "linha": "+3 to Level of all Fire Skills",
+       "min": 3
       }
      ]
     }
    ],
    "ungidos": [
-    {
-     "nome": "First Sting",
-     "linhas": [
-      "50% chance to Poison on Hit against Enemies that are not Poisoned",
-      "30% increased Magnitude of Poison you inflict on targets that are not Poisoned"
-     ],
-     "dano": 33,
-     "defesa": 0
-    },
     {
      "nome": "Lasting Trauma",
      "linhas": [
@@ -11527,7 +11404,7 @@
       "30% increased Magnitude of Ailments you inflict",
       "20% increased Duration of Damaging Ailments on Enemies"
      ],
-     "dano": 16,
+     "dano": 14.2,
      "defesa": 0
     },
     {
@@ -11545,7 +11422,7 @@
       "20% increased Ignite Magnitude",
       "20% increased Ignite Duration on Enemies"
      ],
-     "dano": 11.8,
+     "dano": 10.5,
      "defesa": 0
     },
     {
@@ -11554,8 +11431,17 @@
       "25% increased Ignite Magnitude",
       "+10 to Strength"
      ],
-     "dano": 9.9,
+     "dano": 8.8,
      "defesa": 0.2
+    },
+    {
+     "nome": "Event Horizon",
+     "linhas": [
+      "53% increased Chaos Damage",
+      "Lose 3% of maximum Life and Energy Shield when you use a Chaos Skill"
+     ],
+     "dano": 8.9,
+     "defesa": 0
     }
    ],
    "joias": [
@@ -11579,10 +11465,53 @@
      ]
     },
     {
+     "nome": "Heart of the Well",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 24.8,
+     "defesa": 0,
+     "linhas": [
+      "Gain 12% of Damage as Extra Fire Damage",
+      "Gain 12% of Damage as Extra Lightning Damage",
+      "Gain 10% of Damage as Extra Chaos Damage",
+      "8% chance to Poison on Hit"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_3015669065",
+       "linha": "Gain 11% of Damage as Extra Fire Damage",
+       "min": 11,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3278136794",
+       "linha": "Gain 11% of Damage as Extra Lightning Damage",
+       "min": 11,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3398787959",
+       "linha": "Gain 9% of Damage as Extra Chaos Damage",
+       "min": 9,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_795138349",
+       "linha": "7% chance to Poison on Hit",
+       "min": 7,
+       "versao": true,
+       "vezes": 1
+      }
+     ]
+    },
+    {
      "nome": "Flesh Crucible",
      "base": "Diamond",
      "espaco": "",
-     "dano": 22.1,
+     "dano": 22.4,
      "defesa": 0,
      "linhas": [
       "Dance with Death",
@@ -11662,7 +11591,7 @@
        "nome": "Greater Defiance Affinity",
        "pecas": 7,
        "total": 7,
-       "vale": 0.085022098919865
+       "vale": 0.085022098919868
       },
       {
        "dano": 0,
@@ -11685,7 +11614,7 @@
        "nome": "Lesser Aegis Affinity",
        "pecas": 4,
        "total": 3,
-       "vale": 0.036368471818818
+       "vale": 0.036368471818822
       },
       {
        "dano": 2.9,
@@ -11708,50 +11637,7 @@
        "nome": "Moderate Scorching Affinity",
        "pecas": 3,
        "total": 5,
-       "vale": 0.033026948917069
-      }
-     ]
-    },
-    {
-     "nome": "Heart of the Well",
-     "base": "Diamond",
-     "espaco": "",
-     "dano": 14.3,
-     "defesa": 2.6,
-     "linhas": [
-      "Gain 12% of Damage as Extra Fire Damage",
-      "Gain 10% of Damage as Extra Chaos Damage",
-      "8% chance to Poison on Hit",
-      "50% increased Energy Shield from Equipped Body Armour"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_3015669065",
-       "linha": "Gain 11% of Damage as Extra Fire Damage",
-       "min": 11,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_3398787959",
-       "linha": "Gain 9% of Damage as Extra Chaos Damage",
-       "min": 9,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_795138349",
-       "linha": "7% chance to Poison on Hit",
-       "min": 7,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_1195319608",
-       "linha": "48% increased Energy Shield from Equipped Body Armour",
-       "min": 48,
-       "versao": true,
-       "vezes": 1
+       "vale": 0.033037898564054
       }
      ]
     }
@@ -13947,16 +13833,16 @@
   ],
   "alcance": {
    "hoje": {
-    "dps": 173620.23906646,
+    "dps": 172887.60607187,
     "ehp": 25775.688615146
    },
    "joias": [],
    "melhor": {
-    "dano": -3.3,
+    "dano": -3.4,
     "defesa": 0,
     "nome": "From Nothing",
     "pontos": 8,
-    "valor": -0.034016648620614,
+    "valor": -0.034140783001039,
     "versao": "Resonance"
    },
    "testadas": 108,
@@ -14671,7 +14557,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -14688,7 +14574,7 @@
      "espaco": "Cinto",
      "nivel": 55,
      "dano": 24.7,
-     "defesa": 85.3,
+     "defesa": 79.9,
      "linhas": [
       "Has 2 Charm Slot",
       "20% of Flask Recovery applied Instantly",
@@ -14722,8 +14608,8 @@
        "min": 35
       }
      ],
-     "dpsTotal": 141827,
-     "ehpTotal": 60009
+     "dpsTotal": 124868,
+     "ehpTotal": 48075
     },
     {
      "nome": "Perfidy",
@@ -14731,7 +14617,7 @@
      "espaco": "Peitoral",
      "nivel": 45,
      "dano": 10,
-     "defesa": 34.6,
+     "defesa": 34.1,
      "linhas": [
       "375% increased Armour and Evasion",
       "20% chance to Avoid Physical Damage from Hits",
@@ -14758,100 +14644,33 @@
        "min": 18
       }
      ],
-     "dpsTotal": 156010,
-     "ehpTotal": 80769
+     "dpsTotal": 137355,
+     "ehpTotal": 64482
     },
     {
-     "nome": "Sunsplinter",
-     "base": "Array Buckler",
+     "nome": "Chernobog's Pillar",
+     "base": "Blacksteel Tower Shield",
      "espaco": "Mão secundária",
-     "nivel": 59,
-     "dano": 32.9,
-     "defesa": -0.6,
+     "nivel": 61,
+     "dano": 18.6,
+     "defesa": 16.7,
      "linhas": [
-      "Grants Skill: Parry",
-      "200% increased Evasion Rating",
-      "+2 to Level of all Fire Skills",
-      "+2 to Level of all Fire Skills",
-      "+1 to Level of all Cold Skills",
-      "+1 to Level of all Cold Skills",
-      "+1 to Level of all Lightning Skills",
-      "+1 to Level of all Lightning Skills"
+      "Grants Skill: Raise Shield",
+      "125% increased Armour",
+      "Gain 1% of damage as Fire damage per 1% Chance to Block",
+      "+35% to Fire Resistance",
+      "+26% to Chaos Resistance",
+      "+175 to Stun Threshold"
      ],
      "busca": [
       {
-       "id": "explicit.stat_599749213",
-       "linha": "+2 to Level of all Fire Skills",
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_599749213",
-       "linha": "+2 to Level of all Fire Skills",
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_124859000",
-       "linha": "180% increased Evasion Rating",
-       "min": 180
+       "id": "explicit.stat_2923486259",
+       "linha": "+25% to Chaos Resistance",
+       "min": 25
       }
      ],
-     "dpsTotal": 207320,
-     "ehpTotal": 80274
-    },
-    {
-     "nome": "Grip of Kulemak",
-     "base": "Abyssal Signet",
-     "espaco": "Anel",
-     "nivel": 0,
-     "dano": 0,
-     "defesa": 31.1,
-     "linhas": [
-      "Inflict Abyssal Wasting on Hit",
-      "8% increased maximum Mana",
-      "12% of Damage is taken from Mana before Life",
-      "12% of Damage is taken from Mana before Life",
-      "Targets affected by Abyssal Wasting you inflict are Blinded",
-      "Targets affected by Abyssal Wasting you inflict are Debilitated"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_2748665614",
-       "linha": "7% increased maximum Mana",
-       "min": 7,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_458438597",
-       "linha": "12% of Damage is taken from Mana before Life",
-       "min": 12,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_458438597",
-       "linha": "12% of Damage is taken from Mana before Life",
-       "min": 12,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_3963171183",
-       "linha": "Targets affected by Abyssal Wasting you inflict are Blinded",
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_2668499289",
-       "linha": "Targets affected by Abyssal Wasting you inflict are Debilitated",
-       "versao": true,
-       "vezes": 1
-      }
-     ],
-     "dpsTotal": 207320,
-     "ehpTotal": 105260
+     "dpsTotal": 162863,
+     "ehpTotal": 75243
     }
    ],
    "porEspaco": [
@@ -14861,7 +14680,7 @@
      "espaco": "Cinto",
      "nivel": 55,
      "dano": 24.7,
-     "defesa": 85.3,
+     "defesa": 79.9,
      "linhas": [
       "Has 2 Charm Slot",
       "20% of Flask Recovery applied Instantly",
@@ -14893,63 +14712,6 @@
        "id": "explicit.stat_3874491706",
        "linha": "All Mage's Legacies have 35% increased effect per duplicate Mage's Legacy you have",
        "min": 35
-      }
-     ]
-    },
-    {
-     "nome": "Chernobog's Pillar",
-     "base": "Blacksteel Tower Shield",
-     "espaco": "Mão secundária",
-     "nivel": 61,
-     "dano": 23.6,
-     "defesa": 15.4,
-     "linhas": [
-      "Grants Skill: Raise Shield",
-      "125% increased Armour",
-      "Gain 1% of damage as Fire damage per 1% Chance to Block",
-      "+35% to Fire Resistance",
-      "+26% to Chaos Resistance",
-      "+175 to Stun Threshold"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_1062208444",
-       "linha": "120% increased Armour",
-       "min": 120
-      }
-     ]
-    },
-    {
-     "nome": "Perfidy",
-     "base": "Knight Armour",
-     "espaco": "Peitoral",
-     "nivel": 45,
-     "dano": 10,
-     "defesa": 31.8,
-     "linhas": [
-      "375% increased Armour and Evasion",
-      "20% chance to Avoid Physical Damage from Hits",
-      "20% chance to Avoid Fire Damage from Hits",
-      "20% chance to Avoid Cold Damage from Hits",
-      "20% chance to Avoid Lightning Damage from Hits",
-      "20% chance to Avoid Chaos Damage from Hits",
-      "Enemies in your Presence are Intimidated"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_2451402625",
-       "linha": "360% increased Armour and Evasion",
-       "min": 360
-      },
-      {
-       "id": "explicit.stat_2415497478",
-       "linha": "18% chance to Avoid Physical Damage from Hits",
-       "min": 18
-      },
-      {
-       "id": "explicit.stat_3743375737",
-       "linha": "18% chance to Avoid Cold Damage from Hits",
-       "min": 18
       }
      ]
     },
@@ -14982,11 +14744,45 @@
      ]
     },
     {
+     "nome": "Perfidy",
+     "base": "Knight Armour",
+     "espaco": "Peitoral",
+     "nivel": 45,
+     "dano": 10,
+     "defesa": 29.7,
+     "linhas": [
+      "375% increased Armour and Evasion",
+      "20% chance to Avoid Physical Damage from Hits",
+      "20% chance to Avoid Fire Damage from Hits",
+      "20% chance to Avoid Cold Damage from Hits",
+      "20% chance to Avoid Lightning Damage from Hits",
+      "20% chance to Avoid Chaos Damage from Hits",
+      "Enemies in your Presence are Intimidated"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_2451402625",
+       "linha": "360% increased Armour and Evasion",
+       "min": 360
+      },
+      {
+       "id": "explicit.stat_2415497478",
+       "linha": "18% chance to Avoid Physical Damage from Hits",
+       "min": 18
+      },
+      {
+       "id": "explicit.stat_3743375737",
+       "linha": "18% chance to Avoid Cold Damage from Hits",
+       "min": 18
+      }
+     ]
+    },
+    {
      "nome": "Sunsplinter",
      "base": "Array Buckler",
      "espaco": "Mão secundária",
      "nivel": 59,
-     "dano": 32.9,
+     "dano": 29.5,
      "defesa": 0.3,
      "linhas": [
       "Grants Skill: Parry",
@@ -15019,12 +14815,35 @@
      ]
     },
     {
+     "nome": "Chernobog's Pillar",
+     "base": "Blacksteel Tower Shield",
+     "espaco": "Mão secundária",
+     "nivel": 61,
+     "dano": 18.6,
+     "defesa": 10.4,
+     "linhas": [
+      "Grants Skill: Raise Shield",
+      "125% increased Armour",
+      "Gain 1% of damage as Fire damage per 1% Chance to Block",
+      "+35% to Fire Resistance",
+      "+26% to Chaos Resistance",
+      "+175 to Stun Threshold"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_1062208444",
+       "linha": "120% increased Armour",
+       "min": 120
+      }
+     ]
+    },
+    {
      "nome": "Grip of Kulemak",
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
      "dano": 0,
-     "defesa": 33.8,
+     "defesa": 33.4,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
       "8% increased maximum Mana",
@@ -15066,28 +14885,6 @@
        "vezes": 1
       }
      ]
-    },
-    {
-     "nome": "Bursting Decay",
-     "base": "Unset Ring",
-     "espaco": "Anel",
-     "nivel": 60,
-     "dano": 22.3,
-     "defesa": -17.9,
-     "linhas": [
-      "Grants 1 additional Skill Slot",
-      "20% increased Rarity of Items found",
-      "+20% to Chaos Resistance",
-      "Lose 5% of maximum Life per second",
-      "Attacks have added Physical damage equal to 3% of maximum Life"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_2923486259",
-       "linha": "+19% to Chaos Resistance",
-       "min": 19
-      }
-     ]
     }
    ],
    "ungidos": [
@@ -15099,6 +14896,15 @@
      ],
      "dano": 9,
      "defesa": 8.7
+    },
+    {
+     "nome": "Relinquish Your Life",
+     "linhas": [
+      "Gain 21% of Damage as Extra Chaos Damage",
+      "53% increased Life Cost of Skills"
+     ],
+     "dano": 10,
+     "defesa": 0
     },
     {
      "nome": "Cremation",
@@ -15117,15 +14923,6 @@
      ],
      "dano": 0,
      "defesa": 11.1
-    },
-    {
-     "nome": "Relinquish Your Life",
-     "linhas": [
-      "Gain 21% of Damage as Extra Chaos Damage",
-      "53% increased Life Cost of Skills"
-     ],
-     "dano": 8.7,
-     "defesa": 0
     },
     {
      "nome": "Honed Blade",
@@ -15157,49 +14954,6 @@
       {
        "id": "explicit.stat_3831171903|10",
        "linha": "Mind Over Matter",
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Heart of the Well",
-     "base": "Diamond",
-     "espaco": "",
-     "dano": 21.5,
-     "defesa": 0,
-     "linhas": [
-      "6% increased Skill Speed",
-      "Gain 12% of Damage as Extra Fire Damage",
-      "Gain 10% of Damage as Extra Chaos Damage",
-      "7% increased Attack Speed while a Rare or Unique Enemy is in your Presence"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_970213192",
-       "linha": "6% increased Skill Speed",
-       "min": 6,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_3015669065",
-       "linha": "Gain 11% of Damage as Extra Fire Damage",
-       "min": 11,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_3398787959",
-       "linha": "Gain 9% of Damage as Extra Chaos Damage",
-       "min": 9,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_314741699",
-       "linha": "6% increased Attack Speed while a Rare or Unique Enemy is in your Presence",
-       "min": 6,
        "versao": true,
        "vezes": 1
       }
@@ -15259,7 +15013,7 @@
        "nome": "Greater Molten Affinity",
        "pecas": 4,
        "total": 7,
-       "vale": 0.08112630991533
+       "vale": 0.081126316589764
       },
       {
        "dano": 0,
@@ -15310,6 +15064,49 @@
        "pecas": 4,
        "total": 3,
        "vale": 0.036741223025185
+      }
+     ]
+    },
+    {
+     "nome": "Heart of the Well",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 21.3,
+     "defesa": 0,
+     "linhas": [
+      "6% increased Skill Speed",
+      "Gain 12% of Damage as Extra Fire Damage",
+      "Gain 12% of Damage as Extra Lightning Damage",
+      "Gain 10% of Damage as Extra Chaos Damage"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_970213192",
+       "linha": "6% increased Skill Speed",
+       "min": 6,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3015669065",
+       "linha": "Gain 11% of Damage as Extra Fire Damage",
+       "min": 11,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3278136794",
+       "linha": "Gain 11% of Damage as Extra Lightning Damage",
+       "min": 11,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3398787959",
+       "linha": "Gain 9% of Damage as Extra Chaos Damage",
+       "min": 9,
+       "versao": true,
+       "vezes": 1
       }
      ]
     },
@@ -17524,7 +17321,7 @@
   ],
   "alcance": {
    "hoje": {
-    "dps": 99177.823480965,
+    "dps": 100172.58121731,
     "ehp": 26724.034871775
    },
    "joias": [
@@ -17532,7 +17329,7 @@
      "caminho": 1,
      "dano": 9,
      "defesa": 9.3,
-     "dps": 108134.4795361,
+     "dps": 109219.07290898,
      "ehp": 29222.254801453,
      "encaixe": 36044,
      "nome": "From Nothing",
@@ -17579,14 +17376,14 @@
        "nome": "Deflection"
       }
      ],
-     "valor": 0.15795158489713,
+     "valor": 0.15795159319042,
      "versao": "Resonance"
     },
     {
      "caminho": 1,
      "dano": 0,
      "defesa": 6.7,
-     "dps": 99177.823480965,
+     "dps": 100172.58121731,
      "ehp": 28525.553482711,
      "encaixe": 36044,
      "nome": "From Nothing",
@@ -17611,14 +17408,14 @@
        "nome": "Deflection"
       }
      ],
-     "valor": 0.052187674328611,
+     "valor": 0.052187674328607,
      "versao": "Conduit"
     },
     {
      "caminho": 1,
      "dano": 3.6,
      "defesa": -1,
-     "dps": 102720.16452581,
+     "dps": 103750.45209167,
      "ehp": 26444.613905804,
      "encaixe": 36044,
      "nome": "From Nothing",
@@ -17654,7 +17451,7 @@
        "nome": "Deflection"
       }
      ],
-     "valor": 0.026685303794814,
+     "valor": 0.026685307247678,
      "versao": "Primal Hunger"
     }
    ],
@@ -17663,7 +17460,7 @@
     "defesa": 9.3,
     "nome": "From Nothing",
     "pontos": 4,
-    "valor": 0.15795158489713,
+    "valor": 0.15795159319042,
     "versao": "Resonance"
    },
    "testadas": 217,
@@ -18368,7 +18165,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -20992,7 +20789,7 @@
   ],
   "alcance": {
    "hoje": {
-    "dps": 101678.31359509,
+    "dps": 101677.81233069,
     "ehp": 29161.75617628
    },
    "joias": [
@@ -21000,7 +20797,7 @@
      "caminho": 1,
      "dano": 18.1,
      "defesa": 5.8,
-     "dps": 120120.95954802,
+     "dps": 120120.36736313,
      "ehp": 30845.569303407,
      "encaixe": 11753,
      "nome": "From Nothing",
@@ -21060,14 +20857,14 @@
        "nome": "Redblade Discipline"
       }
      ],
-     "valor": 0.21151618332618,
+     "valor": 0.21151618331936,
      "versao": "Resonance"
     },
     {
      "caminho": 1,
      "dano": 14.2,
      "defesa": -8.8,
-     "dps": 116144.43058274,
+     "dps": 116143.85800176,
      "ehp": 26606.60139391,
      "encaixe": 11753,
      "nome": "From Nothing",
@@ -21117,14 +20914,14 @@
        "nome": "Redblade Discipline"
       }
      ],
-     "valor": 0.059502400455017,
+     "valor": 0.059502400449489,
      "versao": "Hollow Palm Technique"
     },
     {
      "caminho": 1,
      "dano": 0,
      "defesa": 6.4,
-     "dps": 101678.31359509,
+     "dps": 101677.81233069,
      "ehp": 31033.543106985,
      "encaixe": 11753,
      "nome": "From Nothing",
@@ -21156,7 +20953,7 @@
      "caminho": 1,
      "dano": 8,
      "defesa": -4.2,
-     "dps": 109799.00697493,
+     "dps": 109798.46567629,
      "ehp": 27930.188796287,
      "encaixe": 11753,
      "nome": "From Nothing",
@@ -21181,14 +20978,14 @@
        "nome": "Path of the Renegade"
       }
      ],
-     "valor": 0.042222196942788,
+     "valor": 0.042222196939509,
      "versao": "Giant's Blood"
     },
     {
      "caminho": 1,
      "dano": 6.2,
      "defesa": -2.4,
-     "dps": 108022.44563671,
+     "dps": 108021.91309634,
      "ehp": 28464.26950925,
      "encaixe": 11753,
      "nome": "From Nothing",
@@ -21224,7 +21021,7 @@
        "nome": "Redblade Discipline"
       }
      ],
-     "valor": 0.041084194530974,
+     "valor": 0.041084194528366,
      "versao": "Necromantic Talisman"
     }
    ],
@@ -21233,7 +21030,7 @@
     "defesa": 5.8,
     "nome": "From Nothing",
     "pontos": 5,
-    "valor": 0.21151618332618,
+    "valor": 0.21151618331936,
     "versao": "Resonance"
    },
    "testadas": 173,
@@ -22004,7 +21801,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -25770,7 +25567,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -26315,7 +26112,7 @@
        "nome": "Moderate Elusion Affinity",
        "pecas": 4,
        "total": 5,
-       "vale": 0.059340303134505
+       "vale": 0.059340303134508
       },
       {
        "dano": 0,
@@ -26338,7 +26135,7 @@
        "nome": "Lesser Elusion Affinity",
        "pecas": 4,
        "total": 3,
-       "vale": 0.051183166410119
+       "vale": 0.051183166410116
       }
      ]
     },
@@ -28887,7 +28684,7 @@
   ],
   "alcance": {
    "hoje": {
-    "dps": 105842.918534,
+    "dps": 105834.81230495,
     "ehp": 26468.4148116
    },
    "joias": [
@@ -28895,7 +28692,7 @@
      "caminho": 1,
      "dano": 1.5,
      "defesa": 14.7,
-     "dps": 107414.01460659,
+     "dps": 107405.78805145,
      "ehp": 30363.421456504,
      "encaixe": 60735,
      "nome": "From Nothing",
@@ -28944,14 +28741,14 @@
        "nome": "Physical Damage"
       }
      ],
-     "valor": 0.12455976505045,
+     "valor": 0.12455976503987,
      "versao": "Resonance"
     },
     {
      "caminho": 1,
      "dano": -4.8,
      "defesa": 11.1,
-     "dps": 100746.30642135,
+     "dps": 100738.59052833,
      "ehp": 29409.349790666,
      "encaixe": 60735,
      "nome": "From Nothing",
@@ -28976,7 +28773,7 @@
        "nome": "Physical Damage"
       }
      ],
-     "valor": 0.034935313054454,
+     "valor": 0.034935313091069,
      "versao": "Conduit"
     }
    ],
@@ -28985,7 +28782,7 @@
     "defesa": 14.7,
     "nome": "From Nothing",
     "pontos": 4,
-    "valor": 0.12455976505045,
+    "valor": 0.12455976503987,
     "versao": "Resonance"
    },
    "testadas": 242,
@@ -29664,7 +29461,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -29680,8 +29477,8 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 13.7,
-     "defesa": 111.8,
+     "dano": 13.4,
+     "defesa": 113,
      "linhas": [
       "Has 2 Charm Slot",
       "20% of Flask Recovery applied Instantly",
@@ -29715,16 +29512,16 @@
        "min": 35
       }
      ],
-     "dpsTotal": 160124,
-     "ehpTotal": 64294
+     "dpsTotal": 116406,
+     "ehpTotal": 54875
     },
     {
      "nome": "Grip of Kulemak",
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 32.5,
-     "defesa": 50.7,
+     "dano": 30.4,
+     "defesa": 49.2,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
       "35% increased Evasion Rating",
@@ -29767,8 +29564,8 @@
        "vezes": 1
       }
      ],
-     "dpsTotal": 212227,
-     "ehpTotal": 96907
+     "dpsTotal": 151779,
+     "ehpTotal": 81893
     },
     {
      "nome": "Fireflower",
@@ -29776,7 +29573,7 @@
      "espaco": "Amuleto",
      "nivel": 52,
      "dano": 51.6,
-     "defesa": -14.6,
+     "defesa": -13.2,
      "linhas": [
       "+13 to Spirit",
       "13% increased Rarity of Items found",
@@ -29791,44 +29588,52 @@
        "min": 3
       }
      ],
-     "dpsTotal": 321691,
-     "ehpTotal": 82733
+     "dpsTotal": 230072,
+     "ehpTotal": 71067
     },
     {
-     "nome": "Perfidy",
-     "base": "Knight Armour",
+     "nome": "Morior Invictus",
+     "base": "Grand Regalia",
      "espaco": "Peitoral",
-     "nivel": 45,
-     "dano": 9,
-     "defesa": 22.1,
+     "nivel": 65,
+     "dano": 0,
+     "defesa": 61.7,
      "linhas": [
-      "375% increased Armour and Evasion",
-      "20% chance to Avoid Physical Damage from Hits",
-      "20% chance to Avoid Fire Damage from Hits",
-      "20% chance to Avoid Cold Damage from Hits",
-      "20% chance to Avoid Lightning Damage from Hits",
-      "20% chance to Avoid Chaos Damage from Hits",
-      "Enemies in your Presence are Intimidated"
+      "350% increased Armour, Evasion and Energy Shield",
+      "+53 to maximum Life per Socket filled",
+      "11% increased Global Armour, Evasion and Energy Shield per Socket filled",
+      "+9% to all Elemental Resistances per Socket filled"
      ],
      "busca": [
       {
-       "id": "explicit.stat_2451402625",
-       "linha": "360% increased Armour and Evasion",
-       "min": 360
+       "id": "explicit.stat_150391334",
+       "linha": "+51 to maximum Life per Socket filled",
+       "min": 51,
+       "versao": true,
+       "vezes": 1
       },
       {
-       "id": "explicit.stat_2415497478",
-       "linha": "18% chance to Avoid Physical Damage from Hits",
-       "min": 18
+       "id": "explicit.stat_933768533",
+       "linha": "10% increased Global Armour, Evasion and Energy Shield per Socket filled",
+       "min": 10,
+       "versao": true,
+       "vezes": 1
       },
       {
-       "id": "explicit.stat_42242677",
-       "linha": "18% chance to Avoid Fire Damage from Hits",
-       "min": 18
+       "id": "explicit.stat_2593651571",
+       "linha": "+9% to all Elemental Resistances per Socket filled",
+       "min": 9,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3523867985",
+       "linha": "340% increased Armour, Evasion and Energy Shield",
+       "min": 340
       }
      ],
-     "dpsTotal": 350680,
-     "ehpTotal": 101041
+     "dpsTotal": 230072,
+     "ehpTotal": 114901
     }
    ],
    "porEspaco": [
@@ -29837,8 +29642,8 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 13.7,
-     "defesa": 111.8,
+     "dano": 13.4,
+     "defesa": 113,
      "linhas": [
       "Has 2 Charm Slot",
       "20% of Flask Recovery applied Instantly",
@@ -29878,8 +29683,8 @@
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 32.1,
-     "defesa": 32.4,
+     "dano": 29.9,
+     "defesa": 33.1,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
       "35% increased Evasion Rating",
@@ -29929,8 +29734,8 @@
      "base": "Adorned Coat",
      "espaco": "Peitoral",
      "nivel": 73,
-     "dano": 1.9,
-     "defesa": 45,
+     "dano": 2.6,
+     "defesa": 42.5,
      "linhas": [
       "You are Immune to Bleeding",
       "125% increased Evasion Rating",
@@ -29953,34 +29758,12 @@
      ]
     },
     {
-     "nome": "Fireflower",
-     "base": "Solar Amulet",
-     "espaco": "Amuleto",
-     "nivel": 52,
-     "dano": 51.6,
-     "defesa": -15.5,
-     "linhas": [
-      "+13 to Spirit",
-      "13% increased Rarity of Items found",
-      "+3 to Level of all Fire Skills",
-      "35% increased Mana Regeneration Rate",
-      "Take 100 Fire Damage when you Ignite an Enemy"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_599749213",
-       "linha": "+3 to Level of all Fire Skills",
-       "min": 3
-      }
-     ]
-    },
-    {
      "nome": "Perfidy",
      "base": "Knight Armour",
      "espaco": "Peitoral",
      "nivel": 45,
-     "dano": 9.2,
-     "defesa": 23.3,
+     "dano": 10,
+     "defesa": 21.3,
      "linhas": [
       "375% increased Armour and Evasion",
       "20% chance to Avoid Physical Damage from Hits",
@@ -30009,70 +29792,29 @@
      ]
     },
     {
-     "nome": "Yoke of Suffering",
-     "base": "Bloodstone Amulet",
+     "nome": "Fireflower",
+     "base": "Solar Amulet",
      "espaco": "Amuleto",
-     "nivel": 18,
-     "dano": 10.2,
-     "defesa": -6.5,
+     "nivel": 52,
+     "dano": 51.6,
+     "defesa": -16.9,
      "linhas": [
-      "+35 to maximum Life",
-      "+13% to all Elemental Resistances",
-      "23% increased Elemental Damage",
-      "Enemies take 18% increased Damage for each Elemental Ailment type among\nyour Ailments on them",
-      "35% reduced Duration of Ignite, Shock and Chill on Enemies"
+      "+13 to Spirit",
+      "13% increased Rarity of Items found",
+      "+3 to Level of all Fire Skills",
+      "35% increased Mana Regeneration Rate",
+      "Take 100 Fire Damage when you Ignite an Enemy"
      ],
      "busca": [
       {
-       "id": "explicit.stat_1062710370",
-       "linha": "34% reduced Duration of Ignite, Shock and Chill on Enemies",
-       "max": -34
-      },
-      {
-       "id": "explicit.stat_2901986750",
-       "linha": "+12% to all Elemental Resistances",
-       "min": 12
-      }
-     ]
-    },
-    {
-     "nome": "Vestige of Darkness",
-     "base": "Tenebrous Crown",
-     "espaco": "Capacete",
-     "nivel": 65,
-     "dano": 15.5,
-     "defesa": -13.8,
-     "linhas": [
-      "175% increased Armour and Energy Shield",
-      "+25 to Strength and Intelligence",
-      "Physical damage from Hits Contributes to Chill Magnitude and Freeze Buildup",
-      "Enemies in your Presence are Blinded",
-      "The Bodach haunts your Presence"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_3321629045",
-       "linha": "170% increased Armour and Energy Shield",
-       "min": 170
-      },
-      {
-       "id": "explicit.stat_1535626285",
-       "linha": "+24 to Strength and Intelligence",
-       "min": 24
+       "id": "explicit.stat_599749213",
+       "linha": "+3 to Level of all Fire Skills",
+       "min": 3
       }
      ]
     }
    ],
    "ungidos": [
-    {
-     "nome": "First Sting",
-     "linhas": [
-      "50% chance to Poison on Hit against Enemies that are not Poisoned",
-      "30% increased Magnitude of Poison you inflict on targets that are not Poisoned"
-     ],
-     "dano": 38.5,
-     "defesa": 0
-    },
     {
      "nome": "Lasting Trauma",
      "linhas": [
@@ -30080,7 +29822,7 @@
       "30% increased Magnitude of Ailments you inflict",
       "20% increased Duration of Damaging Ailments on Enemies"
      ],
-     "dano": 15.9,
+     "dano": 13.8,
      "defesa": 0
     },
     {
@@ -30102,13 +29844,22 @@
      "defesa": 0
     },
     {
-     "nome": "Slow Burn",
+     "nome": "Spiral into Insanity",
      "linhas": [
-      "20% increased Ignite Magnitude",
-      "20% increased Ignite Duration on Enemies"
+      "29% increased Chaos Damage",
+      "20% increased Armour, Evasion and Energy Shield"
      ],
-     "dano": 11.5,
-     "defesa": 0
+     "dano": 6.9,
+     "defesa": 4.6
+    },
+    {
+     "nome": "Careful Consideration",
+     "linhas": [
+      "30% reduced Evasion Rating if you have been Hit Recently",
+      "100% increased Evasion Rating if you haven't been Hit Recently"
+     ],
+     "dano": 0,
+     "defesa": 12.2
     }
    ],
    "joias": [
@@ -30126,6 +29877,49 @@
        "id": "explicit.stat_448592698|15",
        "linha": "+2 to Level of all Flameblast Skills",
        "min": 2,
+       "versao": true,
+       "vezes": 1
+      }
+     ]
+    },
+    {
+     "nome": "Heart of the Well",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 25.9,
+     "defesa": 0,
+     "linhas": [
+      "Gain 12% of Damage as Extra Fire Damage",
+      "Gain 12% of Damage as Extra Lightning Damage",
+      "Gain 10% of Damage as Extra Chaos Damage",
+      "8% chance to Poison on Hit"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_3015669065",
+       "linha": "Gain 11% of Damage as Extra Fire Damage",
+       "min": 11,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3278136794",
+       "linha": "Gain 11% of Damage as Extra Lightning Damage",
+       "min": 11,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3398787959",
+       "linha": "Gain 9% of Damage as Extra Chaos Damage",
+       "min": 9,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_795138349",
+       "linha": "7% chance to Poison on Hit",
+       "min": 7,
        "versao": true,
        "vezes": 1
       }
@@ -30255,7 +30049,7 @@
      "nome": "Flesh Crucible",
      "base": "Diamond",
      "espaco": "",
-     "dano": 21.4,
+     "dano": 21.2,
      "defesa": 0,
      "linhas": [
       "Dance with Death",
@@ -30264,49 +30058,6 @@
      "busca": [
       {
        "linha": "Dance with Death",
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
-     "nome": "Heart of the Well",
-     "base": "Diamond",
-     "espaco": "",
-     "dano": 17.8,
-     "defesa": 0,
-     "linhas": [
-      "6% increased Skill Speed",
-      "Gain 12% of Damage as Extra Fire Damage",
-      "Gain 10% of Damage as Extra Chaos Damage",
-      "8% chance to Poison on Hit"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_970213192",
-       "linha": "6% increased Skill Speed",
-       "min": 6,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_3015669065",
-       "linha": "Gain 11% of Damage as Extra Fire Damage",
-       "min": 11,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_3398787959",
-       "linha": "Gain 9% of Damage as Extra Chaos Damage",
-       "min": 9,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_795138349",
-       "linha": "7% chance to Poison on Hit",
-       "min": 7,
        "versao": true,
        "vezes": 1
       }
@@ -32485,9 +32236,9 @@
    "joias": [
     {
      "caminho": 4,
-     "dano": 17.5,
+     "dano": 17.4,
      "defesa": 0,
-     "dps": 120653.10088263,
+     "dps": 120580.84152413,
      "ehp": 25767.435781706,
      "encaixe": 32671,
      "nome": "From Nothing",
@@ -32513,16 +32264,9 @@
         "15% increased Critical Damage Bonus"
        ],
        "nome": "Critical Damage"
-      },
-      {
-       "id": 44420,
-       "linhas": [
-        "15% increased Critical Damage Bonus"
-       ],
-       "nome": "Critical Damage"
       }
      ],
-     "pontos": 8,
+     "pontos": 7,
      "tira": [
       {
        "id": 60,
@@ -32541,10 +32285,6 @@
        "nome": "Damage vs Blinded"
       },
       {
-       "id": 25829,
-       "nome": "Spell Damage and Cast Speed"
-      },
-      {
        "id": 32721,
        "nome": "Distracted Target"
       },
@@ -32557,14 +32297,14 @@
        "nome": "Pocket Sand"
       }
      ],
-     "valor": 0.16142581027345,
+     "valor": 0.16082673403348,
      "versao": "Resonance"
     },
     {
      "caminho": 4,
-     "dano": 14.8,
+     "dano": 14.3,
      "defesa": 0,
-     "dps": 117852.79497363,
+     "dps": 117345.10115631,
      "ehp": 25767.435781706,
      "encaixe": 32671,
      "nome": "From Nothing",
@@ -32647,7 +32387,7 @@
        "nome": "Pocket Sand"
       }
      ],
-     "valor": 0.13794285946175,
+     "valor": 0.13362572655316,
      "versao": "Scarred Faith"
     },
     {
@@ -32851,11 +32591,11 @@
     }
    ],
    "melhor": {
-    "dano": 17.5,
+    "dano": 17.4,
     "defesa": 0,
     "nome": "From Nothing",
-    "pontos": 8,
-    "valor": 0.16142581027345,
+    "pontos": 7,
+    "valor": 0.16082673403348,
     "versao": "Resonance"
    },
    "testadas": 142,
@@ -33535,7 +33275,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -33551,8 +33291,8 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 13.3,
-     "defesa": 102.4,
+     "dano": 13.8,
+     "defesa": 102.3,
      "linhas": [
       "Has 2 Charm Slot",
       "20% of Flask Recovery applied Instantly",
@@ -33586,16 +33326,16 @@
        "min": 35
       }
      ],
-     "dpsTotal": 146774,
-     "ehpTotal": 63606
+     "dpsTotal": 106354,
+     "ehpTotal": 53034
     },
     {
      "nome": "Hyrri's Ire",
      "base": "Adorned Coat",
      "espaco": "Peitoral",
      "nivel": 73,
-     "dano": 2.1,
-     "defesa": 48.8,
+     "dano": 2.9,
+     "defesa": 48.1,
      "linhas": [
       "You are Immune to Bleeding",
       "125% increased Evasion Rating",
@@ -33616,40 +33356,16 @@
        "min": 14
       }
      ],
-     "dpsTotal": 149840,
-     "ehpTotal": 94626
-    },
-    {
-     "nome": "Fireflower",
-     "base": "Solar Amulet",
-     "espaco": "Amuleto",
-     "nivel": 52,
-     "dano": 51.6,
-     "defesa": -17.8,
-     "linhas": [
-      "+13 to Spirit",
-      "13% increased Rarity of Items found",
-      "+3 to Level of all Fire Skills",
-      "35% increased Mana Regeneration Rate",
-      "Take 100 Fire Damage when you Ignite an Enemy"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_599749213",
-       "linha": "+3 to Level of all Fire Skills",
-       "min": 3
-      }
-     ],
-     "dpsTotal": 227139,
-     "ehpTotal": 77784
+     "dpsTotal": 109420,
+     "ehpTotal": 78555
     },
     {
      "nome": "Grip of Kulemak",
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 14.9,
-     "defesa": 33.2,
+     "dano": 13,
+     "defesa": 30.8,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
       "35% increased Evasion Rating",
@@ -33692,8 +33408,32 @@
        "vezes": 1
       }
      ],
-     "dpsTotal": 261000,
-     "ehpTotal": 103639
+     "dpsTotal": 123606,
+     "ehpTotal": 102713
+    },
+    {
+     "nome": "Fireflower",
+     "base": "Solar Amulet",
+     "espaco": "Amuleto",
+     "nivel": 52,
+     "dano": 51.6,
+     "defesa": -15.8,
+     "linhas": [
+      "+13 to Spirit",
+      "13% increased Rarity of Items found",
+      "+3 to Level of all Fire Skills",
+      "35% increased Mana Regeneration Rate",
+      "Take 100 Fire Damage when you Ignite an Enemy"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_599749213",
+       "linha": "+3 to Level of all Fire Skills",
+       "min": 3
+      }
+     ],
+     "dpsTotal": 187371,
+     "ehpTotal": 86437
     }
    ],
    "porEspaco": [
@@ -33702,8 +33442,8 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 13.3,
-     "defesa": 102.4,
+     "dano": 13.8,
+     "defesa": 102.3,
      "linhas": [
       "Has 2 Charm Slot",
       "20% of Flask Recovery applied Instantly",
@@ -33743,8 +33483,8 @@
      "base": "Adorned Coat",
      "espaco": "Peitoral",
      "nivel": 73,
-     "dano": 2.1,
-     "defesa": 38,
+     "dano": 2.9,
+     "defesa": 37.8,
      "linhas": [
       "You are Immune to Bleeding",
       "125% increased Evasion Rating",
@@ -33767,34 +33507,12 @@
      ]
     },
     {
-     "nome": "Fireflower",
-     "base": "Solar Amulet",
-     "espaco": "Amuleto",
-     "nivel": 52,
-     "dano": 51.6,
-     "defesa": -17.6,
-     "linhas": [
-      "+13 to Spirit",
-      "13% increased Rarity of Items found",
-      "+3 to Level of all Fire Skills",
-      "35% increased Mana Regeneration Rate",
-      "Take 100 Fire Damage when you Ignite an Enemy"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_599749213",
-       "linha": "+3 to Level of all Fire Skills",
-       "min": 3
-      }
-     ]
-    },
-    {
      "nome": "Perfidy",
      "base": "Knight Armour",
      "espaco": "Peitoral",
      "nivel": 45,
-     "dano": 9.2,
-     "defesa": 21,
+     "dano": 10,
+     "defesa": 19.8,
      "linhas": [
       "375% increased Armour and Evasion",
       "20% chance to Avoid Physical Damage from Hits",
@@ -33827,8 +33545,8 @@
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 14.8,
-     "defesa": 13.2,
+     "dano": 13,
+     "defesa": 13.5,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
       "35% increased Evasion Rating",
@@ -33872,18 +33590,31 @@
        "vezes": 1
       }
      ]
+    },
+    {
+     "nome": "Fireflower",
+     "base": "Solar Amulet",
+     "espaco": "Amuleto",
+     "nivel": 52,
+     "dano": 51.6,
+     "defesa": -17.6,
+     "linhas": [
+      "+13 to Spirit",
+      "13% increased Rarity of Items found",
+      "+3 to Level of all Fire Skills",
+      "35% increased Mana Regeneration Rate",
+      "Take 100 Fire Damage when you Ignite an Enemy"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_599749213",
+       "linha": "+3 to Level of all Fire Skills",
+       "min": 3
+      }
+     ]
     }
    ],
    "ungidos": [
-    {
-     "nome": "First Sting",
-     "linhas": [
-      "50% chance to Poison on Hit against Enemies that are not Poisoned",
-      "30% increased Magnitude of Poison you inflict on targets that are not Poisoned"
-     ],
-     "dano": 37.4,
-     "defesa": 0
-    },
     {
      "nome": "Lasting Trauma",
      "linhas": [
@@ -33891,7 +33622,7 @@
       "30% increased Magnitude of Ailments you inflict",
       "20% increased Duration of Damaging Ailments on Enemies"
      ],
-     "dano": 16.3,
+     "dano": 14.3,
      "defesa": 0
     },
     {
@@ -33904,22 +33635,31 @@
      "defesa": 0
     },
     {
-     "nome": "Slow Burn",
-     "linhas": [
-      "20% increased Ignite Magnitude",
-      "20% increased Ignite Duration on Enemies"
-     ],
-     "dano": 11.8,
-     "defesa": 0
-    },
-    {
      "nome": "Event Horizon",
      "linhas": [
       "53% increased Chaos Damage",
       "Lose 3% of maximum Life and Energy Shield when you use a Chaos Skill"
      ],
-     "dano": 11,
+     "dano": 11.1,
      "defesa": 0
+    },
+    {
+     "nome": "Slow Burn",
+     "linhas": [
+      "20% increased Ignite Magnitude",
+      "20% increased Ignite Duration on Enemies"
+     ],
+     "dano": 10.3,
+     "defesa": 0
+    },
+    {
+     "nome": "Spiral into Insanity",
+     "linhas": [
+      "29% increased Chaos Damage",
+      "20% increased Armour, Evasion and Energy Shield"
+     ],
+     "dano": 6.1,
+     "defesa": 4.5
     }
    ],
    "joias": [
@@ -33943,10 +33683,53 @@
      ]
     },
     {
+     "nome": "Heart of the Well",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 27.1,
+     "defesa": 0,
+     "linhas": [
+      "Gain 12% of Damage as Extra Fire Damage",
+      "Gain 12% of Damage as Extra Lightning Damage",
+      "Gain 10% of Damage as Extra Chaos Damage",
+      "8% chance to Poison on Hit"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_3015669065",
+       "linha": "Gain 11% of Damage as Extra Fire Damage",
+       "min": 11,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3278136794",
+       "linha": "Gain 11% of Damage as Extra Lightning Damage",
+       "min": 11,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3398787959",
+       "linha": "Gain 9% of Damage as Extra Chaos Damage",
+       "min": 9,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_795138349",
+       "linha": "7% chance to Poison on Hit",
+       "min": 7,
+       "versao": true,
+       "vezes": 1
+      }
+     ]
+    },
+    {
      "nome": "Flesh Crucible",
      "base": "Diamond",
      "espaco": "",
-     "dano": 20.8,
+     "dano": 21.5,
      "defesa": 0,
      "linhas": [
       "Dance with Death",
@@ -34014,7 +33797,7 @@
        "nome": "Moderate Elusion Affinity",
        "pecas": 4,
        "total": 5,
-       "vale": 0.082873778559811
+       "vale": 0.082873778559808
       },
       {
        "dano": 0,
@@ -34065,49 +33848,6 @@
        "pecas": 4,
        "total": 7,
        "vale": 0.062069761601666
-      }
-     ]
-    },
-    {
-     "nome": "Heart of the Well",
-     "base": "Diamond",
-     "espaco": "",
-     "dano": 19,
-     "defesa": 0,
-     "linhas": [
-      "6% increased Skill Speed",
-      "Gain 12% of Damage as Extra Fire Damage",
-      "Gain 10% of Damage as Extra Chaos Damage",
-      "8% chance to Poison on Hit"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_970213192",
-       "linha": "6% increased Skill Speed",
-       "min": 6,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_3015669065",
-       "linha": "Gain 11% of Damage as Extra Fire Damage",
-       "min": 11,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_3398787959",
-       "linha": "Gain 9% of Damage as Extra Chaos Damage",
-       "min": 9,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_795138349",
-       "linha": "7% chance to Poison on Hit",
-       "min": 7,
-       "versao": true,
-       "vezes": 1
       }
      ]
     }
@@ -36348,7 +36088,7 @@
   ],
   "alcance": {
    "hoje": {
-    "dps": 94134.291224136,
+    "dps": 93455.669623244,
     "ehp": 26217.421553357
    },
    "joias": [],
@@ -36357,7 +36097,7 @@
     "defesa": 6.2,
     "nome": "From Nothing",
     "pontos": 7,
-    "valor": -0.026492272495982,
+    "valor": -0.026826291688948,
     "versao": "Crimson Assault"
    },
    "testadas": 125,
@@ -37089,7 +36829,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -37677,7 +37417,7 @@
        "nome": "Greater Resilience Affinity",
        "pecas": 5,
        "total": 7,
-       "vale": 0.092782541078002
+       "vale": 0.092782541077998
       },
       {
        "dano": 0,
@@ -40838,7 +40578,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -43737,7 +43477,7 @@
   ],
   "alcance": {
    "hoje": {
-    "dps": 106135.41305636,
+    "dps": 106067.15707552,
     "ehp": 31598.59375021
    },
    "joias": [
@@ -43745,7 +43485,7 @@
      "caminho": 0,
      "dano": 10.2,
      "defesa": 7,
-     "dps": 116973.15644818,
+     "dps": 116897.93068426,
      "ehp": 33821.599580538,
      "encaixe": 24912,
      "nome": "From Nothing",
@@ -43812,14 +43552,14 @@
        "nome": "Armour and Applies to Fire Damage"
       }
      ],
-     "valor": 0.15161579592609,
+     "valor": 0.15161579536434,
      "versao": "Resonance"
     },
     {
      "caminho": 0,
      "dano": -2.2,
      "defesa": 11.1,
-     "dps": 103853.30889153,
+     "dps": 103786.52053826,
      "ehp": 35109.548611345,
      "encaixe": 24912,
      "nome": "From Nothing",
@@ -43840,14 +43580,14 @@
        "nome": "Damage"
       }
      ],
-     "valor": 0.062549739426398,
+     "valor": 0.062549739559628,
      "versao": "Conduit"
     },
     {
      "caminho": 0,
      "dano": -2.2,
      "defesa": 9.8,
-     "dps": 103853.30889153,
+     "dps": 103786.52053826,
      "ehp": 34704.126996968,
      "encaixe": 24912,
      "nome": "From Nothing",
@@ -43867,14 +43607,14 @@
        "nome": "Damage"
       }
      ],
-     "valor": 0.05325838946893,
+     "valor": 0.05325838960216,
      "versao": "Blood Magic"
     },
     {
      "caminho": 0,
      "dano": 15.3,
      "defesa": -10.9,
-     "dps": 122339.52588963,
+     "dps": 122260.84899852,
      "ehp": 28145.100104071,
      "encaixe": 24912,
      "nome": "From Nothing",
@@ -43942,14 +43682,14 @@
        "nome": "Armour and Applies to Fire Damage"
       }
      ],
-     "valor": 0.04949480255549,
+     "valor": 0.049494801752427,
      "versao": "Hollow Palm Technique"
     },
     {
      "caminho": 0,
      "dano": 3.2,
      "defesa": 0,
-     "dps": 109560.32689908,
+     "dps": 109489.86834657,
      "ehp": 31598.59375021,
      "encaixe": 24912,
      "nome": "From Nothing",
@@ -43970,7 +43710,7 @@
        "nome": "Damage"
       }
      ],
-     "valor": 0.031759273113146,
+     "valor": 0.031759272923612,
      "versao": "Necromantic Talisman"
     }
    ],
@@ -43979,7 +43719,7 @@
     "defesa": 7,
     "nome": "From Nothing",
     "pontos": 5,
-    "valor": 0.15161579592609,
+    "valor": 0.15161579536434,
     "versao": "Resonance"
    },
    "testadas": 289,
@@ -44699,7 +44439,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -47545,7 +47285,7 @@
   ],
   "alcance": {
    "hoje": {
-    "dps": 79988.210715909,
+    "dps": 79986.086812551,
     "ehp": 23694.676635043
    },
    "joias": [
@@ -47553,7 +47293,7 @@
      "caminho": 1,
      "dano": 16.7,
      "defesa": 0.2,
-     "dps": 93371.214085362,
+     "dps": 93368.734827064,
      "ehp": 23752.368021633,
      "encaixe": 26725,
      "nome": "From Nothing",
@@ -47591,14 +47331,14 @@
        "nome": "Mana Regeneration"
       }
      ],
-     "valor": 0.15815909295458,
+     "valor": 0.15815849422172,
      "versao": "Resonance"
     },
     {
      "caminho": 1,
      "dano": 5.1,
      "defesa": 0.2,
-     "dps": 84055.583907878,
+     "dps": 84053.35200476,
      "ehp": 23752.368021633,
      "encaixe": 26725,
      "nome": "From Nothing",
@@ -47624,7 +47364,7 @@
        "nome": "Mana Regeneration"
       }
      ],
-     "valor": 0.053290437991365,
+     "valor": 0.053286764506538,
      "versao": "Chaos Inoculation"
     }
    ],
@@ -47633,7 +47373,7 @@
     "defesa": 0.2,
     "nome": "From Nothing",
     "pontos": 3,
-    "valor": 0.15815909295458,
+    "valor": 0.15815849422172,
     "versao": "Resonance"
    },
    "testadas": 130,
@@ -48030,7 +47770,7 @@
      "ehp": 125403
     }
    ],
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -51477,7 +51217,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -51493,8 +51233,8 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 17.3,
-     "defesa": 75.9,
+     "dano": 16.9,
+     "defesa": 76,
      "linhas": [
       "Has 2 Charm Slot",
       "20% of Flask Recovery applied Instantly",
@@ -51528,8 +51268,8 @@
        "min": 35
       }
      ],
-     "dpsTotal": 272159,
-     "ehpTotal": 56954
+     "dpsTotal": 191222,
+     "ehpTotal": 47877
     },
     {
      "nome": "Fireflower",
@@ -51537,7 +51277,7 @@
      "espaco": "Amuleto",
      "nivel": 52,
      "dano": 51.6,
-     "defesa": -13.9,
+     "defesa": -13.7,
      "linhas": [
       "+13 to Spirit",
       "13% increased Rarity of Items found",
@@ -51552,8 +51292,8 @@
        "min": 3
       }
      ],
-     "dpsTotal": 412523,
-     "ehpTotal": 49018
+     "dpsTotal": 289852,
+     "ehpTotal": 41330
     },
     {
      "nome": "Morior Invictus",
@@ -51561,7 +51301,7 @@
      "espaco": "Peitoral",
      "nivel": 65,
      "dano": 0,
-     "defesa": 60.6,
+     "defesa": 58.2,
      "linhas": [
       "350% increased Armour, Evasion and Energy Shield",
       "+12% to Chaos Resistance per Socket filled",
@@ -51595,28 +51335,28 @@
        "min": 340
       }
      ],
-     "dpsTotal": 412523,
-     "ehpTotal": 78701
+     "dpsTotal": 289852,
+     "ehpTotal": 65387
     },
     {
      "nome": "Grip of Kulemak",
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 16.6,
-     "defesa": 7.1,
+     "dano": 24.6,
+     "defesa": 7.7,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
-      "33% increased Critical Hit Chance",
+      "Gain 10% of Damage as Extra Lightning Damage",
       "35% increased Ignite Magnitude",
       "Targets affected by Abyssal Wasting you inflict are Debilitated",
       "You and Allies in your Presence have +20% to Chaos Resistance"
      ],
      "busca": [
       {
-       "id": "explicit.stat_2375316951",
-       "linha": "31% increased Critical Hit Chance",
-       "min": 31,
+       "id": "explicit.stat_3278136794",
+       "linha": "Gain 10% of Damage as Extra Lightning Damage",
+       "min": 10,
        "versao": true,
        "vezes": 1
       },
@@ -51640,8 +51380,8 @@
        "vezes": 1
       }
      ],
-     "dpsTotal": 481100,
-     "ehpTotal": 84297
+     "dpsTotal": 361161,
+     "ehpTotal": 70396
     }
    ],
    "porEspaco": [
@@ -51650,8 +51390,8 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 17.3,
-     "defesa": 75.9,
+     "dano": 16.9,
+     "defesa": 76,
      "linhas": [
       "Has 2 Charm Slot",
       "20% of Flask Recovery applied Instantly",
@@ -51687,34 +51427,12 @@
      ]
     },
     {
-     "nome": "Fireflower",
-     "base": "Solar Amulet",
-     "espaco": "Amuleto",
-     "nivel": 52,
-     "dano": 51.6,
-     "defesa": -14.9,
-     "linhas": [
-      "+13 to Spirit",
-      "13% increased Rarity of Items found",
-      "+3 to Level of all Fire Skills",
-      "35% increased Mana Regeneration Rate",
-      "Take 100 Fire Damage when you Ignite an Enemy"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_599749213",
-       "linha": "+3 to Level of all Fire Skills",
-       "min": 3
-      }
-     ]
-    },
-    {
      "nome": "Perfidy",
      "base": "Knight Armour",
      "espaco": "Peitoral",
      "nivel": 45,
-     "dano": 8.9,
-     "defesa": 16.3,
+     "dano": 10,
+     "defesa": 13.6,
      "linhas": [
       "375% increased Armour and Evasion",
       "20% chance to Avoid Physical Damage from Hits",
@@ -51748,7 +51466,7 @@
      "espaco": "Peitoral",
      "nivel": 65,
      "dano": 0,
-     "defesa": 25.5,
+     "defesa": 24.4,
      "linhas": [
       "350% increased Armour, Evasion and Energy Shield",
       "+12% to Chaos Resistance per Socket filled",
@@ -51787,20 +51505,20 @@
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 17.8,
-     "defesa": -5.3,
+     "dano": 20,
+     "defesa": -4.8,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
-      "33% increased Critical Hit Chance",
+      "Gain 10% of Damage as Extra Lightning Damage",
       "35% increased Ignite Magnitude",
       "Targets affected by Abyssal Wasting you inflict are Debilitated",
       "You and Allies in your Presence have +20% to Chaos Resistance"
      ],
      "busca": [
       {
-       "id": "explicit.stat_2375316951",
-       "linha": "31% increased Critical Hit Chance",
-       "min": 31,
+       "id": "explicit.stat_3278136794",
+       "linha": "Gain 10% of Damage as Extra Lightning Damage",
+       "min": 10,
        "versao": true,
        "vezes": 1
       },
@@ -51825,28 +51543,31 @@
        "vezes": 1
       }
      ]
+    },
+    {
+     "nome": "Fireflower",
+     "base": "Solar Amulet",
+     "espaco": "Amuleto",
+     "nivel": 52,
+     "dano": 51.6,
+     "defesa": -15.7,
+     "linhas": [
+      "+13 to Spirit",
+      "13% increased Rarity of Items found",
+      "+3 to Level of all Fire Skills",
+      "35% increased Mana Regeneration Rate",
+      "Take 100 Fire Damage when you Ignite an Enemy"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_599749213",
+       "linha": "+3 to Level of all Fire Skills",
+       "min": 3
+      }
+     ]
     }
    ],
    "ungidos": [
-    {
-     "nome": "First Sting",
-     "linhas": [
-      "50% chance to Poison on Hit against Enemies that are not Poisoned",
-      "30% increased Magnitude of Poison you inflict on targets that are not Poisoned"
-     ],
-     "dano": 27.6,
-     "defesa": 0
-    },
-    {
-     "nome": "Lasting Trauma",
-     "linhas": [
-      "5% reduced Attack Speed",
-      "30% increased Magnitude of Ailments you inflict",
-      "20% increased Duration of Damaging Ailments on Enemies"
-     ],
-     "dano": 14.8,
-     "defesa": 0
-    },
     {
      "nome": "Relinquish Your Life",
      "linhas": [
@@ -51857,12 +51578,13 @@
      "defesa": 0
     },
     {
-     "nome": "Slow Burn",
+     "nome": "Lasting Trauma",
      "linhas": [
-      "20% increased Ignite Magnitude",
-      "20% increased Ignite Duration on Enemies"
+      "5% reduced Attack Speed",
+      "30% increased Magnitude of Ailments you inflict",
+      "20% increased Duration of Damaging Ailments on Enemies"
      ],
-     "dano": 11.3,
+     "dano": 13.4,
      "defesa": 0
     },
     {
@@ -51872,6 +51594,24 @@
       "Lose 3% of maximum Life and Energy Shield when you use a Chaos Skill"
      ],
      "dano": 10.4,
+     "defesa": 0
+    },
+    {
+     "nome": "Slow Burn",
+     "linhas": [
+      "20% increased Ignite Magnitude",
+      "20% increased Ignite Duration on Enemies"
+     ],
+     "dano": 10.2,
+     "defesa": 0
+    },
+    {
+     "nome": "Honed Blade",
+     "linhas": [
+      "15% increased Accuracy Rating",
+      "50% increased Damage with Hits against Rare and Unique Enemies"
+     ],
+     "dano": 9.8,
      "defesa": 0
     }
    ],
@@ -51896,39 +51636,28 @@
      ]
     },
     {
-     "nome": "Flesh Crucible",
-     "base": "Diamond",
-     "espaco": "",
-     "dano": 26,
-     "defesa": 0,
-     "linhas": [
-      "Dance with Death",
-      "Mind Over Matter"
-     ],
-     "busca": [
-      {
-       "linha": "Dance with Death",
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
      "nome": "Heart of the Well",
      "base": "Diamond",
      "espaco": "",
-     "dano": 15.1,
-     "defesa": 2.9,
+     "dano": 26.7,
+     "defesa": 0,
      "linhas": [
       "Gain 12% of Damage as Extra Fire Damage",
+      "Gain 12% of Damage as Extra Lightning Damage",
       "Gain 10% of Damage as Extra Chaos Damage",
-      "8% chance to Poison on Hit",
-      "50% increased Energy Shield from Equipped Body Armour"
+      "8% chance to Poison on Hit"
      ],
      "busca": [
       {
        "id": "explicit.stat_3015669065",
        "linha": "Gain 11% of Damage as Extra Fire Damage",
+       "min": 11,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3278136794",
+       "linha": "Gain 11% of Damage as Extra Lightning Damage",
        "min": 11,
        "versao": true,
        "vezes": 1
@@ -51946,11 +51675,22 @@
        "min": 7,
        "versao": true,
        "vezes": 1
-      },
+      }
+     ]
+    },
+    {
+     "nome": "Flesh Crucible",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 25.8,
+     "defesa": 0,
+     "linhas": [
+      "Dance with Death",
+      "Mind Over Matter"
+     ],
+     "busca": [
       {
-       "id": "explicit.stat_1195319608",
-       "linha": "48% increased Energy Shield from Equipped Body Armour",
-       "min": 48,
+       "linha": "Dance with Death",
        "versao": true,
        "vezes": 1
       }
@@ -54688,7 +54428,7 @@
      "ehp": 135421
     }
    ],
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -54704,7 +54444,7 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 17,
+     "dano": 16.8,
      "defesa": 72.4,
      "linhas": [
       "Has 2 Charm Slot",
@@ -54739,7 +54479,7 @@
        "min": 35
       }
      ],
-     "dpsTotal": 240059,
+     "dpsTotal": 147417,
      "ehpTotal": 45063
     },
     {
@@ -54747,7 +54487,7 @@
      "base": "Solar Amulet",
      "espaco": "Amuleto",
      "nivel": 52,
-     "dano": 54.9,
+     "dano": 51.7,
      "defesa": -15.9,
      "linhas": [
       "+13 to Spirit",
@@ -54763,84 +54503,78 @@
        "min": 3
       }
      ],
-     "dpsTotal": 371894,
+     "dpsTotal": 223688,
      "ehpTotal": 37896
     },
     {
-     "nome": "Grip of Kulemak",
-     "base": "Abyssal Signet",
+     "nome": "Blackflame",
+     "base": "Amethyst Ring",
      "espaco": "Anel",
-     "nivel": 0,
-     "dano": 23.7,
-     "defesa": 3.9,
+     "nivel": 20,
+     "dano": 36.3,
+     "defesa": -11.2,
      "linhas": [
-      "Inflict Abyssal Wasting on Hit",
-      "35% increased Ignite Magnitude",
-      "Targets affected by Abyssal Wasting you inflict are Debilitated",
-      "Abyssal Wasting also applies -13% to Fire Resistance",
-      "You and Allies in your Presence have +20% to Chaos Resistance"
+      "+10% to Chaos Resistance",
+      "23% increased Mana Regeneration Rate",
+      "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+      "90% increased Ignite Magnitude",
+      "68% reduced Ignite Duration on Enemies",
+      "Withered you inflict also increases Fire Hit Damage Taken",
+      "Withered does not expire on Enemies Ignited by you"
      ],
      "busca": [
       {
        "id": "explicit.stat_3791899485",
-       "linha": "34% increased Ignite Magnitude",
-       "min": 34,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_2668499289",
-       "linha": "Targets affected by Abyssal Wasting you inflict are Debilitated",
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_2991563371",
-       "linha": "Abyssal Wasting also applies -12% to Fire Resistance",
-       "max": -12,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_1404134612",
-       "linha": "You and Allies in your Presence have +19% to Chaos Resistance",
-       "min": 19,
-       "versao": true,
-       "vezes": 1
+       "linha": "88% increased Ignite Magnitude",
+       "min": 88
       }
      ],
-     "dpsTotal": 459977,
-     "ehpTotal": 39361
+     "dpsTotal": 304921,
+     "ehpTotal": 33656
     },
     {
-     "nome": "Silks of Veneration",
-     "base": "Enlightened Robe",
+     "nome": "Morior Invictus",
+     "base": "Grand Regalia",
      "espaco": "Peitoral",
-     "nivel": 73,
+     "nivel": 65,
      "dano": 0,
-     "defesa": 25.7,
+     "defesa": 28.4,
      "linhas": [
-      "30% increased effect of Arcane Surge on you",
-      "175% increased Energy Shield",
-      "+40 to Spirit",
-      "+25 to Intelligence",
-      "40% increased Energy Shield Recharge Rate",
-      "Current Energy Shield also grants Elemental Damage reduction"
+      "350% increased Armour, Evasion and Energy Shield",
+      "+12% to Chaos Resistance per Socket filled",
+      "+53 to maximum Life per Socket filled",
+      "11% increased Global Armour, Evasion and Energy Shield per Socket filled"
      ],
      "busca": [
       {
-       "id": "explicit.stat_4015621042",
-       "linha": "170% increased Energy Shield",
-       "min": 170
+       "id": "explicit.stat_1123023256",
+       "linha": "+11% to Chaos Resistance per Socket filled",
+       "min": 11,
+       "versao": true,
+       "vezes": 1
       },
       {
-       "id": "explicit.stat_328541901",
-       "linha": "+24 to Intelligence",
-       "min": 24
+       "id": "explicit.stat_150391334",
+       "linha": "+51 to maximum Life per Socket filled",
+       "min": 51,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_933768533",
+       "linha": "10% increased Global Armour, Evasion and Energy Shield per Socket filled",
+       "min": 10,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3523867985",
+       "linha": "340% increased Armour, Evasion and Energy Shield",
+       "min": 340
       }
      ],
-     "dpsTotal": 459977,
-     "ehpTotal": 49485
+     "dpsTotal": 304921,
+     "ehpTotal": 43228
     }
    ],
    "porEspaco": [
@@ -54849,7 +54583,7 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 17,
+     "dano": 16.8,
      "defesa": 72.4,
      "linhas": [
       "Has 2 Charm Slot",
@@ -54890,7 +54624,7 @@
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 22.7,
+     "dano": 19.5,
      "defesa": 2,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
@@ -54934,7 +54668,7 @@
      "base": "Knight Armour",
      "espaco": "Peitoral",
      "nivel": 45,
-     "dano": 8.9,
+     "dano": 10,
      "defesa": 5.9,
      "linhas": [
       "375% increased Armour and Evasion",
@@ -54992,11 +54726,35 @@
      ]
     },
     {
+     "nome": "Blackflame",
+     "base": "Amethyst Ring",
+     "espaco": "Anel",
+     "nivel": 20,
+     "dano": 38.7,
+     "defesa": -13.4,
+     "linhas": [
+      "+10% to Chaos Resistance",
+      "23% increased Mana Regeneration Rate",
+      "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+      "90% increased Ignite Magnitude",
+      "68% reduced Ignite Duration on Enemies",
+      "Withered you inflict also increases Fire Hit Damage Taken",
+      "Withered does not expire on Enemies Ignited by you"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_3791899485",
+       "linha": "88% increased Ignite Magnitude",
+       "min": 88
+      }
+     ]
+    },
+    {
      "nome": "Fireflower",
      "base": "Solar Amulet",
      "espaco": "Amuleto",
      "nivel": 52,
-     "dano": 54.9,
+     "dano": 51.7,
      "defesa": -17.7,
      "linhas": [
       "+13 to Spirit",
@@ -55022,26 +54780,7 @@
       "30% increased Magnitude of Ailments you inflict",
       "20% increased Duration of Damaging Ailments on Enemies"
      ],
-     "dano": 15.1,
-     "defesa": 0
-    },
-    {
-     "nome": "Immolation",
-     "linhas": [
-      "25% increased Ignite Magnitude",
-      "+10 to Strength"
-     ],
-     "dano": 9.1,
-     "defesa": 0.3
-    },
-    {
-     "nome": "Flamekeeper",
-     "linhas": [
-      "20% increased Fire Damage",
-      "15% increased Ignite Magnitude",
-      "30% reduced Magnitude of Ignite on you"
-     ],
-     "dano": 9,
+     "dano": 10.4,
      "defesa": 0
     },
     {
@@ -55054,12 +54793,31 @@
      "defesa": 0
     },
     {
+     "nome": "Spiral into Mania",
+     "linhas": [
+      "10% increased Cast Speed",
+      "+13% to Chaos Resistance"
+     ],
+     "dano": 4.1,
+     "defesa": 4.9
+    },
+    {
+     "nome": "Flamekeeper",
+     "linhas": [
+      "20% increased Fire Damage",
+      "15% increased Ignite Magnitude",
+      "30% reduced Magnitude of Ignite on you"
+     ],
+     "dano": 7.2,
+     "defesa": 0
+    },
+    {
      "nome": "Wasting",
      "linhas": [
       "15% increased Duration of Damaging Ailments on Enemies",
       "30% increased Damage with Hits against Enemies affected by Ailments"
      ],
-     "dano": 7.7,
+     "dano": 6.8,
      "defesa": 0
     }
    ],
@@ -55087,7 +54845,7 @@
      "nome": "Flesh Crucible",
      "base": "Diamond",
      "espaco": "",
-     "dano": 25.8,
+     "dano": 26.1,
      "defesa": 0,
      "linhas": [
       "Dance with Death",
@@ -55105,13 +54863,13 @@
      "nome": "Heart of the Well",
      "base": "Diamond",
      "espaco": "",
-     "dano": 12.7,
-     "defesa": 2.7,
+     "dano": 21.7,
+     "defesa": 0,
      "linhas": [
       "6% increased Skill Speed",
       "Gain 12% of Damage as Extra Fire Damage",
-      "Gain 10% of Damage as Extra Chaos Damage",
-      "50% increased Energy Shield from Equipped Body Armour"
+      "Gain 12% of Damage as Extra Lightning Damage",
+      "Gain 10% of Damage as Extra Chaos Damage"
      ],
      "busca": [
       {
@@ -55129,16 +54887,16 @@
        "vezes": 1
       },
       {
-       "id": "explicit.stat_3398787959",
-       "linha": "Gain 9% of Damage as Extra Chaos Damage",
-       "min": 9,
+       "id": "explicit.stat_3278136794",
+       "linha": "Gain 11% of Damage as Extra Lightning Damage",
+       "min": 11,
        "versao": true,
        "vezes": 1
       },
       {
-       "id": "explicit.stat_1195319608",
-       "linha": "48% increased Energy Shield from Equipped Body Armour",
-       "min": 48,
+       "id": "explicit.stat_3398787959",
+       "linha": "Gain 9% of Damage as Extra Chaos Damage",
+       "min": 9,
        "versao": true,
        "vezes": 1
       }
@@ -55148,23 +54906,23 @@
      "nome": "Against the Darkness",
      "base": "Time-Lost Diamond",
      "espaco": "",
-     "dano": 8.6,
-     "defesa": 4.7,
+     "dano": 15.5,
+     "defesa": 0,
      "linhas": [
-      "Small Passive Skills in Radius also grant +3% to Chaos Resistance",
-      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage"
+      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage",
+      "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Lightning Damage"
      ],
      "busca": [
       {
-       "id": "explicit.stat_2264240911",
-       "linha": "Small Passive Skills in Radius also grant +2% to Chaos Resistance",
-       "min": 2,
+       "id": "explicit.stat_338620903",
+       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage",
+       "min": 3,
        "versao": true,
        "vezes": 1
       },
       {
-       "id": "explicit.stat_338620903",
-       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Fire Damage",
+       "id": "explicit.stat_852470634",
+       "linha": "Notable Passive Skills in Radius also grant Gain 3% of Damage as Extra Lightning Damage",
        "min": 3,
        "versao": true,
        "vezes": 1
@@ -57501,7 +57259,7 @@
   ],
   "alcance": {
    "hoje": {
-    "dps": 127028.77873095,
+    "dps": 126249.78041376,
     "ehp": 26133.77896262
    },
    "joias": [
@@ -57509,7 +57267,7 @@
      "caminho": 1,
      "dano": 3.4,
      "defesa": 0,
-     "dps": 131305.27267628,
+     "dps": 130581.94088506,
      "ehp": 26133.77896262,
      "encaixe": 25970,
      "nome": "From Nothing",
@@ -57568,8 +57326,75 @@
        "nome": "Spell Damage"
       }
      ],
-     "valor": 0.033111016618104,
+     "valor": 0.03373833758463,
      "versao": "Blood Magic"
+    },
+    {
+     "caminho": 1,
+     "dano": 2,
+     "defesa": 0,
+     "dps": 128820.9684225,
+     "ehp": 26133.77896262,
+     "encaixe": 25970,
+     "nome": "From Nothing",
+     "pega": [
+      {
+       "id": 33730,
+       "linhas": [
+        "50% increased Stun Threshold while Channelling",
+        "Channelling Skills deal 25% increased Damage"
+       ],
+       "nome": "Focused Channel"
+      },
+      {
+       "id": 58096,
+       "linhas": [
+        "20% increased Spell Damage",
+        "15% increased Skill Effect Duration"
+       ],
+       "nome": "Lasting Incantations"
+      },
+      {
+       "id": 2653,
+       "linhas": [
+        "Channelling Skills deal 8% increased Damage",
+        "2% increased Skill Speed with Channelling Skills"
+       ],
+       "nome": "Channelling Damage and Speed"
+      },
+      {
+       "id": 10260,
+       "linhas": [
+        "Channelling Skills deal 12% increased Damage"
+       ],
+       "nome": "Channelling Damage"
+      }
+     ],
+     "pontos": 5,
+     "tira": [
+      {
+       "id": 19125,
+       "nome": "Potent Incantation"
+      },
+      {
+       "id": 33254,
+       "nome": "Spell Damage"
+      },
+      {
+       "id": 38338,
+       "nome": "Elemental Damage"
+      },
+      {
+       "id": 53975,
+       "nome": "Spell Damage"
+      },
+      {
+       "id": 55104,
+       "nome": "Spell Damage"
+      }
+     ],
+     "valor": 0.020161111781135,
+     "versao": "Scarred Faith"
     }
    ],
    "melhor": {
@@ -57577,7 +57402,7 @@
     "defesa": 0,
     "nome": "From Nothing",
     "pontos": 5,
-    "valor": 0.033111016618104,
+    "valor": 0.03373833758463,
     "versao": "Blood Magic"
    },
    "testadas": 137,
@@ -58232,7 +58057,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -58779,7 +58604,7 @@
        "nome": "Greater Defiance Affinity",
        "pecas": 7,
        "total": 7,
-       "vale": 0.085747906284585
+       "vale": 0.085747906284588
       },
       {
        "dano": 0,
@@ -61231,7 +61056,7 @@
   ],
   "alcance": {
    "hoje": {
-    "dps": 121982.18096014,
+    "dps": 121940.21932804,
     "ehp": 28317.136434244
    },
    "joias": [],
@@ -61240,7 +61065,7 @@
     "defesa": 4.3,
     "nome": "From Nothing",
     "pontos": 7,
-    "valor": -0.050504631512549,
+    "valor": -0.05050463126484,
     "versao": "Iron Reflexes"
    },
    "testadas": 169,
@@ -61947,7 +61772,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -65810,7 +65635,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -66314,7 +66139,7 @@
        "nome": "Greater Elusion Affinity",
        "pecas": 4,
        "total": 7,
-       "vale": 0.071980292400809
+       "vale": 0.071980292400806
       },
       {
        "dano": 0,
@@ -68699,7 +68524,7 @@
   ],
   "alcance": {
    "hoje": {
-    "dps": 116244.22425687,
+    "dps": 116197.74036538,
     "ehp": 28519.700679125
    },
    "joias": [
@@ -68707,7 +68532,7 @@
      "caminho": 0,
      "dano": 12.9,
      "defesa": -7,
-     "dps": 131276.6806169,
+     "dps": 131224.18552722,
      "ehp": 26527.326241707,
      "encaixe": 60735,
      "nome": "From Nothing",
@@ -68764,14 +68589,14 @@
        "nome": "Evasion"
       }
      ],
-     "valor": 0.063679148135428,
+     "valor": 0.063679147741361,
      "versao": "Hollow Palm Technique"
     },
     {
      "caminho": 0,
      "dano": 8.9,
      "defesa": -6.1,
-     "dps": 126560.17576453,
+     "dps": 126509.56671694,
      "ehp": 26787.398067606,
      "encaixe": 60735,
      "nome": "From Nothing",
@@ -68815,7 +68640,7 @@
        "nome": "Evasion"
       }
      ],
-     "valor": 0.03489481028792,
+     "valor": 0.034894810007415,
      "versao": "Chaos Inoculation"
     }
    ],
@@ -68824,7 +68649,7 @@
     "defesa": -7,
     "nome": "From Nothing",
     "pontos": 4,
-    "valor": 0.063679148135428,
+    "valor": 0.063679147741361,
     "versao": "Hollow Palm Technique"
    },
    "testadas": 235,
@@ -69480,7 +69305,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -69873,7 +69698,7 @@
        "nome": "Greater Vitae Affinity",
        "pecas": 8,
        "total": 7,
-       "vale": 0.06502789224648
+       "vale": 0.065027892246484
       },
       {
        "dano": 0,
@@ -69923,7 +69748,7 @@
        "nome": "Lesser Defiance Affinity",
        "pecas": 7,
        "total": 3,
-       "vale": 0.032273613106558
+       "vale": 0.032273613106554
       }
      ]
     },
@@ -72331,7 +72156,7 @@
   ],
   "alcance": {
    "hoje": {
-    "dps": 113968.07931933,
+    "dps": 113967.03134352,
     "ehp": 29977.187065385
    },
    "joias": [
@@ -72339,7 +72164,7 @@
      "caminho": 1,
      "dano": 11.3,
      "defesa": 11.8,
-     "dps": 126816.23403052,
+     "dps": 126815.06791149,
      "ehp": 33513.019643268,
      "encaixe": 26725,
      "nome": "From Nothing",
@@ -72388,14 +72213,14 @@
        "nome": "Two Handed Damage"
       }
      ],
-     "valor": 0.19600196085074,
+     "valor": 0.19600196084326,
      "versao": "Resonance"
     },
     {
      "caminho": 1,
      "dano": 8.6,
      "defesa": -2,
-     "dps": 123737.46630812,
+     "dps": 123736.32849943,
      "ehp": 29369.541381627,
      "encaixe": 26725,
      "nome": "From Nothing",
@@ -72445,14 +72270,14 @@
        "nome": "Two Handed Damage"
       }
      ],
-     "valor": 0.065765391053045,
+     "valor": 0.065765391047222,
      "versao": "Hollow Palm Technique"
     },
     {
      "caminho": 1,
      "dano": -2.3,
      "defesa": 11.1,
-     "dps": 111327.03166209,
+     "dps": 111326.00797162,
      "ehp": 33307.985628206,
      "encaixe": 26725,
      "nome": "From Nothing",
@@ -72477,14 +72302,14 @@
        "nome": "Two Handed Damage"
       }
      ],
-     "valor": 0.060868136368317,
+     "valor": 0.060868136370068,
      "versao": "Conduit"
     },
     {
      "caminho": 1,
      "dano": 5.3,
      "defesa": 0,
-     "dps": 120040.78222326,
+     "dps": 120039.67840686,
      "ehp": 29977.187065385,
      "encaixe": 26725,
      "nome": "From Nothing",
@@ -72509,14 +72334,14 @@
        "nome": "Two Handed Damage"
       }
      ],
-     "valor": 0.051852143581275,
+     "valor": 0.051852143577545,
      "versao": "Giant's Blood"
     },
     {
      "caminho": 1,
      "dano": 1.2,
      "defesa": 4.2,
-     "dps": 115287.48548229,
+     "dps": 115286.42537409,
      "ehp": 31226.236526443,
      "encaixe": 26725,
      "nome": "From Nothing",
@@ -72552,7 +72377,7 @@
        "nome": "Two Handed Damage"
       }
      ],
-     "valor": 0.044153968017131,
+     "valor": 0.044153968016289,
      "versao": "Necromantic Talisman"
     }
    ],
@@ -72561,7 +72386,7 @@
     "defesa": 11.8,
     "nome": "From Nothing",
     "pontos": 4,
-    "valor": 0.19600196085074,
+    "valor": 0.19600196084326,
     "versao": "Resonance"
    },
    "testadas": 182,
@@ -73300,7 +73125,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -76609,7 +76434,7 @@
      "ehp": 124724
     }
    ],
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -80050,7 +79875,7 @@
      "ehp": 122308
     }
    ],
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -80066,8 +79891,8 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 14.7,
-     "defesa": 107.8,
+     "dano": 15.7,
+     "defesa": 106.7,
      "linhas": [
       "Has 2 Charm Slot",
       "20% of Flask Recovery applied Instantly",
@@ -80101,16 +79926,16 @@
        "min": 35
       }
      ],
-     "dpsTotal": 144858,
-     "ehpTotal": 69282
+     "dpsTotal": 102648,
+     "ehpTotal": 57399
     },
     {
      "nome": "Hyrri's Ire",
      "base": "Adorned Coat",
      "espaco": "Peitoral",
      "nivel": 73,
-     "dano": 1.6,
-     "defesa": 44.9,
+     "dano": 2.2,
+     "defesa": 49.3,
      "linhas": [
       "You are Immune to Bleeding",
       "125% increased Evasion Rating",
@@ -80131,40 +79956,16 @@
        "min": 14
       }
      ],
-     "dpsTotal": 147139,
-     "ehpTotal": 100382
-    },
-    {
-     "nome": "Fireflower",
-     "base": "Solar Amulet",
-     "espaco": "Amuleto",
-     "nivel": 52,
-     "dano": 51.6,
-     "defesa": -15.4,
-     "linhas": [
-      "+13 to Spirit",
-      "13% increased Rarity of Items found",
-      "+3 to Level of all Fire Skills",
-      "35% increased Mana Regeneration Rate",
-      "Take 100 Fire Damage when you Ignite an Enemy"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_599749213",
-       "linha": "+3 to Level of all Fire Skills",
-       "min": 3
-      }
-     ],
-     "dpsTotal": 223034,
-     "ehpTotal": 84933
+     "dpsTotal": 104929,
+     "ehpTotal": 85671
     },
     {
      "nome": "Grip of Kulemak",
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 12.4,
-     "defesa": 23.7,
+     "dano": 11,
+     "defesa": 22.7,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
       "35% increased Evasion Rating",
@@ -80174,6 +79975,12 @@
       "Targets affected by Abyssal Wasting you inflict are Debilitated"
      ],
      "busca": [
+      {
+       "id": "explicit.stat_2106365538",
+       "linha": "35% increased Evasion Rating",
+       "versao": true,
+       "vezes": 1
+      },
       {
        "id": "explicit.stat_3033371881",
        "linha": "Gain Deflection Rating equal to 14% of Evasion Rating",
@@ -80201,8 +80008,32 @@
        "vezes": 1
       }
      ],
-     "dpsTotal": 250662,
-     "ehpTotal": 105023
+     "dpsTotal": 116504,
+     "ehpTotal": 105133
+    },
+    {
+     "nome": "Fireflower",
+     "base": "Solar Amulet",
+     "espaco": "Amuleto",
+     "nivel": 52,
+     "dano": 51.6,
+     "defesa": -15.5,
+     "linhas": [
+      "+13 to Spirit",
+      "13% increased Rarity of Items found",
+      "+3 to Level of all Fire Skills",
+      "35% increased Mana Regeneration Rate",
+      "Take 100 Fire Damage when you Ignite an Enemy"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_599749213",
+       "linha": "+3 to Level of all Fire Skills",
+       "min": 3
+      }
+     ],
+     "dpsTotal": 176597,
+     "ehpTotal": 88870
     }
    ],
    "porEspaco": [
@@ -80211,8 +80042,8 @@
      "base": "Utility Belt",
      "espaco": "Cinto",
      "nivel": 55,
-     "dano": 14.7,
-     "defesa": 107.8,
+     "dano": 15.7,
+     "defesa": 106.7,
      "linhas": [
       "Has 2 Charm Slot",
       "20% of Flask Recovery applied Instantly",
@@ -80248,34 +80079,12 @@
      ]
     },
     {
-     "nome": "Fireflower",
-     "base": "Solar Amulet",
-     "espaco": "Amuleto",
-     "nivel": 52,
-     "dano": 51.6,
-     "defesa": -17.4,
-     "linhas": [
-      "+13 to Spirit",
-      "13% increased Rarity of Items found",
-      "+3 to Level of all Fire Skills",
-      "35% increased Mana Regeneration Rate",
-      "Take 100 Fire Damage when you Ignite an Enemy"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_599749213",
-       "linha": "+3 to Level of all Fire Skills",
-       "min": 3
-      }
-     ]
-    },
-    {
      "nome": "Perfidy",
      "base": "Knight Armour",
      "espaco": "Peitoral",
      "nivel": 45,
-     "dano": 9,
-     "defesa": 20.3,
+     "dano": 10,
+     "defesa": 19.1,
      "linhas": [
       "375% increased Armour and Evasion",
       "20% chance to Avoid Physical Damage from Hits",
@@ -80308,8 +80117,8 @@
      "base": "Adorned Coat",
      "espaco": "Peitoral",
      "nivel": 73,
-     "dano": 1.6,
-     "defesa": 27.2,
+     "dano": 2.3,
+     "defesa": 28.4,
      "linhas": [
       "You are Immune to Bleeding",
       "125% increased Evasion Rating",
@@ -80336,8 +80145,8 @@
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 12.3,
-     "defesa": 7.9,
+     "dano": 11,
+     "defesa": 8.1,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
       "35% increased Evasion Rating",
@@ -80381,35 +80190,38 @@
        "vezes": 1
       }
      ]
+    },
+    {
+     "nome": "Fireflower",
+     "base": "Solar Amulet",
+     "espaco": "Amuleto",
+     "nivel": 52,
+     "dano": 51.6,
+     "defesa": -16.6,
+     "linhas": [
+      "+13 to Spirit",
+      "13% increased Rarity of Items found",
+      "+3 to Level of all Fire Skills",
+      "35% increased Mana Regeneration Rate",
+      "Take 100 Fire Damage when you Ignite an Enemy"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_599749213",
+       "linha": "+3 to Level of all Fire Skills",
+       "min": 3
+      }
+     ]
     }
    ],
    "ungidos": [
-    {
-     "nome": "First Sting",
-     "linhas": [
-      "50% chance to Poison on Hit against Enemies that are not Poisoned",
-      "30% increased Magnitude of Poison you inflict on targets that are not Poisoned"
-     ],
-     "dano": 30.9,
-     "defesa": 0
-    },
-    {
-     "nome": "Lasting Trauma",
-     "linhas": [
-      "5% reduced Attack Speed",
-      "30% increased Magnitude of Ailments you inflict",
-      "20% increased Duration of Damaging Ailments on Enemies"
-     ],
-     "dano": 14.9,
-     "defesa": 0
-    },
     {
      "nome": "Event Horizon",
      "linhas": [
       "53% increased Chaos Damage",
       "Lose 3% of maximum Life and Energy Shield when you use a Chaos Skill"
      ],
-     "dano": 14.1,
+     "dano": 14.2,
      "defesa": 0
     },
     {
@@ -80427,8 +80239,27 @@
       "15% increased Accuracy Rating",
       "50% increased Damage with Hits against Rare and Unique Enemies"
      ],
+     "dano": 13.4,
+     "defesa": 0
+    },
+    {
+     "nome": "Lasting Trauma",
+     "linhas": [
+      "5% reduced Attack Speed",
+      "30% increased Magnitude of Ailments you inflict",
+      "20% increased Duration of Damaging Ailments on Enemies"
+     ],
      "dano": 13.3,
      "defesa": 0
+    },
+    {
+     "nome": "Spiral into Insanity",
+     "linhas": [
+      "29% increased Chaos Damage",
+      "20% increased Armour, Evasion and Energy Shield"
+     ],
+     "dano": 7.8,
+     "defesa": 4.1
     }
    ],
    "joias": [
@@ -80455,7 +80286,7 @@
      "nome": "Flesh Crucible",
      "base": "Diamond",
      "espaco": "",
-     "dano": 22.4,
+     "dano": 23.7,
      "defesa": 0,
      "linhas": [
       "Dance with Death",
@@ -80473,18 +80304,25 @@
      "nome": "Heart of the Well",
      "base": "Diamond",
      "espaco": "",
-     "dano": 15.4,
-     "defesa": 3.6,
+     "dano": 23.4,
+     "defesa": 0,
      "linhas": [
       "Gain 12% of Damage as Extra Fire Damage",
+      "Gain 12% of Damage as Extra Lightning Damage",
       "Gain 10% of Damage as Extra Chaos Damage",
-      "8% chance to Poison on Hit",
-      "50% increased Evasion Rating from Equipped Body Armour"
+      "8% chance to Poison on Hit"
      ],
      "busca": [
       {
        "id": "explicit.stat_3015669065",
        "linha": "Gain 11% of Damage as Extra Fire Damage",
+       "min": 11,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3278136794",
+       "linha": "Gain 11% of Damage as Extra Lightning Damage",
        "min": 11,
        "versao": true,
        "vezes": 1
@@ -80500,13 +80338,6 @@
        "id": "explicit.stat_795138349",
        "linha": "7% chance to Poison on Hit",
        "min": 7,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_3509362078",
-       "linha": "50% increased Evasion Rating from Equipped Body Armour",
-       "min": 50,
        "versao": true,
        "vezes": 1
       }
@@ -80566,7 +80397,7 @@
        "nome": "Moderate Elusion Affinity",
        "pecas": 4,
        "total": 5,
-       "vale": 0.072722490785821
+       "vale": 0.072722490785818
       },
       {
        "dano": 0,
@@ -82638,7 +82469,7 @@
   ],
   "alcance": {
    "hoje": {
-    "dps": 89729.749209431,
+    "dps": 88712.187854532,
     "ehp": 27772.232897546
    },
    "joias": [],
@@ -83346,7 +83177,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -86166,9 +85997,9 @@
    "joias": [
     {
      "caminho": 5,
-     "dano": -11.3,
+     "dano": -13.6,
      "defesa": 18.2,
-     "dps": 122892.08403942,
+     "dps": 119657.07561076,
      "ehp": 29283.731283877,
      "encaixe": 13511,
      "nome": "From Nothing",
@@ -86220,77 +86051,16 @@
        "nome": "Spell Critical Damage"
       }
      ],
-     "valor": 0.072458069003808,
+     "valor": 0.045781632776901,
      "versao": "Crimson Assault"
-    },
-    {
-     "caminho": 5,
-     "dano": -11.3,
-     "defesa": 10.8,
-     "dps": 122892.08403942,
-     "ehp": 27450.882462923,
-     "encaixe": 13511,
-     "nome": "From Nothing",
-     "pega": [
-      {
-       "id": 53185,
-       "linhas": [
-        "3% increased Evasion Rating per 10 Intelligence",
-        "Gain Accuracy Rating equal to your Intelligence",
-        "+10 to Intelligence"
-       ],
-       "nome": "The Winter Owl"
-      },
-      {
-       "id": 14539,
-       "linhas": [
-        "8% increased Evasion Rating",
-        "Gain Deflection Rating equal to 4% of Evasion Rating"
-       ],
-       "nome": "Deflection and Evasion"
-      }
-     ],
-     "pontos": 7,
-     "tira": [
-      {
-       "id": 2244,
-       "nome": "Arcane Surge on Critical Hit"
-      },
-      {
-       "id": 16596,
-       "nome": "Speed with Elemental Skills"
-      },
-      {
-       "id": 36479,
-       "nome": "Essence of the Storm"
-      },
-      {
-       "id": 36778,
-       "nome": "Shock Chance"
-      },
-      {
-       "id": 38535,
-       "nome": "Stormcharged"
-      },
-      {
-       "id": 43036,
-       "nome": "Mana Regeneration"
-      },
-      {
-       "id": 48821,
-       "nome": "Spell Critical Damage"
-      }
-     ],
-     "valor": 0.020752852911897,
-     "versao": "Heartstopper"
     }
    ],
    "melhor": {
-    "dano": -11.3,
+    "dano": -13.6,
     "defesa": 18.2,
     "nome": "From Nothing",
     "pontos": 7,
-    "valor": 0.072458069003808,
+    "valor": 0.045781632776901,
     "versao": "Crimson Assault"
    },
    "testadas": 199,
@@ -87004,7 +86774,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -90120,7 +89890,7 @@
      "ehp": 109843
     }
    ],
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -90137,7 +89907,7 @@
      "espaco": "Cinto",
      "nivel": 55,
      "dano": 13.3,
-     "defesa": 72.3,
+     "defesa": 74.1,
      "linhas": [
       "Has 2 Charm Slot",
       "20% of Flask Recovery applied Instantly",
@@ -90171,8 +89941,8 @@
        "min": 35
       }
      ],
-     "dpsTotal": 178033,
-     "ehpTotal": 46222
+     "dpsTotal": 130854,
+     "ehpTotal": 37796
     },
     {
      "nome": "Maligaro's Virtuosity",
@@ -90180,7 +89950,7 @@
      "espaco": "Luvas",
      "nivel": 45,
      "dano": 128.8,
-     "defesa": -34,
+     "defesa": -33.4,
      "linhas": [
       "70% increased Evasion Rating",
       "25% increased Critical Hit Chance",
@@ -90190,8 +89960,8 @@
       "Your Critical Damage Bonus is 250%"
      ],
      "busca": [],
-     "dpsTotal": 407264,
-     "ehpTotal": 30487
+     "dpsTotal": 299338,
+     "ehpTotal": 25182
     },
     {
      "nome": "Morior Invictus",
@@ -90199,7 +89969,7 @@
      "espaco": "Peitoral",
      "nivel": 65,
      "dano": 0,
-     "defesa": 82.2,
+     "defesa": 80.5,
      "linhas": [
       "350% increased Armour, Evasion and Energy Shield",
       "+53 to maximum Life per Socket filled",
@@ -90234,62 +90004,32 @@
        "min": 340
       }
      ],
-     "dpsTotal": 407264,
-     "ehpTotal": 55562
+     "dpsTotal": 299338,
+     "ehpTotal": 45451
     },
     {
-     "nome": "Grip of Kulemak",
-     "base": "Abyssal Signet",
-     "espaco": "Anel",
-     "nivel": 0,
-     "dano": 12.9,
-     "defesa": 22.7,
+     "nome": "Fireflower",
+     "base": "Solar Amulet",
+     "espaco": "Amuleto",
+     "nivel": 52,
+     "dano": 51.6,
+     "defesa": -18.1,
      "linhas": [
-      "Inflict Abyssal Wasting on Hit",
-      "35% increased Armour",
-      "+25% of Armour also applies to Elemental Damage",
-      "35% increased Ignite Magnitude",
-      "Targets affected by Abyssal Wasting you inflict are Debilitated",
-      "You and Allies in your Presence have +20% to Chaos Resistance"
+      "+13 to Spirit",
+      "13% increased Rarity of Items found",
+      "+3 to Level of all Fire Skills",
+      "35% increased Mana Regeneration Rate",
+      "Take 100 Fire Damage when you Ignite an Enemy"
      ],
      "busca": [
       {
-       "id": "explicit.stat_2866361420",
-       "linha": "34% increased Armour",
-       "min": 34,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_3362812763",
-       "linha": "+24% of Armour also applies to Elemental Damage",
-       "min": 24,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_3791899485",
-       "linha": "34% increased Ignite Magnitude",
-       "min": 34,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_2668499289",
-       "linha": "Targets affected by Abyssal Wasting you inflict are Debilitated",
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_1404134612",
-       "linha": "You and Allies in your Presence have +19% to Chaos Resistance",
-       "min": 19,
-       "versao": true,
-       "vezes": 1
+       "id": "explicit.stat_599749213",
+       "linha": "+3 to Level of all Fire Skills",
+       "min": 3
       }
      ],
-     "dpsTotal": 459936,
-     "ehpTotal": 68176
+     "dpsTotal": 453779,
+     "ehpTotal": 37239
     }
    ],
    "porEspaco": [
@@ -90299,7 +90039,7 @@
      "espaco": "Cinto",
      "nivel": 55,
      "dano": 13.3,
-     "defesa": 72.3,
+     "defesa": 74.1,
      "linhas": [
       "Has 2 Charm Slot",
       "20% of Flask Recovery applied Instantly",
@@ -90339,8 +90079,8 @@
      "base": "Knight Armour",
      "espaco": "Peitoral",
      "nivel": 45,
-     "dano": 9.3,
-     "defesa": 26.9,
+     "dano": 10,
+     "defesa": 24.4,
      "linhas": [
       "375% increased Armour and Evasion",
       "20% chance to Avoid Physical Damage from Hits",
@@ -90374,7 +90114,7 @@
      "espaco": "Peitoral",
      "nivel": 65,
      "dano": 0,
-     "defesa": 34.8,
+     "defesa": 32.6,
      "linhas": [
       "350% increased Armour, Evasion and Energy Shield",
       "+53 to maximum Life per Socket filled",
@@ -90414,13 +90154,13 @@
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 12.9,
-     "defesa": 7.2,
+     "dano": 0,
+     "defesa": 14.1,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
       "35% increased Armour",
       "+25% of Armour also applies to Elemental Damage",
-      "35% increased Ignite Magnitude",
+      "+25% of Armour also applies to Elemental Damage",
       "Targets affected by Abyssal Wasting you inflict are Debilitated",
       "You and Allies in your Presence have +20% to Chaos Resistance"
      ],
@@ -90440,9 +90180,9 @@
        "vezes": 1
       },
       {
-       "id": "explicit.stat_3791899485",
-       "linha": "34% increased Ignite Magnitude",
-       "min": 34,
+       "id": "explicit.stat_3362812763",
+       "linha": "+24% of Armour also applies to Elemental Damage",
+       "min": 24,
        "versao": true,
        "vezes": 1
       },
@@ -90479,37 +90219,56 @@
      "busca": []
     },
     {
-     "nome": "Fireflower",
-     "base": "Solar Amulet",
-     "espaco": "Amuleto",
-     "nivel": 52,
-     "dano": 51.6,
-     "defesa": -18.4,
+     "nome": "Goregirdle",
+     "base": "Plate Belt",
+     "espaco": "Cinto",
+     "nivel": 24,
+     "dano": 0,
+     "defesa": 1.6,
      "linhas": [
-      "+13 to Spirit",
-      "13% increased Rarity of Items found",
-      "+3 to Level of all Fire Skills",
-      "35% increased Mana Regeneration Rate",
-      "Take 100 Fire Damage when you Ignite an Enemy"
+      "+160 to Armour",
+      "Has 2 Charm Slot",
+      "+25 to Strength",
+      "15 Life Regeneration per second",
+      "Defend with 200% of Armour",
+      "Maximum Physical Damage Reduction is 50%"
      ],
      "busca": [
       {
-       "id": "explicit.stat_599749213",
-       "linha": "+3 to Level of all Fire Skills",
-       "min": 3
+       "id": "explicit.stat_4080418644",
+       "linha": "+24 to Strength",
+       "min": 24
       }
      ]
     }
    ],
    "ungidos": [
     {
-     "nome": "First Sting",
+     "nome": "Prism Guard",
      "linhas": [
-      "50% chance to Poison on Hit against Enemies that are not Poisoned",
-      "30% increased Magnitude of Poison you inflict on targets that are not Poisoned"
+      "+30% of Armour also applies to Elemental Damage"
      ],
-     "dano": 41,
-     "defesa": 0
+     "dano": 0,
+     "defesa": 7.8
+    },
+    {
+     "nome": "Barrier of Venarius",
+     "linhas": [
+      "20% increased maximum Energy Shield",
+      "25% reduced Armour Break taken",
+      "Defend with 120% of Armour while not on Low Energy Shield"
+     ],
+     "dano": 0,
+     "defesa": 6.9
+    },
+    {
+     "nome": "Tempered Defences",
+     "linhas": [
+      "25% increased Armour",
+      "+15% of Armour also applies to Elemental Damage"
+     ],
+     "dano": 0,
+     "defesa": 6.6
     },
     {
      "nome": "Relinquish Your Life",
@@ -90521,32 +90280,13 @@
      "defesa": 0
     },
     {
-     "nome": "Lasting Trauma",
+     "nome": "Fleshcrafting",
      "linhas": [
-      "5% reduced Attack Speed",
-      "30% increased Magnitude of Ailments you inflict",
-      "20% increased Duration of Damaging Ailments on Enemies"
+      "Minions gain 15% of their maximum Life as Extra maximum Energy Shield",
+      "4% of Maximum Life Converted to Energy Shield"
      ],
-     "dano": 11.7,
-     "defesa": 0
-    },
-    {
-     "nome": "Event Horizon",
-     "linhas": [
-      "53% increased Chaos Damage",
-      "Lose 3% of maximum Life and Energy Shield when you use a Chaos Skill"
-     ],
-     "dano": 9.8,
-     "defesa": 0
-    },
-    {
-     "nome": "Immolation",
-     "linhas": [
-      "25% increased Ignite Magnitude",
-      "+10 to Strength"
-     ],
-     "dano": 9.2,
-     "defesa": 0.4
+     "dano": 0,
+     "defesa": 5.9
     }
    ],
    "joias": [
@@ -90682,46 +90422,21 @@
      ]
     },
     {
-     "nome": "Flesh Crucible",
-     "base": "Diamond",
-     "espaco": "",
-     "dano": 24.3,
-     "defesa": 0,
-     "linhas": [
-      "Dance with Death",
-      "Mind Over Matter"
-     ],
-     "busca": [
-      {
-       "linha": "Dance with Death",
-       "versao": true,
-       "vezes": 1
-      }
-     ]
-    },
-    {
      "nome": "Heart of the Well",
      "base": "Diamond",
      "espaco": "",
-     "dano": 17.7,
-     "defesa": 0,
+     "dano": 22.2,
+     "defesa": 2,
      "linhas": [
-      "6% increased Skill Speed",
-      "Gain 12% of Damage as Extra Fire Damage",
+      "Gain 12% of Damage as Extra Lightning Damage",
       "Gain 10% of Damage as Extra Chaos Damage",
-      "8% chance to Poison on Hit"
+      "8% chance to Poison on Hit",
+      "50% increased Armour from Equipped Body Armour"
      ],
      "busca": [
       {
-       "id": "explicit.stat_970213192",
-       "linha": "6% increased Skill Speed",
-       "min": 6,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_3015669065",
-       "linha": "Gain 11% of Damage as Extra Fire Damage",
+       "id": "explicit.stat_3278136794",
+       "linha": "Gain 11% of Damage as Extra Lightning Damage",
        "min": 11,
        "versao": true,
        "vezes": 1
@@ -90737,6 +90452,30 @@
        "id": "explicit.stat_795138349",
        "linha": "7% chance to Poison on Hit",
        "min": 7,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_1015576579",
+       "linha": "50% increased Armour from Equipped Body Armour",
+       "versao": true,
+       "vezes": 1
+      }
+     ]
+    },
+    {
+     "nome": "Flesh Crucible",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 24.7,
+     "defesa": 0,
+     "linhas": [
+      "Dance with Death",
+      "Mind Over Matter"
+     ],
+     "busca": [
+      {
+       "linha": "Dance with Death",
        "versao": true,
        "vezes": 1
       }
@@ -93568,7 +93307,7 @@
      }
     ]
    },
-   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada. Na regra atual o dano muda até 1,2% (na Shaman, o certo é 14,8% maior).",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -93619,7 +93358,7 @@
        "min": 35
       }
      ],
-     "dpsTotal": 183049,
+     "dpsTotal": 130241,
      "ehpTotal": 62690
     },
     {
@@ -93627,7 +93366,7 @@
      "base": "Knight Armour",
      "espaco": "Peitoral",
      "nivel": 45,
-     "dano": 7.3,
+     "dano": 8.7,
      "defesa": 37.9,
      "linhas": [
       "375% increased Armour and Evasion",
@@ -93655,7 +93394,7 @@
        "min": 18
       }
      ],
-     "dpsTotal": 196403,
+     "dpsTotal": 141533,
      "ehpTotal": 86458
     },
     {
@@ -93663,7 +93402,7 @@
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 11.4,
+     "dano": 10.4,
      "defesa": 4.4,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
@@ -93709,7 +93448,7 @@
        "vezes": 1
       }
      ],
-     "dpsTotal": 218782,
+     "dpsTotal": 156209,
      "ehpTotal": 90222
     },
     {
@@ -93717,7 +93456,7 @@
      "base": "Lapis Amulet",
      "espaco": "Amuleto",
      "nivel": 8,
-     "dano": 6,
+     "dano": 7.1,
      "defesa": 18.2,
      "linhas": [
       "+13 to Intelligence",
@@ -93742,7 +93481,7 @@
        "min": 70
       }
      ],
-     "dpsTotal": 231924,
+     "dpsTotal": 167257,
      "ehpTotal": 106667
     }
    ],
@@ -93793,7 +93532,7 @@
      "base": "Knight Armour",
      "espaco": "Peitoral",
      "nivel": 45,
-     "dano": 7.3,
+     "dano": 8.7,
      "defesa": 38,
      "linhas": [
       "375% increased Armour and Evasion",
@@ -93869,7 +93608,7 @@
      "base": "Abyssal Signet",
      "espaco": "Anel",
      "nivel": 0,
-     "dano": 11.5,
+     "dano": 10.4,
      "defesa": 8.4,
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
@@ -93921,7 +93660,7 @@
      "base": "Lapis Amulet",
      "espaco": "Amuleto",
      "nivel": 8,
-     "dano": 6.3,
+     "dano": 7.5,
      "defesa": 6.9,
      "linhas": [
       "+13 to Intelligence",
@@ -93946,18 +93685,31 @@
        "min": 70
       }
      ]
+    },
+    {
+     "nome": "Fireflower",
+     "base": "Solar Amulet",
+     "espaco": "Amuleto",
+     "nivel": 52,
+     "dano": 54.5,
+     "defesa": -18.8,
+     "linhas": [
+      "+13 to Spirit",
+      "13% increased Rarity of Items found",
+      "+3 to Level of all Fire Skills",
+      "35% increased Mana Regeneration Rate",
+      "Take 100 Fire Damage when you Ignite an Enemy"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_599749213",
+       "linha": "+2 to Level of all Fire Skills",
+       "min": 2
+      }
+     ]
     }
    ],
    "ungidos": [
-    {
-     "nome": "First Sting",
-     "linhas": [
-      "50% chance to Poison on Hit against Enemies that are not Poisoned",
-      "30% increased Magnitude of Poison you inflict on targets that are not Poisoned"
-     ],
-     "dano": 32.8,
-     "defesa": 0
-    },
     {
      "nome": "Lasting Trauma",
      "linhas": [
@@ -93965,7 +93717,7 @@
       "30% increased Magnitude of Ailments you inflict",
       "20% increased Duration of Damaging Ailments on Enemies"
      ],
-     "dano": 18.4,
+     "dano": 17.3,
      "defesa": 0
     },
     {
@@ -93974,16 +93726,7 @@
       "Gain 21% of Damage as Extra Chaos Damage",
       "53% increased Life Cost of Skills"
      ],
-     "dano": 14.5,
-     "defesa": 0
-    },
-    {
-     "nome": "Slow Burn",
-     "linhas": [
-      "20% increased Ignite Magnitude",
-      "20% increased Ignite Duration on Enemies"
-     ],
-     "dano": 10,
+     "dano": 14.4,
      "defesa": 0
     },
     {
@@ -93992,7 +93735,25 @@
       "15% increased Accuracy Rating",
       "50% increased Damage with Hits against Rare and Unique Enemies"
      ],
-     "dano": 8.9,
+     "dano": 9.6,
+     "defesa": 0
+    },
+    {
+     "nome": "Slow Burn",
+     "linhas": [
+      "20% increased Ignite Magnitude",
+      "20% increased Ignite Duration on Enemies"
+     ],
+     "dano": 9.1,
+     "defesa": 0
+    },
+    {
+     "nome": "Event Horizon",
+     "linhas": [
+      "53% increased Chaos Damage",
+      "Lose 3% of maximum Life and Energy Shield when you use a Chaos Skill"
+     ],
+     "dano": 8.7,
      "defesa": 0
     }
    ],
@@ -94001,7 +93762,7 @@
      "nome": "Prism of Belief",
      "base": "Diamond",
      "espaco": "",
-     "dano": 31.7,
+     "dano": 33.7,
      "defesa": 0,
      "linhas": [
       "+2 to Level of all Flameblast Skills"
@@ -94020,7 +93781,7 @@
      "nome": "Flesh Crucible",
      "base": "Diamond",
      "espaco": "",
-     "dano": 21.6,
+     "dano": 23,
      "defesa": 0,
      "linhas": [
       "Dance with Death",
@@ -94029,6 +93790,49 @@
      "busca": [
       {
        "linha": "Dance with Death",
+       "versao": true,
+       "vezes": 1
+      }
+     ]
+    },
+    {
+     "nome": "Heart of the Well",
+     "base": "Diamond",
+     "espaco": "",
+     "dano": 18.5,
+     "defesa": 0,
+     "linhas": [
+      "Gain 12% of Damage as Extra Fire Damage",
+      "Gain 12% of Damage as Extra Lightning Damage",
+      "Gain 10% of Damage as Extra Chaos Damage",
+      "8% chance to Poison on Hit"
+     ],
+     "busca": [
+      {
+       "id": "explicit.stat_3015669065",
+       "linha": "Gain 11% of Damage as Extra Fire Damage",
+       "min": 11,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3278136794",
+       "linha": "Gain 11% of Damage as Extra Lightning Damage",
+       "min": 11,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3398787959",
+       "linha": "Gain 9% of Damage as Extra Chaos Damage",
+       "min": 9,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_795138349",
+       "linha": "7% chance to Poison on Hit",
+       "min": 7,
        "versao": true,
        "vezes": 1
       }
@@ -94123,7 +93927,7 @@
        "nome": "Moderate Resilience Affinity",
        "pecas": 5,
        "total": 5,
-       "vale": 0.057211161191958
+       "vale": 0.057211161191955
       },
       {
        "dano": 0,
@@ -94146,50 +93950,7 @@
        "nome": "Lesser Aegis Affinity",
        "pecas": 5,
        "total": 3,
-       "vale": 0.041394087689092
-      }
-     ]
-    },
-    {
-     "nome": "Heart of the Well",
-     "base": "Diamond",
-     "espaco": "",
-     "dano": 17.3,
-     "defesa": 0,
-     "linhas": [
-      "6% increased Skill Speed",
-      "Gain 12% of Damage as Extra Fire Damage",
-      "Gain 10% of Damage as Extra Chaos Damage",
-      "8% chance to Poison on Hit"
-     ],
-     "busca": [
-      {
-       "id": "explicit.stat_970213192",
-       "linha": "6% increased Skill Speed",
-       "min": 6,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_3015669065",
-       "linha": "Gain 11% of Damage as Extra Fire Damage",
-       "min": 11,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_3398787959",
-       "linha": "Gain 9% of Damage as Extra Chaos Damage",
-       "min": 9,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_795138349",
-       "linha": "7% chance to Poison on Hit",
-       "min": 7,
-       "versao": true,
-       "vezes": 1
+       "vale": 0.041394087689085
       }
      ]
     }
@@ -96449,19 +96210,19 @@
   ],
   "alcance": {
    "hoje": {
-    "dps": 134777.18393693,
+    "dps": 130240.83924573,
     "ehp": 26153.713243658
    },
    "joias": [],
    "melhor": {
-    "dano": -5.1,
+    "dano": -6.4,
     "defesa": 0,
     "nome": "From Nothing",
     "pontos": 7,
-    "valor": -0.052634546305992,
+    "valor": -0.066171663777567,
     "versao": "Resonance"
    },
-   "testadas": 197,
+   "testadas": 201,
    "entrada": "aa9d042a8d6de8dc35ef52679831c615",
    "gema": "Flameblast",
    "arma": "wand"

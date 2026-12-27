@@ -463,7 +463,9 @@ function DISPARO.dano(o, recarga)
   return (o.AverageDamage or 0) / recarga + fogo
 end
 zerarLigacoes = ligar.zerar
-dps = function(o)
+-- GriloTempo: peso dos estados que a build só mantém em parte do tempo (grilo-ligar.lua, pesar)
+dps = function(o) return DISPARO.danoInteiro(o) * (o and o.GriloTempo or 1) end
+function DISPARO.danoInteiro(o)
   if not o then return 0 end
   -- Com 1 de vida não há como pagar custo em vida (Sanguimancy da Blood Mage, Blood Magic...): a habilidade não sai.
   if o.ChaosInoculation and ((o.LifeCost or 0) >= 1 or (o.LifePerSecondCost or 0) >= 1 or (o.LifePercentCost or 0) > 0) then return 0 end
@@ -2046,9 +2048,7 @@ function DISPARO.encaixePerto()
 end
 -- A joia das Affinities (grilo-afinidades.lua) disputa com as outras joias únicas, no mesmo encaixe e com a mesma régua.
 function DISPARO.joiaAffinity(add, slot)
-  local antes = ligar.fixo
-  local ok, j = pcall(function() local ov = { addNodes = add } ligar.fixo = ligar.de(calcular(ov), ov) return DISPARO.medirAffinity(add, slot, calcular(ov)) end)
-  ligar.fixo = antes
+  local ok, j = pcall(function() return DISPARO.medirAffinity(add, slot, calcular({ addNodes = add })) end)
   if not ok then log("erro joia das Affinities", j) return nil end return j
 end
 function DISPARO.medirAffinity(add, slot, o0)
@@ -2809,6 +2809,15 @@ elseif modo == "versoes" then -- classe, ascensão, resultado, saída: a versão
 elseif modo == "unicos" then -- classe, ascensão, resultado, saída: mede de novo só os únicos, as joias e o amuleto de uma build pronta
   local res = json.decode(ler(a3))
   montarVencedor(a1, a2, res.vencedor) log("montada") res.interacoes = interacoesDeItem() log("únicos medidos") gravar(a4, res)
+elseif modo == "degrau" then (function() -- classe, ascensão, resultado, saída, linhas separadas por |: o dano da build pronta com cada linha numa joia (testes/testar-degrau.js)
+  montarVencedor(a1, a2, json.decode(ler(a3)).vencedor)
+  local perto = assert(DISPARO.encaixePerto(), "sem encaixe") local add, s = {}, {} for _, p in ipairs(perto.path) do add[p] = true end
+  for l in a5:gmatch("[^|]+") do
+    local it = new("Item"):Item("Rarity: UNIQUE\nTeste\nDiamond\nImplicits: 0\n" .. l) it:BuildModList()
+    local ov = { addNodes = add, repSlotName = "Jewel " .. perto.id, repItem = it } local o = calcular(ov) local firme, _, _, _, tempo = ligar.estadosDe(o, ov)
+    firme._, tempo._ = false, false s[#s + 1] = { linha = l, dps = dps(o), critico = o.CritChance, firme = firme, tempo = tempo }
+  end
+  gravar(a4, s) end)()
 elseif modo == "affinity" then -- classe, ascensão, resultado, saída: só a joia das Affinities numa build pronta. Não mexe na build.
   local res = json.decode(ler(a3)) montarVencedor(a1, a2, res.vencedor)
   local perto, saida = DISPARO.encaixePerto(), { ok = true }

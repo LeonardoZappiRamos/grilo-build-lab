@@ -1,6 +1,6 @@
 {
  "hoje": {
-  "dps": 127028.77873095,
+  "dps": 126249.78041376,
   "ehp": 26133.77896262
  },
  "joias": [
@@ -8,7 +8,7 @@
    "caminho": 1,
    "dano": 3.4,
    "defesa": 0,
-   "dps": 131305.27267628,
+   "dps": 130581.94088506,
    "ehp": 26133.77896262,
    "encaixe": 25970,
    "nome": "From Nothing",
@@ -67,8 +67,75 @@
      "nome": "Spell Damage"
     }
    ],
-   "valor": 0.033111016618104,
+   "valor": 0.03373833758463,
    "versao": "Blood Magic"
+  },
+  {
+   "caminho": 1,
+   "dano": 2,
+   "defesa": 0,
+   "dps": 128820.9684225,
+   "ehp": 26133.77896262,
+   "encaixe": 25970,
+   "nome": "From Nothing",
+   "pega": [
+    {
+     "id": 33730,
+     "linhas": [
+      "50% increased Stun Threshold while Channelling",
+      "Channelling Skills deal 25% increased Damage"
+     ],
+     "nome": "Focused Channel"
+    },
+    {
+     "id": 58096,
+     "linhas": [
+      "20% increased Spell Damage",
+      "15% increased Skill Effect Duration"
+     ],
+     "nome": "Lasting Incantations"
+    },
+    {
+     "id": 2653,
+     "linhas": [
+      "Channelling Skills deal 8% increased Damage",
+      "2% increased Skill Speed with Channelling Skills"
+     ],
+     "nome": "Channelling Damage and Speed"
+    },
+    {
+     "id": 10260,
+     "linhas": [
+      "Channelling Skills deal 12% increased Damage"
+     ],
+     "nome": "Channelling Damage"
+    }
+   ],
+   "pontos": 5,
+   "tira": [
+    {
+     "id": 19125,
+     "nome": "Potent Incantation"
+    },
+    {
+     "id": 33254,
+     "nome": "Spell Damage"
+    },
+    {
+     "id": 38338,
+     "nome": "Elemental Damage"
+    },
+    {
+     "id": 53975,
+     "nome": "Spell Damage"
+    },
+    {
+     "id": 55104,
+     "nome": "Spell Damage"
+    }
+   ],
+   "valor": 0.020161111781135,
+   "versao": "Scarred Faith"
   }
  ],
  "melhor": {
@@ -76,7 +143,7 @@
   "defesa": 0,
   "nome": "From Nothing",
   "pontos": 5,
-  "valor": 0.033111016618104,
+  "valor": 0.03373833758463,
   "versao": "Blood Magic"
  },
  "testadas": 137,
