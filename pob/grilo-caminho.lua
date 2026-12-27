@@ -45,7 +45,8 @@ function M.migrar(classe, asc, arqA, arqB, saida)
     local mexeu = true while mexeu do mexeu = false local melhor, mp for _, s in ipairs(novos) do if precisa[s] then
         por(s, hoje[s]) I.reconstruir() acerta() local p = foto() if serve(p) and (not mp or p.nota > mp.nota) then melhor, mp = s, p end por(s, itB[s]) end end
       if melhor then por(melhor, hoje[melhor]) I.reconstruir() acerta() precisa[melhor] = nil sobra[#sobra + 1] = melhor mexeu = true end end
-    r.noDiaDaTroca = foto()
+    I.reconstruir() acerta() r.noDiaDaTroca = foto()
+    if #motivos(r.noDiaDaTroca, at) > 0 then r.pendente[#r.pendente + 1] = "no dia da troca: " .. table.concat(motivos(r.noDiaDaTroca, at), ", ") end
     for _, s in ipairs(novos) do if precisa[s] then -- por que esta peça é indispensável: tira só ela e vê o que quebra
       por(s, hoje[s]) I.reconstruir() acerta() local p = foto() local m = motivos(p, at) if #m == 0 then m = { p.dps < at.dps and ("o dano ficaria %d%% abaixo do atual"):format(floor(100 - 100 * p.dps / at.dps)) or ("a defesa ficaria %d%% abaixo da atual"):format(floor(100 - 100 * p.ehp / at.ehp)) } end
       por(s, itB[s]) r.guardar[#r.guardar + 1] = { slot = s, nome = itB[s].nome, unico = itB[s].unico, base = itB[s].base, porque = m } end end
@@ -136,4 +137,27 @@ function M.orcamento(classe, asc, arq, arqPrecos, saida, arqAlvo)
     r.orcamentos[#r.orcamentos + 1] = { limite = lim < 1e9 and lim or "ilimitado", gasto = gasto, dps = f.dps, ehp = f.ehp, falta = f.falta, espiritoLivre = f.espiritoLivre, res = f.res, pecas = c }
   end
   r.compras = comprados X.gravar(saida, r)
+end
+
+-- Regressão de atributo: monta uma build que só fica ligada por causa de um amuleto único (o nome vem do teste) e a versão sem ele.
+-- O peitoral escolhido é o que mais pede Força entre os que o amuleto consegue segurar e a árvore sozinha não.
+function M.provaAtributo(classe, asc, arqM, amuleto, saiA, saiB)
+  local m, u = X.ler(arqM) for n, x in pairs(main.uniqueDB.list) do if (x.title or n) == amuleto then u = x end end assert(u, "amuleto não existe nos dados")
+  local corpos = {} for id, b in pairs(data.itemBases) do if b.type == "Body Armour" and b.req and (b.req.str or 0) > 40 and not id:find("Unique") then corpos[#corpos + 1] = { n = b.name or id, s = b.req.str } end end
+  table.sort(corpos, function(a, b) if a.s ~= b.s then return a.s > b.s end return a.n < b.n end)
+  local function raw(base) return "Rarity: RARE\nProva\n" .. base .. "\nImplicits: 0" end
+  local function com(extra) local c = {} for k, v in pairs(m) do c[k] = v end c.atributos = nil c.itens = {} for _, x in ipairs(m.itens or {}) do c.itens[#c.itens + 1] = x end for _, x in ipairs(extra) do for k = #c.itens, 1, -1 do if c.itens[k].slot == x.slot then table.remove(c.itens, k) end end c.itens[#c.itens + 1] = x end return c end
+  -- as peças da build não podem ocupar os dois espaços da prova
+  m.spec.itens = {} m.spec.gatilho, m.spec.disparada = nil, nil m.suportesDisparo, m.efeitos = nil, nil
+  for _, c in ipairs(corpos) do
+    local A = com({ { slot = "Amulet", raw = u.raw }, { slot = "Body Armour", raw = raw(c.n) } })
+    M.remontar(classe, asc, A) acerta() local fa = foto()
+    if #motivos(fa) == 0 then por("Amulet", { raw = "Rarity: RARE\nProva\nStellar Amulet\nImplicits: 0\n+3 to Level of all Spell Skills\n60% increased Spell Damage" }) I.reconstruir() acerta() local fs = foto()
+      if fs.falta > 1 then
+        local B = com({ { slot = "Amulet", raw = "Rarity: RARE\nProva\nStellar Amulet\nImplicits: 0\n+3 to Level of all Spell Skills\n60% increased Spell Damage" }, { slot = "Body Armour", raw = "Rarity: RARE\nProva\nVile Robe\nImplicits: 0\n+120 to maximum Life\n60% increased Energy Shield" } })
+        A.invest, B.invest = "com o amuleto", "sem o amuleto" X.gravar(saiA, A) X.gravar(saiB, B) print("peitoral", c.n, c.s, "falta sem o amuleto", fs.falta) return
+      end
+    end
+  end
+  error("nenhum peitoral serve para a prova")
 end
