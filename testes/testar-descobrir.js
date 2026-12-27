@@ -15,7 +15,11 @@ const fortes = Array.from({ length: 40 }, (_, i) => v('Forte' + i, 'staff', 1e6 
 const base = [...fortes, v('Fraca', 'staff', 1000, [pac('G1', [['', 3000, 2000, 10], ['Chave', 9000, 8000, 40]]), pac('Cast on Dodge', [['', 9e9, 9e9, 99]]), pac('G2', [['', 1000, 0, 0]])]), v('Fraca', 'wand', 900, [pac('G1', [['', 2900, 2000, 10], ['Chave', 8000, 7000, 40]])])];
 const r = D.sementes(base), chave = r.sementes.find(s => s.gema === 'Fraca' && s.item === 'Chave');
 teste('habilidade fraca com o item que destrava segue adiante', !!chave, r.sementes.length);
-teste('o item que destrava é reconhecido pela energia', r.itensQueDestravam.includes('Chave') && !r.itensQueDestravam.includes('X'));
+teste('o item que destrava é reconhecido pela energia', r.itensQueDestravam.includes('Chave'));
+// O corte fixo de 25% escondia estes casos. Agora só sai quem perde em tudo para outro item.
+const corte = D.sementes([v('A', 'staff', 10, [pac('G1', [['', 100, 50, 10], ['Quase', 120, 70, 12.4], ['Pior', 110, 60, 11], ['SoDano', 200, 90, 10]])])]);
+teste('item que dá 24% de energia não é mais escondido', corte.itensQueDestravam.includes('Quase'), corte.itensQueDestravam);
+teste('item pior que outro em tudo não ocupa vaga, e item que não mexe na energia não conta como chave', !corte.itensQueDestravam.includes('Pior') && !corte.itensQueDestravam.includes('SoDano'), corte.itensQueDestravam);
 teste('todo corte tem motivo', r.cortes.length > 0 && r.cortes.every(c => c.motivo && c.gema && c.gatilho));
 teste('rolar sem parar vai para a testar, não some', r.cortes.some(c => /^a testar/.test(c.motivo)) && !r.sementes.some(s => s.gatilho === 'Cast on Dodge'));
 teste('gatilho que não dispara é cortado com motivo', r.cortes.some(c => c.gatilho === 'G2' && /não dispara/.test(c.motivo)));

@@ -10,6 +10,8 @@ elseif modo == "combinar" then -- passo, resto: a segunda via de descoberta, por
     antes = { dps = dps, nota = nota, calcular = calcular, montarGrupo = montarGrupo, reconstruir = reconstruir, topoDoEspaco = topoDoEspaco, melhorUnico = melhorUnico },
     grupo = function() return grupo end, usarGrupo = function(g) grupo = g end, nivelFim = function(L) if L then NIVEL_FIM = L end return NIVEL_FIM end, obriga = function() return OBRIGA end }
   X.vida1, X.pegarKeystone, X.CI, X.PORNOME, X.pontosUsados = function(v) VIDA1 = v and true or false end, pegarKeystone, CI, gemaPorNome, pontosUsados
+  X.montar1 = function(g, s) montarGrupo(g, 20, s) end
+  X.montarNivel = function(g, n, s) montarGrupo(g, n, s) end
   function X.trocar(t)
     dps = t.dps or dps nota = t.nota or nota calcular = t.calcular or calcular montarGrupo = t.montarGrupo or montarGrupo reconstruir = t.reconstruir or reconstruir
     topoDoEspaco = t.topoDoEspaco or topoDoEspaco melhorUnico = t.melhorUnico or melhorUnico
@@ -17,6 +19,18 @@ elseif modo == "combinar" then -- passo, resto: a segunda via de descoberta, por
   local ok, erro = xpcall(function() assert(loadfile("grilo-combinar.lua"))(X)[a1](a2, a3, a4, a5, a6, a7, a8) end, debug.traceback)
   if not ok then log("ERRO", erro) io.stderr:write(tostring(erro), "\n") os.exit(1) end
 ]==]
+-- O Path of Building calcula o reembolso de energia, mas não mostra o custo médio nem a taxa antes da recarga. Só na memória, a conta dele passa a informar isso.
+GRILO_FONTES = {}
+package.preload["Modules.CalcTriggers"] = function(...)
+  local a = assert(io.open("Modules/CalcTriggers.lua", "rb")) local s = a:read("*a"):gsub("\r\n", "\n") a:close()
+  local function troca(alvo, novo) local i, j = s:find(alvo, 1, true) assert(i and not s:find(alvo, j, true), "CalcTriggers.lua mudou: refaça a leitura da energia") s = s:sub(1, i - 1) .. novo .. s:sub(j + 1) end
+  -- cada estado dá uma energia diferente: guarda a taxa e a energia de cada um, que o Path of Building troca pela média
+  local soma = "return (shockRate * shockEnergy + igniteRate * igniteEnergy + freezeRate * freezeEnergy) / rate, rate, breakdown"
+  troca(soma, "GRILO_FONTES[rate] = { { shockRate, shockEnergy }, { igniteRate, igniteEnergy }, { freezeRate, freezeEnergy } } " .. soma)
+  local taxa = "output.SkillTriggerRate = m_min(eventRate / events, triggerRateCap)"
+  troca(taxa, taxa .. " output.GriloFontes, output.GriloBase, output.GriloSemTeto, output.GriloCustoMedio, output.GriloPorEvento, output.GriloEventos, output.GriloReembolso, output.GriloMeioCusto = GRILO_FONTES[eventRate], baseEnergyPerEvent, eventRate / events, averageCost, energyPerEvent, eventRate, refundChance, consumeHalfChance")
+  return assert(loadstring(s, "@Modules/CalcTriggers.lua"))(...)
+end
 local f = assert(io.open("grilo-otimizar.lua", "rb")) local s = f:read("*a"):gsub("\r\n", "\n") f:close()
 local onde = 'elseif modo == "gemas" then exportarGemas(a1)'
 local i = s:find(onde, 1, true) assert(i and not s:find(onde, i + 1, true), "grilo-otimizar.lua mudou: a entrada da segunda via não achou o lugar")

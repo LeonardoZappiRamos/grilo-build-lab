@@ -1,0 +1,122 @@
+-- Do nível 1 ao investimento máximo: progressão sem comércio, troca segura entre duas builds quaisquer e o que cada orçamento compra.
+-- Toda foto é a build inteira recalculada. "Legal" quer dizer: nada desligado por falta de atributo ou Espírito, e resistências que não pioram abaixo de 75.
+local X, M, I = ...
+local floor, max, min, ln = math.floor, math.max, math.min, math.log
+local ATR = { "Str", "Dex", "Int" }
+local function foto(o) o = o or I.calcular(nil)
+  local r = { dps = I.dps(o), rajada = I.bruto(o), ehp = X.ehp(o), nota = I.nota(o), falta = X.faltaAtributos(o), espiritoLivre = o.SpiritUnreserved or 0, res = { o.FireResist or 0, o.ColdResist or 0, o.LightningResist or 0, o.ChaosResist or 0 }, vida = o.Life, escudo = o.EnergyShield, sustenta = o.GriloSustenta, atr = {}, pede = {} }
+  for _, k in ipairs(ATR) do r.atr[k], r.pede[k] = o[k] or 0, o["Req" .. k] or 0 end return r end
+local function motivos(p, base) local l = {}
+  if p.falta > 0.01 then for _, k in ipairs(ATR) do local f = p.pede[k] - p.atr[k] if f > 0.01 then l[#l + 1] = ("faltam %d de %s"):format(math.ceil(f), ({ Str = "Força", Dex = "Destreza", Int = "Inteligência" })[k]) end end end
+  if p.espiritoLivre < 0 and p.espiritoLivre < (base and base.espiritoLivre or 0) then l[#l + 1] = ("faltam %d de Espírito"):format(-p.espiritoLivre) end
+  if base then for k = 1, 3 do if p.res[k] < 75 and p.res[k] < base.res[k] - 0.5 then l[#l + 1] = ("resistência a %s cai para %d%%"):format(({ "fogo", "frio", "raio" })[k], p.res[k]) end end end
+  if p.dps <= 0 then l[#l + 1] = "a habilidade principal para de funcionar" end
+  return l end
+M.motivos = motivos
+local ESP = { "Weapon 1", "Weapon 2", "Helmet", "Body Armour", "Gloves", "Boots", "Belt", "Amulet", "Ring 1", "Ring 2", "Ring 3" }
+local function vestidos() local t = {} for _, s in ipairs(ESP) do local sl = build.itemsTab.slots[s] local it = sl and build.itemsTab.items[sl.selItemId] if it then t[s] = { slot = s, raw = it.raw, nome = it.title and it.rarity == "UNIQUE" and it.title or it.baseName, base = it.baseName, unico = it.rarity == "UNIQUE" or nil, id = sl.selItemId } end end return t end
+local function por(slot, p) if p then X.equipar({ { slot = slot, raw = p.raw } }) elseif build.itemsTab.slots[slot] then build.itemsTab.slots[slot]:SetSelItemId(0) end end
+local function acerta() X.acertar() end -- ponto de atributo troca de cor de graça: cada foto usa a melhor distribuição
+
+-- Troca de A para B. Devolve o que já pode ser vestido em A, o menor conjunto que precisa estar na mão antes de abandonar A, e as compras seguintes.
+function M.migrar(classe, asc, arqA, arqB, saida)
+  local A, B = X.ler(arqA), X.ler(arqB) local r = { classe = classe, ascensao = asc, de = A.spec and A.spec.nome, para = B.spec and B.spec.nome, deInvest = A.invest, paraInvest = B.invest, usarJa = {}, guardar = {}, depois = {}, pendente = {} }
+  M.remontar(classe, asc, B) acerta() local fB, itB = foto(), vestidos()
+  M.remontar(classe, asc, A) acerta() local fA, itA = foto(), vestidos() r.antes, r.fim = fA, fB
+  if #motivos(fA) > 0 then r.pendente[#r.pendente + 1] = "a build de partida já começa desligada: " .. table.concat(motivos(fA), ", ") end
+  if #motivos(fB) > 0 then r.pendente[#r.pendente + 1] = "a build de chegada não fecha: " .. table.concat(motivos(fB), ", ") end
+  local novos = {} for _, s in ipairs(ESP) do if (itB[s] and itB[s].raw) ~= (itA[s] and itA[s].raw) then novos[#novos + 1] = s end end
+  -- 1) peças da build nova que já servem na de hoje, uma por vez, sem desligar nada
+  local at, hoje, usou = fA, {}, {} for s, p in pairs(itA) do hoje[s] = p end
+  local andou = true while andou do andou = false local melhor, mv, mf
+    for _, s in ipairs(novos) do if not usou[s] and itB[s] and not s:find("Weapon") then por(s, itB[s]) I.reconstruir() acerta() local p = foto()
+      if #motivos(p, at) == 0 and p.dps >= 0.97 * at.dps and p.ehp >= 0.97 * at.ehp and p.nota > at.nota + 0.005 and (not mv or p.nota > mv) then melhor, mv, mf = s, p.nota, p end
+      por(s, hoje[s]) end end
+    if melhor then por(melhor, itB[melhor]) I.reconstruir() acerta() hoje[melhor] = itB[melhor] usou[melhor] = true andou = true
+      r.usarJa[#r.usarJa + 1] = { slot = melhor, nome = itB[melhor].nome, unico = itB[melhor].unico, base = itB[melhor].base, dano = 100 * (mf.dps / at.dps - 1), defesa = 100 * (mf.ehp / at.ehp - 1), foto = mf } at = mf end end
+  r.hojeMelhorado = at
+  -- 2) a build nova completa; tira cada peça que ainda falta comprar e devolve a de hoje enquanto a build continuar inteira e melhor que a atual
+  M.remontar(classe, asc, B) acerta()
+  local precisa, sobra = {}, {} for _, s in ipairs(novos) do if not usou[s] and itB[s] then precisa[s] = true end end
+  local function serve(p) return #motivos(p, at) == 0 and p.dps >= at.dps and p.ehp >= min(0.9 * at.ehp, 104000) end
+  local cheia = foto() r.novaCompleta = cheia
+  if not serve(cheia) then r.pendente[#r.pendente + 1] = "nem completa a build nova supera a atual com segurança: " .. (table.concat(motivos(cheia, at), ", ") ~= "" and table.concat(motivos(cheia, at), ", ") or "menos dano ou defesa") end
+  if serve(cheia) then
+    local mexeu = true while mexeu do mexeu = false local melhor, mp for _, s in ipairs(novos) do if precisa[s] then
+        por(s, hoje[s]) I.reconstruir() acerta() local p = foto() if serve(p) and (not mp or p.nota > mp.nota) then melhor, mp = s, p end por(s, itB[s]) end end
+      if melhor then por(melhor, hoje[melhor]) I.reconstruir() acerta() precisa[melhor] = nil sobra[#sobra + 1] = melhor mexeu = true end end
+    r.noDiaDaTroca = foto()
+    for _, s in ipairs(novos) do if precisa[s] then -- por que esta peça é indispensável: tira só ela e vê o que quebra
+      por(s, hoje[s]) I.reconstruir() acerta() local p = foto() local m = motivos(p, at) if #m == 0 then m = { p.dps < at.dps and ("o dano ficaria %d%% abaixo do atual"):format(floor(100 - 100 * p.dps / at.dps)) or ("a defesa ficaria %d%% abaixo da atual"):format(floor(100 - 100 * p.ehp / at.ehp)) } end
+      por(s, itB[s]) r.guardar[#r.guardar + 1] = { slot = s, nome = itB[s].nome, unico = itB[s].unico, base = itB[s].base, porque = m } end end
+    I.reconstruir() acerta()
+    -- 3) o que sobrou, na ordem que mais rende; nenhuma compra pode desligar a build
+    local f = foto() while #sobra > 0 do local mk, mf for k, s in ipairs(sobra) do por(s, itB[s]) I.reconstruir() acerta() local p = foto() if #motivos(p, f) == 0 and (not mf or p.nota > mf.nota) then mk, mf = k, p end por(s, hoje[s]) end
+      if not mk then for _, s in ipairs(sobra) do r.pendente[#r.pendente + 1] = itB[s].nome .. " só pode entrar junto com outra peça" end break end
+      local s = table.remove(sobra, mk) por(s, itB[s]) I.reconstruir() acerta() r.depois[#r.depois + 1] = { slot = s, nome = itB[s].nome, unico = itB[s].unico, base = itB[s].base, dano = 100 * (mf.dps / f.dps - 1), defesa = 100 * (mf.ehp / f.ehp - 1), foto = mf } f = mf end
+  end
+  -- 4) árvore: o que sai e o que entra
+  local a, b, sai, entra = {}, {}, 0, 0 for _, id in ipairs(A.principal or {}) do a[id] = true end for _, id in ipairs(B.principal or {}) do b[id] = true if not a[id] then entra = entra + 1 end end for id in pairs(a) do if not b[id] then sai = sai + 1 end end
+  local aa, sa = {}, 0 for _, id in ipairs(B.ascensaoNos or {}) do aa[id] = true end for _, id in ipairs(A.ascensaoNos or {}) do if not aa[id] then sa = sa + 1 end end
+  r.arvore = { reembolsar = sai, pegar = entra, ascensaoReembolsar = sa } r.compras = #r.guardar r.trocaSegura = #r.pendente == 0
+  X.gravar(saida, r)
+end
+
+---------------------------------------------------------------- do zero: sem dinheiro, só o que se acha pelo caminho
+local NIVEIS = { 4, 9, 16, 28, 40, 50, 58, 65 }
+local function frascoDoNivel(L) local m for _, b in pairs(data.itemBases) do if b.type == "Flask" and b.flask and b.flask.mana and not b.hidden and (b.req and b.req.level or 1) <= L and (not m or b.flask.mana > m.mana) then m = { mana = b.flask.mana, dura = b.flask.duration, usos = floor((b.flask.chargesMax or 75) / (b.flask.chargesUsed or 10)) } end end return m end
+function M.progresso(classe, asc, arqSpec, qual, saida)
+  local spec = X.ler(arqSpec)[tonumber(qual)] local g = data.gems[spec.id] local fim, nos, ascN, out = X.nivelFim(), {}, {}, {}
+  local F0 = { mana = I.FRASCO.mana, dura = I.FRASCO.dura, usos = I.FRASCO.usos } local ordem, oa = {}, {}
+  if I.INCERTAS[g.name] then I.porAcertos(g.name, 1) end
+  for _, L in ipairs(NIVEIS) do
+    local abre = X.nivelDoTier(g) if abre <= L then
+      X.nivelFim(L) local fr = frascoDoNivel(L) if fr then I.FRASCO.mana, I.FRASCO.dura, I.FRASCO.usos = fr.mana, fr.dura, fr.usos end
+      I.P(nil, true) I.kit(nil, true) X.vida1(false)
+      X.preparar(classe, asc, L)
+      local l = {} for _, t in ipairs({ nos, ascN }) do for _, id in ipairs(t) do l[#l + 1] = id end end
+      if #l > 0 then local tree = build.spec.tree local ai = tree.ascendNameMap[asc] build.spec:ImportFromNodeList(nil, tree.classNameMap[classe], ai and ai.ascendClassId or 0, 0, l, {}, {}, {}, "1_0") X.equipar(X.DISPARO.corpo(classe, asc, L)) end
+      I.armar(spec.arma, L, g) X.montarNivel(g, X.nivelGema(g, L), {}) X.melhorParte()
+      local n = X.soquetes(L) X.suportesGulosos(n, L) X.melhorParte()
+      local antes = #ordem if X.ascNoNivel(L) > 0 then X.arvoreGulosa(X.ascNoNivel(L), asc, oa) end X.arvoreGulosa(X.pontosNoNivel(L), nil, ordem)
+      X.suportesGulosos(n, L) X.melhorParte() acerta()
+      nos, ascN = X.nosAlocados(false), X.nosAlocados(true)
+      local f = foto() local sup = {} for k, x in ipairs(X.grupo().gemList) do if k > 1 then sup[#sup + 1] = x.gemData.name end end
+      local novosP = {} for k = antes + 1, #ordem do novosP[#novosP + 1] = { nome = ordem[k].nome, tipo = ordem[k].tipo, caminho = ordem[k].caminho } end
+      f.nivel, f.nivelGema, f.suportes, f.pontos, f.passivas, f.desligada, f.itens = L, X.nivelGema(g, L), sup, #nos, novosP, #motivos(f) > 0 and motivos(f) or nil, {}
+      for s, p in pairs(vestidos()) do f.itens[#f.itens + 1] = { slot = s, base = p.base } end
+      f.principal, f.ascensaoNos = nos, ascN out[#out + 1] = f
+      X.log("nível", L, spec.gema, floor(f.dps), floor(f.ehp), f.sustenta)
+    end end
+  X.nivelFim(fim) for k, v in pairs(F0) do I.FRASCO[k] = v end
+  X.gravar(saida, { spec = spec, abre = X.nivelDoTier(g), etapas = out })
+end
+
+---------------------------------------------------------------- orçamentos: o que cada bolso compra, com preço público dos únicos. Raro não tem preço público e entra sem valor
+function M.orcamento(classe, asc, arq, arqPrecos, saida, arqAlvo)
+  local m, pr = X.ler(arq), X.ler(arqPrecos) local limites = { 1, 5, 10, 25, 50, 100, 1e9 }
+  M.remontar(classe, asc, m) acerta() local f0, it0 = foto(), vestidos()
+  local r = { base = f0, orcamentos = {}, unidade = "Divine", mercadoEm = pr.em, semPreco = {} } local uni = {}
+  for _, s in ipairs(ESP) do local at = it0[s] if at then local slotDb = s == "Ring 2" and "Ring 1" or s
+    for _, u in ipairs(X.unicosDoEspaco(slotDb, build.itemsTab.items[at.id])) do local p = pr.itens[u.nome .. "|" .. (u.item.baseName or "")] or pr.itens[u.nome] if p then uni[#uni + 1] = { slot = s, nome = u.nome, item = u.item, preco = p, linhas = X.linhasDoItem(u.item) } elseif s ~= "Ring 2" then r.semPreco[#r.semPreco + 1] = u.nome end end end end
+  local ob = X.obriga()
+  local gasto, comprados, f, ocupa = 0, {}, f0, {}
+  for _, lim in ipairs(limites) do
+    local seguir = true while seguir do seguir = false
+      -- teste rápido de cada único que cabe; os melhores são conferidos com a build inteira
+      local l, n0 = {}, I.nota(I.calcular(nil))
+      for _, u in ipairs(uni) do local volta = ocupa[u.slot] and ocupa[u.slot].preco or 0 if u.preco + gasto - volta <= lim and not (ocupa[u.slot] and ocupa[u.slot].nome == u.nome) then local rep = false for s, c in pairs(ocupa) do if c.nome == u.nome then rep = true end end
+        if not rep then local ok, o = pcall(I.calcular, { repSlotName = u.slot, repItem = u.item }) if ok then local g = I.nota(o) - n0 if g > 0.01 then l[#l + 1] = { u = u, g = g / (1 + max(0, u.preco - volta) / max(1, min(lim, 1000))), puro = g } end end end end end
+      table.sort(l, function(a, b) if a.g ~= b.g then return a.g > b.g end return a.u.nome < b.u.nome end)
+      for k = 1, min(8, #l) do local u = l[k].u local antes = ocupa[u.slot] X.equipar({ { slot = u.slot, raw = u.item.raw } }) I.reconstruir() acerta() local p = foto()
+        if #motivos(p, f) == 0 and p.nota > f.nota + 0.01 and p.ehp >= 0.8 * f.ehp then
+          gasto = gasto + u.preco - (antes and antes.preco or 0) ocupa[u.slot] = u
+          comprados[#comprados + 1] = { orcamento = lim, slot = u.slot, nome = u.nome, base = u.item.baseName, preco = u.preco, sai = antes and antes.nome or it0[u.slot].nome, linhas = u.linhas, dano = 100 * (p.dps / f.dps - 1), defesa = 100 * (p.ehp / f.ehp - 1), atributos = { Str = p.atr.Str - f.atr.Str, Dex = p.atr.Dex - f.atr.Dex, Int = p.atr.Int - f.atr.Int }, res = { p.res[1] - f.res[1], p.res[2] - f.res[2], p.res[3] - f.res[3], p.res[4] - f.res[4] }, espirito = p.espiritoLivre - f.espiritoLivre }
+          f = p seguir = true break
+        else if antes then X.equipar({ { slot = u.slot, raw = antes.item.raw } }) else por(u.slot, it0[u.slot]) end I.reconstruir() acerta() end end
+    end
+    local c = {} for s, u in pairs(ocupa) do c[#c + 1] = { slot = s, nome = u.nome, preco = u.preco } end table.sort(c, function(a, b) return a.slot < b.slot end)
+    r.orcamentos[#r.orcamentos + 1] = { limite = lim < 1e9 and lim or "ilimitado", gasto = gasto, dps = f.dps, ehp = f.ehp, falta = f.falta, espiritoLivre = f.espiritoLivre, res = f.res, pecas = c }
+  end
+  r.compras = comprados X.gravar(saida, r)
+end

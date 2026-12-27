@@ -18,7 +18,8 @@ async function fila(tarefas, n) { const erros = []; let i = 0; await Promise.all
 
 // Escolhe o que segue para a conta funda. Quem entra por cota não precisa ganhar da primeira colocada: habilidade fraca sozinha pode ser a chave.
 const COTAS = { melhores: 16, porGatilho: 3, interacao: 8, disparo: 8, fracas: 8, porItem: 3 };
-const DESTRAVA = 1.25; // o item faz a habilidade gerar pelo menos 25% mais energia por segundo do que sem ele
+// Sem corte fixo: um item segue se ninguém for melhor que ele em tudo (dano total, dano disparado e energia por segundo). O antigo exigia 25% a mais de energia e escondia o item que dava 24%.
+const naFrente = (x, l) => !l.some(y => y !== x && y[1] >= x[1] && y[2] >= x[2] && y[3] >= x[3] && (y[1] > x[1] || y[2] > x[2] || y[3] > x[3]));
 function sementes(varridas, cotas = COTAS) {
   const todas = [], cortes = [], vale = new Map();
   for (const v of varridas) for (const p of v.pacotes) for (const it of p.itens) {
@@ -33,7 +34,8 @@ function sementes(varridas, cotas = COTAS) {
   // Item que destrava o gatilho: compara com a mesma habilidade sem item. Cada item leva as habilidades que mais ganham com ele, mesmo longe do topo.
   const porItem = new Map();
   for (const v of varridas) for (const p of v.pacotes) { if (ROLAR[p.gatilho]) continue; const sem = p.todos && p.todos[0]; if (!(sem && sem[3] > 0)) continue;
-    for (const [item, total, disparo, energia] of p.todos.slice(1)) if (energia >= DESTRAVA * sem[3] && disparo > sem[2]) { const l = porItem.get(item) || porItem.set(item, []).get(item); l.push({ gema: v.gema, id: v.id, arma: v.arma, suportes: v.suportes, gatilho: p.gatilho, item, total, disparo, porSegundo: 0, junto: disparo - sem[2], sozinha: v.sozinha, sozinhaComItem: v.sozinhaComItem, destrava: energia / sem[3], energia }); } }
+    const comItem = p.todos.slice(1);
+    for (const x of comItem) { const [item, total, disparo, energia] = x; if (energia > sem[3] * 1.001 && disparo > sem[2] && naFrente(x, comItem)) { const l = porItem.get(item) || porItem.set(item, []).get(item); l.push({ gema: v.gema, id: v.id, arma: v.arma, suportes: v.suportes, gatilho: p.gatilho, item, total, disparo, porSegundo: 0, junto: disparo - sem[2], sozinha: v.sozinha, sozinhaComItem: v.sozinhaComItem, destrava: energia / sem[3], energia }); } } }
   todas.push(...vale.values());
   const sairam = new Map(), por = (nome, lista, n) => { let q = 0; for (const c of lista) { if (q >= n) break; const k = identidade(c); if (!sairam.has(k)) { sairam.set(k, { ...c, entrou: [nome] }); q++; } else if (sairam.get(k).entrou.push(nome)) q++; } };
   const ord = f => todas.slice().sort((a, b) => f(b) - f(a) || (identidade(a) < identidade(b) ? -1 : 1));
@@ -92,7 +94,7 @@ function resultado({ classe, asc, montadas, slots, sementes: S, cortesFinais, ca
   return { classe, ascensao: asc, unidade: 'dano por segundo contra chefe parado, estimado pelo Path of Building; nada foi testado em jogo', varridas: S.varridas, sementes: S.sementes.length, cortes: conta, itensQueDestravam: S.itensQueDestravam, candidatas,
     aTestar: { gatilhos: cargas.incertos.map(g => ({ gatilho: g.gatilho, motivo: g.motivo })), rolar: Object.keys(ROLAR) }, campanha: campanhas };
 }
-module.exports = { resultado, campanha, candidata, NIVEIS, finalistas, sementes, identidade, COTAS, ROLAR };
+module.exports = { naFrente, resultado, campanha, candidata, NIVEIS, finalistas, sementes, identidade, COTAS, ROLAR };
 
 async function main() {
   const [classe, asc, pasta, passo, par] = process.argv.slice(2), d = path.join(RAIZ, pasta), n = Math.min(Number(par) || 8, 12), rel = f => '../otimizador/combina/' + pasta + '/' + f, em = f => path.join(d, f);
