@@ -36,4 +36,15 @@ teste('dez usos de mana: rajada cheia em 3 s, um sexto em 60 s', seca[3].dps > 3
 teste('frasco de mana devolve ataque', L.simular({ ...base, frasco: { mana: 300, dura: 3, usos: 5 } })[60].dps > seca[60].dps * 2);
 const g = { fontes: [{ porUso: 1, energia: 100 }], custo: 200, maximo: 200, dano: 1000 }, com = L.simular({ ...base, custo: 0, manaPorSegundo: 10, gatilho: { ...g, custoMana: 100 } }), sem = L.simular({ ...base, custo: 0, manaPorSegundo: 10, gatilho: g });
 teste('magia disparada que paga mana dispara menos na luta longa', com[60].disparosPorSegundo < sem[60].disparosPorSegundo * 0.3 && sem[60].disparosPorSegundo > 1.9, [com[60].disparosPorSegundo, sem[60].disparosPorSegundo]);
+const Av = require('../otimizador/avaliar.js'), lenta = Av.fichaDeLuta({ velocidade: 0.5, custo: 0, habilidade: 1000, rajada: 1000, mana: 100, manaPorSegundo: 1, frasco: {} }), lr = L.simular(lenta);
+teste('habilidade carregada não bate no instante zero', lr[3].dps <= 1000 && lr[60].dps > 900, [lr[3].dps, lr[60].dps]);
+const cand = (rajada, longo, limpa, ehp) => ({ rajada, sustentado: { 60: longo }, limpeza: { dps: limpa }, sobrevivencia: { ehp }, mobilidade: { velocidade: 1 } });
+teste('Pareto: quem é melhor em uma medida não é dominado', !Av.domina(cand(9, 9, 9, 1), cand(1, 1, 1, 2)) && Av.domina(cand(9, 9, 9, 3), cand(1, 1, 1, 2)));
+const Pl = require('../otimizador/plano.js'), et = (nivel, dps, x = {}) => ({ nivel, dps, ehp: 100, principal: [], suportes: [], passivas: [], ...x }), pr = (gema, arma, l) => ({ spec: { gema, arma }, etapas: l });
+const cam = Pl.caminho([pr('Cedo', 'wand', [et(4, 50, { principal: [1, 2] }), et(9, 100, { principal: [1, 2] }), et(50, 200)]), pr('Tarde', 'wand', [et(9, 105, { principal: [2, 3] }), et(50, 9000, { principal: [2, 3] })])]);
+teste('começa com o que existe no nível 4, só troca quando compensa e conta o reembolso', cam.map(e => e.gema).join() === 'Cedo,Tarde,Tarde' && cam[1].trocouHabilidade && cam[1].reembolsar === 1, cam);
+teste('5% a mais não paga a troca de habilidade', Pl.caminho([pr('Cedo', 'wand', [et(4, 50), et(9, 100), et(50, 200)]), pr('Quase', 'wand', [et(9, 105), et(50, 210)])]).every(e => e.gema === 'Cedo'));
+const op3 = Pl.tresOpcoes([['Barato', 0.5, 0.05], ['Meio', 8, 0.12], ['Caro', 40, 0.2], ['Desliga', 0.1, 0.9, ['faltam 20 de Força']], ['Inutil', 0.1, 0]].map(([nome, preco, nota, desliga = []]) => ({ slot: 'Amulet', nome, base: 'Stellar Amulet', preco, nota, desliga })), 'Standard')[0];
+teste('três opções: econômica, do meio e a melhor; peça que desliga a build não entra', op3.economica.nome === 'Barato' && op3.intermediaria.nome === 'Meio' && op3.melhor.nome === 'Caro');
+teste('vendedor não é inventado e há link de busca', op3.melhor.vendedor === null && op3.melhor.moeda === 'Divine' && /^https:\/\/www\.pathofexile\.com\/trade2\//.test(op3.melhor.link));
 console.log(`${ok} ok, ${ruim} falhas`); process.exit(ruim ? 1 : 0);

@@ -5,7 +5,7 @@ const fs = require('fs'), path = require('path'), L = require('../motor/luta.js'
 const CONDICAO = { Shocked: 'alvo com Shock', Ignited: 'alvo pegando fogo', Frozen: 'alvo congelado', Chilled: 'alvo com Chill' };
 function fichaDeLuta(c) { // traduz a ficha do motor para o simulador
   const v = Math.max(0.01, c.velocidade), g = c.gatilho && c.gatilho.fontes.length && c.gatilho.custo > 0 ? { ...c.gatilho, recarga: c.gatilho.recarga > 0 && Number.isFinite(c.gatilho.recarga) ? c.gatilho.recarga : 0 } : undefined;
-  return { velocidade: v, custo: c.custo, danoPorUso: c.habilidade / v, mana: c.mana, manaPorSegundo: c.manaPorSegundo, manaPorUso: c.manaPorUso, frasco: c.frasco, gatilho: g, continuo: g ? 0 : Math.max(0, c.rajada - c.habilidade) };
+  return { velocidade: v, preparo: 1 / v, custo: c.custo, danoPorUso: c.habilidade / v, mana: c.mana, manaPorSegundo: c.manaPorSegundo, manaPorUso: c.manaPorUso, frasco: c.frasco, gatilho: g, continuo: g ? 0 : Math.max(0, c.rajada - c.habilidade) };
 }
 function medir(m, c, op) {
   const f = fichaDeLuta(c), s = L.simular(f, op), semMana = f.gatilho && f.gatilho.custoMana ? L.simular({ ...f, gatilho: { ...f.gatilho, custoMana: 0 } }, op) : null;
@@ -15,7 +15,7 @@ function medir(m, c, op) {
   for (const e of c.estados || []) if (CONDICAO[e]) cond.push(CONDICAO[e]);
   return { nome: m.spec.nome, invest: m.invest, familia: m.spec.familia, gema: m.spec.gema, arma: m.spec.arma, gatilho: m.spec.gatilho, disparada: m.spec.disparada, itens: m.spec.itens, linhagem: m.spec.linhagem, entrou: m.spec.entrou,
     motor: c.dps, rajadaMotor: c.rajada, rajada: s[3].dps, sustentado: { 10: s[10].dps, 30: s[30].dps, 60: s[60].dps }, acumulado: Object.fromEntries(L.TEMPOS.map(T => [T, s[T].acumulado])), chefe: s[30].dps, seDisparoNaoPagaMana: semMana ? semMana[30].dps : undefined,
-    disparosPorSegundo: s[60].disparosPorSegundo, limpeza: c.comum ? { dps: c.comum.dps, golpesPorMonstro: golpes, monstrosPorSegundo: golpes ? c.comum.velocidade / golpes : null, area: c.comum.area, projeteis: c.comum.projeteis } : null,
+    disparosPorSegundo: s[60].disparosPorSegundo, limpeza: c.comum ? { dps: c.comum.dps, golpesPorMonstro: golpes, monstrosPorSegundo: golpes ? c.velocidade / golpes : null, area: c.comum.area, projeteis: c.comum.projeteis } : null,
     sobrevivencia: { ehp: c.ehp, vida: c.vida, escudo: c.escudo, res: c.res, regenVida: c.regenVida, recargaEscudo: c.recargaEscudo }, mobilidade: { velocidade: c.movimento, paradoParaAtacar: !!(c.canaliza || c.estagios) }, condicoes: cond, simulacaoContraMotor: c.dps > 0 ? s[30].dps / c.dps - 1 : null };
 }
 // frente de Pareto entre as montadas: ninguém é melhor em tudo
