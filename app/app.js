@@ -1411,7 +1411,7 @@
       try { const r = await fetch('/api/principal', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: dono, hab: sel.value }) }), j = await r.json(); if (!r.ok) throw new Error(j.erro); if (meu && meu.id === dono) receberPersonagem(j); }
       catch (e) { sel.disabled = false; saida.replaceChildren(' ', etiqueta('erro', 'Não deu certo'), ' ' + e.message); }
     });
-    return h('section', { class: 'painel', id: 'principal' }, h('p', {}, h('label', {}, h('b', {}, 'A habilidade que mata na sua build: '), sel), saida), h('p', {}, h('small', {}, meu.escolhida ? 'Escolhida por você.' : 'O app escolheu pelo dano calculado. Se não é com ela que você joga, troque aqui: itens, árvore e suportes passam a ser feitos para a sua.')));
+    return h('section', { class: 'painel', id: 'principal' }, h('p', {}, h('label', {}, h('b', {}, 'A habilidade que mata na sua build: '), sel), saida), h('p', {}, h('small', {}, Cobertura.motivo(meu))));
   }
   // O que o cálculo não leu do personagem vem antes de qualquer recomendação.
   function avisoLeitura() {
@@ -2012,7 +2012,7 @@
     const item = (t, ...c) => h('li', {}, h('b', {}, t), ' ', ...c), congela = dos('congela'), extrai = dos('extrai'), move = dos('move'), esconde = dos('esconde'), outras = dos('persistente', 'reforco', 'apoio');
     const dono = (meu.habilidades.find(x => x.papel === 'congela') || {}).papelItem;
     return h('section', { class: 'painel' }, h('h2', {}, 'Como esta build funciona'), h('ul', {},
-      Cobertura.ler(meu).bloqueia ? item(`Quem mata: não sabemos.`, `${hp.gema} é só a de maior dano entre as que o app sabe calcular.`) : item(`${hp.gema} é quem mata${hp.gatilho ? `, disparada por ${hp.gatilho}` : ''}.`, i ? `Cada golpe crava um Impale no alvo, que guarda cerca de ${milhar(i.guardado)} de dano. Ele só sai quando outro golpe seu o extrai, porque quem crava não extrai.` : G[hp.gema] ? descricaoGema(hp.gema) : 'É nela que as sugestões se concentram.'),
+      Cobertura.ler(meu).bloqueia ? item(`Quem mata: não sabemos.`, `${hp.gema} é só a mais provável entre as que o app sabe calcular.`) : item(`${hp.gema} é quem mata${hp.gatilho ? `, disparada por ${hp.gatilho}` : ''}.`, i ? `Cada golpe crava um Impale no alvo, que guarda cerca de ${milhar(i.guardado)} de dano. Ele só sai quando outro golpe seu o extrai, porque quem crava não extrai.` : G[hp.gema] ? descricaoGema(hp.gema) : 'É nela que as sugestões se concentram.'),
       i && i.eletrico ? item(`${i.eletrico} transforma em raio.`, 'Com esta arma, o Impale extraído vira dano de raio e explode com 40% do que guardou.') : null,
       i && i.espectral ? item("Maligaro's Workshop transforma em caos.", `O Impale também é Spectral: explode com 60% do que guardou, em dano de caos.${i.caos ? ' A Withering Disintegration aumenta esse dano em alvos com Wither.' : ''}`) : null,
       extrai.length ? item(`${extrai.join(' e ')}:`, 'extraem os Impales, com a Excision tirando um a mais por golpe.') : null,

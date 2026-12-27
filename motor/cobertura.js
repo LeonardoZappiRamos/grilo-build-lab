@@ -32,8 +32,16 @@
     for (const a of lista(p && p.afinidades)) { const fora = lista(a.linhas).filter(l => !l.conta).map(l => l.texto); if (fora.length) r.push({ grave: false, texto: `${a.nome}: você tem ${a.pecas} ${a.pecas === 1 ? 'peça que conta' : 'peças que contam'} para ela. Fica fora da conta: ${fora.join('; ')}.` }); }
     return r;
   }
+  // Por que o app escolheu esta habilidade como a que mata. Se outra mostra mais dano, a frase tem de dizer por que ela não foi a escolhida.
+  function motivo(p) {
+    const l = lista(p && p.habilidades).filter(x => x.estado === 'calculado' && !x.desligada), hp = l.find(x => x.principal); if (p && p.escolhida) return 'Escolhida por você.'; if (!hp) return '';
+    const mais = unicos(l.filter(x => x.dps > hp.dps * 1.001).map(x => x.gema)), fim = ' Se não é com ela que você joga, troque aqui: itens, árvore e suportes passam a ser feitos para a sua.';
+    if (/marcada/.test(p.porque || '')) return 'É a que está marcada no seu perfil, e nenhuma outra rende muito mais.' + fim;
+    if (mais.length) return `O app escolheu a de maior dano entre as que têm suportes ou vêm de item e ascensão. ${juntar(mais)} ${mais.length > 1 ? 'mostram' : 'mostra'} número maior, mas ${mais.length > 1 ? 'são ataque básico da arma ou estão' : 'é ataque básico da arma ou está'} sem suportes: quase sempre isso é habilidade de apoio.` + fim;
+    return 'O app escolheu pelo dano calculado.' + fim;
+  }
   // O que se pode pedir com a leitura incompleta: só o que não depende do dano.
   const permite = (p, objetivo) => !ler(p).bloqueia || objetivo === 'defesa';
   const recusa = p => { const a = aviso(p); return `${a ? a.titulo + '. ' : ''}Sem esse número, o app não sabe dizer se uma troca melhora ou piora o seu dano. Use o objetivo "Sobreviver mais".`; };
-  return { ATOR, ESTADO, ler, fontes, aviso, leitura, permite, recusa };
+  return { ATOR, ESTADO, ler, fontes, aviso, leitura, motivo, permite, recusa };
 });
