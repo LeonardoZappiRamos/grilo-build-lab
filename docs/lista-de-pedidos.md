@@ -138,6 +138,15 @@ Conferido em 22 de dezembro de 2026, relendo as mensagens desde 18 de dezembro. 
 - A pessoa pode dizer qual habilidade mata na build dela. Isso vale mais que a conta. Teste: `testar-parceiras.js`.
 - "Como jogar" não manda usar habilidade de outra arma, não chama maldição de efeito permanente e respeita o limite de maldições. Quem espalha o dano da principal ao matar (texto do jogo) entra como a habilidade de grupo. Teste: `testar-como-jogar.js`.
 
+## O que vinha no arquivo e o app perdia calado (V4, 27/12/2026, na branch local)
+
+- **Recompensa de missão conta só para quem fez a missão.** O arquivo novo traz as recompensas como pontos no centro da árvore. O Path of Building instalado descarta os pontos e liga todas as fixas. Quem estava no meio da campanha ganhava 40 de Spirit que não tinha, e a escolha de resistência ou armadura sumia. Teste: `testes/testar-leitura-completa.js`.
+- **Peça de base nova entra inteira.** Antes a peça sumia da conta sem aviso. Se nenhuma base parecida existe, o app diz qual peça ficou de fora.
+- **As 97 Affinities contam**, com as peças de cada comparação. O que delas não dá para calcular aparece na tela.
+- **Conjunto de armas sem a habilidade da frente tem conta.** Antes a conta do outro conjunto falhava calada. Teste: `testes/testar-conjuntos.js`.
+- **A escolha da habilidade principal é explicada sem contradição.** Teste: `testes/testar-cobertura.js`.
+- Como os pontos fixos foram ligados às missões: a fonte não dá texto a esses 9 pontos. A ligação foi provada comparando personagens que fizeram missões diferentes com os números do site. Clearfell e Freythorn (pontos 34570 e 46213) são inferidos: todos os personagens testados tinham os dois.
+
 ## Regra de entrega
 
 - Todo trabalho terminado sai com o arquivo da auditoria anexado na conversa e a frase "Está aqui o arquivo da auditoria", além do texto colado. Sem o dono pedir. Regra de atendimento: não tem teste automático.

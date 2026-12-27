@@ -501,6 +501,17 @@ Leia **todas as linhas** de cada keystone. Uma linha como "You can wield Two-Han
 
 Exemplo medido (Master at Arms, Eviscerate, itens modelo do nível 90): uma espada 26.522 de dano/s e 38.020 de vida efetiva; Giant's Blood com duas espadas 38.085 e 27.356.
 
+## Ler o personagem inteiro (missões, base nova, Affinities)
+
+Tudo é aplicado na memória ao abrir o personagem (`abrir` em `pob/grilo-mudar.lua`); o Path of Building não é alterado.
+
+- `pob/grilo-missoes.lua` + `dados/missoes-arvore.json` (`node scripts/gerar-missoes-arvore.mjs`): pontos do centro da árvore viram as opções de missão do simulador. Sem nenhum ponto do centro (arquivo antigo), nada muda.
+- `pob/grilo-pecas.lua`: base desconhecida é lida pela base conhecida que termina o nome dela. Sem parecida, vai para `pecasBase.perdidas`.
+- `pob/grilo-afinidades.lua` + `dados/afinidades.json` (`node scripts/gerar-afinidades.mjs`): soma os bônus em toda conta. Joia, frasco e charm não contam como peça.
+- `semTravar`: linha com mais de 10 números não passa pela busca de combinações do simulador (custava 33 segundos por peça).
+- `Cobertura.leitura(p)` monta os avisos. Número do app diferente do site é pista de linha não lida: rastreie por fonte, nunca acerte constante.
+- Patch novo: rode os dois geradores e `node testes/testar-leitura-completa.js`.
+
 ## O que combina com a habilidade e espaço vazio
 
 - `pob/grilo-parceiras.lua` coloca no personagem, uma por uma, cada habilidade que ele consegue usar e mede o ganho. Depois desliga cada habilidade da pessoa para provar de onde vem o ganho. Não tem nome de habilidade escrito. O guia do zero usa a mesma conta: a build vira um personagem (`migrar` com `soXml`).
