@@ -52,10 +52,14 @@ teste('conferidor aceita a build certa', conferir(boa, 'Sorceress').erro.length 
 teste('conferidor acha ponto solto', /soltos/.test(conferir({ ...boa, principal: boa.principal.slice(12) }, 'Sorceress').erro.join()));
 teste('conferidor acha começo de outra classe', /soltos/.test(conferir(boa, 'Warrior').erro.join()));
 teste('conferidor acha cajado com foco', /duas mãos/.test(conferir({ ...boa, itens: [{ slot: 'Weapon 1', base: 'Reaping Staff' }, { slot: 'Weapon 2', base: 'Tasalian Focus' }] }, 'Sorceress').erro.join()));
+const ptsMA = [42459, 27144, 18262, 30726, 50042, 1276, 45394, 34463, 34566, 49874];
+teste('ponto de ascensão grátis não conta no limite, mas o nono pago conta', !/8 pontos/.test(conferir({ ...boa, ascensaoNos: ptsMA }, 'Duelist').erro.join()) && /8 pontos/.test(conferir({ ...boa, ascensaoNos: [...ptsMA, 57008] }, 'Duelist').erro.join()));
 const Av = require('../otimizador/avaliar.js'), lenta = Av.fichaDeLuta({ velocidade: 0.5, custo: 0, habilidade: 1000, rajada: 1000, mana: 100, manaPorSegundo: 1, frasco: {} }), lr = L.simular(lenta);
 teste('habilidade carregada não bate no instante zero', lr[3].dps <= 1000 && lr[60].dps > 900, [lr[3].dps, lr[60].dps]);
 const cand = (rajada, longo, limpa, ehp) => ({ rajada, sustentado: { 60: longo }, limpeza: { dps: limpa }, sobrevivencia: { ehp }, mobilidade: { velocidade: 1 } });
 teste('Pareto: quem é melhor em uma medida não é dominado', !Av.domina(cand(9, 9, 9, 1), cand(1, 1, 1, 2)) && Av.domina(cand(9, 9, 9, 3), cand(1, 1, 1, 2)));
+const ord = Av.ordenar([{ ...cand(9, 9, 9, 9), valida: false, sustentado: { 30: 9, 60: 9 } }, { ...cand(1, 1, 1, 1), valida: true, sustentado: { 30: 1, 60: 1 } }]);
+teste('build sem atributo para o próprio equipamento não disputa', ord[0].valida && ord[0].naFrente && !ord[1].naFrente, ord);
 const Pl = require('../otimizador/plano.js'), et = (nivel, dps, x = {}) => ({ nivel, dps, ehp: 100, principal: [], suportes: [], passivas: [], ...x }), pr = (gema, arma, l) => ({ spec: { gema, arma }, etapas: l });
 const cam = Pl.caminho([pr('Cedo', 'wand', [et(4, 50, { principal: [1, 2] }), et(9, 100, { principal: [1, 2] }), et(50, 200)]), pr('Tarde', 'wand', [et(9, 105, { principal: [2, 3] }), et(50, 9000, { principal: [2, 3] })])]);
 teste('começa com o que existe no nível 4, só troca quando compensa e conta o reembolso', cam.map(e => e.gema).join() === 'Cedo,Tarde,Tarde' && cam[1].trocouHabilidade && cam[1].reembolsar === 1, cam);
