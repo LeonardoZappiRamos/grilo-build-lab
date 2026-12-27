@@ -42,3 +42,7 @@ PQP-manifesto.json
 # Segunda via de descoberta: os cálculos brutos ficam só aqui; vai o resumo do piloto
 /otimizador/combina/*
 !/otimizador/combina/piloto-*.json
+
+# inventário completo (12 MB): sai de node scripts/gerar-cobertura.mjs
+docs/cobertura/cobertura.json
+otimizador/pers/

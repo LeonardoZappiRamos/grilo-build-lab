@@ -1,0 +1,654 @@
+{
+ "patch": "1_0",
+ "categorias": {
+  "arvore": {
+   "registros": 4410,
+   "nomeCitadoEmTeste": 927,
+   "regras": 5816,
+   "lidas": 4846,
+   "lidasEmParte": 229,
+   "semLeitura": 435,
+   "reconhecidasSemEfeito": 306,
+   "calculadas": 4985,
+   "semConsumidorAchado": 90,
+   "ligadasNaBusca": 5174,
+   "naTela": 5751,
+   "validadasEmJogo": 0
+  },
+  "ascensao": {
+   "registros": 481,
+   "nomeCitadoEmTeste": 86,
+   "regras": 627,
+   "lidas": 463,
+   "lidasEmParte": 16,
+   "semLeitura": 144,
+   "reconhecidasSemEfeito": 4,
+   "calculadas": 465,
+   "semConsumidorAchado": 14,
+   "ligadasNaBusca": 497,
+   "naTela": 598,
+   "validadasEmJogo": 0
+  },
+  "variante": {
+   "registros": 1202,
+   "nomeCitadoEmTeste": 1000,
+   "regras": 1332,
+   "lidas": 1293,
+   "lidasEmParte": 17,
+   "semLeitura": 22,
+   "reconhecidasSemEfeito": 0,
+   "calculadas": 1297,
+   "semConsumidorAchado": 13,
+   "ligadasNaBusca": 973,
+   "naTela": 1319,
+   "validadasEmJogo": 0
+  },
+  "afixo": {
+   "registros": 2672,
+   "nomeCitadoEmTeste": 57,
+   "regras": 3031,
+   "lidas": 2768,
+   "lidasEmParte": 22,
+   "semLeitura": 237,
+   "reconhecidasSemEfeito": 4,
+   "calculadas": 2759,
+   "semConsumidorAchado": 31,
+   "ligadasNaBusca": 519,
+   "naTela": 71,
+   "validadasEmJogo": 0
+  },
+  "corrupcao": {
+   "registros": 127,
+   "nomeCitadoEmTeste": 0,
+   "regras": 127,
+   "lidas": 123,
+   "lidasEmParte": 0,
+   "semLeitura": 4,
+   "reconhecidasSemEfeito": 0,
+   "calculadas": 120,
+   "semConsumidorAchado": 3,
+   "ligadasNaBusca": 46,
+   "naTela": 9,
+   "validadasEmJogo": 0
+  },
+  "joia": {
+   "registros": 398,
+   "nomeCitadoEmTeste": 14,
+   "regras": 402,
+   "lidas": 354,
+   "lidasEmParte": 11,
+   "semLeitura": 33,
+   "reconhecidasSemEfeito": 4,
+   "calculadas": 355,
+   "semConsumidorAchado": 10,
+   "ligadasNaBusca": 25,
+   "naTela": 10,
+   "validadasEmJogo": 0
+  },
+  "frasco": {
+   "registros": 78,
+   "nomeCitadoEmTeste": 1,
+   "regras": 98,
+   "lidas": 66,
+   "lidasEmParte": 20,
+   "semLeitura": 11,
+   "reconhecidasSemEfeito": 1,
+   "calculadas": 86,
+   "semConsumidorAchado": 0,
+   "ligadasNaBusca": 22,
+   "naTela": 1,
+   "validadasEmJogo": 0
+  },
+  "talisma": {
+   "registros": 51,
+   "nomeCitadoEmTeste": 1,
+   "regras": 51,
+   "lidas": 32,
+   "lidasEmParte": 0,
+   "semLeitura": 19,
+   "reconhecidasSemEfeito": 0,
+   "calculadas": 32,
+   "semConsumidorAchado": 0,
+   "ligadasNaBusca": 3,
+   "naTela": 0,
+   "validadasEmJogo": 0
+  },
+  "velado": {
+   "registros": 443,
+   "nomeCitadoEmTeste": 1,
+   "regras": 489,
+   "lidas": 387,
+   "lidasEmParte": 33,
+   "semLeitura": 69,
+   "reconhecidasSemEfeito": 0,
+   "calculadas": 396,
+   "semConsumidorAchado": 24,
+   "ligadasNaBusca": 112,
+   "naTela": 19,
+   "validadasEmJogo": 0
+  },
+  "exclusivo": {
+   "registros": 6427,
+   "nomeCitadoEmTeste": 7,
+   "regras": 6700,
+   "lidas": 5015,
+   "lidasEmParte": 253,
+   "semLeitura": 1339,
+   "reconhecidasSemEfeito": 93,
+   "calculadas": 5117,
+   "semConsumidorAchado": 145,
+   "ligadasNaBusca": 4128,
+   "naTela": 828,
+   "validadasEmJogo": 0
+  },
+  "moeda": {
+   "registros": 319,
+   "nomeCitadoEmTeste": 0,
+   "regras": 333,
+   "lidas": 248,
+   "lidasEmParte": 25,
+   "semLeitura": 60,
+   "reconhecidasSemEfeito": 0,
+   "calculadas": 266,
+   "semConsumidorAchado": 7,
+   "ligadasNaBusca": 57,
+   "naTela": 35,
+   "validadasEmJogo": 0
+  },
+  "runa": {
+   "registros": 686,
+   "nomeCitadoEmTeste": 2,
+   "regras": 729,
+   "lidas": 483,
+   "lidasEmParte": 18,
+   "semLeitura": 223,
+   "reconhecidasSemEfeito": 5,
+   "calculadas": 487,
+   "semConsumidorAchado": 13,
+   "ligadasNaBusca": 310,
+   "naTela": 189,
+   "validadasEmJogo": 0
+  },
+  "unico": {
+   "registros": 435,
+   "nomeCitadoEmTeste": 8,
+   "regras": 2714,
+   "lidas": 2329,
+   "lidasEmParte": 45,
+   "semLeitura": 307,
+   "reconhecidasSemEfeito": 33,
+   "calculadas": 2304,
+   "semConsumidorAchado": 69,
+   "ligadasNaBusca": 2449,
+   "naTela": 440,
+   "validadasEmJogo": 0
+  },
+  "suporte": {
+   "registros": 657,
+   "nomeCitadoEmTeste": 25,
+   "efeitoAusente": 1,
+   "ligadasNaBusca": 209,
+   "naTela": 657
+  },
+  "gema": {
+   "registros": 550,
+   "nomeCitadoEmTeste": 66,
+   "efeitoAusente": 7,
+   "ligadasNaBusca": 547,
+   "naTela": 550
+  },
+  "meta": {
+   "registros": 36,
+   "nomeCitadoEmTeste": 17,
+   "efeitoAusente": 0,
+   "ligadasNaBusca": 36,
+   "naTela": 36
+  },
+  "efeitoEspectro": {
+   "registros": 258,
+   "nomeCitadoEmTeste": 21,
+   "estatisticas": 1648,
+   "estatisticasIgnoradas": 1162
+  },
+  "efeitoGema": {
+   "registros": 810,
+   "nomeCitadoEmTeste": 81,
+   "estatisticas": 8926,
+   "estatisticasIgnoradas": 5457,
+   "usadasPorOutraEntidade": 13
+  },
+  "efeitoLacaio": {
+   "registros": 57,
+   "nomeCitadoEmTeste": 1,
+   "estatisticas": 402,
+   "estatisticasIgnoradas": 226
+  },
+  "efeitoSuporte": {
+   "registros": 696,
+   "nomeCitadoEmTeste": 25,
+   "estatisticas": 1361,
+   "estatisticasIgnoradas": 728,
+   "usadasPorOutraEntidade": 12
+  },
+  "efeitoConcedido": {
+   "registros": 20,
+   "nomeCitadoEmTeste": 1,
+   "estatisticas": 149,
+   "estatisticasIgnoradas": 95
+  },
+  "condicao": {
+   "registros": 275,
+   "nomeCitadoEmTeste": 18,
+   "semFonteAchada": 41
+  }
+ },
+ "total": {
+  "registros": 21088,
+  "regras": 22449,
+  "lidas": 18407,
+  "semLeitura": 2903,
+  "ligadasNaBusca": 14315,
+  "validadasEmJogo": 0
+ },
+ "gemas": {
+  "registros": 1243,
+  "meta": 36,
+  "nomesRepetidos": 11
+ },
+ "ascensoes": {
+  "nomes": 27,
+  "comArvorePropria": 26,
+  "pontos": 506,
+  "semArvorePropria": [
+   "Abyssal Lich"
+  ]
+ },
+ "porAscensao": {
+  "Abyssal Lich": {
+   "pontos": 19,
+   "regras": 16,
+   "lidas": 14,
+   "semLeitura": 2,
+   "exemplos": [
+    "no:2516/11705 Steward of Kulemak: Damaging Spells consume a Power Charge if able to trigger Abyssal Apparition",
+    "no:2877/36863 Unwilling Offering: Your Offerings can target Enemies in Culling range"
+   ]
+  },
+  "Acolyte of Chayula": {
+   "pontos": 27,
+   "regras": 37,
+   "lidas": 31,
+   "semLeitura": 6,
+   "exemplos": [
+    "no:3781/63530 Weaving Fire: Chaos Damage from Hits also Contributes to Flammability and Ignite Magnitudes",
+    "no:41076 Shared Teachings: You and your Keeper of the Flame Melee Hits grant the other Flame Training",
+    "no:52395 Lucid Dreaming: Remnants can be collected from 50% further away",
+    "no:52395/664 Choice of Power: Remnants can be collected from 50% further away",
+    "no:52395/26283 Choice of Mana: Remnants can be collected from 50% further away",
+    "no:52395/56331 Choice of Life: Remnants can be collected from 50% further away"
+   ]
+  },
+  "Amazon": {
+   "pontos": 18,
+   "regras": 26,
+   "lidas": 17,
+   "semLeitura": 9,
+   "exemplos": [
+    "no:42441 Surging Avatar: When you Consume a Charge, Trigger Elemental Surge to gain 1 Fire Surge",
+    "no:42441 Surging Avatar: When you Consume a Charge, Trigger Elemental Surge to gain 1 Cold Surge",
+    "no:42441 Surging Avatar: When you Consume a Charge, Trigger Elemental Surge to gain 1 Lightning Surge",
+    "no:47312 Azmeri Brew: Life Flasks also recover Mana Mana Flasks also recover Life",
+    "no:55796 Predatory Instinct: Reveal Weaknesses against Rare and Unique enemies",
+    "no:7979 Elemental Surge: When you Consume a Charge, Trigger Elemental Surge to gain 1 Fire Surge",
+    "no:7979 Elemental Surge: When you Consume a Charge, Trigger Elemental Surge to gain 1 Cold Surge",
+    "no:7979 Elemental Surge: When you Consume a Charge, Trigger Elemental Surge to gain 1 Lightning Surge",
+    "no:9294 Critical Strike: Chance to Hit with Attacks can exceed 100% Gain additional Critical Hit Chance equal to 25% of excess chance to Hit with Attacks"
+   ]
+  },
+  "Assassin": {
+   "pontos": 19,
+   "regras": 26,
+   "lidas": 14,
+   "semLeitura": 11,
+   "exemplos": [
+    "no:10414 Darkness Effect: Skills that consume Darkness count as consuming 8% increased amount of Darkness",
+    "no:1053 Prospero's Blade: Unlocks: Soul Contracts Unique Bosses drop Prospero's Coins when slain You can equip up to 2 Prospero's Coins",
+    "no:11312/176 Veil of Night: Deflected Hits do not break Stealth",
+    "no:11312/7897 Elusive Shade: Deflect all Hits while in Stealth",
+    "no:12799 Reaper's Touch: Gain 1 Reaper's Touch per Power of slain Rare or Unique Enemies",
+    "no:22050 Lethal Venom: Cannot inflict non-Necrotic Poison on targets already inflicted with non-Necrotic Poison",
+    "no:22050 Lethal Venom: Non-Necrotic Poison you inflict has 50% chance to be re-inflicted as Necrotic Poison after expiring, with an unscalable duration of 16 seconds",
+    "no:25344 Reduced Enemy Detection Range: Enemies within 10 metres have 15% reduced Stealth detection range",
+    "no:29307 Soul Collector: Gain 1 Killstreak per Power of slain enemies",
+    "no:63282 Dark Fortune: Regenerate 3 Darkness per second",
+    "no:63282 Dark Fortune: Darkness Remnants you create also grant 5 Shadowcloak"
+   ]
+  },
+  "Blood Mage": {
+   "pontos": 17,
+   "regras": 20,
+   "lidas": 20,
+   "semLeitura": 0,
+   "exemplos": []
+  },
+  "Chronomancer": {
+   "pontos": 16,
+   "regras": 19,
+   "lidas": 14,
+   "semLeitura": 4,
+   "exemplos": [
+    "no:10731 Quicksand Hourglass: Grants Sands of Time",
+    "no:10987 Now and Again: Cascadable Spells have 20% chance to Echo",
+    "no:10987 Now and Again: Repeatable Spells have 20% chance to Repeat an additional time",
+    "no:27990 Slow Effect: Debuffs you inflict have 6% increased Slow Magnitude"
+   ]
+  },
+  "Deadeye": {
+   "pontos": 18,
+   "regras": 17,
+   "lidas": 16,
+   "semLeitura": 1,
+   "exemplos": [
+    "no:37336 Avidity: 50% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
+   ]
+  },
+  "Disciple of Varashta": {
+   "pontos": 22,
+   "regras": 24,
+   "lidas": 16,
+   "semLeitura": 8,
+   "exemplos": [
+    "no:10561 Navira's Fracturing: Grants Skill: Navira's Fracturing",
+    "no:14131 Ruzhan's Fury: Grants Skill: Ruzhan's Fury",
+    "no:23265 Kelari's Deception: Grants Skill: Kelari's Deception",
+    "no:25653 Kelari's Judgement: Grants Skill: Kelari's Judgement",
+    "no:25683 Ruzhan's Reckoning: Grants Skill: Ruzhan's Reckoning",
+    "no:43426 Navira's Well: Grants Skill: Navira's Well",
+    "no:45602 Navira's Oasis: Grants Skill: Navira's Oasis",
+    "no:64591 Ruzhan's Gambit: Grants Skill: Ruzhan's Gambit"
+   ]
+  },
+  "Gemling Legionnaire": {
+   "pontos": 19,
+   "regras": 23,
+   "lidas": 22,
+   "semLeitura": 1,
+   "exemplos": [
+    "no:30996 Gem Studded: For each colour of Socketed Support Gem that is most numerous, gain: Red: Hits against you have no Critical Damage Bonus Blue: Skills have 30% less cost Green: 40% less Movement Speed Penalty from using Skills while Moving"
+   ]
+  },
+  "Infernalist": {
+   "pontos": 25,
+   "regras": 30,
+   "lidas": 29,
+   "semLeitura": 1,
+   "exemplos": [
+    "no:10694 Loyal Pack: Summon 2 additional Infernal Hounds"
+   ]
+  },
+  "Infiltrator": {
+   "pontos": 25,
+   "regras": 46,
+   "lidas": 19,
+   "semLeitura": 15,
+   "exemplos": [
+    "no:15622 Target: Cadigan's Forge: You infiltrated the forges of Kalguur, and returned with the secrets of Runeforging:",
+    "no:15622 Target: Cadigan's Forge: Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation",
+    "no:15622/53147 Target: Cadigan's Forge: Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation",
+    "no:15622/51605 Target: Cadigan's Forge: Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation",
+    "no:15622/9043 Target: Cadigan's Forge: Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation",
+    "no:15622/53928 Target: Cadigan's Forge: Chosen Skill has 100% increased Runic Ward Cost Efficiency and no Reservation",
+    "no:29322 Target: Maligaro's Workshop: You discovered Maligaro's Workshop and stole the Black Venom, granting:",
+    "no:29322 Target: Maligaro's Workshop: Impales inflicted are Spectral",
+    "no:29322 Target: Maligaro's Workshop: Chaos area damage dealt when Extracting Impales inflicts Neurotoxin",
+    "no:38263 Target: The Lord's Labyrinth: You secretly entered the Lord's Labyrinth, taking its defences for your own: Trigger Dart Traps when one of your Hazards detonate",
+    "no:42151/15108 Maligaro's Perfection: Grants Item: Maligaro's Perfection",
+    "no:52001 Leave No Trace: Non-Persistent Area Fire Skills are Detonators",
+    "no:52001 Leave No Trace: Skills detonated by Detonators deal 20% more Damage",
+    "no:58418 Expert Planning: Non-Instant Skills with Cooldowns have +1 Cooldown Use",
+    "no:60377 Shade Life: Shades have 20% increased maximum Life"
+   ]
+  },
+  "Invoker": {
+   "pontos": 19,
+   "regras": 27,
+   "lidas": 27,
+   "semLeitura": 0,
+   "exemplos": []
+  },
+  "Knight": {
+   "pontos": 22,
+   "regras": 27,
+   "lidas": 18,
+   "semLeitura": 9,
+   "exemplos": [
+    "no:14460 Oathsworn: When you become Honourbound, gain a random non-damaging Shrine buff for 20 seconds",
+    "no:39210 Honourbound: Gain 4 Valour every 2 seconds while a Rare or Unique monster is in your Presence",
+    "no:39210 Honourbound: Gain 4 Valour per 10 Glory consumed",
+    "no:52121 Lead the Crusade: Skills which require Glory generate 3 Glory every 2 seconds",
+    "no:52121/48839 Crusade of Justice: Skills which require Glory generate 3 Glory every 2 seconds",
+    "no:52121/996 Crusade of Faith: Skills which require Glory generate 3 Glory every 2 seconds",
+    "no:60095 Righteous Bastion: Gain Guard for 4 seconds equal to 25% of Damage Blocked",
+    "no:60949 Glory Generation: Skills which require Glory generate 1 Glory every 2 seconds",
+    "no:62406 Glory Generation: Skills which require Glory generate 1 Glory every 2 seconds"
+   ]
+  },
+  "Lich": {
+   "pontos": 19,
+   "regras": 25,
+   "lidas": 19,
+   "semLeitura": 3,
+   "exemplos": [
+    "no:2516 Price of Power: Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage",
+    "no:58932 Eldritch Empowerment: Sacrificing Energy Shield does not interrupt Recharge",
+    "no:59 Incessant Cacophony: Curses you inflict have infinite Duration"
+   ]
+  },
+  "Martial Artist": {
+   "pontos": 16,
+   "regras": 20,
+   "lidas": 11,
+   "semLeitura": 8,
+   "exemplos": [
+    "no:36643 Additional Power Charge Chance: 10% chance when you gain a Power Charge to gain an additional Power Charge",
+    "no:39552 Runic Meridians: Can tattoo Runes onto your body, gaining additional Rune-only sockets: 1 Helmet socket 2 Body Armour sockets 1 Gloves socket 1 Boots socket",
+    "no:39595 Way of the Stonefist: Gloves you equip have their Base Type transformed to Fists of Stone while equipped, and their Explicit Modifiers are transformed into more powerful related Modifiers",
+    "no:39595 Way of the Stonefist: Ignore Attribute Requirements to equip Gloves",
+    "no:41751 Martial Adept: When you gain Combo, gain an additional Combo",
+    "no:51546 Way of the Mountain: 100% Surpassing chance per enemy Power to gain Mountain's Teachings on Immobilising an enemy, up to a maximum of 30 Lose a Mountain's Teaching when you are Hit, or when you use or Sustain an Attack that benefits from Mountain's Teachings",
+    "no:61586 Martial Master: Skills can build and retain Combo regardless of Weapon Set",
+    "no:61586 Martial Master: Gain Combo from all Attack Hits"
+   ]
+  },
+  "Master at Arms": {
+   "pontos": 45,
+   "regras": 72,
+   "lidas": 29,
+   "semLeitura": 41,
+   "exemplos": [
+    "no:13437 Weapon Mastery: Conviction: Final Strikes can be performed twice in succession",
+    "no:15234 Molten Offering: Gain added Fire Attack damage equal to 30% of thrown weapon's Fire damage",
+    "no:15479 Heat Mirage: Consuming Redblade-Forged causes a Forged Mirage to Echo the Strike",
+    "no:1718 Vaal Artefacts: 10% chance to Aggravate Bleeding on targets you Hit with Attacks",
+    "no:18262 Weapon Mastery: Consideration: Fissures Branch an additional time",
+    "no:18378 Weapon Mastery: Bombardment: Repeatable Attacks have 20% chance to Repeat an additional time",
+    "no:18378 Weapon Mastery: Bombardment: Projectiles have 50% additional chance to Chain",
+    "no:2349 Deadly Current: Brinerot Arc Chains an additional time",
+    "no:2349 Deadly Current: Conduit of the Stormy Seas creates two Conduits",
+    "no:26959 Avalanche: Tempests destroyed by Projectiles Trigger Icy Slam under enemies within their radius",
+    "no:2714 Warband: Training: Select a Warband to reveal new Passive Skills",
+    "no:29066 From the Ashes: Ignites you inflict spread to other Enemies that stay within 1.5 metres for 0.5 seconds",
+    "no:30726 Formative Years: Select a clever trick learned in your youth",
+    "no:32805 Weapon Mastery: Ruin: Strikes deal Splash Damage",
+    "no:32805 Weapon Mastery: Ruin: Generate 1 Glory when you kill an enemy",
+    "no:34566 Traditions of Combat: Choose a culture from which to learn and unlock passive benefits",
+    "no:36093 Warband: Mastery: Select a Warband to reveal new Passive Skills",
+    "no:37 Maraketh Artefacts: Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes",
+    "no:37 Maraketh Artefacts: Hits from your Sand Disks inflict 1 Wind Blade",
+    "no:38214 Mountain's Favour: Gain added Cold Attack damage equal to 30% of thrown weapon's Cold damage",
+    "no:40578 Myriad Flurry: Create 3 Tempests with 40% less Durability Tempests no longer copy Projectiles",
+    "no:46444 Weapon Mastery: Determination: Intimidate enemies in your Presence on kill",
+    "no:46444 Weapon Mastery: Determination: Parried Debuff lasts for an additional +1 second",
+    "no:46444 Weapon Mastery: Determination: Your Strikes are Vampirically Boosted once every 6 seconds",
+    "no:50042 Manifold Master: Gain an additional Weapon Set Select 1 free Weapon Mastery for each Weapon Set",
+    "no:52449 Forged in Pain: Molten Eruptions grant Redblade-Forged on Hit",
+    "no:5252 Lightning Strikes: Conduit of the Stormy Seas also Triggers Brinerot Arc when you use a Strike within the its radius",
+    "no:54987 One with Winter: Freeze you inflict can be Consumed +1 times before being removed",
+    "no:56149 Warband: Fighting: Select a Warband to reveal new Passive Skills",
+    "no:57008/60964 Restraint: Prevent 0.5% of Life Loss from Hits per Rage, up to a maximum of 50%, then lose that much Life over 4 seconds",
+    "no:57008/14514 Abundance: Life Leech can Overflow maximum Life",
+    "no:57008/25284 Bait and Switch: Deflect Hits you take if you haven't Deflected Recently",
+    "no:57008/25284 Bait and Switch: Deflecting grants a Frenzy Charge if you haven't Deflected Recently",
+    "no:62321 Tsoatha's Blessing: Gain added Lightning Attack damage equal to 30% of thrown weapon's Lightning damage",
+    "no:635 Lessons in War: Select a Skill learned from your time with a Warband Enables a set of passives associated with the selected Skill",
+    "no:65349 Warband: Introduction: Select a Warband to reveal new Passive Skills",
+    "no:8478 Weapon Mastery: Malice: Hits with Empowered Attacks Impale",
+    "no:8478 Weapon Mastery: Malice: Ambushing Hits inflict Corrupted Blood equal to 30% of Damage",
+    "no:8478 Weapon Mastery: Malice: +5 to Maximum Darkness",
+    "no:9029 The Storm Lord: Lightning damage from Hits does not Contribute to Shock Chance",
+    "no:9029 The Storm Lord: Targets you Electrocute are Shocked"
+   ]
+  },
+  "Oracle": {
+   "pontos": 16,
+   "regras": 23,
+   "lidas": 18,
+   "semLeitura": 3,
+   "exemplos": [
+    "no:30904 Harmony Within: Hit damage is taken from Mana before Life if your current Mana is higher than your current Life",
+    "no:34313 The Lesser Harm: Damage of Enemies Hitting you is Unlucky",
+    "no:52374 Unnamed Heartwood: Totems die 6 seconds after their Life is reduced to 0"
+   ]
+  },
+  "Pathfinder": {
+   "pontos": 23,
+   "regras": 25,
+   "lidas": 23,
+   "semLeitura": 2,
+   "exemplos": [
+    "no:41619 Enduring Elixirs: Life Flask Effects are not removed when Unreserved Life is Filled Life Flask Effects do not Queue",
+    "no:46454 Traveller's Wisdom: Attribute Passive Skills can instead grant 5% increased Damage Attribute Passive Skills can instead grant 5% increased Armour, Evasion and Energy Shield Attribute Passive Skills can instead grant 5% increased Cost Efficiency"
+   ]
+  },
+  "Ritualist": {
+   "pontos": 18,
+   "regras": 22,
+   "lidas": 18,
+   "semLeitura": 2,
+   "exemplos": [
+    "no:18280 Mind Phylacteries: Can instead consume 20% of maximum Mana to trigger Charms with insufficient charges",
+    "no:38813 Devotion to the King: Grants Skill: Queen's Procession"
+   ]
+  },
+  "Shaman": {
+   "pontos": 16,
+   "regras": 27,
+   "lidas": 23,
+   "semLeitura": 2,
+   "exemplos": [
+    "no:58646 Reactive Growth: Adapt to the highest Elemental Damage Type of each Hit you take",
+    "no:61983 Avatar of Evolution: Adaptations have a duration of 5 seconds"
+   ]
+  },
+  "Smith of Kitava": {
+   "pontos": 23,
+   "regras": 24,
+   "lidas": 22,
+   "semLeitura": 2,
+   "exemplos": [
+    "no:16276 Kitavan Imprint: Body Armour grants 60% increased Glory generation",
+    "no:9988 Smith's Masterwork: Can only use a Normal Body Armour"
+   ]
+  },
+  "Spirit Walker": {
+   "pontos": 17,
+   "regras": 31,
+   "lidas": 18,
+   "semLeitura": 13,
+   "exemplos": [
+    "no:27773 The Catha's Guidance: Gain a Vivid Wisp when Vivid Stampede ends",
+    "no:27773 The Catha's Guidance: Stags deal 20% more damage per leap",
+    "no:27773 The Catha's Guidance: Stags have 20% more Shock Magnitude per leap",
+    "no:28254 Sacred Unity: Bear Spirit gains Embrace of the Wild",
+    "no:28254 Sacred Unity: Vivid Stags leap towards enemies",
+    "no:28254 Sacred Unity: Central Projectile of Owl Feather-Empowered Skills leaves a trail of Soaring Ground",
+    "no:39887 The Natural Order: Tame Beast can capture Unique Beasts Can have up to one Unique Tamed Beast summoned",
+    "no:39887 The Natural Order: Unique Tamed Beasts have 30% increased movement speed",
+    "no:39887 The Natural Order: Unique Tamed Beasts are Possessed by random Azmeri Spirits, changing every 20 seconds",
+    "no:41401 Vivid Stampede: Gain a Vivid Wisp for every 10 metres you move, up to a maximum of 3 Expend all Vivid Wisps to trigger Vivid Stampede when you Attack",
+    "no:4367 The Mhacha's Gift: Dodging can expend up to 3 Owl Feathers, granting Primal Bounty 100% more Empowerment effect per additional Feather expended",
+    "no:4367 The Mhacha's Gift: Gain Owl Feathers 50% faster",
+    "no:46070 Primal Bounty: Gain a Primal Owl Feather every 4 seconds, up to a maximum of 3 Expend an Owl Feather when you Dodge to trigger Primal Bounty"
+   ]
+  },
+  "Stormweaver": {
+   "pontos": 20,
+   "regras": 26,
+   "lidas": 20,
+   "semLeitura": 5,
+   "exemplos": [
+    "no:12488 Remnant Range: Remnants can be collected from 25% further away",
+    "no:42522 Refracted Infusion: When collecting an Elemental Infusion, gain another different Elemental Infusion",
+    "no:44484 Remnant Range: Remnants can be collected from 25% further away",
+    "no:49189 Storm's Recollection: Remnants can be collected from 50% further away",
+    "no:49189 Storm's Recollection: Remnants you create reappear once, 3 seconds after being collected"
+   ]
+  },
+  "Tactician": {
+   "pontos": 20,
+   "regras": 28,
+   "lidas": 24,
+   "semLeitura": 4,
+   "exemplos": [
+    "no:10371 Whoever Pays Best: Banners gain 5 Glory per second",
+    "no:10371 Whoever Pays Best: Skills can store up to double their maximum Glory",
+    "no:37523 Cannons, Ready!: Totems only use Skills when you fire an Attack Projectile",
+    "no:54838 Right Where We Want Them: Pinned enemies cannot perform actions"
+   ]
+  },
+  "Titan": {
+   "pontos": 16,
+   "regras": 17,
+   "lidas": 13,
+   "semLeitura": 3,
+   "exemplos": [
+    "no:42275 Earthbreaker: 35% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
+    "no:59372 Crushing Impacts: Your Hits are Crushing Blows",
+    "no:59540 Mountain Splitter: Every Third Slam skill that doesn't create Fissures which you use yourself causes 3 additional Aftershocks ahead and to each side of the initial area"
+   ]
+  },
+  "Warbringer": {
+   "pontos": 16,
+   "regras": 22,
+   "lidas": 19,
+   "semLeitura": 2,
+   "exemplos": [
+    "no:47097 Warcaller's Bellow: Warcries do not expend their Cooldown when used",
+    "no:6127 Jade Heritage: Gain a stack of Jade every second"
+   ]
+  },
+  "Witchhunter": {
+   "pontos": 16,
+   "regras": 19,
+   "lidas": 13,
+   "semLeitura": 6,
+   "exemplos": [
+    "no:17646 Judge, Jury, and Executioner: Decimating Strike",
+    "no:3704 Witchbane: Enemies have Maximum Concentration equal to 30% of their Maximum Life",
+    "no:3704 Witchbane: Break enemy Concentration on Hit equal to 100% of Damage Dealt",
+    "no:3704 Witchbane: Enemies regain 10% of Concentration every second if they haven't lost Concentration in the past 5 seconds",
+    "no:37078 Zealous Inquisition: 10% chance for Enemies you Kill to Explode, dealing 100% of their maximum Life as Physical Damage Chance is doubled against Undead and Demons",
+    "no:46535 No Mercy: Deal up to 40% more Damage to Enemies based on their missing Concentration"
+   ]
+  }
+ },
+ "limites": [
+  "\"nomeCitadoEmTeste\" só diz que o nome aparece em algum teste, não que a regra foi testada.",
+  "\"calculadas\" quer dizer que o nome do modificador aparece no código de cálculo. Não prova que o número está certo.",
+  "\"semConsumidorAchado\" é busca por texto: pode haver uso que ela não enxerga.",
+  "beneficiário, condição, duração e custo saem do texto em inglês. Campo vazio quer dizer que não foi extraído, e não que não exista.",
+  "O Path of Building não guarda o número dos itens únicos: o identificador é o arquivo e a posição nele, e muda se a lista mudar.",
+  "O texto de um único pode ocupar mais de uma linha: parte das linhas sem leitura é continuação da anterior."
+ ],
+ "sha256": "2bfcf44560067da1a041d4730fd7fb115831bb56dda8096b5c6da044fa373a7c"
+}

@@ -86,4 +86,7 @@ do
   atr[2].Str = 50 local meta = gema("Cast on Critical", { reqStr = 120, reqInt = 120 }) local dentro = gema("Comet") build.skillsTab.socketGroupList = { grupo({ meta, dentro }) }
   l = M.desligadas({}) teste("gatilho desligado leva junto o que está dentro dele", #l == 1 and dentro.enabled == false)
 end
+-- magia que na verdade é usada por um totem
+do local function com(sup) return { gemData = { gemType = "Spell", tags = {}, grantedEffectList = { { support = false, statSets = { { stats = { "x" } } } }, { support = sup, statSets = { { stats = { "skill_used_by_totem" } } } } } } } end
+  teste("efígie: quem age é o totem", A.ator(com(false)) == "totem") teste("suporte de totem não muda a magia solta", A.ator(com(true)) == "jogador") end
 print(ok .. " ok, " .. falhas .. " falhas") os.exit(falhas == 0 and 0 or 1)

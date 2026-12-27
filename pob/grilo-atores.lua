@@ -12,9 +12,9 @@ local function tags(g) return g and g.gemData and g.gemData.tags or {} end
 local function tipo(g) return g and g.gemData and g.gemData.gemType end
 
 -- Estatísticas do efeito que a gema aplica no que está dentro dela (ex.: "skill_unusable" quando só o companheiro usa).
-local function marcas(g)
+local function marcas(g, proprias)
   local t = {}
-  for _, e in ipairs(g and g.gemData and g.gemData.grantedEffectList or {}) do if e.support then for _, s in ipairs(e.statSets or {}) do
+  for _, e in ipairs(g and g.gemData and g.gemData.grantedEffectList or {}) do if (not e.support) == (proprias or false) then for _, s in ipairs(e.statSets or {}) do
     for _, n in ipairs(s.stats or {}) do t[n] = true end
     for _, n in ipairs(s.constantStats or {}) do t[n[1]] = true end
   end end end
@@ -32,7 +32,7 @@ function A.ator(g, recipiente)
   end
   local t, ty = tags(g), tipo(g)
   if ty == "Minion" or ty == "Command" then return t.companion and "companheiro" or "lacaio" end
-  if ty == "Totem" then return "totem" end
+  if ty == "Totem" or marcas(g, true).skill_used_by_totem then return "totem" end -- efígies e afins: a gema é magia, mas quem age é um totem
   if ty == "Trap" then return "armadilha" end
   return "jogador"
 end
