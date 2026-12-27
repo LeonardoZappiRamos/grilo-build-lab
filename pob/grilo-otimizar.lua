@@ -636,8 +636,18 @@ for _, g in pairs(data.gems) do
   end
 end
 table.sort(SUPORTES, function(a, b) return a.name < b.name end)
+-- Onze nomes têm mais de uma gema (a Spark da pessoa e a que um item único dispara). Vale sempre a que a pessoa encaixa: gema com tier, que não vem
+-- de item nem é disparada sozinha. Empate: o menor código. Antes valia a primeira que aparecesse, e podia ser a errada.
+local POR_NOME
 local function gemaPorNome(nome)
-  for _, g in pairs(data.gems) do if g.name == nome then return g end end
+  if not POR_NOME then POR_NOME = {}
+    local function peso(x) local ge = x.grantedEffect return ((x.Tier or 0) > 0 and 4 or 0) + (ge.fromItem and 0 or 2) + ((ge.skillTypes or {})[SkillType.Triggered] and 0 or 1) end
+    for id, g in pairs(data.gems) do if g.grantedEffect and g.name then
+      local a = POR_NOME[g.name]
+      if not a or peso(g) > peso(a) or (peso(g) == peso(a) and tostring(g.id or id) < tostring(a.id)) then POR_NOME[g.name] = g end
+    end end
+  end
+  return POR_NOME[nome]
 end
 
 ---------------------------------------------------------------- grupo principal

@@ -11,6 +11,8 @@ local ATORDOA, GELO, APARA, ESTADO, INFUSAO, CARGA, DETONA, GRITO = 1 / 8, 1 / 1
 M.FREQ = { ATORDOA = ATORDOA, GELO = GELO, APARA = APARA, ESTADO = ESTADO, INFUSAO = INFUSAO, CARGA = CARGA, DETONA = DETONA, GRITO = GRITO }
 local PERFEITO = 0.8 -- de cada 10 solturas, 8 no tempo certo
 local function so(s) return { { s = s } } end
+-- Teto de acertos no mesmo alvo por uso, quando o próprio jogo dá a regra (tempo mínimo entre acertos e duração). A conta usa o que é certo; o teto só vira faixa.
+M.TETO = { Spark = 2 }
 M.T = {
   ["Ball Lightning"] = { { s = 1, comb = 1 }, { s = 2, taxa = INFUSAO } },
   ["Blade Plunge"] = { { s = 1 }, { s = 2 } },
@@ -96,7 +98,7 @@ M.T = {
   ["Snipe"] = { { s = 1 }, { s = 2, n = PERFEITO }, { s = 3, taxa = GELO, troca = 2 } },
   ["Solar Orb"] = { { s = 1, comb = 1 }, { s = 2, comb = 1 } },
   ["Soulrend"] = { { s = 1 }, { s = 2, comb = 1 } },
-  ["Spark"] = { { s = 1, n = 3 } }, -- 9 faíscas soltas; três acham o chefe
+  ["Spark"] = so(1), -- faíscas do mesmo uso acertam o mesmo alvo no máximo uma vez por segundo e duram 2 s: um acerto é certo, dois é o teto (M.TETO), três não existe
   ["Spear Throw"] = { { s = 1 }, { s = 2, taxa = CARGA } },
   ["Spear of Solaris"] = { { s = 1 }, { s = 2, n = 20 } }, -- 20 pulsos por uso
   ["Spearfield"] = { max = 1, { s = 2, n = 2 } },
