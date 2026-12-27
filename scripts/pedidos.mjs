@@ -5,6 +5,8 @@ import { existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { cpus, freemem } from 'node:os';
 import { createHash } from 'node:crypto';
+import { createRequire } from 'node:module';
+const Cobertura = createRequire(import.meta.url)('../motor/cobertura.js');
 
 const lista = x => Array.isArray(x) ? x : [], hash = t => createHash('sha256').update(JSON.stringify(t)).digest('hex').slice(0, 16);
 export const IDS = ['movimento', 'imune_congelamento', 'imune_lentidao', 'imune_choque', 'imune_queimadura', 'imune_sangramento', 'imune_veneno', 'imune_atordoamento', 'imune_maim', 'imune_hinder', 'imune_corrupted_blood', 'res_fogo', 'res_frio', 'res_raio', 'res_caos', 'forca', 'destreza', 'inteligencia', 'vida', 'escudo', 'mana', 'armadura', 'evasao', 'desvio', 'bloqueio', 'espirito', 'regenVida', 'dano', 'vidaEfetiva'];
@@ -44,7 +46,7 @@ export function criarPedidos({ PERS, rodarLua, precos, lerPersonagem, buscarMerc
   async function lua(p, pedido, nome) {
     const arq = join(PERS, `${p.id}-pd${nome}-${Math.random().toString(36).slice(2, 7)}`);
     try {
-      await writeFile(arq + '.pedido', JSON.stringify({ ...pedido, principal: principal(p) }));
+      await writeFile(arq + '.pedido', JSON.stringify({ ...pedido, principal: principal(p), principalId: (p.habilidades.find(h => h.principal) || {}).id }));
       if (!await rodarLua(['grilo-otimizar.lua', 'anuncios', join(PERS, p.id + '.xml'), arq + '.pedido', arq + '.tmp'], 420e3) || !existsSync(arq + '.tmp')) return null;
       return JSON.parse(await readFile(arq + '.tmp', 'utf8'));
     } finally { await Promise.all(['.pedido', '.tmp'].map(x => rm(arq + x, { force: true }))); }
@@ -66,6 +68,7 @@ export function criarPedidos({ PERS, rodarLua, precos, lerPersonagem, buscarMerc
   return {
     pedir(p, q) {
       const o = lerPedido(q); if (!o) return [400, 'Diga pelo menos uma coisa que o personagem precisa ter.'];
+      if (o.exigencias.some(e => e.id === 'dano') && !Cobertura.permite(p, 'dano')) return [409, Cobertura.recusa(p)];
       const xml = join(PERS, p.id + '.xml'), id = hash([p.id, existsSync(xml) && statSync(xml).mtimeMs, principal(p), o]), v = trabalhos.get(id);
       if (v && v.estado !== 'erro') return [200, resposta(v)];
       if (ocupado) return [429, 'Já estou procurando um pedido. Espere terminar.'];

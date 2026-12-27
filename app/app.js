@@ -1365,11 +1365,27 @@
     return [h('div', { class: 'mapa' }, canvas, dica), h('div', { class: 'legenda' }, h('span', {}, h('i', { class: 'cor-fica' }), 'Fica'), h('span', {}, h('i', { class: 'cor-entra' }), 'Pegar'), h('span', {}, h('i', { class: 'cor-sai' }), 'Tirar'), h('span', {}, 'Arraste para mover e use a roda do mouse para aproximar.'))];
   }
 
-  // O dano do Squire não existe no Path of Building: sem este aviso, a pessoa trocaria as peças que fortalecem quem mata.
-  const temEscudeiro = () => !!meu && lista(meu.habilidades).some(x => x.gema === 'Summon Squire');
+  // Quando a conta não tem quem usa a habilidade, o aviso vem antes de qualquer número, e as compras por dano ficam travadas (motor/cobertura.js).
   function telaLida() {
-    if (!temEscudeiro()) return telaLidaBase();
-    return [h('section', { class: 'painel destaque' }, h('p', {}, etiqueta('erro', 'Não siga as trocas de dano'), ' Esta build usa o ', h('b', {}, 'Summon Squire'), ' (escudeiro), e o cálculo não mede o dano dele. Se é ele quem mata, o dano mostrado aqui está errado, e uma troca sugerida pode tirar justamente a peça que o fortalece. Use só para conferir resistências e vida.')), telaLidaBase()];
+    const c = Cobertura.ler(meu), a = Cobertura.aviso(meu); if (!a) return telaLidaBase();
+    const topo = h('section', { class: 'painel destaque', id: 'cobertura' }, h('p', {}, etiqueta(a.tipo, a.titulo), ' ', a.texto), fontesDeDano());
+    if (!c.bloqueia) return [topo, telaLidaBase()];
+    if (estado.modo === 'melhorar') { $('abas').replaceChildren(); return [topo, blocoCompanheiro(c), comoFunciona(), avisoAtributos(), blocoOfertas()]; }
+    return [topo, blocoCompanheiro(c), telaLidaBase()];
+  }
+  function fontesDeDano() {
+    const l = Cobertura.fontes(meu); if (!l.length) return null;
+    return h('details', {}, h('summary', {}, 'De onde vem o dano'), h('div', { class: 'rola' }, h('table', { class: 'tabela' }, h('thead', {}, h('tr', {}, ['Habilidade', 'Quem usa', 'Dano/s'].map(t => h('th', {}, t)))), h('tbody', {}, l.map(x => h('tr', {}, h('td', {}, x.gema, x.dono ? h('small', {}, ` em ${x.dono}`) : null), h('td', {}, x.ator), h('td', {}, x.dps === null ? x.estado : milhar(x.dps))))))), h('p', {}, h('small', {}, 'Não some estes números: o personagem não usa todas as habilidades ao mesmo tempo.')));
+  }
+  // Peças do companheiro: o arquivo não traz, então a pessoa cola uma por uma. Ficam guardadas neste computador e ainda não entram na conta.
+  function blocoCompanheiro(c) {
+    if (!c.companheiro || !c.companheiro.veste) return null;
+    const itens = c.companheiro.itens || {}, dono = meu.id, saida = h('p', { 'aria-live': 'polite' }), texto = h('textarea', { rows: 4, 'aria-label': 'Item do companheiro', placeholder: 'No jogo, passe o mouse no item, aperte Ctrl+C e cole aqui' });
+    const onde = h('select', {}, ['Weapon 1', 'Weapon 2', 'Helmet', 'Body Armour', 'Gloves', 'Boots', 'Amulet', 'Ring 1', 'Ring 2', 'Belt'].map(s => h('option', { value: s }, slotPt(s) + (itens[s] ? ' ✓' : ''))));
+    const mandar = async (slot, t) => { try { const r = await fetch('/api/companheiro', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: dono, slot, texto: t }) }), j = await r.json(); if (!r.ok) throw new Error(j.erro); if (meu && meu.id === dono) { meu.cobertura.companheiro.itens = j.itens; desenhar(); } } catch (e) { saida.replaceChildren(etiqueta('erro', 'Não deu certo'), ' ' + e.message); } };
+    return h('section', { class: 'painel', id: 'companheiro' }, h('h2', {}, `Equipamento de ${c.companheiro.gema}`), h('p', {}, 'A importação veio incompleta: o link traz só as peças do seu personagem. Você pode guardar aqui as do companheiro. O cálculo ainda não usa estas peças, então o dano dele continua desconhecido.'),
+      Object.keys(itens).length ? h('ul', {}, Object.entries(itens).map(([s, x]) => h('li', {}, h('b', {}, slotPt(s) + ': '), x.nome, ' ', h('button', { type: 'button', class: 'miudo', onclick: () => mandar(s, '') }, 'Tirar')))) : null,
+      h('label', {}, 'Espaço ', onde), texto, h('button', { type: 'button', onclick: () => mandar(onde.value, texto.value) }, 'Guardar peça'), saida);
   }
   function telaLidaBase() {
     const m = alvoMudanca(), hp = habPrincipal(meu), p = perfil(), melhorar = estado.modo === 'melhorar';
@@ -1547,6 +1563,7 @@
     const guardar = () => { try { localStorage.setItem(CH, JSON.stringify(o)); } catch { /* sem armazenamento */ } };
     const travados = () => lista(o.travados && o.travados[meu.id]), aceitou = () => { try { return localStorage.getItem('griloMercadoOk') === '1'; } catch { return false; } };
     const numero = v => v === '' || v === null || v === undefined || !Number.isFinite(Number(v)) ? null : Number(v);
+    if (!Cobertura.permite(meu, o.objetivo)) o.objetivo = 'defesa';
     const pedido = () => ({ id: meu.id, orcamento: numero(o.valor) === null ? null : { valor: numero(o.valor), moeda: o.moeda }, pct: numero(o.pct) ?? 25, tetoMedio: numero(o.tetoMedio), objetivo: o.objetivo, ganhoMinimo: numero(o.ganhoMinimo) ?? 1, extraMinimo: numero(o.extraMinimo) ?? 3, perdaVida: numero(o.perdaVida) ?? 10, soUnicos: o.soUnicos, travados: travados(), posicoes: o.onde === 'Anel' ? ['Ring 1', 'Ring 2', 'Ring 3'] : o.onde ? [o.onde] : [] });
     const saida = h('div', { 'aria-live': 'polite' }), pct = v => v === null ? 'era zero, sem percentual' : sinal(Math.round(v * 10) / 10);
     const falar = async (rota, corpo) => { const r = await fetch(rota, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corpo) }), j = await r.json(); if (!r.ok) throw new Error(j.erro || 'Tente de novo.'); return j; };
@@ -1657,7 +1674,7 @@
     const espacos = ['Weapon 1', 'Weapon 2', 'Helmet', 'Body Armour', 'Gloves', 'Boots', 'Amulet', 'Ring 1', 'Ring 2', ...(lista(meu.itens).some(i => i.slot === 'Ring 3') ? ['Ring 3'] : []), 'Belt', 'Joia'];
     eu.el = h('section', { class: 'painel destaque', id: 'ofertas' }, h('h2', {}, 'O que comprar agora'), h('p', {}, 'O app compara todas as posições, com raros e únicos juntos, mede cada anúncio no seu personagem e traz três ofertas de verdade.'),
       h('div', { class: 'ajustes-of' }, campoN('Quanto você tem', 'valor', { placeholder: 'ex.: 10' }), h('label', {}, 'Moeda', h('select', { onchange: e => { troca('moeda', e.currentTarget.value); refazer(); } }, Object.entries(MOEDAS).map(([k, v]) => h('option', { value: k, selected: o.moeda === k }, v)))),
-        h('label', {}, 'Objetivo', h('select', { onchange: e => { troca('objetivo', e.currentTarget.value); refazer(); } }, [['dano', 'Dano contra chefe'], ['mapas', 'Limpar mapas'], ['defesa', 'Sobreviver mais'], ['equilibrio', 'Equilíbrio']].map(([k, v]) => h('option', { value: k, selected: o.objetivo === k }, v)))),
+        h('label', {}, 'Objetivo', h('select', { onchange: e => { troca('objetivo', e.currentTarget.value); refazer(); } }, [['dano', 'Dano contra chefe'], ['mapas', 'Limpar mapas'], ['defesa', 'Sobreviver mais'], ['equilibrio', 'Equilíbrio']].filter(([k]) => Cobertura.permite(meu, k)).map(([k, v]) => h('option', { value: k, selected: o.objetivo === k }, v)))),
         h('label', {}, 'Onde procurar', h('select', { onchange: e => troca('onde', e.currentTarget.value) }, h('option', { value: '' }, 'Onde mais limita a build'), [...espacos.filter(s => !/^Ring/.test(s)), 'Anel'].map(s => h('option', { value: s, selected: o.onde === s }, s === 'Anel' ? 'Anéis' : slotPt(s)))))),
       h('details', {}, h('summary', {}, 'Mais ajustes'), h('div', { class: 'ajustes-of' }, campoN('Econômica: até % do que você tem', 'pct', { max: 100 }), campoN('Intermediária: até (Div)', 'tetoMedio', { placeholder: 'tudo o que você tem' }), campoN('Ganho mínimo (%)', 'ganhoMinimo'), campoN('Diferença que compensa pagar mais (pontos)', 'extraMinimo'), campoN('Aceito perder de vida efetiva até (%)', 'perdaVida', { max: 90 })),
         h('label', { class: 'linha' }, h('input', { type: 'checkbox', checked: o.soUnicos, onchange: e => { troca('soUnicos', e.currentTarget.checked); refazer(); } }), 'Somente únicos'), h('p', {}, h('small', {}, 'Não mexa nestas posições:')),
@@ -1869,7 +1886,7 @@
   }
   function avisoDesligadas(r) {
     const l = lista(r.desligadas), N = { Str: 'Força', Dex: 'Destreza', Int: 'Inteligência' }; if (!l.length || estado.modo !== 'melhorar') return null;
-    return h('p', {}, etiqueta('info', 'Repare'), ` ${l.map(x => `${x.gema} pede ${x.pede} de ${N[x.atributo]}, e você tem ${Math.round(x.tem)}`).join('; ')}. ${l.length === 1 ? 'Esta gema não funciona' : 'Estas gemas não funcionam'} hoje no jogo, e o app não gastou pontos para ${l.length === 1 ? 'ligá-la' : 'ligá-las'}. O Path of Building e o poe.ninja continuam contando com ${l.length === 1 ? 'ela' : 'elas'}; aqui, não${l.some(x => x.dano < 0) ? `: por isso o seu dano aparece ${fmt(Math.abs(l.reduce((s, x) => s + (x.dano || 0), 0)))}% menor do que lá` : ''}.`);
+    return h('p', {}, etiqueta('info', 'Repare'), ` ${l.map(x => x.separados ? `${x.gema} pede ${juntar(Object.entries(x.falta || {}).map(([k, v]) => `${v.pede} de ${N[k]}`))}${lista(x.conjuntos).length > 1 ? ' ao mesmo tempo que os outros atributos, e nenhum conjunto de armas cumpre tudo sozinho' : ''}` : `${x.gema} pede ${x.pede} de ${N[x.atributo]}, e você tem ${Math.round(x.tem)}`).join('; ')}. ${l.length === 1 ? 'Esta gema não funciona' : 'Estas gemas não funcionam'} hoje no jogo, e o app não gastou pontos para ${l.length === 1 ? 'ligá-la' : 'ligá-las'}. O Path of Building e o poe.ninja continuam contando com ${l.length === 1 ? 'ela' : 'elas'}; aqui, não${l.some(x => x.dano < 0) ? `: por isso o seu dano aparece ${fmt(Math.abs(l.reduce((s, x) => s + (x.dano || 0), 0)))}% menor do que lá` : ''}.`);
   }
   function lidoResumo(r, igual, titulo, pdf) {
     const cam = caminhosDe(r), a = r.antes, f = cam ? resumoCaminho(r, cam.melhor) : r.depoisDeTudo, si = estado.modo === 'melhorar' ? r.soItens : null, hp = habPrincipal(meu), pc = (x, y) => y > 0 ? ` (${x >= y ? '+' : ''}${Math.round(100 * (x / y - 1))}%)` : '';
@@ -1939,14 +1956,14 @@
     const item = (t, ...c) => h('li', {}, h('b', {}, t), ' ', ...c), congela = dos('congela'), extrai = dos('extrai'), move = dos('move'), esconde = dos('esconde'), outras = dos('persistente', 'reforco', 'apoio');
     const dono = (meu.habilidades.find(x => x.papel === 'congela') || {}).papelItem;
     return h('section', { class: 'painel' }, h('h2', {}, 'Como esta build funciona'), h('ul', {},
-      item(`${hp.gema} é quem mata${hp.gatilho ? `, disparada por ${hp.gatilho}` : ''}.`, i ? `Cada golpe crava um Impale no alvo, que guarda cerca de ${milhar(i.guardado)} de dano. Ele só sai quando outro golpe seu o extrai, porque quem crava não extrai.` : G[hp.gema] ? descricaoGema(hp.gema) : 'É nela que as sugestões se concentram.'),
+      Cobertura.ler(meu).bloqueia ? item(`Quem mata: não sabemos.`, `${hp.gema} é só a de maior dano entre as que o app sabe calcular.`) : item(`${hp.gema} é quem mata${hp.gatilho ? `, disparada por ${hp.gatilho}` : ''}.`, i ? `Cada golpe crava um Impale no alvo, que guarda cerca de ${milhar(i.guardado)} de dano. Ele só sai quando outro golpe seu o extrai, porque quem crava não extrai.` : G[hp.gema] ? descricaoGema(hp.gema) : 'É nela que as sugestões se concentram.'),
       i && i.eletrico ? item(`${i.eletrico} transforma em raio.`, 'Com esta arma, o Impale extraído vira dano de raio e explode com 40% do que guardou.') : null,
       i && i.espectral ? item("Maligaro's Workshop transforma em caos.", `O Impale também é Spectral: explode com 60% do que guardou, em dano de caos.${i.caos ? ' A Withering Disintegration aumenta esse dano em alvos com Wither.' : ''}`) : null,
       extrai.length ? item(`${extrai.join(' e ')}:`, 'extraem os Impales, com a Excision tirando um a mais por golpe.') : null,
       congela.length ? item(`${congela.join(' e ')}:`, `só abre a luta, congelando o chefe${dono ? ` com a ${dono}` : ''}${dono === "Winter's Bite" ? ', que também crava 5 Impales no alvo congelado' : ''}. O app não conta como dano e não sugere mudar.`) : null,
       esconde.length ? item(`${esconde.join(' e ')}:`, 'fazem os seus ataques contarem como vindos do Stealth, para emboscar o alvo.') : null,
       move.length ? item('Movimento:', move.join(', ') + '.') : null,
-      outras.length ? item('Reforços:', outras.join(', ') + '.') : null, meu.habilidades.some(x => x.desligada) ? item('Desligadas no jogo:', juntar(meu.habilidades.filter(x => x.desligada).map(x => x.gema)) + '. Falta atributo para usar.') : null),
+      outras.length ? item('Reforços:', outras.join(', ') + '.') : null, dos('companheiro').length ? item('Companheiro:', dos('companheiro').join(', ') + (dos('doCompanheiro').length ? `, que usa ${juntar(dos('doCompanheiro'))}` : '') + '.') : null, dos('recipiente').length ? item('Gemas que disparam ou guardam outras:', dos('recipiente').join(', ') + '.') : null, meu.habilidades.some(x => x.desligada) ? item('Desligadas no jogo:', juntar(meu.habilidades.filter(x => x.desligada).map(x => x.gema)) + '. Falta atributo para usar.') : null),
       hp.dps < 15000 && meu.nivel >= 85 ? h('p', {}, etiqueta('aviso', 'Atenção'), ` O cálculo só mede ${milhar(hp.dps)} de dano por segundo em ${hp.gema}. Builds de auras, gatilhos e aliados quase não aparecem na conta: use as sugestões de defesa e desconfie das de dano.`) : null,
       pecasChave(), naoMedido(),
       i ? h('p', {}, h('small', {}, 'O Path of Building ainda não calcula Impale. Esta parte é uma estimativa do app, com as regras do PoE2DB e supondo 10 facas acertando o chefe por uso e uns 10 Impales extraídos por segundo, um pouco mais se você ataca mais rápido. Use para comparar opções, não como o dano exato do jogo.')) : null);
@@ -1970,6 +1987,7 @@
   }
   const META_VIDA = 25000; // a mesma meta de vida efetiva que o otimizador usa no endgame
   function veredito(a, f, b, hab, igual, atual) {
+    if (Cobertura.ler(meu).bloqueia) return { tipo: 'aviso', titulo: 'Não dá para dizer se compensa: falta parte do dano de hoje', ficar: false, porque: ['', Cobertura.aviso(meu).texto, `O que dá para comparar é a defesa: ${milhar(a.ehp)} de vida efetiva hoje e ${milhar(f.ehp)} depois.`] };
     const rd = f.dps / Math.max(1, a.dps), re = f.ehp / Math.max(1, a.ehp), pct = x => `${x >= 1 ? '+' : ''}${Math.round(100 * (x - 1))}%`;
     const nota = (x, y) => Math.log(Math.max(1, x.dps) / Math.max(1, y.dps)) + 0.8 * Math.log(Math.max(1, x.ehp) / Math.max(1, y.ehp));
     let tipo, titulo, ficar = false;

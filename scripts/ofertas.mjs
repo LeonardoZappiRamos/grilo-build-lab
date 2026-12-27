@@ -7,7 +7,7 @@ import { cpus, freemem } from 'node:os';
 import { join } from 'node:path';
 import { createRequire } from 'node:module';
 import { buscarOfertas, conferir } from './mercado.mjs';
-const O = createRequire(import.meta.url)('../motor/ofertas.js');
+const O = createRequire(import.meta.url)('../motor/ofertas.js'), Cobertura = createRequire(import.meta.url)('../motor/cobertura.js');
 const hash = x => createHash('sha256').update(JSON.stringify(x)).digest('hex').slice(0, 20), lista = x => Array.isArray(x) ? x : [];
 const PASSADA = 14, LOTES = q => q.faixa === 'maximo' && q.raridade === 'rara' ? 4 : 2, FUNDO = 2, // sem teto há milhares de anúncios: lê o dobro
   VALE_BUSCA = 10 * 60e3, PLATAFORMA = 'PC';
@@ -29,7 +29,7 @@ export function criar({ PERS, rodarLua, precos }) {
   async function lua(p, pedido, nome) {
     const arq = join(PERS, `${p.id}-of${nome}-${Math.random().toString(36).slice(2, 7)}`);
     try {
-      await writeFile(arq + '.pedido', JSON.stringify({ ...pedido, principal: (p.habilidades.find(h => h.principal) || {}).gema }));
+      await writeFile(arq + '.pedido', JSON.stringify({ ...pedido, principal: (p.habilidades.find(h => h.principal) || {}).gema, principalId: (p.habilidades.find(h => h.principal) || {}).id }));
       if (!await rodarLua(['grilo-otimizar.lua', 'anuncios', join(PERS, p.id + '.xml'), arq + '.pedido', arq + '.tmp'], 240e3) || !existsSync(arq + '.tmp')) return null;
       return JSON.parse(await readFile(arq + '.tmp', 'utf8'));
     } finally { await Promise.all(['.pedido', '.tmp'].map(x => rm(arq + x, { force: true }))); }
@@ -136,6 +136,7 @@ export function criar({ PERS, rodarLua, precos }) {
     // q.aceitou: a pessoa ligou a consulta rápida. Sem isso, nada sai do computador.
     pedir(p, q) {
       const o = lerPedido(q), manual = Array.isArray(q.anuncios);
+      if (!Cobertura.permite(p, o.objetivo)) return [409, Cobertura.recusa(p)];
       if (!manual && q.aceitou !== true) return [403, 'Ligue a consulta ao mercado antes, ou cole a página de resultados.'];
       let an = null;
       if (manual) {
@@ -152,7 +153,7 @@ export function criar({ PERS, rodarLua, precos }) {
       const t = { id: chave, p, o, anuncios: new Map(), manual, achados: num(q.total, 0, 1e6) }; if (manual) for (const a of an) t.anuncios.set(a.id, a);
       trabalhos.set(chave, t); limitar(trabalhos, 12); comecar(t); return [202, resposta(t, o)];
     },
-    ver(id, q) { const t = trabalhos.get(id); return t ? [200, resposta(t, q ? { ...lerPedido(q), orcamento: q.orcamento === undefined ? t.o.orcamento : lerPedido(q).orcamento } : t.o)] : [404, 'Peça as ofertas de novo.']; },
+    ver(id, q) { const t = trabalhos.get(id); if (t && q && !Cobertura.permite(t.p, lerPedido(q).objetivo)) return [409, Cobertura.recusa(t.p)]; return t ? [200, resposta(t, q ? { ...lerPedido(q), orcamento: q.orcamento === undefined ? t.o.orcamento : lerPedido(q).orcamento } : t.o)] : [404, 'Peça as ofertas de novo.']; },
     // O anúncio que a pessoa comprou, com a posição em que ele foi medido.
     anuncio(id, oferta) { const t = trabalhos.get(id), a = t && t.anuncios.get(oferta); if (!a || !a.sim) return null; const x = O.avaliarAnuncio(a.sim, a, t.hoje, contexto(t, t.o)); return x.slot ? { ...a, slot: x.slot } : null; },
     // Antes de abrir a oferta: ela ainda existe, pelo mesmo preço?

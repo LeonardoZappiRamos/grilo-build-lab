@@ -1,7 +1,7 @@
 // Servidor local do PQP: node scripts/servidor.mjs  →  http://127.0.0.1:5173
 // Só atende este computador, só arquivos da pasta do projeto, e calcula builds sob pedido com o Path of Building.
 import { createServer } from 'node:http';
-import { readFile, writeFile, rename, rm, mkdir, mkdtemp } from 'node:fs/promises';
+import { readFile, writeFile, rename, rm, mkdir, mkdtemp, copyFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { createHash, randomUUID } from 'node:crypto';
 import { existsSync, readFileSync, statSync } from 'node:fs';
@@ -27,7 +27,7 @@ const SEGURANCA = { 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'no-
 
 // ---------- cálculo sob pedido ----------
 const require = createRequire(import.meta.url);
-const L = require('../otimizador/lista.js'), { noDaClasse } = require('../motor/rota.js');
+const L = require('../otimizador/lista.js'), { noDaClasse } = require('../motor/rota.js'), Cobertura = require('../motor/cobertura.js');
 const { montar, gemasDoApp } = require('../otimizador/montar-guias.js');
 const MAX_JUNTOS = 2, MAX_FILA = 10, LIMITE_MS = 20 * 60 * 1000, LIMITE_BUILD_MS = 60 * 60 * 1000; // build nova: uns 17 minutos num PC bom, bem mais num lento
 const pares = new Set(JSON.parse(readFileSync(L.ETAPA_A, 'utf8')).resultados.filter(e => e.dps > 0).map(e => e.arma + '|' + e.gema));
@@ -132,10 +132,22 @@ function abrirMercado(link) {
   proc.on('error', () => { /* sem navegador padrão */ }); proc.unref();
   return true;
 }
+// A habilidade principal vai com o nome e com o identificador: há gemas diferentes com o mesmo nome.
+const dona = p => { const h = p.habilidades.find(x => x.principal) || {}; return { principal: h.gema, ...(h.id ? { principalId: h.id } : {}) }; };
+// Peças do companheiro, coladas pela pessoa: o arquivo do Path of Building não traz. Ficam num arquivo à parte, só neste computador, e não entram na conta.
+const arqCompanheiro = id => join(PERS, id + '-companheiro.json'), SLOTS_COMPANHEIRO = ['Weapon 1', 'Weapon 2', 'Helmet', 'Body Armour', 'Gloves', 'Boots', 'Amulet', 'Ring 1', 'Ring 2', 'Belt'];
+async function guardarCompanheiro(id, slot, texto) {
+  if (!SLOTS_COMPANHEIRO.includes(slot) || typeof texto !== 'string') return [400, 'Escolha o espaço e cole o item.'];
+  const tudo = await lerJson(arqCompanheiro(id)) || {}, linhas = texto.replace(/[^\n\x20-\uffff]/g, '').split('\n').map(l => l.trim().slice(0, 200)).filter(l => l && !/^-+$/.test(l)).slice(0, 60);
+  if (!linhas.length) delete tudo[slot];
+  else { const i = linhas.findIndex(l => /^(?:Rarity|Raridade): /.test(l)); if (i < 0 || !linhas[i + 1]) return [400, 'Não reconheci o item. No jogo, passe o mouse nele, aperte Ctrl+C e cole aqui.']; tudo[slot] = { nome: linhas[i + 1], linhas }; }
+  await writeFile(arqCompanheiro(id), JSON.stringify(tudo)); return [200, { itens: tudo }];
+}
+const comCompanheiro = async p => { if (!p || !p.cobertura || !p.cobertura.companheiro) return p; const itens = await lerJson(arqCompanheiro(p.id)); return itens ? { ...p, cobertura: { ...p.cobertura, companheiro: { ...p.cobertura.companheiro, itens } } } : p; };
 // Personagem lido por uma versão antiga do app é lido de novo do mesmo arquivo.
 async function lerPersonagem(id) {
   const saida = join(PERS, id + '.json'), arq = join(PERS, id + '.xml'); let p = await lerJson(saida);
-  if (p && p.v !== 13 && existsSync(arq) && await rodarLua(['grilo-otimizar.lua', 'personagem', arq, saida + '.tmp'], 90e3) && existsSync(saida + '.tmp')) {
+  if (p && p.v !== 14 && existsSync(arq) && await rodarLua(['grilo-otimizar.lua', 'personagem', arq, saida + '.tmp'], 90e3) && existsSync(saida + '.tmp')) {
     p = { ...await lerJson(saida + '.tmp'), id, nome: p.nome, liga: p.liga, ...(p.veioDe ? { veioDe: p.veioDe } : {}) };
     await rm(saida + '.tmp', { force: true }); await writeFile(saida, JSON.stringify(p));
   }
@@ -175,7 +187,8 @@ async function salvarNovo(p, xml, trocas, r) {
   if (!await rodarLua(['grilo-otimizar.lua', 'personagem', arq, saida + '.tmp'], 90e3) || !existsSync(saida + '.tmp')) return [500, 'Não consegui ler o personagem depois da troca.'];
   const novo = { ...await lerJson(saida + '.tmp'), id, nome: p.nome, liga: p.liga, veioDe: { id: p.id, trocas, antes: { dps: r.antes.dps, ehp: r.antes.ehp }, historico: [...((p.veioDe || {}).historico || []), { id: p.id, trocas }].slice(-30) } };
   await rm(saida + '.tmp', { force: true }); await writeFile(saida, JSON.stringify(novo));
-  return [200, novo];
+  if (existsSync(arqCompanheiro(p.id)) && !existsSync(arqCompanheiro(id))) await copyFile(arqCompanheiro(p.id), arqCompanheiro(id)); // o companheiro continua com as peças dele
+  return [200, await comCompanheiro(novo)];
 }
 const precosComRunas = async liga => { try { return await precosDeTudo(liga); } catch { return precos(liga); } };
 const pedidos = criarPedidos({ PERS, rodarLua, precos: precosComRunas, lerPersonagem, buscarMercado, salvarNovo });
@@ -191,7 +204,7 @@ async function medirPeca(q) {
   medindo = true;
   const base = join(PERS, `${q.id}-peca`);
   try {
-    await writeFile(base + '.pedido', JSON.stringify({ texto, principal: (p.habilidades.find(h => h.principal) || {}).gema }));
+    await writeFile(base + '.pedido', JSON.stringify({ texto, ...dona(p) }));
     const ok = await rodarLua(['grilo-otimizar.lua', 'peca', join(PERS, q.id + '.xml'), base + '.pedido', base + '.tmp'], 90e3), r = ok && await lerJson(base + '.tmp');
     if (!r) return [500, 'Não consegui medir esta peça.'];
     if (r.erro === 'item') return [422, 'Não reconheci este item. Confira se copiou o texto inteiro, em inglês.'];
@@ -214,7 +227,7 @@ async function medirLista(p, slot, itens) {
   medindo = true;
   const base = join(PERS, `${p.id}-anuncios`);
   try {
-    await writeFile(base + '.pedido', JSON.stringify({ itens, slot, principal: (p.habilidades.find(h => h.principal) || {}).gema }));
+    await writeFile(base + '.pedido', JSON.stringify({ itens, slot, ...dona(p) }));
     const ok = await rodarLua(['grilo-otimizar.lua', 'anuncios', join(PERS, p.id + '.xml'), base + '.pedido', base + '.tmp'], 180e3), r = ok && await lerJson(base + '.tmp');
     return r ? [200, r] : [500, 'Não consegui medir os anúncios.'];
   } finally { medindo = false; await Promise.all(['.pedido', '.tmp'].map(x => rm(base + x, { force: true }))); }
@@ -226,7 +239,7 @@ async function pesosDe(p, slot, base) {
   if (pesosFeitos.has(chave)) return pesosFeitos.get(chave);
   const arq = join(PERS, `${p.id}-pesos`);
   try {
-    await writeFile(arq + '.pedido', JSON.stringify({ slot, base, principal: (p.habilidades.find(h => h.principal) || {}).gema }));
+    await writeFile(arq + '.pedido', JSON.stringify({ slot, base, ...dona(p) }));
     const r = await rodarLua(['grilo-otimizar.lua', 'pesos', xml, arq + '.pedido', arq + '.tmp'], 120e3) && await lerJson(arq + '.tmp');
     if (r && Array.isArray(r.pesos)) pesosFeitos.set(chave, r);
     return r && Array.isArray(r.pesos) ? r : null;
@@ -461,7 +474,7 @@ async function api(req, res, url) {
   }
   if (url.pathname === '/api/personagem' && req.method === 'GET') {
     const id = url.searchParams.get('id') || '', p = ID.test(id) && await lerPersonagem(id);
-    return p ? json(200, p) : json(404, { erro: 'Leia o personagem de novo.' });
+    return p ? json(200, await comCompanheiro(p)) : json(404, { erro: 'Leia o personagem de novo.' });
   }
   if (url.pathname === '/api/mudar' && req.method === 'GET') {
     const v = await validarMudanca(Object.fromEntries(url.searchParams));
@@ -469,12 +482,16 @@ async function api(req, res, url) {
     const r = await lerJson(v.saida);
     return json(200, r ? { estado: 'pronto', mudanca: r } : situacao(v.saida));
   }
-  if (req.method === 'POST' && (url.pathname === '/api/importar' || url.pathname === '/api/mudar' || url.pathname === '/api/abrir' || url.pathname === '/api/peca' || url.pathname === '/api/anuncios' || url.pathname === '/api/mercado' || url.pathname === '/api/ofertas' || url.pathname === '/api/oferta' || url.pathname === '/api/melhoria' || url.pathname === '/api/melhoria/anuncios' || url.pathname === '/api/equipar')) {
+  if (req.method === 'POST' && (url.pathname === '/api/importar' || url.pathname === '/api/mudar' || url.pathname === '/api/abrir' || url.pathname === '/api/peca' || url.pathname === '/api/anuncios' || url.pathname === '/api/mercado' || url.pathname === '/api/ofertas' || url.pathname === '/api/oferta' || url.pathname === '/api/melhoria' || url.pathname === '/api/melhoria/anuncios' || url.pathname === '/api/equipar' || url.pathname === '/api/companheiro')) {
     if (!ORIGENS.has(req.headers.origin) || !/^application\/json\b/.test(req.headers['content-type'] || '')) return json(403, { estado: 'erro', erro: 'Pedido recusado.' });
-    const corpo = await lerCorpo(req, url.pathname === '/api/importar' ? 6e5 : url.pathname === '/api/peca' ? 8000 : url.pathname === '/api/anuncios' || url.pathname === '/api/ofertas' || url.pathname === '/api/melhoria/anuncios' ? 4e5 : url.pathname === '/api/mercado' ? 20000 : 2048);
+    const corpo = await lerCorpo(req, url.pathname === '/api/importar' ? 6e5 : url.pathname === '/api/peca' || url.pathname === '/api/companheiro' ? 8000 : url.pathname === '/api/anuncios' || url.pathname === '/api/ofertas' || url.pathname === '/api/melhoria/anuncios' ? 4e5 : url.pathname === '/api/mercado' ? 20000 : 2048);
     if (url.pathname === '/api/ofertas') {
       const p = typeof corpo.id === 'string' && ID.test(corpo.id) ? await lerPersonagem(corpo.id) : null; if (!p) return json(404, { erro: 'Leia o personagem de novo.' });
       const [cod, r] = typeof corpo.ver === 'string' ? ofertas.ver(corpo.ver, corpo) : ofertas.pedir(p, corpo); return json(cod, typeof r === 'string' ? { erro: r } : r);
+    }
+    if (url.pathname === '/api/companheiro') {
+      const p = typeof corpo.id === 'string' && ID.test(corpo.id) ? await lerPersonagem(corpo.id) : null; if (!p || !Cobertura.ler(p).companheiro) return json(404, { erro: 'Este personagem não tem um companheiro com equipamento.' });
+      const [cod, r] = await guardarCompanheiro(p.id, corpo.slot, corpo.texto); return json(cod, typeof r === 'string' ? { erro: r } : r);
     }
     if (url.pathname === '/api/melhoria' || url.pathname === '/api/equipar') {
       const p = typeof corpo.id === 'string' && ID.test(corpo.id) ? await lerPersonagem(corpo.id) : null; if (!p) return json(404, { erro: 'Leia o personagem de novo.' });
@@ -494,18 +511,19 @@ async function api(req, res, url) {
     }
     if (url.pathname === '/api/oferta') { const [cod, r] = await ofertas.conferir(String(corpo.trabalho || ''), String(corpo.oferta || '')); return json(cod, typeof r === 'string' ? { erro: r } : r); }
     if (url.pathname === '/api/abrir') return abrirMercado(corpo.link) ? json(200, { ok: true }) : json(400, { erro: 'Link recusado.' });
-    if (url.pathname === '/api/importar') { const [cod, r] = await importar(corpo.link); return json(cod, typeof r === 'string' ? { erro: r } : r); }
+    if (url.pathname === '/api/importar') { const [cod, r] = await importar(corpo.link); return json(cod, typeof r === 'string' ? { erro: r } : await comCompanheiro(r)); }
     if (url.pathname === '/api/peca') { const [cod, r] = await medirPeca(corpo); return json(cod, typeof r === 'string' ? { erro: r } : r); }
     if (url.pathname === '/api/mercado') { const [cod, r] = await buscarAnuncios(corpo); return json(cod, typeof r === 'string' ? { erro: r } : r); }
     if (url.pathname === '/api/anuncios') { const [cod, r] = await medirAnuncios(corpo); return json(cod, typeof r === 'string' ? { erro: r } : r); }
     const v = await validarMudanca(corpo);
     if (!v) return json(400, { estado: 'erro', erro: 'Combinação inválida para este personagem.' });
+    if (v.m.foco === 'itens' && !Cobertura.permite(v.p, 'dano')) return json(409, { estado: 'erro', erro: Cobertura.recusa(v.p) });
     const t = tarefas.get(v.saida);
     if (!existsSync(v.saida) && (!t || t.estado === 'erro')) {
       if (fila.length >= MAX_FILA) return json(429, { estado: 'erro', erro: CHEIO });
       let lista = {}; try { lista = (await precos(v.p.liga)).itens; } catch { /* sem preços: só sugere itens raros */ }
       const pedido = v.saida.replace(/\.json$/, '.pedido');
-      await writeFile(pedido, JSON.stringify({ ...v.m, principal: (v.p.habilidades.find(h => h.principal) || {}).gema, precos: lista, ligadas: v.m.foco === 'itens' ? ligadasDe(v.p) : {} }));
+      await writeFile(pedido, JSON.stringify({ ...v.m, ...dona(v.p), precos: lista, ligadas: v.m.foco === 'itens' ? ligadasDe(v.p) : {} }));
       if (!enfileirar(v.saida, tmp => ['grilo-otimizar.lua', 'mudar', join(PERS, v.p.id + '.xml'), pedido, tmp], v.m.foco === 'tudo' && (v.p.atual || {}).vida !== 1 ? caminhoVida1(v, pedido) : v.m.foco === 'itens' ? caminhoApice(v, pedido) : undefined, v.m.foco === 'itens' && v.m.gema === (v.p.habilidades.find(h => h.principal) || {}).gema ? { xml: join(PERS, v.p.id + '.xml'), pedido } : null)) return json(429, { estado: 'erro', erro: CHEIO });
     }
     return json(202, situacao(v.saida));
