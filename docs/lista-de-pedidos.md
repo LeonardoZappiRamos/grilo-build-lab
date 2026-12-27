@@ -118,6 +118,16 @@ Conferido em 22 de dezembro de 2026, relendo as mensagens desde 18 de dezembro. 
 - Build que não tem atributo para vestir o próprio equipamento não disputa e sai marcada. Teste: `testar-exploracao.js`.
 - Migração recusada mostra quanto o dano e a defesa mudam, para o jogador decidir. Teste: `testar-migrar-v3.js`.
 
+## Leitura do personagem e cobertura (V4, 27/12/2026, na branch local)
+
+- Quem mata sai da contribuição medida, seja de ataque, magia, lacaio, totem, gatilho ou habilidade concedida, e nunca do tipo da gema. Teste: `testar-atores.js`.
+- Toda habilidade do grupo aparece, com quem usa. Trocar a ordem das gemas não apaga nenhuma. Teste: `testar-atores.js`.
+- "Não sabemos", "a conta falhou", "desligada" e "zero" são coisas diferentes na tela. Teste: `testar-cobertura.js`.
+- Se quem mata pode ser um aliado que o cálculo não tem, o aviso vem antes de tudo e as compras por dano ficam travadas. Vale para qualquer companheiro, sem nome no código. Teste: `testar-cobertura.js`.
+- As peças do companheiro são coladas uma por uma e ficam guardadas por espaço. Atributo de item raro nunca é inventado.
+- Todos os requisitos têm de caber no mesmo conjunto de armas, na leitura e em toda troca recomendada. Testes: `testar-atores.js` e `testar-conjuntos.js`.
+- Inventário por identificador, com lacunas contadas e nada dado como validado no jogo sem medição. Teste: `testar-inventario.js`.
+
 ## Regra de entrega
 
 - Todo trabalho terminado sai com o arquivo da auditoria anexado na conversa e a frase "Está aqui o arquivo da auditoria", além do texto colado. Sem o dono pedir. Regra de atendimento: não tem teste automático.

@@ -73,6 +73,10 @@ node testes/testar-travas.js
 node testes/testar-melhorar.js
 node testes/testar-mercado.mjs
 node testes/testar-ofertas.js
+node testes/testar-atores.js
+node testes/testar-conjuntos.js
+node testes/testar-cobertura.js
+node testes/testar-inventario.js
 node testes/testar-ofertas-mercado.mjs a
 node testes/testar-ofertas-mercado.mjs b
 node testes/testar-combinar.js
