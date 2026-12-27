@@ -365,3 +365,21 @@ function M.combate(classe, asc, arq, saida)
   X.gravar(saida, r)
 end
 assert(loadfile("grilo-caminho.lua"))(X, M, I)
+-- de onde vem um salto: compara a mesma habilidade sem e com o gatilho, estado por estado e número por número
+function M.salto(classe, asc, arqA, arqC, saida, qual)
+  local gema, arma, gat, disp = qual:match("([^|]+)|([^|]+)|([^|]+)|([^|]+)") local r = {}
+  for _, e in ipairs(X.habilidades(arqA, asc, true)) do if e.gema == gema and e.arma == arma then
+    local m = abrir(classe, asc, e)
+    for k = 1, 2 do local c = copia(m) if k == 2 then c.gatilho, c.disparada = gat, disp end vestir(c) local o = I.calcular(nil)
+      local f = { estados = X.ligar.atuais and X.ligar.atuais() or {}, saida = {} } for n, v in pairs(o) do if type(v) == "number" or type(v) == "boolean" then f.saida[n] = v end end r[k] = f end
+    vestir(m) r.sem = medida(I.calcular(nil), m) do local c = copia(m) c.gatilho, c.disparada = gat, disp vestir(c) r.com = medida(I.calcular(nil), c) end
+    if qual:find("|so$") then break end
+    -- e se a conta vier depois das outras peças?
+    local C = X.ler(arqC) local pool = piscina(e, C) r.ordem = {}
+    local function ver(nome) local c = copia(m) c.gatilho, c.disparada = gat, disp vestir(c) local o = I.calcular(nil) r.ordem[#r.ordem + 1] = { depois = nome, total = medida(o, c).total, cond = o.GriloCond } if not r.sujo and #r.ordem > 1 and r.ordem[#r.ordem].total > 1.5 * r.ordem[1].total then local f = {} for n, v in pairs(o) do if type(v) == "number" or type(v) == "boolean" then f[n] = v end end r.sujo = f end end
+    ver("nada")
+    for _, n0 in ipairs(pool.nos) do vestir(m) pcall(I.calcular, { addNodes = { [n0.no] = true } }) ver("ponto " .. n0.nome) end
+    for _, t in ipairs(pool.gatilhos) do for _, mag in ipairs(t.magias) do local c = copia(m) c.gatilho, c.disparada = t.gatilho, mag local ok = pcall(function() vestir(c) I.calcular(nil) end) ver(t.gatilho .. "+" .. mag .. (ok and "" or " ERRO")) end end
+    break end end
+  X.gravar(saida, r)
+end

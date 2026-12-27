@@ -44,6 +44,10 @@ local function medirDisparo(ov)
   return o
 end
 M.medirDisparo = medirDisparo
+-- Habilidade de várias partes: o motor mede uma vez quanto a soma das partes vale sobre a parte principal, e guarda. Se a primeira medida acontecesse
+-- enquanto a magia disparada está no lugar da principal, ele dividia as partes de uma pelo dano da outra e guardava um multiplicador falso (até 292 vezes).
+local fator0 = D.fator
+D.fator = function(o) if not D.medindo and build.mainSocketGroup ~= X.indiceGrupo() then return nil end return fator0(o) end
 local function valorDisparo(o)
   if not o or not o.SkillTriggerRate then return 0 end -- sem taxa de disparo o Path of Building mostra a magia usada à mão: não vale como dano disparado
   return (o.CombinedDPS or 0) > 0 and o.CombinedDPS or o.TotalDPS or 0
