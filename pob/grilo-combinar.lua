@@ -603,7 +603,7 @@ function M.sonda(classe, asc, arma, gema, meta, mag, item)
   local regra = itensDeRegra()
   P = { gatilho = meta, disparada = mag, itens = pinos(regra, { item or "" }) } palco(classe, asc, arma, X.gemaPorNome(gema))
   local t = os.clock() local o for _ = 1, 10 do o = calcular(nil) end t = (os.clock() - t) / 10
-  print("R", gema, item, "dps", floor(dps(o)), "sem", floor(A0.dps(o)), "disparos", o.GriloDisparos, "energia/s", o.GriloEnergia, "max", o.GriloEnergiaMax, "uso real", usoReal(o), "choque", o.ShockChance, "queima", o.IgniteChancePerHit, "gelo", o.FreezeBuildupAvg, "s por conta", t)
+  print("R", gema, item, "dps", floor(dps(o)), "rajada", floor(bruto(o)), "sem", floor(A0.dps(o)), "disparos", o.GriloDisparos, "energia/s", o.GriloEnergia, "max", o.GriloEnergiaMax, "uso real", usoReal(o), "choque", o.ShockChance, "queima", o.IgniteChancePerHit, "gelo", o.FreezeBuildupAvg, "s por conta", t)
 end
 function M.regras(saida) -- o que a via considera regra, condição e suporte proibido: para teste e auditoria
   if not (build and build.spec) then newBuild() end

@@ -7,12 +7,13 @@ const rodar = (nome, args, env) => new Promise(ok => { const s = path.join(tmp, 
 const xml = f => path.join(__dirname, 'ficha', f), pedido = (nome, p) => { const f = path.join(tmp, nome + '.pedido'); fs.writeFileSync(f, JSON.stringify({ foco: 'itens', precos: {}, ligadas: {}, ...p })); return f; };
 (async () => {
   const ED = { asc: 'Stormweaver', arma: 'wand', gema: 'Essence Drain', principal: 'Essence Drain', principalId: 'EssenceDrainPlayer' };
-  const [lido, manual, itens, parc, titan] = await Promise.all([
+  const [lido, manual, itens, parc, titan, of] = await Promise.all([
     rodar('lido', ['personagem', xml('dano-no-tempo.xml')]),
     rodar('manual', ['personagem', xml('dano-no-tempo.xml')], { PQP_PRINCIPAL: 'BonestormPlayer' }),
     rodar('itens', ['mudar', xml('dano-no-tempo.xml'), pedido('itens', { ...ED, soPlano: 'alto' })]),
     rodar('parc', ['mudar', xml('dano-no-tempo.xml'), pedido('parc', { ...ED, so: 'parceiras' })]),
-    lerTitan()]);
+    lerTitan(),
+    rodar('of', ['anuncios', xml('dano-no-tempo.xml'), pedido('of', { ofertas: 'candidatos', objetivo: 'dano', principal: 'Essence Drain', principalId: 'EssenceDrainPlayer', slot: 'Weapon 1', posicoes: ['Weapon 2', 'Helmet'] })])]);
   const main = r => ((r && r.habilidades || []).find(h => h.principal) || {}).id;
   teste('quem mata é a de maior dano medido', main(lido) === 'EssenceDrainPlayer', main(lido));
   teste('sem quem extraia Impale, ninguém ganha dano de Impale', lido && !lido.impale, lido && lido.impale);
@@ -21,6 +22,8 @@ const xml = f => path.join(__dirname, 'ficha', f), pedido = (nome, p) => { const
   teste('espaço vazio entra na busca', ['Weapon 2', 'Helmet', 'Ring 2'].every(s => it.some(i => i.slot === s)), it.map(i => i.slot));
   teste('mão vazia de varinha recebe um foco', foco && /Focus/.test(foco.item.base + ' ' + foco.item.tipo) && foco.dano > 0, foco && [foco.item, foco.dano]);
   teste('a peça em branco nunca aparece', it.length && it.every(i => (i.item.linhas || []).length), it.map(i => i.item.base));
+  const q = of ? require('../motor/ofertas.js').consultas(of, { orcamento: 10, cambio: { divine: 1 } }) : [];
+  teste('a compra de verdade procura foco para a mão vazia', q.some(x => x.slot === 'Weapon 2' && JSON.stringify(x.consulta).includes('armour.focus')), q.map(x => x.slot));
   const c = parc && parc.caminho || {}, l = c.lista || [], t = l.find(x => x.ator === 'totem' && (x.sustenta || []).some(s => s.gema === 'Essence Drain'));
   teste('acha sozinho um parceiro que vive do dano que a build já aplica', t && t.ganho >= 3 && !(t.condicoes || []).length, l.map(x => x.gema));
   teste('desligar a sua habilidade derruba o parceiro', t && t.sustenta.every(s => s.some > 0), t && t.sustenta);

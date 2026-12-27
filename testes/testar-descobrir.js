@@ -54,10 +54,10 @@ teste('duas largadas, uma candidata', res2.candidatas.length === 1 && res2.candi
 teste('o motor de sempre não tem o modo novo', !fs.readFileSync(path.join(RAIZ, 'pob/grilo-otimizar.lua'), 'utf8').includes('modo == "combinar"'));
 
 // prova no motor: a mesma Spark com e sem o anel que converte raio em frio. O teste escolhe o caso; o motor não conhece nenhum.
-const sonda = (...x) => new Promise(res => { const p = spawn(LUAJIT, ['grilo-via2.lua', 'combinar', 'sonda', 'Sorceress', 'Stormweaver', ...x], { cwd: path.join(RAIZ, 'pob'), windowsHide: true }); let t = ''; p.stdout.on('data', d => t += d); p.stderr.on('data', d => t += d); p.on('exit', () => { const l = t.split(/\r?\n/).find(l => l.startsWith('R\t')); const q = l ? l.split('\t') : [], n = k => Number(q[q.indexOf(k) + 1]); res({ dps: n('dps'), sem: n('sem'), disparos: n('disparos'), energia: n('energia/s'), max: n('max'), uso: n('uso real') }); }); });
+const sonda = (...x) => new Promise(res => { const p = spawn(LUAJIT, ['grilo-via2.lua', 'combinar', 'sonda', 'Sorceress', 'Stormweaver', ...x], { cwd: path.join(RAIZ, 'pob'), windowsHide: true }); let t = ''; p.stdout.on('data', d => t += d); p.stderr.on('data', d => t += d); p.on('exit', () => { const l = t.split(/\r?\n/).find(l => l.startsWith('R\t')); const q = l ? l.split('\t') : [], n = k => Number(q[q.indexOf(k) + 1]); res({ dps: n('dps'), rajada: n('rajada'), sem: n('sem'), disparos: n('disparos'), energia: n('energia/s'), max: n('max'), uso: n('uso real') }); }); });
 (async () => {
   const E = 'Cast on Elemental Ailment', [semAnel, comAnel, deNovo, canal] = await Promise.all([sonda('staff', 'Spark', E, 'Comet', ''), sonda('staff', 'Spark', E, 'Comet', 'Call of the Brotherhood'), sonda('staff', 'Spark', E, 'Comet', 'Call of the Brotherhood'), sonda('staff', 'Flameblast', E, 'Comet', '')]);
-  teste('motor: o disparo soma dano à Spark', semAnel.dps > semAnel.sem && semAnel.disparos > 0, semAnel);
+  teste('motor: o disparo soma dano à Spark', semAnel.rajada > semAnel.sem && semAnel.disparos > 0, semAnel);
   teste('motor: o anel gera mais energia', comAnel.energia > semAnel.energia * 1.1, [semAnel.energia, comAnel.energia]);
   teste('motor: a taxa nunca passa do que a energia paga', [semAnel, comAnel].every(x => x.disparos <= x.energia / x.max * 1.001), [semAnel, comAnel]);
   teste('motor: mesma conta, mesmo número', JSON.stringify(comAnel) === JSON.stringify(deNovo), [comAnel, deNovo]);

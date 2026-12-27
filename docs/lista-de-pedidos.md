@@ -128,6 +128,15 @@ Conferido em 22 de dezembro de 2026, relendo as mensagens desde 18 de dezembro. 
 - Todos os requisitos têm de caber no mesmo conjunto de armas, na leitura e em toda troca recomendada. Testes: `testar-atores.js` e `testar-conjuntos.js`.
 - Inventário por identificador, com lacunas contadas e nada dado como validado no jogo sem medição. Teste: `testar-inventario.js`.
 
+## Jogar com a habilidade que a pessoa escolheu (27/12/2026, na branch local)
+
+- Espaço vazio também se melhora: mão esquerda (foco, escudo, aljava), elmo, luva, cinto e anel vazios entram na busca, na conta e nas ofertas. Teste: `testar-parceiras.js`.
+- O app procura o que combina com a habilidade medindo cada habilidade que o personagem consegue usar, com prova de liga e desliga. Nenhum nome escrito no código. Vale para quem importa e para o guia do zero. Teste: `testar-parceiras.js`.
+- Condição (cadáver, carga, esqueleto, congelar) aparece escrita e não entra como ganho garantido. Teste: `testar-parceiras.js`.
+- Duas maldições com limite de uma: a que não faz nada é avisada. Teste: `testar-parceiras.js`.
+- Dano de Impale só conta quando a build tem quem extraia o Impale. Teste: `testar-parceiras.js`.
+- A pessoa pode dizer qual habilidade mata na build dela. Isso vale mais que a conta. Teste: `testar-parceiras.js`.
+
 ## Regra de entrega
 
 - Todo trabalho terminado sai com o arquivo da auditoria anexado na conversa e a frase "Está aqui o arquivo da auditoria", além do texto colado. Sem o dono pedir. Regra de atendimento: não tem teste automático.

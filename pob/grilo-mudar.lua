@@ -400,16 +400,24 @@ end
 -- Espaço vazio também se melhora. As buscas partem da peça de hoje, então quem não usa foco, luva ou cinto nunca recebia sugestão deles.
 -- Aqui o espaço vazio ganha uma peça em branco, que não dá nada nem pede nada, só para a busca ter de onde partir. O tipo da mão esquerda é o que a arma usa
 -- (foco, escudo, aljava, outra arma); com arma de duas mãos não há mão esquerda. Ela nunca aparece para a pessoa: vazia = true.
-function M.espacosVazios(arma, L, gema, soMao)
+function M.pecasVazias(arma, L, gema, soMao) -- que tipo de peça cabe em cada espaço vazio
   local l = {}
   if not itemNoSlot("Weapon 2") and itemNoSlot("Weapon 1") and arma and armaDoItem(itemNoSlot("Weapon 1")) == arma then for _, it in ipairs(X.itensArma(arma, L, X.elementoTags(gema and gema.tagString or ""), gema and gema.name) or {}) do if it.slot == "Weapon 2" then l[#l + 1] = it end end end
   if not soMao then for _, it in ipairs(X.itensArmadura(build.spec.curClassName, L)) do if not itemNoSlot(it.slot) then l[#l + 1] = it end end end
-  local feitos = {}
+  local r = {}
   for _, x in ipairs(l) do
     local b = new("Item"):Item(x.raw)
     if b.base and build.itemsTab.slots[x.slot] then
       local i = new("Item"):Item("Rarity: RARE\nGrilo Busca\n" .. b.baseName .. "\nItem Level: 82\nQuality: 0\nImplicits: 0") i:BuildModList()
-      i.vazia = true
+      i.vazia = true r[#r + 1] = { slot = x.slot, item = i }
+    end
+  end
+  return r
+end
+function M.espacosVazios(arma, L, gema, soMao)
+  local feitos = {}
+  for _, x in ipairs(M.pecasVazias(arma, L, gema, soMao)) do local i, b = x.item, x.item
+    do
       local a = calcular(nil) local da, ea = dps(a), ehp(a)
       build.itemsTab:AddItem(i, true) -- monta a peça de novo, por isso os números da base só são zerados depois
       for _, t in ipairs({ "armourData", "requirements" }) do for k, v in pairs(i[t] or {}) do if type(v) == "number" then i[t][k] = 0 end end end
@@ -1025,7 +1033,8 @@ function M.anuncios(arq, pedido, saida)
   pedido = X.ler(pedido)
   if pedido.ofertas then -- ofertas reais (grilo-ofertas.lua): candidatos ou simular
     prepararPeca(arq, pedido)
-    local O = assert(loadfile("grilo-ofertas.lua"))(X, { SLOTS = SLOTS, itemNoSlot = itemNoSlot, ignorada = ignorada, resumo = resumo, daKeystone = daKeystone, faltaRes = faltaRes })
+    local O = assert(loadfile("grilo-ofertas.lua"))(X, { SLOTS = SLOTS, itemNoSlot = itemNoSlot, ignorada = ignorada, resumo = resumo, daKeystone = daKeystone, faltaRes = faltaRes,
+      vazias = function() local g, w = gemaAtiva(build.skillsTab.socketGroupList[build.mainSocketGroup]), itemNoSlot("Weapon 1") return M.pecasVazias(w and armaDoItem(w), build.characterLevel, g and g.gemData) end })
     X.gravar(saida, O[pedido.ofertas == "simular" and "simular" or (pedido.ofertas == "melhoria" or pedido.ofertas == "equipar") and pedido.ofertas or "candidatos"](pedido)) return
   end
   local runa = {}

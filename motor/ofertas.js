@@ -272,7 +272,7 @@
     const vistos = new Set(), raras = [];
     if (!o.soUnicos) for (const p of cand.posicoes) {
       const s = /^Jewel/.test(p.slot) ? 'Joia' : p.slot; if (vistos.has(s) || !quer(p.slot) || !lista(p.pesos).length) continue; vistos.add(s);
-      const h = p.hoje || {}, warstaff = h.tipo === 'Staff' && h.sub === 'Warstaff', cat = CATEGORIA[s] || (warstaff ? 'weapon.warstaff' : CAT_TIPO[h.tipo]); if (!cat) continue;
+      const h = p.hoje || p.vazio || {}, warstaff = h.tipo === 'Staff' && h.sub === 'Warstaff', cat = CATEGORIA[s] || (warstaff ? 'weapon.warstaff' : CAT_TIPO[h.tipo]); if (!cat) continue;
       const elos = essenciais(p, cand.pecas, ((cand.hoje || {}).custoVida || 0) > 0), pedeElo = elos.filter(x => x.id), igual = pedeElo.map(x => x.id).join();
       const dona = raras.find(x => x.cat === cat && x.igual === igual); // duas armas iguais numa busca só, menos quando uma delas sustenta a build
        if (dona && (!lista(o.posicoes).length || o.posicoes.includes(p.slot) && o.posicoes.includes(dona.slot))) { dona.teto = Math.max(dona.teto, Number.isFinite(p.teto) ? p.teto : 0); continue; }

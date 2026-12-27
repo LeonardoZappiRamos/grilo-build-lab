@@ -73,6 +73,7 @@ node testes/testar-travas.js
 node testes/testar-melhorar.js
 node testes/testar-mercado.mjs
 node testes/testar-ofertas.js
+node testes/testar-parceiras.js
 node testes/testar-atores.js
 node testes/testar-conjuntos.js
 node testes/testar-cobertura.js
@@ -499,3 +500,11 @@ Leia **todas as linhas** de cada keystone. Uma linha como "You can wield Two-Han
 - **Recálculo em separado**: `PQP_ESCOLHAS=recalculo/<nome>` grava em outra pasta; se existir `recalculo/<nome>-etapaA.json`, a triagem vem dele. Mudou item-modelo, refaça a triagem também.
 
 Exemplo medido (Master at Arms, Eviscerate, itens modelo do nível 90): uma espada 26.522 de dano/s e 38.020 de vida efetiva; Giant's Blood com duas espadas 38.085 e 27.356.
+
+## O que combina com a habilidade e espaço vazio
+
+- `pob/grilo-parceiras.lua` coloca no personagem, uma por uma, cada habilidade que ele consegue usar e mede o ganho. Depois desliga cada habilidade da pessoa para provar de onde vem o ganho. Não tem nome de habilidade escrito. O guia do zero usa a mesma conta: a build vira um personagem (`migrar` com `soXml`).
+- **Espaço vazio:** `M.pecasVazias` diz que tipo de peça cabe. Qualquer busca que parta de "a peça de hoje" precisa aceitar esse modelo, senão quem não usa foco nunca recebe foco.
+- **Escolha da pessoa:** a variável `PQP_PRINCIPAL` leva o identificador da habilidade que a pessoa disse ser a dela e vale mais que a conta. O servidor guarda em `escolhida`.
+- **Impale:** só liga quando a build tem quem o extraia (`M_colheita`). Sem isso, magia física parecia causar várias vezes o dano real.
+- `testes/testar-parceiras.js` prova tudo isso com builds do próprio app, inclusive o caso em que o parceiro não pode aparecer.
