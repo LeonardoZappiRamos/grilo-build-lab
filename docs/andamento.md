@@ -2,7 +2,7 @@
 
 Atualizado em 27 de dezembro de 2026.
 
-> **Em obras.** Ainda estamos arrumando muita coisa. O que está aqui, na parte `mercado-e-migracao`, é trabalho em andamento: pode ter erro, os números podem mudar e nada foi testado dentro do jogo. Para usar o app, baixe a versão publicada em [Releases](https://github.com/OhGrilo/grilo-build-lab/releases/latest), que hoje é a 0.3.4.
+> **Em obras.** Ainda estamos arrumando muita coisa. O código daqui é trabalho em andamento: pode ter erro, os números podem mudar e nada foi testado dentro do jogo. Para usar o app, baixe a versão publicada em [Releases](https://github.com/OhGrilo/grilo-build-lab/releases/latest), que hoje é a 0.3.4.
 
 ## Feito depois da 0.3.4, ainda não publicado
 
