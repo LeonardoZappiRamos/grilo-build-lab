@@ -12,8 +12,8 @@ Para retomar exatamente daqui. Ramo local `mercado-e-migracao`. Sem push, sem me
 
 ## Onde está (27/12, 02:20)
 Regras da busca congeladas no commit 9877ea8. Depois dele só houve conserto na montagem: joia rara sem atributo (a99743b), joias em todos os encaixes (570cfc3), fechar resistências (3b34d72) e compra em par no orçamento. Todos valem igual para as seis.
-- Busca pronta: Stormweaver, Master at Arms. Titan no meio. Depois Invoker, Deadeye e Lich.
-- Os avançados da Stormweaver estão sendo refeitos com joias. Os antigos ficaram como `semjoia-m-*` para comparar.
+- 02:49, commit 1b1e00b: conserto do multiplicador falso em habilidade de várias partes com gatilho (Solar Orb na Titan: 794.545 para 4.042). As buscas de Master at Arms e Titan feitas antes não valem e estão em `fator-*`. A triagem da Stormweaver foi refeita: 0 de 377 mudaram, a busca dela vale.
+- Rodam três faixas: A (buscas), B (montar, fechar, combate, avaliar) e C (plano). Ordem: Stormweaver, Master at Arms, Titan, Invoker, Deadeye, Lich.
 - Bone Blast + Elemental Invocation: pasta `BB`. O 1,1 milhão antigo usava cajado que não concede a habilidade. Com varinha, sem joias, sustenta 1,49 milhão em 60 s.
 
 ## Ordem que falta
