@@ -104,7 +104,9 @@ Uma habilidade sozinha contra o melhor pacote, no investimento médio.
 | Titan | Comet, 589 mil | Comet, Cast on Elemental Ailment e Frost Bomb, 728 mil | Pacote, por pouco |
 | Deadeye | Comet, 521 mil | Comet, Cast on Elemental Ailment e Frost Bomb, 509 mil | Sozinha |
 
-A via roda em qualquer classe, mas **indica Comet para as três**. Pode ser real ou pode ser vício: o personagem de teste ganha +12 níveis em todas as habilidades, e magia cresce mais com nível do que ataque de arma. Suspeito do segundo. Isso precisa ser corrigido antes de qualquer recálculo.
+A via roda em qualquer classe, mas **indica Comet para as três**. A Flameblast nem entrou nessa amostra. A busca já publicada tem o mesmo padrão: indica Flameblast para Stormweaver, Invoker, Titan e Deadeye.
+
+Pode ser real ou pode ser vício das duas buscas. Na nova via há um suspeito claro: o personagem de teste ganha +12 níveis em todas as habilidades, e magia cresce mais com nível do que ataque de arma. Isso precisa ser investigado antes de qualquer recálculo.
 
 ## 7. O que mudou no código
 
