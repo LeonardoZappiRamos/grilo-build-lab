@@ -36,3 +36,10 @@ Regras da busca congeladas no commit 9877ea8. Depois dele só houve conserto na 
 - **Flameblast da Lich conferida à mão:** golpe 3.542.844 × 0,5047 = 1,79 mi; Ignite 3,13 mi; Poison 5,85 mi (um acúmulo); soma 10,77 mi, igual ao motor.
 - **Bone Blast + Elemental Invocation com joias:** motor 1.510.157; 3 s 1.443.155; 10 s 1.496.473; 30 s 1.502.956; 60 s 1.489.019; o gatilho rende perto de 1%.
 - Testar mudança no motor só na cópia `../sonda` (script `../ljs.sh`): as faixas leem os arquivos de `pob/` enquanto rodam.
+
+## Atualização 27/12, 07:25
+
+- Prontas as seis: Stormweaver, Master at Arms, Titan, Invoker, Deadeye e Lich, com busca, montagem, luta, progressão, migração e orçamento. Nada rodando.
+- Prova da busca em etapas refeita com o motor consertado: 12 habilidades em Titan, Invoker e Deadeye. Achou a melhor em 11; a pior perda foi de 1,19% (Tempest Bell). Comando: `grilo-via2.lua combinar exaustivo <Classe> <Asc> <partidas> <cargas> <saida> <número da habilidade> 14`.
+- Na versão com varinha da Bone Blast, o gatilho rende 2% ou mais; a frase antiga ("perto de 1%") vale para as outras duas.
+- Falta, nesta ordem: orçamento que caminhe até a build avançada; montagem que saia de ótimo local; medir no jogo os 10 estágios da Flameblast e a mana da magia disparada; tela no aplicativo; só então o recálculo geral, com autorização.
