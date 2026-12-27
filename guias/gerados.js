@@ -679,6 +679,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -1301,7 +1302,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Enfeeble, Withering Presence, Elemental Conflux. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Withering Presence, Elemental Conflux. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Enfeeble no inimigo forte e repita quando acabar. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -2458,16 +2463,6 @@
       "dps": 99
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Unleash",
-       "Controlled Destruction"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 169
-     },
-     {
       "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
@@ -2476,7 +2471,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -2547,16 +2542,6 @@
       "dps": 398
      },
      {
-      "gema": "Bonestorm",
-      "papel": "Alternativa",
-      "suportes": [
-       "Fire Attunement",
-       "Considered Casting"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Segure o botão para canalizar. Atira projéteis: dá para lutar de longe. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 373
-     },
-     {
       "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
@@ -2571,7 +2556,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -2662,18 +2648,6 @@
       "dps": 1746
      },
      {
-      "gema": "Bonestorm",
-      "papel": "Alternativa",
-      "suportes": [
-       "Extraction",
-       "Considered Casting",
-       "Chaos Attunement",
-       "Deliberation"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Segure o botão para canalizar. Atira projéteis: dá para lutar de longe.",
-      "dps": 2288
-     },
-     {
       "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
@@ -2688,7 +2662,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -2817,7 +2792,8 @@
     ],
     "combo": [
      "Comet no alvo principal",
-     "Mantenha ligado: Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -2953,7 +2929,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Enfeeble, Withering Presence, Elemental Conflux"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence, Elemental Conflux"
     ],
     "passivas": [
      {
@@ -3081,7 +3058,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Enfeeble, Withering Presence, Elemental Conflux"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence, Elemental Conflux"
     ],
     "passivas": [
      {
@@ -3250,7 +3228,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Enfeeble, Withering Presence, Elemental Conflux"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence, Elemental Conflux"
     ],
     "passivas": [
      {
@@ -3963,6 +3942,7 @@
      "ehp": 110363
     }
    ],
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -4601,7 +4581,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Despair, Enfeeble, Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Despair e Enfeeble no inimigo forte e repita quando acabar. O jogo só aceita uma maldição por alvo, a não ser que a sua árvore ou um item aumente esse limite. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -5880,17 +5864,6 @@
       "dps": 99
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Hourglass",
-       "Swift Affliction I",
-       "Withering Touch"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 172
-     },
-     {
       "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
@@ -5899,7 +5872,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [],
     "ascensao": [],
@@ -5945,17 +5918,6 @@
       "dps": 362
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Considered Casting",
-       "Hourglass",
-       "Swift Affliction I"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 366
-     },
-     {
       "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
@@ -5970,7 +5932,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -6099,33 +6062,24 @@
       "dps": 2309
      },
      {
-      "gema": "Bonestorm",
+      "gema": "Contagion",
       "papel": "Limpar grupos",
-      "suportes": [
-       "Extraction",
-       "Chaos Attunement",
-       "Deliberation"
-      ],
-      "como": "Use para limpar grupos de monstros. Segure o botão para canalizar. Atira projéteis: dá para lutar de longe. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 2314
+      "suportes": [],
+      "como": "Lance Contagion num inimigo no meio do grupo e, em seguida, Essence Drain no mesmo inimigo. Quando ele morre, os dois passam para os que estão perto. Repita em quem sobrar."
      },
      {
       "gema": "Living Bomb",
       "papel": "Alternativa",
       "suportes": [
-       "Concentrated Area"
+       "Extraction",
+       "Concentrated Area",
+       "Deliberation"
       ],
       "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. O efeito dura alguns segundos: renove quando acabar. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
       "dps": 2180
      },
      {
       "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
-      "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
@@ -6139,8 +6093,9 @@
     ],
     "combo": [
      "Essence Drain no alvo principal",
-     "Bonestorm em grupos de monstros",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "Em grupos: Contagion e depois Essence Drain no mesmo inimigo",
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -6280,25 +6235,13 @@
       "dps": 6120
      },
      {
-      "gema": "Bonestorm",
+      "gema": "Contagion",
       "papel": "Limpar grupos",
-      "suportes": [
-       "Extraction",
-       "Chaos Attunement",
-       "Deliberation",
-       "Heavy Projectiles II"
-      ],
-      "como": "Use para limpar grupos de monstros. Segure o botão para canalizar. Atira projéteis: dá para lutar de longe. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 5503
+      "suportes": [],
+      "como": "Lance Contagion num inimigo no meio do grupo e, em seguida, Essence Drain no mesmo inimigo. Quando ele morre, os dois passam para os que estão perto. Repita em quem sobrar."
      },
      {
       "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
-      "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
@@ -6312,8 +6255,9 @@
     ],
     "combo": [
      "Essence Drain no alvo principal",
-     "Bonestorm em grupos de monstros",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "Em grupos: Contagion e depois Essence Drain no mesmo inimigo",
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -6443,12 +6387,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -6457,7 +6395,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -6596,12 +6535,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -6610,7 +6543,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -6763,7 +6697,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair e Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -7523,6 +7458,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -8194,7 +8130,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Despair, Enfeeble, Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Despair e Enfeeble no inimigo forte e repita quando acabar. O jogo só aceita uma maldição por alvo, a não ser que a sua árvore ou um item aumente esse limite. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -9373,17 +9313,6 @@
       "dps": 99
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Hourglass",
-       "Swift Affliction I",
-       "Withering Touch"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 172
-     },
-     {
       "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
@@ -9392,7 +9321,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [],
     "ascensao": [],
@@ -9438,17 +9367,6 @@
       "dps": 362
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Considered Casting",
-       "Hourglass",
-       "Swift Affliction I"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 366
-     },
-     {
       "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
@@ -9463,7 +9381,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -9573,25 +9492,7 @@
       "dps": 1115
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Considered Casting",
-       "Hourglass",
-       "Swift Affliction I",
-       "Withering Touch"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 2187
-     },
-     {
       "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
-      "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
@@ -9605,7 +9506,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -9743,24 +9645,7 @@
       "dps": 4804
      },
      {
-      "gema": "Comet",
-      "papel": "Alternativa",
-      "suportes": [
-       "Extraction",
-       "Unleash",
-       "Considered Casting"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 4915
-     },
-     {
       "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
-      "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
@@ -9774,7 +9659,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -9940,12 +9826,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -9954,7 +9834,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -10101,12 +9982,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -10115,7 +9990,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -10240,7 +10116,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair e Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -10960,6 +10837,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -11631,7 +11509,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Despair, Enfeeble, Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Despair e Enfeeble no inimigo forte e repita quando acabar. O jogo só aceita uma maldição por alvo, a não ser que a sua árvore ou um item aumente esse limite. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -12810,17 +12692,6 @@
       "dps": 99
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Hourglass",
-       "Swift Affliction I",
-       "Withering Touch"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 172
-     },
-     {
       "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
@@ -12829,7 +12700,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [],
     "ascensao": [],
@@ -12876,17 +12747,6 @@
       "dps": 362
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Considered Casting",
-       "Hourglass",
-       "Swift Affliction I"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 366
-     },
-     {
       "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
@@ -12901,7 +12761,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -13011,25 +12872,7 @@
       "dps": 1115
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Considered Casting",
-       "Hourglass",
-       "Swift Affliction I",
-       "Withering Touch"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 2187
-     },
-     {
       "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
-      "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
@@ -13043,7 +12886,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -13181,24 +13025,7 @@
       "dps": 4804
      },
      {
-      "gema": "Comet",
-      "papel": "Alternativa",
-      "suportes": [
-       "Extraction",
-       "Unleash",
-       "Considered Casting"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 4915
-     },
-     {
       "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
-      "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
@@ -13212,7 +13039,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -13378,12 +13206,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -13392,7 +13214,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -13539,12 +13362,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -13553,7 +13370,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -13678,7 +13496,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair e Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -14469,6 +14288,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -15199,7 +15019,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Elemental Conflux, Enfeeble, Magma Barrier. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Elemental Conflux, Magma Barrier. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Enfeeble no inimigo forte e repita quando acabar. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -16353,7 +16177,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -16434,7 +16258,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Magma Barrier"
     ],
     "passivas": [
      {
@@ -16580,7 +16405,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Magma Barrier"
     ],
     "passivas": [
      {
@@ -16689,7 +16515,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Magma Barrier"
     ],
     "passivas": [
      {
@@ -16843,7 +16670,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Elemental Conflux, Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Elemental Conflux, Magma Barrier"
     ],
     "passivas": [
      {
@@ -16996,7 +16824,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Elemental Conflux, Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Elemental Conflux, Magma Barrier"
     ],
     "passivas": [
      {
@@ -17167,7 +16996,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Elemental Conflux, Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Elemental Conflux, Magma Barrier"
     ],
     "passivas": [
      {
@@ -18074,6 +17904,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -18475,8 +18306,8 @@
   "arma": "Maça de duas mãos em cada mão (Giant's Blood)",
   "armaTipos": [
    "Spear",
-   "One Hand Mace, Two Hand Mace",
-   "Two Hand Mace"
+   "Two Hand Mace",
+   "One Hand Mace, Two Hand Mace"
   ],
   "necessidades": {},
   "arvoreSoma": {
@@ -18530,7 +18361,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Ravenous Swarm, Enfeeble. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Ravenous Swarm. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Enfeeble no inimigo forte e repita quando acabar. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -19772,7 +19607,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [],
     "ascensao": [],
@@ -19846,7 +19681,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -19953,17 +19789,6 @@
       "dps": 1016
      },
      {
-      "gema": "Boneshatter",
-      "papel": "Alternativa",
-      "suportes": [
-       "Brutality II",
-       "Charge Inhibitor",
-       "Chaos Attunement"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Corpo a corpo: fique perto do alvo. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 1743
-     },
-     {
       "gema": "Ravenous Swarm",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -19978,7 +19803,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -20090,7 +19916,8 @@
     ],
     "combo": [
      "Supercharged Slam no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -20227,7 +20054,8 @@
     ],
     "combo": [
      "Supercharged Slam no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -20350,7 +20178,8 @@
     ],
     "combo": [
      "Supercharged Slam no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -20508,7 +20337,8 @@
     ],
     "combo": [
      "Rolling Slam no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -21602,6 +21432,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -22181,7 +22012,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Ravenous Swarm, Enfeeble. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Ravenous Swarm. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Enfeeble no inimigo forte e repita quando acabar. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -23481,7 +23316,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [],
     "ascensao": [],
@@ -23551,7 +23386,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -23700,7 +23536,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -23805,7 +23642,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -23951,7 +23789,8 @@
     ],
     "combo": [
      "Supercharged Slam no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -24093,7 +23932,8 @@
     ],
     "combo": [
      "Supercharged Slam no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -24263,7 +24103,8 @@
     ],
     "combo": [
      "Sunder no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -25275,6 +25116,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -25977,7 +25819,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Enfeeble, Magma Barrier, Ravenous Swarm. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Magma Barrier, Ravenous Swarm. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Enfeeble no inimigo forte e repita quando acabar. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -27414,7 +27260,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -27503,7 +27349,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Magma Barrier"
     ],
     "passivas": [
      {
@@ -27614,7 +27461,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Magma Barrier"
     ],
     "passivas": [
      {
@@ -27750,7 +27598,8 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble, Magma Barrier, Ravenous Swarm"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Magma Barrier, Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -27877,7 +27726,8 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble, Magma Barrier, Ravenous Swarm"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Magma Barrier, Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -28005,7 +27855,8 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble, Magma Barrier, Ravenous Swarm"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Magma Barrier, Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -28191,7 +28042,8 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble, Magma Barrier, Ravenous Swarm"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Magma Barrier, Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -29049,6 +28901,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -29727,7 +29580,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Despair, Enfeeble, Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Despair e Enfeeble no inimigo forte e repita quando acabar. O jogo só aceita uma maldição por alvo, a não ser que a sua árvore ou um item aumente esse limite. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -30918,17 +30775,6 @@
       "dps": 109
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Hourglass",
-       "Swift Affliction I",
-       "Withering Touch"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 172
-     },
-     {
       "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
@@ -30937,7 +30783,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [],
     "ascensao": [],
@@ -30997,7 +30843,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -31098,25 +30945,7 @@
       "dps": 1335
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Considered Casting",
-       "Hourglass",
-       "Swift Affliction I",
-       "Withering Touch"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 2174
-     },
-     {
       "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
-      "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
@@ -31130,7 +30959,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -31234,24 +31064,7 @@
       "dps": 3286
      },
      {
-      "gema": "Bonestorm",
-      "papel": "Alternativa",
-      "suportes": [
-       "Extraction",
-       "Considered Casting",
-       "Brutality II"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Segure o botão para canalizar. Atira projéteis: dá para lutar de longe. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 6063
-     },
-     {
       "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
-      "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
@@ -31265,7 +31078,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -31417,12 +31231,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -31431,7 +31239,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -31544,12 +31353,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -31558,7 +31361,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -31721,7 +31525,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair e Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -32858,6 +32663,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -33500,7 +33306,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Despair, Enfeeble, Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Despair e Enfeeble no inimigo forte e repita quando acabar. O jogo só aceita uma maldição por alvo, a não ser que a sua árvore ou um item aumente esse limite. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -34740,17 +34550,6 @@
       "dps": 109
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Hourglass",
-       "Swift Affliction I",
-       "Withering Touch"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 172
-     },
-     {
       "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
@@ -34759,7 +34558,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [],
     "ascensao": [],
@@ -34819,7 +34618,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -34933,12 +34733,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -34947,7 +34741,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -35061,12 +34856,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -35075,7 +34864,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -35188,12 +34978,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -35202,7 +34986,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -35345,12 +35130,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -35359,7 +35138,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -35540,7 +35320,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair e Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -36355,6 +36136,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -37063,7 +36845,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Ravenous Swarm, Enfeeble, Magma Barrier. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Ravenous Swarm, Magma Barrier. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Enfeeble no inimigo forte e repita quando acabar. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -38198,7 +37984,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -38297,7 +38083,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -38426,7 +38213,8 @@
     ],
     "combo": [
      "Rolling Slam no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -38570,7 +38358,8 @@
     ],
     "combo": [
      "Rolling Slam no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm, Magma Barrier"
     ],
     "passivas": [
      {
@@ -38709,7 +38498,8 @@
     ],
     "combo": [
      "Rolling Slam no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm, Magma Barrier"
     ],
     "passivas": [
      {
@@ -38852,7 +38642,8 @@
     ],
     "combo": [
      "Rolling Slam no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm, Magma Barrier"
     ],
     "passivas": [
      {
@@ -39026,7 +38817,8 @@
     ],
     "combo": [
      "Rolling Slam no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm, Magma Barrier"
     ],
     "passivas": [
      {
@@ -40003,6 +39795,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -40607,8 +40400,8 @@
    "defesa": "Você aguenta os golpes com 2.230 de vida, mais a defesa dos itens e da árvore.",
    "passos": [
     {
-     "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Enfeeble. São efeitos permanentes: você liga uma vez e eles ficam."
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Enfeeble no inimigo forte e repita quando acabar. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -42021,7 +41814,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -42105,7 +41898,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -42202,7 +41995,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -42322,7 +42115,7 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -42439,7 +42232,7 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -42568,7 +42361,7 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -42713,7 +42506,7 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -43750,6 +43543,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -44301,7 +44095,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Enfeeble, Ravenous Swarm. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Ravenous Swarm. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Enfeeble no inimigo forte e repita quando acabar. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -45676,7 +45474,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [],
     "ascensao": [],
@@ -45740,7 +45538,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Ravenous Swarm"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -45851,7 +45650,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Ravenous Swarm"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -45976,7 +45776,8 @@
     ],
     "combo": [
      "Supercharged Slam no alvo principal",
-     "Mantenha ligado: Enfeeble, Ravenous Swarm"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -46137,7 +45938,8 @@
     ],
     "combo": [
      "Supercharged Slam no alvo principal",
-     "Mantenha ligado: Enfeeble, Ravenous Swarm"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -46271,7 +46073,8 @@
     ],
     "combo": [
      "Supercharged Slam no alvo principal",
-     "Mantenha ligado: Enfeeble, Ravenous Swarm"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -46415,7 +46218,8 @@
     ],
     "combo": [
      "Rolling Slam no alvo principal",
-     "Mantenha ligado: Enfeeble, Ravenous Swarm"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -46980,6 +46784,7 @@
      "ehp": 125403
     }
    ],
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -47595,9 +47400,7 @@
   "revisadoEm": "2026-12-24",
   "resumo": "Flameblast com cajado com duas maldições (Whispers of Doom). No nível 90 chega a 210.998 de dano por segundo contra chefe e 27.403 de vida efetiva, com itens raros comuns e os efeitos de Espírito ligados.",
   "arma": "Cajado com duas maldições (Whispers of Doom)",
-  "armaTipos": [
-   "Spear"
-  ],
+  "armaTipos": [],
   "necessidades": {},
   "arvoreSoma": {
    "pontos": 121,
@@ -47654,7 +47457,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Enfeeble, Despair, Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Enfeeble e Despair no inimigo forte e repita quando acabar. O jogo só aceita uma maldição por alvo, a não ser que a sua árvore ou um item aumente esse limite. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -48801,15 +48608,10 @@
       "dps": 172
      },
      {
-      "gema": "Explosive Spear",
+      "gema": "Contagion",
       "papel": "Limpar grupos",
-      "suportes": [
-       "Concentrated Area",
-       "Fire Attunement",
-       "Heightened Accuracy I"
-      ],
-      "como": "Use para limpar grupos de monstros. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 99
+      "suportes": [],
+      "como": "Lance Contagion num inimigo no meio do grupo e, em seguida, Essence Drain no mesmo inimigo. Quando ele morre, os dois passam para os que estão perto. Repita em quem sobrar."
      },
      {
       "gema": "Enfeeble",
@@ -48820,8 +48622,8 @@
     ],
     "combo": [
      "Essence Drain no alvo principal",
-     "Explosive Spear em grupos de monstros",
-     "Mantenha ligado: Enfeeble"
+     "Em grupos: Contagion e depois Essence Drain no mesmo inimigo",
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [],
     "ascensao": [],
@@ -48863,15 +48665,10 @@
       "dps": 436
      },
      {
-      "gema": "Explosive Spear",
+      "gema": "Contagion",
       "papel": "Limpar grupos",
-      "suportes": [
-       "Elemental Penetration",
-       "Concentrated Area",
-       "Elemental Armament II"
-      ],
-      "como": "Use para limpar grupos de monstros. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 362
+      "suportes": [],
+      "como": "Lance Contagion num inimigo no meio do grupo e, em seguida, Essence Drain no mesmo inimigo. Quando ele morre, os dois passam para os que estão perto. Repita em quem sobrar."
      },
      {
       "gema": "Enfeeble",
@@ -48888,8 +48685,9 @@
     ],
     "combo": [
      "Essence Drain no alvo principal",
-     "Explosive Spear em grupos de monstros",
-     "Mantenha ligado: Enfeeble, Withering Presence"
+     "Em grupos: Contagion e depois Essence Drain no mesmo inimigo",
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -49000,24 +48798,13 @@
       "dps": 2339
      },
      {
-      "gema": "Living Bomb",
+      "gema": "Contagion",
       "papel": "Limpar grupos",
-      "suportes": [
-       "Extraction",
-       "Concentrated Area",
-       "Deliberation"
-      ],
-      "como": "Use para limpar grupos de monstros. O efeito dura alguns segundos: renove quando acabar. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 2116
+      "suportes": [],
+      "como": "Lance Contagion num inimigo no meio do grupo e, em seguida, Essence Drain no mesmo inimigo. Quando ele morre, os dois passam para os que estão perto. Repita em quem sobrar."
      },
      {
       "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
-      "gema": "Despair",
       "papel": "Maldição",
       "suportes": [],
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
@@ -49031,8 +48818,9 @@
     ],
     "combo": [
      "Essence Drain no alvo principal",
-     "Living Bomb em grupos de monstros",
-     "Mantenha ligado: Enfeeble, Despair, Withering Presence"
+     "Em grupos: Contagion e depois Essence Drain no mesmo inimigo",
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -49128,25 +48916,13 @@
       "dps": 5303
      },
      {
-      "gema": "Bonestorm",
+      "gema": "Contagion",
       "papel": "Limpar grupos",
-      "suportes": [
-       "Extraction",
-       "Chaos Attunement",
-       "Deliberation",
-       "Heavy Projectiles II"
-      ],
-      "como": "Use para limpar grupos de monstros. Segure o botão para canalizar. Atira projéteis: dá para lutar de longe. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 5066
+      "suportes": [],
+      "como": "Lance Contagion num inimigo no meio do grupo e, em seguida, Essence Drain no mesmo inimigo. Quando ele morre, os dois passam para os que estão perto. Repita em quem sobrar."
      },
      {
       "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
-      "gema": "Despair",
       "papel": "Maldição",
       "suportes": [],
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
@@ -49160,8 +48936,9 @@
     ],
     "combo": [
      "Essence Drain no alvo principal",
-     "Bonestorm em grupos de monstros",
-     "Mantenha ligado: Enfeeble, Despair, Withering Presence"
+     "Em grupos: Contagion e depois Essence Drain no mesmo inimigo",
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -49353,12 +49130,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -49367,7 +49138,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Enfeeble, Despair, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -49471,12 +49243,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -49485,7 +49251,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Enfeeble, Despair, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -49617,7 +49384,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Enfeeble, Despair, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble e Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -50374,6 +50142,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -51000,7 +50769,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Despair, Enfeeble, Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Despair e Enfeeble no inimigo forte e repita quando acabar. O jogo só aceita uma maldição por alvo, a não ser que a sua árvore ou um item aumente esse limite. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -52076,17 +51849,6 @@
       "dps": 99
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Hourglass",
-       "Swift Affliction I",
-       "Withering Touch"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 172
-     },
-     {
       "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
@@ -52095,7 +51857,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [],
     "ascensao": [],
@@ -52141,17 +51903,6 @@
       "dps": 362
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Considered Casting",
-       "Hourglass",
-       "Swift Affliction I"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 369
-     },
-     {
       "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
@@ -52166,7 +51917,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -52275,25 +52027,7 @@
       "dps": 1127
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Considered Casting",
-       "Hourglass",
-       "Swift Affliction I",
-       "Withering Touch"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 1637
-     },
-     {
       "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
-      "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
@@ -52307,7 +52041,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -52415,26 +52150,7 @@
       "dps": 3213
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Considered Casting",
-       "Derange",
-       "Hourglass",
-       "Swift Affliction I",
-       "Withering Touch"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 3224
-     },
-     {
       "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
-      "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
@@ -52448,7 +52164,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -52588,12 +52305,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -52602,7 +52313,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -52767,12 +52479,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -52781,7 +52487,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -52922,7 +52629,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair e Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -53540,6 +53248,7 @@
      "ehp": 135421
     }
    ],
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -54155,7 +53864,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Elemental Weakness, Elemental Conflux, Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Elemental Conflux, Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Elemental Weakness no inimigo forte e repita quando acabar. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -55549,16 +55262,6 @@
       ],
       "como": "Sua habilidade principal: é a que mais dá dano nesta altura, pelo cálculo. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
       "dps": 99
-     },
-     {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Unleash",
-       "Controlled Destruction"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 175
      }
     ],
     "combo": [
@@ -55647,7 +55350,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Elemental Weakness, Withering Presence"
+     "No inimigo forte, lance antes: Elemental Weakness",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -55753,7 +55457,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Elemental Weakness, Withering Presence"
+     "No inimigo forte, lance antes: Elemental Weakness",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -55879,7 +55584,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Elemental Weakness, Withering Presence"
+     "No inimigo forte, lance antes: Elemental Weakness",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -56003,7 +55709,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Elemental Weakness, Elemental Conflux, Withering Presence"
+     "No inimigo forte, lance antes: Elemental Weakness",
+     "Mantenha ligado: Elemental Conflux, Withering Presence"
     ],
     "passivas": [
      {
@@ -56129,7 +55836,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Elemental Weakness, Elemental Conflux, Withering Presence"
+     "No inimigo forte, lance antes: Elemental Weakness",
+     "Mantenha ligado: Elemental Conflux, Withering Presence"
     ],
     "passivas": [
      {
@@ -56287,7 +55995,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Elemental Weakness, Elemental Conflux, Withering Presence"
+     "No inimigo forte, lance antes: Elemental Weakness",
+     "Mantenha ligado: Elemental Conflux, Withering Presence"
     ],
     "passivas": [
      {
@@ -57083,6 +56792,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -57779,7 +57489,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Enfeeble, Rhoa Mount. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Rhoa Mount. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Enfeeble no inimigo forte e repita quando acabar. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -59107,7 +58821,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -59184,7 +58898,7 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -59287,7 +59001,7 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -59406,7 +59120,7 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -59562,7 +59276,8 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble, Rhoa Mount"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Rhoa Mount"
     ],
     "passivas": [
      {
@@ -59705,7 +59420,8 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble, Rhoa Mount"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Rhoa Mount"
     ],
     "passivas": [
      {
@@ -59867,7 +59583,8 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble, Rhoa Mount"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Rhoa Mount"
     ],
     "passivas": [
      {
@@ -60681,6 +60398,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -61399,7 +61117,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Ravenous Swarm, Enfeeble, Magma Barrier. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Ravenous Swarm, Magma Barrier. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Enfeeble no inimigo forte e repita quando acabar. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -62610,15 +62332,6 @@
       "dps": 108
      },
      {
-      "gema": "Wild Protector",
-      "papel": "Alternativa",
-      "suportes": [
-       "Rapid Attacks I"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Não é gema: vem de um nó da ascensão Spirit Walker. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 103
-     },
-     {
       "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
@@ -62627,7 +62340,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -62716,7 +62429,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -62820,7 +62534,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -62921,7 +62636,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm, Magma Barrier"
     ],
     "passivas": [
      {
@@ -63108,7 +62824,8 @@
     ],
     "combo": [
      "Whirling Slash no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm, Magma Barrier"
     ],
     "passivas": [
      {
@@ -63240,7 +62957,8 @@
     ],
     "combo": [
      "Whirling Slash no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm, Magma Barrier"
     ],
     "passivas": [
      {
@@ -63384,7 +63102,8 @@
     ],
     "combo": [
      "Whirling Slash no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm, Magma Barrier"
     ],
     "passivas": [
      {
@@ -64445,6 +64164,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -65100,7 +64820,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Enfeeble, Magma Barrier, Ravenous Swarm. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Magma Barrier, Ravenous Swarm. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Enfeeble no inimigo forte e repita quando acabar. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -66377,7 +66101,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -66460,7 +66184,8 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Magma Barrier"
     ],
     "passivas": [
      {
@@ -66569,7 +66294,8 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble, Magma Barrier"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Magma Barrier"
     ],
     "passivas": [
      {
@@ -66720,7 +66446,8 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble, Magma Barrier, Ravenous Swarm"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Magma Barrier, Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -66866,7 +66593,8 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble, Magma Barrier, Ravenous Swarm"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Magma Barrier, Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -67015,7 +66743,8 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble, Magma Barrier, Ravenous Swarm"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Magma Barrier, Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -67164,7 +66893,8 @@
     ],
     "combo": [
      "Rapid Assault no alvo principal",
-     "Mantenha ligado: Enfeeble, Magma Barrier, Ravenous Swarm"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Magma Barrier, Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -68021,6 +67751,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -68547,7 +68278,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Ravenous Swarm, Enfeeble. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Ravenous Swarm. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Enfeeble no inimigo forte e repita quando acabar. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -69923,7 +69658,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [],
     "ascensao": [],
@@ -69997,7 +69732,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -70136,7 +69872,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -70225,17 +69962,6 @@
       "dps": 3941
      },
      {
-      "gema": "Supercharged Slam",
-      "papel": "Alternativa",
-      "suportes": [
-       "Heavy Swing",
-       "Brutality II",
-       "Heightened Accuracy I"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Segure o botão para canalizar. Golpe no chão: acerte em área à sua frente. Corpo a corpo: fique perto do alvo. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 5497
-     },
-     {
       "gema": "Ravenous Swarm",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -70250,7 +69976,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -70405,7 +70132,8 @@
     ],
     "combo": [
      "Supercharged Slam no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -70519,7 +70247,8 @@
     ],
     "combo": [
      "Rolling Slam no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -70697,7 +70426,8 @@
     ],
     "combo": [
      "Rolling Slam no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -71747,6 +71477,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -72202,7 +71933,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Ravenous Swarm, Enfeeble. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Ravenous Swarm. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Enfeeble no inimigo forte e repita quando acabar. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -73548,7 +73283,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [],
     "ascensao": [],
@@ -73618,7 +73353,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -73759,7 +73495,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -73894,7 +73631,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -74035,7 +73773,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -74178,7 +73917,8 @@
     ],
     "combo": [
      "Sunder no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -74332,7 +74072,8 @@
     ],
     "combo": [
      "Sunder no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -74964,6 +74705,7 @@
      "ehp": 124724
     }
    ],
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -75614,7 +75356,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Elemental Weakness, Withering Presence, Elemental Conflux. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Withering Presence, Elemental Conflux. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Elemental Weakness no inimigo forte e repita quando acabar. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -76864,17 +76610,6 @@
       ],
       "como": "Sua habilidade principal: é a que mais dá dano nesta altura, pelo cálculo. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
       "dps": 100
-     },
-     {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Hourglass",
-       "Swift Affliction I",
-       "Withering Touch"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 172
      }
     ],
     "combo": [
@@ -76953,7 +76688,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Elemental Weakness, Withering Presence"
+     "No inimigo forte, lance antes: Elemental Weakness",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -77055,7 +76791,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Elemental Weakness, Withering Presence"
+     "No inimigo forte, lance antes: Elemental Weakness",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -77161,7 +76898,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Elemental Weakness, Withering Presence"
+     "No inimigo forte, lance antes: Elemental Weakness",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -77280,16 +77018,6 @@
       "dps": 18700
      },
      {
-      "gema": "Flameblast",
-      "papel": "Alternativa",
-      "suportes": [
-       "Considered Casting",
-       "Fire Exposure"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Segure o botão para canalizar. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 30698
-     },
-     {
       "gema": "Elemental Weakness",
       "papel": "Maldição",
       "suportes": [],
@@ -77310,7 +77038,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Elemental Weakness, Withering Presence, Elemental Conflux"
+     "No inimigo forte, lance antes: Elemental Weakness",
+     "Mantenha ligado: Withering Presence, Elemental Conflux"
     ],
     "passivas": [
      {
@@ -77445,7 +77174,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Elemental Weakness, Withering Presence, Elemental Conflux"
+     "No inimigo forte, lance antes: Elemental Weakness",
+     "Mantenha ligado: Withering Presence, Elemental Conflux"
     ],
     "passivas": [
      {
@@ -77588,7 +77318,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Elemental Weakness, Withering Presence, Elemental Conflux"
+     "No inimigo forte, lance antes: Elemental Weakness",
+     "Mantenha ligado: Withering Presence, Elemental Conflux"
     ],
     "passivas": [
      {
@@ -78325,6 +78056,7 @@
      "ehp": 122308
     }
    ],
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -78945,7 +78677,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Despair, Enfeeble, Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Despair e Enfeeble no inimigo forte e repita quando acabar. O jogo só aceita uma maldição por alvo, a não ser que a sua árvore ou um item aumente esse limite. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -79998,17 +79734,6 @@
       "dps": 109
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Hourglass",
-       "Swift Affliction I",
-       "Withering Touch"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 172
-     },
-     {
       "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
@@ -80017,7 +79742,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [],
     "ascensao": [],
@@ -80077,7 +79802,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -80191,12 +79917,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -80205,7 +79925,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -80330,25 +80051,7 @@
       "dps": 3515
      },
      {
-      "gema": "Bonestorm",
-      "papel": "Alternativa",
-      "suportes": [
-       "Extraction",
-       "Considered Casting",
-       "Chaos Attunement",
-       "Brutality II"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Segure o botão para canalizar. Atira projéteis: dá para lutar de longe. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 3618
-     },
-     {
       "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
-      "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
@@ -80362,7 +80065,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -80501,12 +80205,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -80515,7 +80213,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -80613,12 +80312,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -80627,7 +80320,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -80770,7 +80464,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Despair e Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -81576,6 +81271,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -82251,7 +81947,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Enfeeble, Despair, Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Enfeeble e Despair no inimigo forte e repita quando acabar. O jogo só aceita uma maldição por alvo, a não ser que a sua árvore ou um item aumente esse limite. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -83509,17 +83209,6 @@
       "dps": 109
      },
      {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Hourglass",
-       "Swift Affliction I",
-       "Withering Touch"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 172
-     },
-     {
       "gema": "Enfeeble",
       "papel": "Maldição",
       "suportes": [],
@@ -83528,7 +83217,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [],
     "ascensao": [],
@@ -83588,7 +83277,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -83702,12 +83392,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -83716,7 +83400,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Despair, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -83827,12 +83512,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -83841,7 +83520,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble, Despair, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -83962,12 +83642,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -83976,7 +83650,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Enfeeble, Despair, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -84093,12 +83768,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -84107,7 +83776,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Enfeeble, Despair, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -84265,7 +83935,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Enfeeble, Despair, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble e Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -85177,6 +84848,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -85801,7 +85473,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Ravenous Swarm, Enfeeble. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Ravenous Swarm. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Enfeeble no inimigo forte e repita quando acabar. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -86906,7 +86582,7 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [
      {
@@ -86995,7 +86671,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -87102,7 +86779,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -87207,18 +86885,6 @@
       "dps": 7731
      },
      {
-      "gema": "Oil Barrage",
-      "papel": "Alternativa",
-      "suportes": [
-       "Brutality II",
-       "Chaos Attunement",
-       "Heavy Projectiles II",
-       "Heightened Accuracy I"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Segure o botão para canalizar. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 8737
-     },
-     {
       "gema": "Ravenous Swarm",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -87233,7 +86899,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -87364,16 +87031,6 @@
       "dps": 27922
      },
      {
-      "gema": "Oil Barrage",
-      "papel": "Alternativa",
-      "suportes": [
-       "Brutality II",
-       "Rapid Attacks II"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Segure o botão para canalizar. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 40146
-     },
-     {
       "gema": "Ravenous Swarm",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -87388,7 +87045,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -87513,7 +87171,8 @@
     ],
     "combo": [
      "Oil Barrage no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -87668,7 +87327,8 @@
     ],
     "combo": [
      "Oil Barrage no alvo principal",
-     "Mantenha ligado: Ravenous Swarm, Enfeeble"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Ravenous Swarm"
     ],
     "passivas": [
      {
@@ -88195,6 +87855,7 @@
      "ehp": 109843
     }
    ],
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -88812,9 +88473,7 @@
   "revisadoEm": "2026-12-24",
   "resumo": "Flameblast com cajado com duas maldições (Whispers of Doom). No nível 90 chega a 157.088 de dano por segundo contra chefe e 26.819 de vida efetiva, com itens raros comuns e os efeitos de Espírito ligados.",
   "arma": "Cajado com duas maldições (Whispers of Doom)",
-  "armaTipos": [
-   "Spear"
-  ],
+  "armaTipos": [],
   "necessidades": {},
   "arvoreSoma": {
    "pontos": 121,
@@ -88871,7 +88530,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Enfeeble, Despair, Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Withering Presence. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Enfeeble e Despair no inimigo forte e repita quando acabar. O jogo só aceita uma maldição por alvo, a não ser que a sua árvore ou um item aumente esse limite. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -89997,15 +89660,10 @@
       "dps": 172
      },
      {
-      "gema": "Explosive Spear",
+      "gema": "Contagion",
       "papel": "Limpar grupos",
-      "suportes": [
-       "Concentrated Area",
-       "Fire Attunement",
-       "Heightened Accuracy I"
-      ],
-      "como": "Use para limpar grupos de monstros. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 99
+      "suportes": [],
+      "como": "Lance Contagion num inimigo no meio do grupo e, em seguida, Essence Drain no mesmo inimigo. Quando ele morre, os dois passam para os que estão perto. Repita em quem sobrar."
      },
      {
       "gema": "Enfeeble",
@@ -90016,8 +89674,8 @@
     ],
     "combo": [
      "Essence Drain no alvo principal",
-     "Explosive Spear em grupos de monstros",
-     "Mantenha ligado: Enfeeble"
+     "Em grupos: Contagion e depois Essence Drain no mesmo inimigo",
+     "No inimigo forte, lance antes: Enfeeble"
     ],
     "passivas": [],
     "ascensao": [],
@@ -90059,15 +89717,10 @@
       "dps": 538
      },
      {
-      "gema": "Explosive Spear",
+      "gema": "Contagion",
       "papel": "Limpar grupos",
-      "suportes": [
-       "Elemental Penetration",
-       "Concentrated Area",
-       "Elemental Armament II"
-      ],
-      "como": "Use para limpar grupos de monstros. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 362
+      "suportes": [],
+      "como": "Lance Contagion num inimigo no meio do grupo e, em seguida, Essence Drain no mesmo inimigo. Quando ele morre, os dois passam para os que estão perto. Repita em quem sobrar."
      },
      {
       "gema": "Enfeeble",
@@ -90084,8 +89737,9 @@
     ],
     "combo": [
      "Essence Drain no alvo principal",
-     "Explosive Spear em grupos de monstros",
-     "Mantenha ligado: Enfeeble, Withering Presence"
+     "Em grupos: Contagion e depois Essence Drain no mesmo inimigo",
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -90182,24 +89836,13 @@
       "dps": 2076
      },
      {
-      "gema": "Living Bomb",
+      "gema": "Contagion",
       "papel": "Limpar grupos",
-      "suportes": [
-       "Extraction",
-       "Concentrated Area",
-       "Deliberation"
-      ],
-      "como": "Use para limpar grupos de monstros. O efeito dura alguns segundos: renove quando acabar. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 1966
+      "suportes": [],
+      "como": "Lance Contagion num inimigo no meio do grupo e, em seguida, Essence Drain no mesmo inimigo. Quando ele morre, os dois passam para os que estão perto. Repita em quem sobrar."
      },
      {
       "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
-      "gema": "Despair",
       "papel": "Maldição",
       "suportes": [],
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
@@ -90213,8 +89856,9 @@
     ],
     "combo": [
      "Essence Drain no alvo principal",
-     "Living Bomb em grupos de monstros",
-     "Mantenha ligado: Enfeeble, Despair, Withering Presence"
+     "Em grupos: Contagion e depois Essence Drain no mesmo inimigo",
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -90336,25 +89980,13 @@
       "dps": 6423
      },
      {
-      "gema": "Bonestorm",
+      "gema": "Contagion",
       "papel": "Limpar grupos",
-      "suportes": [
-       "Extraction",
-       "Chaos Attunement",
-       "Deliberation",
-       "Heavy Projectiles II"
-      ],
-      "como": "Use para limpar grupos de monstros. Segure o botão para canalizar. Atira projéteis: dá para lutar de longe. Alguns suportes desta habilidade já estão na principal (cada suporte só pode ser usado uma vez); preencha os soquetes livres com outro suporte que você tiver.",
-      "dps": 5596
+      "suportes": [],
+      "como": "Lance Contagion num inimigo no meio do grupo e, em seguida, Essence Drain no mesmo inimigo. Quando ele morre, os dois passam para os que estão perto. Repita em quem sobrar."
      },
      {
       "gema": "Enfeeble",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
-      "gema": "Despair",
       "papel": "Maldição",
       "suportes": [],
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
@@ -90368,8 +90000,9 @@
     ],
     "combo": [
      "Essence Drain no alvo principal",
-     "Bonestorm em grupos de monstros",
-     "Mantenha ligado: Enfeeble, Despair, Withering Presence"
+     "Em grupos: Contagion e depois Essence Drain no mesmo inimigo",
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -90485,12 +90118,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -90499,7 +90126,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Enfeeble, Despair, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -90632,12 +90260,6 @@
       "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
      },
      {
-      "gema": "Despair",
-      "papel": "Maldição",
-      "suportes": [],
-      "como": "Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado. Suba o nível dela só até onde seus atributos permitirem."
-     },
-     {
       "gema": "Withering Presence",
       "papel": "Buff de Espírito",
       "suportes": [],
@@ -90646,7 +90268,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Enfeeble, Despair, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -90828,7 +90451,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Enfeeble, Despair, Withering Presence"
+     "No inimigo forte, lance antes: Enfeeble e Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -91594,6 +91218,7 @@
      }
     ]
    },
+   "aviso": "Calculado antes da correção da Spark. Esta build não usa nenhuma gema afetada.",
    "calculadoEm": "2026-12-26"
   },
   "atributos": {
@@ -92269,7 +91894,11 @@
    "passos": [
     {
      "titulo": "Antes de lutar",
-     "texto": "Deixe ligado: Despair, Withering Presence, Elemental Conflux. São efeitos permanentes: você liga uma vez e eles ficam."
+     "texto": "Deixe ligado: Withering Presence, Elemental Conflux. São efeitos permanentes: você liga uma vez e eles ficam."
+    },
+    {
+     "titulo": "Enfraqueça o alvo",
+     "texto": "Lance Despair no inimigo forte e repita quando acabar. Em monstro comum, pode pular."
     },
     {
      "titulo": "Chegue na distância certa",
@@ -93564,17 +93193,6 @@
       ],
       "como": "Sua habilidade principal: é a que mais dá dano nesta altura, pelo cálculo. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
       "dps": 111
-     },
-     {
-      "gema": "Essence Drain",
-      "papel": "Alternativa",
-      "suportes": [
-       "Hourglass",
-       "Swift Affliction I",
-       "Withering Touch"
-      ],
-      "como": "Opção quase tão forte quanto a principal nesta altura. Use se preferir o estilo dela. Atira projéteis: dá para lutar de longe. O efeito dura alguns segundos: renove quando acabar.",
-      "dps": 185
      }
     ],
     "combo": [
@@ -93757,7 +93375,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Despair, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -93886,7 +93505,8 @@
     ],
     "combo": [
      "Explosive Spear no alvo principal",
-     "Mantenha ligado: Despair, Withering Presence"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence"
     ],
     "passivas": [
      {
@@ -94023,7 +93643,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Withering Presence, Elemental Conflux"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence, Elemental Conflux"
     ],
     "passivas": [
      {
@@ -94164,7 +93785,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Withering Presence, Elemental Conflux"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence, Elemental Conflux"
     ],
     "passivas": [
      {
@@ -94309,7 +93931,8 @@
     ],
     "combo": [
      "Flameblast no alvo principal",
-     "Mantenha ligado: Despair, Withering Presence, Elemental Conflux"
+     "No inimigo forte, lance antes: Despair",
+     "Mantenha ligado: Withering Presence, Elemental Conflux"
     ],
     "passivas": [
      {

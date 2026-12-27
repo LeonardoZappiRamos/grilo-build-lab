@@ -24,6 +24,12 @@ const elemento = tags => ['Lightning', 'Cold', 'Fire', 'Chaos'].find(e => (tags 
 const temTag = (tags, t) => (tags || '').split(',').map(s => s.trim()).includes(t);
 const pct = ganho => Math.round((Math.exp(ganho) - 1) * 1000) / 10;
 
+// Quem espalha o dano que a habilidade principal deixa no alvo, tirado do texto do jogo: "se o inimigo morrer afetado por X, ele espalha outros danos de caos ao longo do tempo".
+// Só vale se a principal causa esse dano (mesma etiqueta) e o deixa no alvo.
+const espalhador = (G, principal, nivel) => { if (!principal || !G[principal.gema] || !/over time|Debuff/i.test(G[principal.gema].descricao || '')) return null;
+  for (const [nome, g] of Object.entries(G)) { const m = /dies while affected[^.]*spreads[^.]*other (\w+) damage over time/i.exec(g.descricao || ''); if (m && !/suporte/i.test(g.tipo || '') && nome !== principal.gema && temTag(principal.tags, m[1]) && (g.nivelLiberado || 1) <= nivel) return nome; } return null; };
+const MAIS_MALDICAO = id => ((A.nos[id] || {}).s || []).some(s => /apply an additional Curse/i.test(s));
+
 const ORIGEM = (() => { const t = {}; const g = (() => { const a = path.join(__dirname, 'gemas-pob.json'); return fs.existsSync(a) ? JSON.parse(fs.readFileSync(a, 'utf8')) : {}; })();
   for (const x of (Array.isArray(g) ? g : (g.gemas || Object.values(g)))) if (x && !x.suporte && (x.origemBase || x.origemAscensao)) t[x.nome] = x; return t; })();
 
@@ -369,11 +375,13 @@ function montar(res, G) {
     let hs = fz.habilidades || [];
     if (ultima) hs = [{ gema: v.gema, suportes: v.suportes, dps: v.dps, tags: v.tags, arma: v.arma, nivelGema: 20 }].concat(hs.filter(h => h.gema !== v.gema));
     else if (!fz.por) { const k = hs.findIndex(h => h.gema === v.gema); if (k > 0 && hs[k].dps >= 0.9 * hs[0].dps) hs = [hs[k]].concat(hs.filter((_, j) => j !== k)); }
-    const principal = hs[0];
+    const principal = hs[0], minhaArma = h => !h.arma || !principal.arma || h.arma === principal.arma; // habilidade de outra arma não serve para quem está com esta na mão
     const habilidades = [];
     if (principal) habilidades.push({ gema: principal.gema, papel: 'Dano principal', suportes: principal.suportes, como: comoUsar(principal.gema, principal.tags, 'principal'), dps: Math.round(principal.dps) });
-    const area = !temTag(principal && principal.tags, 'AoE') && hs.find(h => h !== principal && temTag(h.tags, 'AoE'));
-    if (area) habilidades.push({ gema: area.gema, papel: 'Limpar grupos', suportes: area.suportes, como: comoUsar(area.gema, area.tags, 'area'), dps: Math.round(area.dps) });
+    const area = !temTag(principal && principal.tags, 'AoE') && hs.find(h => h !== principal && minhaArma(h) && temTag(h.tags, 'AoE'));
+    const espalha = espalhador(G, principal, fz.niveis[1]);
+    if (espalha) habilidades.push({ gema: espalha, papel: 'Limpar grupos', suportes: [], como: `Lance ${espalha} num inimigo no meio do grupo e, em seguida, ${principal.gema} no mesmo inimigo. Quando ele morre, os dois passam para os que estão perto. Repita em quem sobrar.` });
+    else if (area) habilidades.push({ gema: area.gema, papel: 'Limpar grupos', suportes: area.suportes, como: comoUsar(area.gema, area.tags, 'area'), dps: Math.round(area.dps) });
     else if (ultima && !mainArea && areaMesma) habilidades.push({ gema: areaMesma.gema, papel: 'Limpar grupos', suportes: areaMesma.suportes, como: comoUsar(areaMesma.gema, areaMesma.tags, 'area'), dps: Math.round(areaMesma.dps) });
     if (ciclo && principal && principal.gema === v.gema) {
       const j = ciclo.enquanto, plural = ciclo.recurso !== 'glory' && ciclo.recurso !== 'combo';
@@ -385,7 +393,7 @@ function montar(res, G) {
       if (abre(G[j.gema]) <= fz.niveis[1]) habilidades.splice(1, 0, { gema: j.gema, papel: (reforco ? 'Maior parte do dano, e junta ' : 'Para juntar ') + (plural ? 'cargas' : ciclo.nome), suportes: (Array.isArray(j.suportes) ? j.suportes : []).filter(x => (abre(G[x]) > 1 ? abre(G[x]) : (G[x] && G[x].nivelItem) || 1) <= fz.niveis[1]), como: comoUsar(j.gema, j.tags, 'area').replace('Use para limpar grupos de monstros.', `Use enquanto junta ${plural ? 'as cargas' : ciclo.nome}: é com ela que você passa a maior parte da luta.`), dps: ultima ? Math.round(j.dps) : undefined });
       for (const f of fontes) if (!f.espirito && (f.nivel || 1) <= fz.niveis[1]) habilidades.push({ gema: f.nome, papel: 'Dá cargas', suportes: [], como: `Dá carga ${f.quando}.` });
     }
-    const segunda = !(ciclo && principal && principal.gema === v.gema) && hs.find(h => h !== principal && h !== area && h.gema !== (habilidades[1] && habilidades[1].gema));
+    const segunda = !(ciclo && principal && principal.gema === v.gema) && hs.find(h => h !== principal && minhaArma(h) && h !== area && h.gema !== (habilidades[1] && habilidades[1].gema));
     if (segunda && principal && segunda.dps >= 0.9 * principal.dps) habilidades.push({ gema: segunda.gema, papel: 'Alternativa', suportes: segunda.suportes, como: comoUsar(segunda.gema, segunda.tags, 'alternativa'), dps: Math.round(segunda.dps) });
     // A habilidade da build ainda não abriu no nível 1? Diz com qual começar.
     if (i === 0 && principal && habilidades.every(h => abre(G[h.gema]) > 1)) {
@@ -397,6 +405,9 @@ function montar(res, G) {
     let esp = espiritoNoNivel(fz.niveis[1]), usado = 0;
     const buffsFase = [];
     for (const b of buffs) if (b.nivel <= fz.niveis[1] && usado + b.espirito <= esp) { usado += b.espirito; buffsFase.push(b); }
+    // Uma maldição por alvo, a não ser que a árvore desta fase aumente o limite. A lista já vem da que mais rende para a que menos rende.
+    const pegos = v.ordem.flatMap((p, k) => acum[k] <= fz.pontos ? p.caminho.map(String) : []).concat((v.ascensao || []).map(String)), limite = 1 + pegos.filter(MAIS_MALDICAO).length; let mald = 0;
+    for (let k = 0; k < buffsFase.length; k++) if (L.MALDICOES.has(buffsFase[k].gema) && ++mald > limite) buffsFase.splice(k--, 1);
     // Nível da gema: o que entrou na conta na última fase; antes disso, até onde os atributos da pessoa deixarem.
     const ateOnde = b => !b.nivelGema ? '' : ultima ? (b.nivelGema < 20 ? ` Deixe esta gema no nível ${b.nivelGema}: é o máximo que os atributos desta build permitem, e o cálculo já usou esse nível.` : '') : ' Suba o nível dela só até onde seus atributos permitirem.';
     for (const b of buffsFase) habilidades.push(L.MALDICOES.has(b.gema) ? { gema: b.gema, papel: 'Maldição', suportes: [], como: 'Lance no chefe no começo da luta e de novo quando ela acabar. O dano com ela só vale enquanto o inimigo está amaldiçoado.' + ateOnde(b) } : { gema: b.gema, papel: 'Buff de Espírito', suportes: [],
@@ -446,8 +457,10 @@ function montar(res, G) {
     if (opcao) dicas.unshift(`Em Path Seeker, escolha a opção "${opcao}". Parte desta árvore começa no início dessa classe.`);
     if (ciclo && principal && principal.gema === v.gema) combo.push(`${ciclo.enquanto.gema} até juntar ${ciclo.recurso === 'glory' || ciclo.recurso === 'combo' ? ciclo.nome : 'as cargas'}`, ciclo.dura > 0 ? `${v.gema} para deixar o efeito ligado, e continue com ${ciclo.enquanto.gema}` : `${v.gema} para descarregar, e recomece`);
     else if (principal) combo.push(`${principal.gema} no alvo principal`);
-    if (habilidades[1] && habilidades[1].papel === 'Limpar grupos') combo.push(`${habilidades[1].gema} em grupos de monstros`);
-    if (buffsFase.length) combo.push(`Mantenha ligado: ${buffsFase.map(b => b.gema).join(', ')}`);
+    if (habilidades[1] && habilidades[1].papel === 'Limpar grupos') combo.push(espalhador(G, principal, fz.niveis[1]) === habilidades[1].gema ? `Em grupos: ${habilidades[1].gema} e depois ${principal.gema} no mesmo inimigo` : `${habilidades[1].gema} em grupos de monstros`);
+    const amaldicoa = buffsFase.filter(b => L.MALDICOES.has(b.gema)), liga = buffsFase.filter(b => !L.MALDICOES.has(b.gema));
+    if (amaldicoa.length) combo.push(`No inimigo forte, lance antes: ${amaldicoa.map(b => b.gema).join(' e ')}`);
+    if (liga.length) combo.push(`Mantenha ligado: ${liga.map(b => b.gema).join(', ')}`);
     return {
       id: 'f' + (i + 1), nome: fz.nome, niveis: fz.niveis,
       objetivo: principal ? `Subir até o nível ${fz.niveis[1]} com ${principal.gema} (${fmt(principal.dps)} de dano por segundo no cálculo, com itens comuns deste nível).` : `Subir até o nível ${fz.niveis[1]}.`,

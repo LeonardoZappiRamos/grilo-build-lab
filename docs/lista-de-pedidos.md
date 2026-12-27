@@ -136,6 +136,7 @@ Conferido em 22 de dezembro de 2026, relendo as mensagens desde 18 de dezembro. 
 - Duas maldições com limite de uma: a que não faz nada é avisada. Teste: `testar-parceiras.js`.
 - Dano de Impale só conta quando a build tem quem extraia o Impale. Teste: `testar-parceiras.js`.
 - A pessoa pode dizer qual habilidade mata na build dela. Isso vale mais que a conta. Teste: `testar-parceiras.js`.
+- "Como jogar" não manda usar habilidade de outra arma, não chama maldição de efeito permanente e respeita o limite de maldições. Quem espalha o dano da principal ao matar (texto do jogo) entra como a habilidade de grupo. Teste: `testar-como-jogar.js`.
 
 ## Regra de entrega
 
