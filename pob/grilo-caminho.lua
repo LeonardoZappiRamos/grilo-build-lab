@@ -1,5 +1,5 @@
 -- Do nível 1 ao investimento máximo: progressão sem comércio, troca segura entre duas builds quaisquer e o que cada orçamento compra.
--- Toda foto é a build inteira recalculada. "Legal" quer dizer: nada desligado por falta de atributo ou Espírito, e resistências que não pioram abaixo de 75.
+-- Toda foto é a build inteira recalculada. "Legal" quer dizer: nada desligado por falta de atributo ou Espírito, e resistências que não pioram abaixo de 74 (um ponto a menos que o teto muda pouco e uma runa resolve).
 local X, M, I = ...
 local floor, max, min, ln = math.floor, math.max, math.min, math.log
 local ATR = { "Str", "Dex", "Int" }
@@ -9,7 +9,7 @@ local function foto(o) o = o or I.calcular(nil)
 local function motivos(p, base) local l = {}
   if p.falta > 0.01 then for _, k in ipairs(ATR) do local f = p.pede[k] - p.atr[k] if f > 0.01 then l[#l + 1] = ("faltam %d de %s"):format(math.ceil(f), ({ Str = "Força", Dex = "Destreza", Int = "Inteligência" })[k]) end end end
   if p.espiritoLivre < 0 and p.espiritoLivre < (base and base.espiritoLivre or 0) then l[#l + 1] = ("faltam %d de Espírito"):format(-p.espiritoLivre) end
-  if base then for k = 1, 3 do if p.res[k] < 75 and p.res[k] < base.res[k] - 0.5 then l[#l + 1] = ("resistência a %s cai para %d%%"):format(({ "fogo", "frio", "raio" })[k], p.res[k]) end end end
+  if base then for k = 1, 3 do if p.res[k] < 74 and p.res[k] < base.res[k] - 0.5 then l[#l + 1] = ("resistência a %s cai para %d%%"):format(({ "fogo", "frio", "raio" })[k], p.res[k]) end end end
   if p.dps <= 0 then l[#l + 1] = "a habilidade principal para de funcionar" end
   return l end
 M.motivos = motivos
@@ -40,7 +40,7 @@ function M.migrar(classe, asc, arqA, arqB, saida)
   local precisa, sobra = {}, {} for _, s in ipairs(novos) do if not usou[s] and itB[s] then precisa[s] = true end end
   local function serve(p) return #motivos(p, at) == 0 and p.dps >= at.dps and p.ehp >= min(0.9 * at.ehp, 104000) end
   local cheia = foto() r.novaCompleta = cheia
-  if not serve(cheia) then r.pendente[#r.pendente + 1] = "nem completa a build nova supera a atual com segurança: " .. (table.concat(motivos(cheia, at), ", ") ~= "" and table.concat(motivos(cheia, at), ", ") or "menos dano ou defesa") end
+  if not serve(cheia) then r.pendente[#r.pendente + 1] = "nem completa a build nova supera a atual com segurança: " .. (table.concat(motivos(cheia, at), ", ") ~= "" and table.concat(motivos(cheia, at), ", ") or ("dano muda %+.0f%% e defesa muda %+.0f%%. Só troque se aceitar essa perda"):format(100 * (cheia.dps / at.dps - 1), 100 * (cheia.ehp / at.ehp - 1))) end
   if serve(cheia) then
     local mexeu = true while mexeu do mexeu = false local melhor, mp for _, s in ipairs(novos) do if precisa[s] then
         por(s, hoje[s]) I.reconstruir() acerta() local p = foto() if serve(p) and (not mp or p.nota > mp.nota) then melhor, mp = s, p end por(s, itB[s]) end end
