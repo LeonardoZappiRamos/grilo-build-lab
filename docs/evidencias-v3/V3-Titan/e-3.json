@@ -1,0 +1,342 @@
+{
+  "feitas":[{
+      "arma":"spear",
+      "contas":6174,
+      "entrou":["melhor ataque","melhor com spear","melhor com Cast on Block","melhor com Cast on Critical","melhor com Cast on Elemental Ailment","melhor com Elemental Invocation","melhor com Fire Spell on Hit","melhor com Thundergod's Wrath"],
+      "etapas":[{
+          "frente":12,
+          "seguem":8,
+          "testadas":1027
+        },{
+          "frente":19,
+          "seguem":8,
+          "testadas":2574
+        },{
+          "frente":26,
+          "seguem":8,
+          "testadas":1621
+        },{
+          "frente":32,
+          "seguem":8,
+          "testadas":695
+        }],
+      "gema":"Spear of Solaris",
+      "id":"Metadata/Items/Gems/SkillGemSpearOfSolaris",
+      "melhores":[{
+          "conferido":269906.65525898,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.86619775941823,
+              "sozinha":1.0975481791019
+            },{
+              "peca":"Loreweave",
+              "semEla":0.84332524168099,
+              "sozinha":1.2311276437836
+            },{
+              "peca":"Ming's Heart",
+              "semEla":0.93985706976814,
+              "sozinha":1.1324980047874
+            },{
+              "peca":"Cast on Block + Frost Bomb",
+              "semEla":0.91613000503597,
+              "sozinha":1.1720535984426
+            },{
+              "peca":"Xoph's Pyre",
+              "semEla":0.87299985938317,
+              "sozinha":1.1631019846007
+            }],
+          "disparada":"Frost Bomb",
+          "disparo":223.99889971779,
+          "ehp":7225.1155405766,
+          "energia":10.929776,
+          "gatilho":"Cast on Block",
+          "itens":["Atsak's Sight","Loreweave","Ming's Heart"],
+          "linhagem":"Xoph's Pyre",
+          "nos":[],
+          "passos":[{
+              "peca":"Cast on Block + Frost Bomb",
+              "tipo":"partida"
+            },{
+              "antes":162702,
+              "depois":177355,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":178072,
+              "depois":214523,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":214682,
+              "depois":252988,
+              "peca":"Xoph's Pyre",
+              "tipo":"linhagem"
+            },{
+              "antes":253539,
+              "depois":269763,
+              "peca":"Ming's Heart",
+              "tipo":"item"
+            }],
+          "porSegundo":0.092609523809524,
+          "porque":"maior dano",
+          "rajada":283670.35737624,
+          "sustenta":0.95097597204019,
+          "total":269763.69384486
+        },{
+          "conferido":262328.99802138,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.88101414695935,
+              "sozinha":1.0975481791019
+            },{
+              "peca":"Loreweave",
+              "semEla":0.83036045007132,
+              "sozinha":1.2311276437836
+            },{
+              "encadeada":true,
+              "peca":"Soul Tether",
+              "semEla":0.96649366535605,
+              "sozinha":1
+            },{
+              "peca":"Cast on Block + Frost Bomb",
+              "semEla":0.89510412067381,
+              "sozinha":1.1720535984426
+            },{
+              "peca":"Xoph's Pyre",
+              "semEla":0.81836962313939,
+              "sozinha":1.1631019846007
+            }],
+          "disparada":"Frost Bomb",
+          "disparo":137.18085310305,
+          "ehp":10908.87558468,
+          "energia":10.55717,
+          "gatilho":"Cast on Block",
+          "itens":["Atsak's Sight","Loreweave","Soul Tether"],
+          "linhagem":"Xoph's Pyre",
+          "nos":[],
+          "passos":[{
+              "peca":"Cast on Block + Frost Bomb",
+              "tipo":"partida"
+            },{
+              "antes":162702,
+              "depois":177355,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":178072,
+              "depois":214523,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":214682,
+              "depois":252988,
+              "peca":"Xoph's Pyre",
+              "tipo":"linhagem"
+            },{
+              "antes":253539,
+              "depois":262328,
+              "peca":"Soul Tether",
+              "tipo":"item"
+            }],
+          "porSegundo":0.089452380952381,
+          "porque":"maior dano",
+          "rajada":262328.99802138,
+          "sustenta":1,
+          "total":262328.99802138
+        },{
+          "conferido":262328.99802138,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.88101414695935,
+              "sozinha":1.0975481791019
+            },{
+              "peca":"Loreweave",
+              "semEla":0.83036045007132,
+              "sozinha":1.2311276437836
+            },{
+              "encadeada":true,
+              "peca":"Shavronne's Satchel",
+              "semEla":0.96649366535605,
+              "sozinha":1
+            },{
+              "peca":"Cast on Block + Frost Bomb",
+              "semEla":0.89510412067381,
+              "sozinha":1.1720535984426
+            },{
+              "peca":"Xoph's Pyre",
+              "semEla":0.81836962313939,
+              "sozinha":1.1631019846007
+            }],
+          "disparada":"Frost Bomb",
+          "disparo":137.18085310305,
+          "ehp":10717.688979474,
+          "energia":10.55717,
+          "gatilho":"Cast on Block",
+          "itens":["Atsak's Sight","Loreweave","Shavronne's Satchel"],
+          "linhagem":"Xoph's Pyre",
+          "nos":[],
+          "passos":[{
+              "peca":"Cast on Block + Frost Bomb",
+              "tipo":"partida"
+            },{
+              "antes":162702,
+              "depois":177355,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":178072,
+              "depois":214523,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":214682,
+              "depois":252988,
+              "peca":"Xoph's Pyre",
+              "tipo":"linhagem"
+            },{
+              "antes":253539,
+              "depois":262328,
+              "peca":"Shavronne's Satchel",
+              "tipo":"item"
+            }],
+          "porSegundo":0.089452380952381,
+          "porque":"maior dano",
+          "rajada":262328.99802138,
+          "sustenta":1,
+          "total":262328.99802138
+        },{
+          "conferido":262306.03109122,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.89219889628065,
+              "sozinha":1.0975481791019
+            },{
+              "peca":"Loreweave",
+              "semEla":0.84091744189423,
+              "sozinha":1.2311276437836
+            },{
+              "peca":"Nocturne",
+              "semEla":0.96657828938249,
+              "sozinha":1.0100468383266
+            },{
+              "peca":"Cast on Block + Frost Bomb",
+              "semEla":0.89518249399118,
+              "sozinha":1.1720535984426
+            },{
+              "peca":"Xoph's Pyre",
+              "semEla":0.81835371998931,
+              "sozinha":1.1631019846007
+            }],
+          "disparada":"Frost Bomb",
+          "disparo":114.21392294552,
+          "ehp":6899.1929383047,
+          "energia":8.78968,
+          "gatilho":"Cast on Block",
+          "itens":["Atsak's Sight","Loreweave","Nocturne"],
+          "linhagem":"Xoph's Pyre",
+          "nos":[],
+          "passos":[{
+              "peca":"Cast on Block + Frost Bomb",
+              "tipo":"partida"
+            },{
+              "antes":162702,
+              "depois":177355,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":178072,
+              "depois":214523,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":214682,
+              "depois":252988,
+              "peca":"Xoph's Pyre",
+              "tipo":"linhagem"
+            },{
+              "antes":253539,
+              "depois":262306,
+              "peca":"Nocturne",
+              "tipo":"item"
+            }],
+          "porSegundo":0.07447619047619,
+          "rajada":262306.03109122,
+          "sustenta":1,
+          "total":262306.03109122
+        },{
+          "conferido":245015.28415196,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.9007109523016,
+              "sozinha":1.0975481791019
+            },{
+              "peca":"Loreweave",
+              "semEla":0.84892479231873,
+              "sozinha":1.2311276437836
+            },{
+              "peca":"Price of Freedom",
+              "semEla":1.0347897916018,
+              "sozinha":0.934
+            },{
+              "peca":"Cast on Block + Frost Bomb",
+              "semEla":0.89510412067381,
+              "sozinha":1.1720535984426
+            },{
+              "peca":"Xoph's Pyre",
+              "semEla":0.81836962313939,
+              "sozinha":1.1631019846007
+            }],
+          "disparada":"Frost Bomb",
+          "disparo":137.18085310305,
+          "ehp":11959.201739449,
+          "energia":10.55717,
+          "gatilho":"Cast on Block",
+          "itens":["Atsak's Sight","Loreweave"],
+          "linhagem":"Xoph's Pyre",
+          "nos":[{
+              "dist":11,
+              "id":9908,
+              "nome":"Price of Freedom"
+            }],
+          "passos":[{
+              "peca":"Cast on Block + Frost Bomb",
+              "tipo":"partida"
+            },{
+              "antes":162702,
+              "depois":177355,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":178072,
+              "depois":214523,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":214682,
+              "depois":252988,
+              "peca":"Xoph's Pyre",
+              "tipo":"linhagem"
+            },{
+              "antes":253539,
+              "depois":245015,
+              "peca":"Price of Freedom",
+              "tipo":"ponto"
+            }],
+          "porSegundo":0.089452380952381,
+          "rajada":262328.99802138,
+          "sustenta":1,
+          "total":245015.28415196
+        }],
+      "segundos":412,
+      "sozinha":{
+        "disparo":0,
+        "ehp":14928.172889007,
+        "energia":0,
+        "rajada":138817.99304276,
+        "sustenta":1,
+        "total":138817.99304276
+      },
+      "suportes":["Elemental Penetration","Concentrated Area","Fire Attunement"],
+      "tipo":"Attack"
+    }]
+}

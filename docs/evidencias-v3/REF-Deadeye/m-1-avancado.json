@@ -1,0 +1,615 @@
+{
+  "arvoreRefeita":true,
+  "ascensaoNos":[3987,39723,61461,5817,46854,42416,12033,30],
+  "atributos":{
+    "Dex":4,
+    "Int":20,
+    "Str":7
+  },
+  "comuns":{
+    "dps":599185.90236026,
+    "habilidade":599185.90236026,
+    "porAcerto":242547.74344992,
+    "velocidade":1.6647,
+    "vidaDoMonstro":32956
+  },
+  "efeitos":[{
+      "espirito":60,
+      "gema":"Elemental Conflux",
+      "nivelGema":18
+    },{
+      "espirito":0,
+      "gema":"Enfeeble",
+      "nivelGema":18
+    },{
+      "espirito":30,
+      "gema":"Magma Barrier",
+      "nivelGema":10
+    }],
+  "fases":[{
+      "critico":8.3,
+      "disparo":0,
+      "dps":103683.02726492,
+      "ehp":63355.026886401,
+      "escudo":0,
+      "espirito":100,
+      "espiritoLivre":100,
+      "falta":0,
+      "fase":"árvore",
+      "gelo":3.0815927170865,
+      "habilidade":104685.1197001,
+      "mana":502,
+      "manaCusto":79,
+      "manaPorSegundo":117.08748,
+      "manaRecupera":26.9,
+      "nota":20.443481280245,
+      "queima":10.689505988584,
+      "rajada":104685.1197001,
+      "res":[75,75,75,75],
+      "segundos":154,
+      "sustenta":0.99042755610307,
+      "velocidade":1.48212,
+      "vida":3223
+    },{
+      "critico":17.6,
+      "disparo":0,
+      "dps":220849.88996012,
+      "ehp":110402.91073561,
+      "escudo":0,
+      "espirito":100,
+      "espiritoLivre":100,
+      "falta":0,
+      "fase":"itens de topo",
+      "gelo":6.3653062446058,
+      "habilidade":220849.88996012,
+      "mana":515,
+      "manaCusto":79,
+      "manaPorSegundo":117.08748,
+      "manaRecupera":27.6,
+      "nota":21.625154247969,
+      "queima":26.026581590163,
+      "rajada":220849.88996012,
+      "res":[75,50,75,0],
+      "segundos":220,
+      "sustenta":1,
+      "velocidade":1.48212,
+      "vida":1919
+    },{
+      "choque":34.058590073349,
+      "critico":17.6,
+      "disparo":0,
+      "dps":512135.79991284,
+      "ehp":97947.173017431,
+      "escudo":0,
+      "espirito":100,
+      "espiritoLivre":100,
+      "falta":0,
+      "fase":"árvore refeita com os itens",
+      "gelo":5.1380388432472,
+      "habilidade":512135.79991284,
+      "mana":819,
+      "manaCusto":75,
+      "manaPorSegundo":124.047,
+      "manaRecupera":32.8,
+      "nota":22.373576140577,
+      "queima":100,
+      "rajada":512135.79991284,
+      "res":[75,75,75,27],
+      "segundos":446,
+      "sustenta":1,
+      "velocidade":1.65396,
+      "vida":1887
+    },{
+      "choque":39.711178996676,
+      "critico":17.6,
+      "disparo":0,
+      "dps":609295.03439365,
+      "ehp":126142.39168297,
+      "escudo":0,
+      "espirito":100,
+      "espiritoLivre":10,
+      "falta":0,
+      "fase":"com efeitos e maldições",
+      "gelo":6.1143158983483,
+      "habilidade":609295.03439365,
+      "mana":809,
+      "manaCusto":75,
+      "manaPorSegundo":124.8525,
+      "manaRecupera":32.4,
+      "nota":22.633845817495,
+      "queima":100,
+      "rajada":609295.03439365,
+      "res":[75,75,75,27],
+      "segundos":467,
+      "sustenta":1,
+      "velocidade":1.6647,
+      "vida":1887
+    }],
+  "final":{
+    "choque":39.711178996676,
+    "critico":17.6,
+    "disparo":0,
+    "dps":609295.03439365,
+    "ehp":126142.39168297,
+    "escudo":0,
+    "espirito":100,
+    "espiritoLivre":10,
+    "falta":0,
+    "fase":"com efeitos e maldições",
+    "gelo":6.1143158983483,
+    "habilidade":609295.03439365,
+    "mana":809,
+    "manaCusto":75,
+    "manaPorSegundo":124.8525,
+    "manaRecupera":32.4,
+    "nota":22.633845817495,
+    "queima":100,
+    "rajada":609295.03439365,
+    "res":[75,75,75,27],
+    "segundos":467,
+    "sustenta":1,
+    "velocidade":1.6647,
+    "vida":1887
+  },
+  "invest":"avancado",
+  "isolado":[],
+  "itens":[{
+      "base":"Grand Spear",
+      "linhas":["179% increased Physical Damage","Adds 39 to 66 Physical Damage","Adds 101 to 154 Fire Damage","28% increased Attack Speed","+4 to Level of all Projectile Skills","66% increased Critical Hit Chance"],
+      "raw":"Rarity: RARE\nGrilo Topo Weapon 1\nGrand Spear\nItem Level: 82\nQuality: 20\nImplicits: 0\n179% increased Physical Damage\nAdds 39 to 66 Physical Damage\nAdds 101 to 154 Fire Damage\n28% increased Attack Speed\n+4 to Level of all Projectile Skills\n66% increased Critical Hit Chance",
+      "slot":"Weapon 1",
+      "tipo":"Spear"
+    },{
+      "base":"Desert Buckler",
+      "linhas":["+45% to Cold Resistance","+45% to Lightning Resistance","+45% to Fire Resistance","30% increased Block chance","+199 to maximum Life","+261 to Evasion Rating"],
+      "raw":"Rarity: RARE\nGrilo Topo Weapon 2\nDesert Buckler\nItem Level: 82\nQuality: 20\nImplicits: 0\n+45% to Cold Resistance\n+45% to Lightning Resistance\n+45% to Fire Resistance\n30% increased Block chance\n+199 to maximum Life\n+261 to Evasion Rating",
+      "slot":"Weapon 2",
+      "sub":"Evasion",
+      "tipo":"Shield"
+    },{
+      "base":"Bloodstone Amulet",
+      "busca":[{
+          "id":"explicit.stat_1509533589",
+          "linha":"Enemies take 18% increased Damage for each Elemental Ailment type among\nyour Ailments on them",
+          "min":18
+        },{
+          "id":"explicit.stat_3141070085",
+          "linha":"23% increased Elemental Damage",
+          "min":23
+        }],
+      "linhas":["+40 to maximum Life","+15% to all Elemental Resistances","30% increased Elemental Damage","30% reduced Duration of Ignite, Shock and Chill on Enemies","Enemies take 20% increased Damage for each Elemental Ailment type among\nyour Ailments on them"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nYoke of Suffering\nBloodstone Amulet\nLeague: Dawn of the Hunt\nVariant: Pre 0.2.1\nVariant: Current\nSelected Variant: 2\nLevelReq: 18\nImplicits: 1\n{tags:life}{range:1}+(30-40) to maximum Life\n{tags:fire,cold,lightning}{range:1}+(10-15)% to all Elemental Resistances\n{tags:fire,cold,lightning}{range:1}(15-30)% increased Elemental Damage\n{tags:fire,cold,lightning}{variant:1}{range:1}(20-30)% reduced Duration of Ignite, Shock and Chill on Enemies\n{tags:fire,cold,lightning}{variant:2}{range:0}(30-40)% reduced Duration of Ignite, Shock and Chill on Enemies\n{variant:1}{range:1}Enemies take (5-10)% increased Damage for each Elemental Ailment type among\n{variant:1}your Ailments on them\n{variant:2}{range:1}Enemies take (15-20)% increased Damage for each Elemental Ailment type among\n{variant:2}your Ailments on them",
+      "slot":"Amulet",
+      "tipo":"Amulet",
+      "unico":"Yoke of Suffering"
+    },{
+      "base":"Plate Gauntlets",
+      "busca":[{
+          "id":"explicit.stat_3261801346",
+          "linha":"+25 to Dexterity",
+          "min":25
+        },{
+          "id":"explicit.stat_210067635",
+          "linha":"8% increased Attack Speed",
+          "min":8
+        },{
+          "id":"explicit.stat_4080418644",
+          "linha":"+25 to Strength",
+          "min":25
+        }],
+      "linhas":["100% increased Armour and Evasion","100% of Fire damage Converted to Lightning damage","10% increased Attack Speed","+30 to Strength","+30 to Dexterity","+50% to Lightning Resistance"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nValako's Vice\nPlate Gauntlets\nArmour: 154\nEvasion: 139\nLeague: Dawn of the Hunt\nBase Variant: Regular Base\nBase Variant: Runeforged\nBase Variant: Runemastered\nSelected Base Variant: 1\n{base:2}Runeforged Plate Gauntlets\n{base:1}Plate Gauntlets\n{base:3}Runemastered Plate Gauntlets\nQuality: 20\nLevelReq: 45\nImplicits: 0\n{range:1}(50-100)% increased Armour and Evasion\n100% of Fire damage Converted to Lightning damage\n{range:1}(5-10)% increased Attack Speed\n{range:1}+(20-30) to Strength\n{range:1}+(20-30) to Dexterity\n{range:1}+(30-50)% to Lightning Resistance",
+      "slot":"Gloves",
+      "sub":"Armour/Evasion",
+      "tipo":"Gloves",
+      "unico":"Valako's Vice"
+    },{
+      "base":"Abyssal Signet",
+      "busca":[{
+          "id":"explicit.stat_458438597",
+          "linha":"12% of Damage is taken from Mana before Life",
+          "min":12,
+          "versao":true,
+          "vezes":1
+        },{
+          "id":"explicit.stat_3963171183",
+          "linha":"Targets affected by Abyssal Wasting you inflict are Blinded",
+          "versao":true,
+          "vezes":1
+        },{
+          "id":"explicit.stat_2668499289",
+          "linha":"Targets affected by Abyssal Wasting you inflict are Debilitated",
+          "versao":true,
+          "vezes":1
+        },{
+          "id":"explicit.stat_3979226081",
+          "linha":"Abyssal Wasting also applies -13% to Cold Resistance",
+          "max":-13,
+          "versao":true,
+          "vezes":1
+        }],
+      "linhas":["Inflict Abyssal Wasting on Hit","14% of Damage is taken from Mana before Life","Targets affected by Abyssal Wasting you inflict are Blinded","Targets affected by Abyssal Wasting you inflict are Debilitated","Abyssal Wasting also applies -15% to Cold Resistance"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nGrip of Kulemak\nAbyssal Signet\nLeague: Rise of the Abyssal\nVariant: Amanamu Abyssal Wasting Doubled Power\nVariant: Amanamu Abyssal Wasting Hinders\nVariant: Amanamu Abyssal Wasting Increased Effect\nVariant: Amanamu Abyssal Wasting Infinite Duration\nVariant: Amanamu Abyssal Wasting Onslaught Chance\nVariant: Amanamu Abyssal Wasting Prevents Crits\nVariant: Amanamu Abyssal Wasting Rage\nVariant: Amanamu Abyssal Wasting Reduces Fire Res\nVariant: Amanamu Armour Applies To Elemental Damage\nVariant: Amanamu Damage As Extra Fire\nVariant: Amanamu Faster Cursed Activation\nVariant: Amanamu Flat Spirit If At Least 200 Strength\nVariant: Amanamu Hybrid Armour And Armour Elemental\nVariant: Amanamu Hybrid Slow And Slow On Self\nVariant: Amanamu Hybrid Strength Percent Gain As Fire\nVariant: Amanamu Ignite Magnitude\nVariant: Amanamu Increased Armour Percent\nVariant: Amanamu Increased Curse Area Of Effect\nVariant: Amanamu Increased Debuff Slow Magnitude\nVariant: Amanamu Increased Spirit Percent\nVariant: Amanamu Increased Strength Percent\nVariant: Amanamu Max Endurance Charges\nVariant: Amanamu Reduced Incoming Critical Bonus\nVariant: Amanamu Reduced Incoming Debuff Slow Potency\nVariant: Amanamu Reduced Movement Penalty\nVariant: Amanamu Skill Effect Duration\nVariant: Amanamu Spirit Efficiency\nVariant: Amanamu Thorns From Consuming Endurance\nVariant: Amanamu You And Ally Chaos Resistance\nVariant: Amanamu You And Ally Cooldown Presence\nVariant: Kurgal Abyssal Wasting Accuracy Rating Plus Percent\nVariant: Kurgal Abyssal Wasting Debilitates\nVariant: Kurgal Abyssal Wasting Instant Mana Leech Percent\nVariant: Kurgal Abyssal Wasting Phys Explode\nVariant: Kurgal Abyssal Wasting Prevents Ele Ailments\nVariant: Kurgal Abyssal Wasting Reduces Cold Res\nVariant: Kurgal Abyssal Wasting Revive Chance\nVariant: Kurgal Abyssal Wasting Volatility\nVariant: Kurgal Abyssal Wasting Wither Chance\nVariant: Kurgal Chill Magnitude\nVariant: Kurgal Critical Strike Chance Percent\nVariant: Kurgal Damage As Extra Cold\nVariant: Kurgal Damage Taken From Mana Before Life\nVariant: Kurgal Enemies Dying In Presence Recover Mana\nVariant: Kurgal Faster Start Of Energy Shield Recharge\nVariant: Kurgal Flat Spirit If At Least 200 Intelligence\nVariant: Kurgal Gain Arcane Surge On Minion Death\nVariant: Kurgal Hybrid Cast Speed And Arcane Surge On Minion Death\nVariant: Kurgal Hybrid Energy Shield And Delay\nVariant: Kurgal Hybrid Intelligence Percent Gain As Cold\nVariant: Kurgal Hybrid Mana Percent Taken Before Life\nVariant: Kurgal Increased Energy Shield Percent\nVariant: Kurgal Increased Intelligence Percent\nVariant: Kurgal Increased Spell Area Of Effect\nVariant: Kurgal Mana Regen While Surrounded\nVariant: Kurgal Maximum Mana Percent\nVariant: Kurgal Maximum Power Charges\nVariant: Kurgal Meta Skills Generate Increased Energy\nVariant: Kurgal Percent Cast Speed Per Spirit\nVariant: Kurgal Skill Cost Efficiency From Consuming Power\nVariant: Kurgal Triggered Skills Deal Increased Damage\nVariant: Kurgal You And Ally Cast Speed\nVariant: Ulaman Abyssal Wasting Ailment Chance Plus Percent\nVariant: Ulaman Abyssal Wasting Blinds\nVariant: Ulaman Abyssal Wasting Grants Flask Charges\nVariant: Ulaman Abyssal Wasting Immobilisation Buildup\nVariant: Ulaman Abyssal Wasting Instant Life Leech Percent\nVariant: Ulaman Abyssal Wasting Reduces Lightning Res\nVariant: Ulaman Additional Projectile Chance While Forking\nVariant: Ulaman Critical Damage Bonus\nVariant: Ulaman Damage As Extra Lightning\nVariant: Ulaman Enemies Dying In Presence Recover Life\nVariant: Ulaman Evasion Applies To Deflect Rating\nVariant: Ulaman Flat Spirit If At Least 200 Dexterity\nVariant: Ulaman Gain Onslaught Surge On Minion Death\nVariant: Ulaman Hybrid Attack Speed And Onslaught On Minion Death\nVariant: Ulaman Hybrid Chain Terrain And Fork\nVariant: Ulaman Hybrid Dexterity And Gain As Lightning\nVariant: Ulaman Hybrid Evasion And Deflection\nVariant: Ulaman Hybrid Life Recover Life On Death\nVariant: Ulaman Increased Attack Area Of Effect\nVariant: Ulaman Increased Dexterity Percent\nVariant: Ulaman Increased Evasion Percent\nVariant: Ulaman Life Leech Amount From Consuming Frenzy\nVariant: Ulaman Life Regen While Surrounded\nVariant: Ulaman Maximum Frenzy Charges\nVariant: Ulaman Maximum Life Percent\nVariant: Ulaman Percent Attack Speed Per Spirit\nVariant: Ulaman Projectile Chance To Chain Terrain\nVariant: Ulaman Shock Magnitude\nVariant: Ulaman You And Ally Accuracy Rating Percent\nVariant: Ulaman You And Ally Increased Attack Speed\nSelected Variant: 64\nHas Alt Variant: true\nSelected Alt Variant: 36\nHas Alt Variant Two: true\nSelected Alt Variant Two: 43\nHas Alt Variant Three: true\nSelected Alt Variant Three: 32\nLevelReq: 0\nImplicits: 1\nInflict Abyssal Wasting on Hit\n{variant:10}{range:1}Gain (8-12)% of Damage as Extra Fire Damage\n{variant:15}{range:1}Gain (8-12)% of Damage as Extra Fire Damage\n{variant:71}{range:1}Gain (8-12)% of Damage as Extra Lightning Damage\n{variant:78}{range:1}Gain (8-12)% of Damage as Extra Lightning Damage\n{variant:42}{range:1}Gain (8-12)% of Damage as Extra Cold Damage\n{variant:50}{range:1}Gain (8-12)% of Damage as Extra Cold Damage\n{variant:13}{range:1}(30-40)% increased Armour\n{variant:17}{range:1}(30-40)% increased Armour\n{variant:79}{range:1}(30-40)% increased Evasion Rating\n{variant:83}{range:1}(30-40)% increased Evasion Rating\n{variant:49}{range:1}(30-40)% increased maximum Energy Shield\n{variant:52}{range:1}(30-40)% increased maximum Energy Shield\n{variant:80}{range:1}(5-10)% increased maximum Life\n{variant:87}{range:1}(5-10)% increased maximum Life\n{variant:51}{range:1}(5-10)% increased maximum Mana\n{variant:56}{range:1}(5-10)% increased maximum Mana\n{variant:41}{range:1}(25-40)% increased Critical Hit Chance\n{variant:70}{range:1}(15-25)% increased Critical Damage Bonus\n{variant:15}{range:1}(4-6)% increased Strength\n{variant:21}{range:1}(4-6)% increased Strength\n{variant:78}{range:1}(4-6)% increased Dexterity\n{variant:82}{range:1}(4-6)% increased Dexterity\n{variant:50}{range:1}(4-6)% increased Intelligence\n{variant:53}{range:1}(4-6)% increased Intelligence\n{variant:23}{range:1}Hits against you have (20-30)% reduced Critical Damage Bonus\n{variant:9}{range:1}+(20-30)% of Armour also applies to Elemental Damage\n{variant:13}{range:1}+(20-30)% of Armour also applies to Elemental Damage\n{variant:73}{range:1}Gain Deflection Rating equal to (10-20)% of Evasion Rating\n{variant:79}{range:1}Gain Deflection Rating equal to (10-20)% of Evasion Rating\n{variant:45}{range:1}(15-25)% faster start of Energy Shield Recharge\n{variant:49}{range:1}(15-25)% faster start of Energy Shield Recharge\n{variant:16}{range:1}(30-40)% increased Ignite Magnitude\n{variant:31}{range:1}(30-40)% increased Accuracy Rating\n{variant:20}{range:1}(6-10)% increased Spirit\n{variant:22}+1 to Maximum Endurance Charges\n{variant:86}+1 to Maximum Frenzy Charges\n{variant:57}+1 to Maximum Power Charges\n{variant:26}{range:1}(10-16)% increased Skill Effect Duration\n{variant:18}{range:1}(15-25)% increased Area of Effect of Curses\n{variant:43}{range:1}(10-14)% of Damage is taken from Mana before Life\n{variant:51}{range:1}(10-14)% of Damage is taken from Mana before Life\n{variant:64}Targets affected by Abyssal Wasting you inflict are Blinded\n{variant:32}Targets affected by Abyssal Wasting you inflict are Debilitated\n{variant:2}Targets affected by Abyssal Wasting you inflict are Hindered\n{variant:35}Abyssal Wasting you inflict also prevents targets from inflicting Elemental Ailments\n{variant:6}Abyssal Wasting you inflict also prevents targets from dealing Critical Hits\n{variant:36}{range:0}Abyssal Wasting also applies -(15-10)% to Cold Resistance\n{variant:3}{range:1}(60-100)% increased Magnitude of Abyssal Wasting you inflict\n{variant:8}{range:1}Abyssal Wasting also applies -(15-10)% to Fire Resistance\n{variant:4}Abyssal Wasting you inflict has Infinite Duration\n{variant:67}{range:1}(20-30)% of Life Leeched from targets affected by Abyssal Wasting is Instant\n{variant:33}{range:1}(20-30)% of Mana Leeched from targets affected by Abyssal Wasting is Instant\n{variant:68}{range:1}Abyssal Wasting also applies -(15-10)% to Lightning Resistance\n{variant:63}{range:1}(40-50)% increased chance to inflict Ailments against Enemies affected by Abyssal Wasting\n{variant:81}{range:1}(12-18)% increased Area of Effect for Attacks\n{variant:88}1% increased Attack Speed per 20 Spirit\n{variant:14}Debuffs you inflict have (12-20)% increased Slow Magnitude\n{variant:19}Debuffs you inflict have (12-20)% increased Slow Magnitude\n{variant:14}{range:1}(10-20)% reduced Slowing Potency of Debuffs on You\n{variant:24}{range:1}(10-20)% reduced Slowing Potency of Debuffs on You\n{variant:27}{range:1}(6-10)% increased Spirit Reservation Efficiency\n{variant:59}2% increased Cast Speed per 20 Spirit\n{variant:69}{range:1}Projectiles have (40-50)% chance for an additional Projectile when Forking\n{variant:77}{range:1}Projectiles have (40-50)% chance for an additional Projectile when Forking\n{variant:39}{range:1}(5-10)% chance to inflict Withered with Hits against targets affected by Abyssal Wasting\n{variant:40}{range:1}(30-40)% increased Magnitude of Chill you inflict\n{variant:11}{range:1}(10-20)% faster Curse Activation\n{variant:34}Abyssal Wasting you inflict also gives targets 10% chance to explode on death, dealing a tenth of their life as Physical Damage\n{variant:1}Targets affected by Abyssal Wasting in your Presence have double Power\n{variant:65}Enemies you kill while they are affected by Abyssal Wasting\n{variant:65} grant 100% increased Flask Charges\n{variant:7}Gain 1 Rage when you kill an enemy affected by Abyssal Wasting\n{variant:38}Gain 1 Volatility when you kill an enemy affected by Abyssal Wasting\n{variant:5}{range:1}(10-20)% chance to gain Onslaught for 3 seconds when you kill an\n{variant:5} enemy affected by Abyssal Wasting\n{variant:37} enemy affected by Abyssal Wasting\n{variant:37}10% chance to revive one of your Persistent Minions when you kill an\n{variant:58}{range:1}Meta Skills gain (10-16)% increased Energy\n{variant:47}Gain Arcane Surge when a Minion Dies\n{variant:48}Gain Arcane Surge when a Minion Dies\n{variant:75}Gain Onslaught for 4 seconds when a Minion Dies\n{variant:76}Gain Onslaught for 4 seconds when a Minion Dies\n{variant:66}{range:1}(30-40)% increased Immobilisation buildup against targets affected by Abyssal Wasting\n{variant:84}{range:1}(20-30)% increased amount of Life Leeched if you've consumed a Frenzy Charge Recently\n{variant:85}{range:1}(30-40)% increased Life Regeneration rate while Surrounded\n{variant:55}{range:1}(40-60)% increased Mana Regeneration Rate while Surrounded\n{variant:25}{range:1}(5-8)% reduced Movement Speed Penalty from using Skills while moving\n{variant:77}{range:1}Projectiles have (15-20)% chance to Chain an additional time from terrain\n{variant:89}{range:1}Projectiles have (10-16)% chance to Chain an additional time from terrain\n{variant:72}Recover (2-3)% of your maximum Life when an Enemy dies in your Presence\n{variant:80}Recover (2-3)% of your maximum Life when an Enemy dies in your Presence\n{variant:44}Recover (3-5)% of your maximum Mana when an Enemy dies in your Presence\n{variant:90}{range:1}(30-40)% increased Magnitude of Shock you inflict\n{variant:60}{range:1}(10-20)% increased Cost Efficiency of Skills if you've consumed a Power Charge Recently\n{variant:54}{range:1}Spell Skills have (12-18)% increased Area of Effect\n{variant:74}{range:1}+(20-25) to Spirit while you have at least 200 Dexterity\n{variant:46}{range:1}+(20-25) to Spirit while you have at least 200 Intelligence\n{variant:12}{range:1}+(20-25) to Spirit while you have at least 200 Strength\n{variant:28}{range:1}(80-100)% increased Thorns damage if you've consumed an Endurance Charge Recently\n{variant:61}{range:1}Triggered Spells deal (25-40)% increased Spell Damage\n{variant:91}{range:1}You and Allies in your Presence have (20-28)% increased Accuracy Rating\n{variant:76}{range:1}You and Allies in your Presence have (7-12)% increased Attack Speed\n{variant:92}{range:1}You and Allies in your Presence have (7-12)% increased Attack Speed\n{variant:48}{range:1}You and Allies in your Presence have (11-16)% increased Cast Speed\n{variant:62}{range:1}You and Allies in your Presence have (11-16)% increased Cast Speed\n{variant:29}{range:1}You and Allies in your Presence have +(17-23)% to Chaos Resistance\n{variant:30}{range:1}You and Allies in your Presence have (10-14)% increased Cooldown Recovery Rate",
+      "slot":"Ring 1",
+      "tipo":"Ring",
+      "unico":"Grip of Kulemak"
+    },{
+      "base":"Ring",
+      "linhas":["+33 to Dexterity","+16% to all Elemental Resistances","Adds 29 to 45 Fire damage to Attacks","+139 to maximum Life","Adds 4 to 71 Lightning damage to Attacks","+33 to Intelligence"],
+      "raw":"Rarity: RARE\nGrilo Topo Ring 2\nRing\nItem Level: 82\nQuality: 20\nImplicits: 0\n+33 to Dexterity\n+16% to all Elemental Resistances\nAdds 29 to 45 Fire damage to Attacks\n+139 to maximum Life\nAdds 4 to 71 Lightning damage to Attacks\n+33 to Intelligence",
+      "slot":"Ring 2",
+      "tipo":"Ring"
+    },{
+      "base":"Utility Belt",
+      "busca":[{
+          "id":"explicit.stat_264262054|3",
+          "linha":"Legacy of Bismuth",
+          "versao":true,
+          "vezes":2
+        },{
+          "id":"explicit.stat_264262054|4",
+          "linha":"Legacy of Diamond",
+          "versao":true,
+          "vezes":1
+        },{
+          "id":"explicit.stat_264262054|7",
+          "linha":"Legacy of Jade",
+          "versao":true,
+          "vezes":1
+        },{
+          "id":"explicit.stat_3874491706",
+          "linha":"All Mage's Legacies have 38% increased effect per duplicate Mage's Legacy you have",
+          "min":38
+        }],
+      "linhas":["Has 3 Charm Slot","20% of Flask Recovery applied Instantly","All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have","Legacy of Bismuth","Legacy of Diamond","Legacy of Jade"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nMageblood\nUtility Belt\nCharm Slots: 3\nLeague: Runes of Aldur\nVariant: Legacy of Amethyst\nVariant: Legacy of Basalt\nVariant: Legacy of Bismuth\nVariant: Legacy of Diamond\nVariant: Legacy of Gold\nVariant: Legacy of Granite\nVariant: Legacy of Jade\nVariant: Legacy of Quicksilver\nVariant: Legacy of Ruby\nVariant: Legacy of Sapphire\nVariant: Legacy of Silver\nVariant: Legacy of Stibnite\nVariant: Legacy of Sulphur\nVariant: Legacy of Topaz\nSelected Variant: 7\nHas Alt Variant: true\nSelected Alt Variant: 3\nHas Alt Variant Two: true\nSelected Alt Variant Two: 3\nHas Alt Variant Three: true\nSelected Alt Variant Three: 4\nAllow Duplicate Variants: true\nLevelReq: 55\nImplicits: 2\n{range:1}Has (1-3) Charm Slot\n20% of Flask Recovery applied Instantly\n{range:1}All Mage's Legacies have (25-50)% increased effect per duplicate Mage's Legacy you have\n{variant:1}Legacy of Amethyst\n{variant:2}Legacy of Basalt\n{variant:3}Legacy of Bismuth\n{variant:4}Legacy of Diamond\n{variant:5}Legacy of Gold\n{variant:6}Legacy of Granite\n{variant:7}Legacy of Jade\n{variant:8}Legacy of Quicksilver\n{variant:9}Legacy of Ruby\n{variant:10}Legacy of Sapphire\n{variant:11}Legacy of Silver\n{variant:12}Legacy of Stibnite\n{variant:13}Legacy of Sulphur\n{variant:14}Legacy of Topaz",
+      "slot":"Belt",
+      "tipo":"Belt",
+      "unico":"Mageblood"
+    },{
+      "base":"Drakeskin Boots",
+      "linhas":["Gain Deflection Rating equal to 23% of Evasion Rating","+45% to Fire Resistance","100% increased Evasion Rating","+176 to Evasion Rating","+159 to maximum Life","+27% to Chaos Resistance"],
+      "raw":"Rarity: RARE\nGrilo Topo Boots\nDrakeskin Boots\nItem Level: 82\nQuality: 20\nImplicits: 0\nGain Deflection Rating equal to 23% of Evasion Rating\n+45% to Fire Resistance\n100% increased Evasion Rating\n+176 to Evasion Rating\n+159 to maximum Life\n+27% to Chaos Resistance",
+      "slot":"Boots",
+      "sub":"Evasion",
+      "tipo":"Boots"
+    },{
+      "base":"Velvet Cap",
+      "busca":[],
+      "linhas":["70% increased Evasion Rating","Gain 1% of Cold damage as Extra Fire damage per 1% Chill Magnitude on enemy","+100 to maximum Mana","+30% to Fire Resistance","+30% to Cold Resistance"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nHeatshiver\nVelvet Cap\nEvasion: 506\nLeague: Dawn of the Hunt\nBase Variant: Regular Base\nBase Variant: Runeforged\nBase Variant: Runemastered\nSelected Base Variant: 1\n{base:3}Runemastered Velvet Cap\n{base:1}Velvet Cap\n{base:2}Runeforged Velvet Cap\nQuality: 20\nLevelReq: 54\nImplicits: 0\n{range:1}(50-70)% increased Evasion Rating\nGain 1% of Cold damage as Extra Fire damage per 1% Chill Magnitude on enemy\n{range:1}+(60-100) to maximum Mana\n{range:1}+(20-30)% to Fire Resistance\n{range:1}+(20-30)% to Cold Resistance",
+      "slot":"Helmet",
+      "sub":"Evasion",
+      "tipo":"Helmet",
+      "unico":"Heatshiver"
+    },{
+      "base":"Adorned Coat",
+      "busca":[{
+          "id":"explicit.stat_3261801346",
+          "linha":"+35 to Dexterity",
+          "min":35
+        },{
+          "id":"explicit.stat_2505884597",
+          "linha":"Gain 15% of Damage as Extra Cold Damage",
+          "min":15
+        },{
+          "id":"explicit.stat_124859000",
+          "linha":"125% increased Evasion Rating",
+          "min":125
+        }],
+      "linhas":["You are Immune to Bleeding","150% increased Evasion Rating","Gain 20% of Damage as Extra Cold Damage","+40 to Dexterity","25% increased Freeze Duration on Enemies","Evasion Rating is doubled if you have not been Hit Recently"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nHyrri's Ire\nAdorned Coat\nEvasion: 1353\nLeague: Dawn of the Hunt\nBase Variant: Regular Base\nBase Variant: Runeforged\nBase Variant: Runemastered\nSelected Base Variant: 1\nVariant: Pre 0.4.0\nVariant: Pre 0.5.0\nVariant: Current\nSelected Variant: 3\n{base:3}Runemastered Adorned Coat\n{base:1}Adorned Coat\n{base:2}Runeforged Adorned Coat\nQuality: 20\nLevelReq: 73\nImplicits: 2\n{base:1,2}You are Immune to Bleeding\n{tags:ailment}{base:3}{range:1}(30-40)% increased Elemental Ailment Threshold\n{variant:1}{range:1}(100-130)% increased Evasion Rating\n{variant:2}{range:1}(200-250)% increased Evasion Rating\n{variant:3}{range:1}(100-150)% increased Evasion Rating\n{variant:1}{range:1}Adds (13-20) to (21-31) Cold damage to Attacks\n{variant:2}{range:1}Gain (15-25)% of Damage as Extra Cold Damage\n{variant:3}{range:1}Gain (10-20)% of Damage as Extra Cold Damage\n{range:1}+(30-40) to Dexterity\n{variant:1}25% increased Chill Duration on Enemies\n{variant:2,3}25% increased Freeze Duration on Enemies\nEvasion Rating is doubled if you have not been Hit Recently",
+      "slot":"Body Armour",
+      "sub":"Evasion",
+      "tipo":"Body Armour",
+      "unico":"Hyrri's Ire"
+    }],
+  "joias":{
+    "raras":{
+      "cor":"Emerald",
+      "ganho":0.28216851216211,
+      "linhas":["15% increased Evasion Rating","15% increased Damage with Hits against Rare and Unique Enemies","15% increased Critical Damage Bonus"]
+    },
+    "raw":"Rarity: RARE\nGrilo Topo\nEmerald\nItem Level: 82\nImplicits: 0\n15% increased Evasion Rating\n15% increased Damage with Hits against Rare and Unique Enemies\n15% increased Critical Damage Bonus",
+    "unicas":[],
+    "unicasNoJogo":[{
+        "nome":"Against the Darkness",
+        "solta":false
+      },{
+        "nome":"Controlled Metamorphosis",
+        "solta":true
+      },{
+        "nome":"Flesh Crucible",
+        "solta":false
+      },{
+        "nome":"From Nothing",
+        "solta":true
+      },{
+        "nome":"Grand Spectrum",
+        "solta":false
+      },{
+        "nome":"Grand Spectrum",
+        "solta":false
+      },{
+        "nome":"Grand Spectrum",
+        "solta":false
+      },{
+        "nome":"Heart of the Well",
+        "solta":false
+      },{
+        "nome":"Heroic Tragedy",
+        "solta":false
+      },{
+        "nome":"Megalomaniac",
+        "solta":false
+      },{
+        "nome":"Prism of Belief",
+        "solta":false
+      },{
+        "nome":"Split Personality",
+        "solta":false
+      },{
+        "nome":"The Adorned",
+        "solta":false
+      },{
+        "nome":"Undying Hate",
+        "solta":false
+      },{
+        "nome":"Voices",
+        "solta":false
+      }]
+  },
+  "joiasPostas":[{
+      "id":31683,
+      "raw":"Rarity: RARE\nGrilo Joia 31683\nEmerald\nItem Level: 82\nImplicits: 0\n15% increased Evasion Rating\n15% increased Damage with Hits against Rare and Unique Enemies\n15% increased Critical Damage Bonus"
+    },{
+      "id":36044,
+      "raw":"Rarity: RARE\nGrilo Joia 36044\nEmerald\nItem Level: 82\nImplicits: 0\n15% increased Evasion Rating\n15% increased Damage with Hits against Rare and Unique Enemies\n15% increased Critical Damage Bonus"
+    },{
+      "id":46882,
+      "raw":"Rarity: RARE\nGrilo Joia 46882\nEmerald\nItem Level: 82\nImplicits: 0\n15% increased Evasion Rating\n15% increased Damage with Hits against Rare and Unique Enemies\n15% increased Critical Damage Bonus"
+    }],
+  "nosQueNaoCouberam":[],
+  "ordem":[{
+      "alvo":50437,
+      "caminho":[13828,49691,31409,50437],
+      "ganho":0.1146385903496,
+      "nome":"Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":17854,
+      "caminho":[35987,48401,61312,21280,28050,63888,35901,62464,17854],
+      "ganho":0.032995523305582,
+      "nome":"Escape Velocity",
+      "tipo":"Notable"
+    },{
+      "alvo":336,
+      "caminho":[55275,12890,42118,2408,35696,12253,32183,4806,336],
+      "ganho":0.031337908826479,
+      "nome":"Storm Swell",
+      "tipo":"Notable"
+    },{
+      "alvo":4709,
+      "caminho":[64064,15301,4709],
+      "ganho":0.029655093697038,
+      "nome":"Near Sighted",
+      "tipo":"Notable"
+    },{
+      "alvo":5802,
+      "caminho":[27500,11825,47374,18049,5802],
+      "ganho":0.053028865023541,
+      "nome":"Stand and Deliver",
+      "tipo":"Notable"
+    },{
+      "alvo":53150,
+      "caminho":[41017,45012,64462,53150],
+      "ganho":0.057010762329813,
+      "nome":"Honed Blade",
+      "tipo":"Notable"
+    },{
+      "alvo":31683,
+      "caminho":[41096,25700,32155,12611,31683],
+      "ganho":0.047003513246939,
+      "nome":"Jewel Socket",
+      "tipo":"Socket"
+    },{
+      "alvo":60,
+      "caminho":[1801,60],
+      "ganho":0.060902299022968,
+      "nome":"Blind Effect",
+      "tipo":"Normal"
+    },{
+      "alvo":31433,
+      "caminho":[42794,31433],
+      "ganho":0.039378794787693,
+      "nome":"Catalysis",
+      "tipo":"Notable"
+    },{
+      "alvo":38459,
+      "caminho":[60505,65009,61373,5988,38459],
+      "ganho":0.034955344962682,
+      "nome":"Disorientation",
+      "tipo":"Notable"
+    },{
+      "alvo":30695,
+      "caminho":[19808,30695],
+      "ganho":0.032363616861849,
+      "nome":"Vile Wounds",
+      "tipo":"Notable"
+    },{
+      "alvo":17955,
+      "caminho":[21495,43044,7526,61976,18923,46402,37220,17955],
+      "ganho":0.019710533679304,
+      "nome":"Careful Consideration",
+      "tipo":"Notable"
+    },{
+      "alvo":9736,
+      "caminho":[17118,38814,39298,21274,1019,45037,9736],
+      "ganho":0.014889341201592,
+      "nome":"Insulated Treads",
+      "tipo":"Notable"
+    },{
+      "alvo":29530,
+      "caminho":[24922,34201,20952,38463,23162,29530],
+      "ganho":0.041023084915596,
+      "nome":"Solaris' Wrath",
+      "tipo":"Notable"
+    },{
+      "alvo":53835,
+      "caminho":[23209,53835],
+      "ganho":0.04453588106375,
+      "nome":"Lunaris' Despair",
+      "tipo":"Notable"
+    },{
+      "alvo":39050,
+      "caminho":[21572,6660,39050],
+      "ganho":0.026618074226312,
+      "nome":"Exploit",
+      "tipo":"Notable"
+    },{
+      "alvo":10265,
+      "caminho":[30657,24786,21225,38369,18910,10265],
+      "ganho":0.02206041756067,
+      "nome":"Javelin",
+      "tipo":"Notable"
+    },{
+      "alvo":36808,
+      "caminho":[30143,22057,36808],
+      "ganho":0.018926804907683,
+      "nome":"Spiked Shield",
+      "tipo":"Notable"
+    },{
+      "alvo":33445,
+      "caminho":[33445],
+      "ganho":0.02222343016232,
+      "nome":"Block",
+      "tipo":"Normal"
+    },{
+      "alvo":9240,
+      "caminho":[9240],
+      "ganho":0.016448982332623,
+      "nome":"Spear Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":36677,
+      "caminho":[36677],
+      "ganho":0.016192457984555,
+      "nome":"Spear Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":46882,
+      "caminho":[9227,35223,55680,61112,46882],
+      "ganho":0.015881090805976,
+      "nome":"Jewel Socket",
+      "tipo":"Socket"
+    },{
+      "alvo":13895,
+      "caminho":[13895],
+      "ganho":0.03127953903271,
+      "nome":"Precise Point",
+      "tipo":"Notable"
+    },{
+      "alvo":36044,
+      "caminho":[61318,2843,36044],
+      "ganho":0.014282844796231,
+      "nome":"Jewel Socket",
+      "tipo":"Socket"
+    },{
+      "alvo":58426,
+      "caminho":[58426],
+      "ganho":0.076367173262533,
+      "nome":"Pocket Sand",
+      "tipo":"Notable"
+    },{
+      "alvo":31172,
+      "caminho":[11504,30839,35671,31172],
+      "ganho":0.026045106665277,
+      "nome":"Falcon Technique",
+      "tipo":"Notable"
+    },{
+      "alvo":5191,
+      "caminho":[28142,46961,5191],
+      "ganho":0.023304140700232,
+      "nome":"Bond of the Wolf",
+      "tipo":"Notable"
+    },{
+      "alvo":24344,
+      "caminho":[21409,47957,47939,24344],
+      "ganho":0.019325027447393,
+      "nome":"Viridi's Will",
+      "tipo":"Notable"
+    },{
+      "alvo":3985,
+      "caminho":[30905,64140,3985],
+      "ganho":0.020341873991634,
+      "nome":"Forces of Nature",
+      "tipo":"Notable"
+    },{
+      "alvo":37244,
+      "caminho":[37244],
+      "ganho":0.017437660406937,
+      "nome":"Shield Expertise",
+      "tipo":"Notable"
+    }],
+  "ordemAsc":[{
+      "alvo":42416,
+      "caminho":[61461,42416],
+      "ganho":0.09323360744891,
+      "nome":"Point Blank",
+      "tipo":"Notable"
+    },{
+      "alvo":39723,
+      "caminho":[39723],
+      "ganho":0.055113041533112,
+      "nome":"Projectile Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":3987,
+      "caminho":[3987],
+      "ganho":0.03391404200709,
+      "nome":"Skill Speed",
+      "tipo":"Normal"
+    },{
+      "alvo":30,
+      "caminho":[30],
+      "ganho":0,
+      "nome":"Gathering Winds",
+      "tipo":"Notable"
+    },{
+      "alvo":5817,
+      "caminho":[5817],
+      "ganho":0,
+      "nome":"Mirage Deadeye",
+      "tipo":"Notable"
+    },{
+      "alvo":12033,
+      "caminho":[46854,12033],
+      "ganho":0,
+      "nome":"Endless Munitions",
+      "tipo":"Notable"
+    }],
+  "principal":[55275,2843,37244,31409,1801,35901,30905,32183,21274,64140,9736,20952,47957,47939,24344,30839,50437,13828,39050,28142,32155,46961,5802,53150,48401,38459,21572,37220,38814,5191,61318,21409,18923,24786,41096,9227,12890,4709,35696,23162,13895,46402,30143,21280,30695,28050,27500,15301,62464,35223,35671,22057,61312,4806,45012,36677,64064,11825,49691,30657,46882,41017,11504,21495,53835,21225,38369,35987,31172,3985,23209,17854,31683,61373,34201,36808,17118,17955,65009,2408,42794,45037,24922,47374,63888,29530,39298,61976,25700,38463,1019,5988,33445,18049,36044,9240,31433,43044,19808,7526,42118,18910,6660,10265,64462,60,336,61112,58426,12611,12253,55680,60505],
+  "segundos":468,
+  "spec":{
+    "arma":"spear",
+    "encadeada":[],
+    "entrou":"guia real, peças livres",
+    "familia":"ataque",
+    "gema":"Glacial Lance",
+    "id":"Metadata/Items/Gems/SkillGemGlacialLance",
+    "itens":[],
+    "nome":"Glacial Lance (spear)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[],
+    "suportes":["Elemental Penetration","Chaos Attunement","Cold Attunement"],
+    "tipo":"Attack"
+  },
+  "suportes":["Deliberation","Elemental Penetration","Efficiency I","Elemental Armament II","Heavy Projectiles II"]
+}

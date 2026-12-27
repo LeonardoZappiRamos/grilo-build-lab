@@ -1,0 +1,587 @@
+{
+  "abre":1,
+  "etapas":[{
+      "ascensaoNos":[],
+      "atr":{
+        "Dex":15,
+        "Int":11,
+        "Str":15
+      },
+      "dps":30.083788938278,
+      "ehp":152.28469509088,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Iron Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Leather Buckler",
+          "slot":"Weapon 2"
+        },{
+          "base":"Hardwood Spear",
+          "slot":"Weapon 1"
+        },{
+          "base":"Rawhide Belt",
+          "slot":"Belt"
+        },{
+          "base":"Iron Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Chain Mail",
+          "slot":"Body Armour"
+        },{
+          "base":"Fists of Stone",
+          "slot":"Gloves"
+        },{
+          "base":"Crimson Amulet",
+          "slot":"Amulet"
+        }],
+      "nivel":4,
+      "nivelGema":2,
+      "nota":5.1462772415714,
+      "passivas":[{
+          "caminho":[59915],
+          "nome":"Attack Damage",
+          "tipo":"Normal"
+        },{
+          "caminho":[2455],
+          "nome":"Attack Damage",
+          "tipo":"Normal"
+        },{
+          "caminho":[48588],
+          "nome":"Attack Damage",
+          "tipo":"Normal"
+        }],
+      "pede":{
+        "Dex":9,
+        "Int":5,
+        "Str":5
+      },
+      "pontos":3,
+      "principal":[59915,2455,48588],
+      "rajada":30.083788938278,
+      "res":[-48,-46,-46,0],
+      "suportes":["Concentrated Area","Fire Attunement"],
+      "sustenta":1,
+      "vida":163
+    },{
+      "ascensaoNos":[],
+      "atr":{
+        "Dex":20,
+        "Int":11,
+        "Str":20
+      },
+      "dps":96.143227996276,
+      "ehp":296.28224234266,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Mail Sabatons",
+          "slot":"Boots"
+        },{
+          "base":"Wooden Buckler",
+          "slot":"Weapon 2"
+        },{
+          "base":"Rawhide Belt",
+          "slot":"Belt"
+        },{
+          "base":"Ruby Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Ruby Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Amber Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Ironhead Spear",
+          "slot":"Weapon 1"
+        },{
+          "base":"Brimmed Helm",
+          "slot":"Helmet"
+        },{
+          "base":"Ringmail Gauntlets",
+          "slot":"Gloves"
+        },{
+          "base":"Chain Mail",
+          "slot":"Body Armour"
+        }],
+      "nivel":9,
+      "nivelGema":3,
+      "nota":7.4044284948566,
+      "passivas":[{
+          "caminho":[13081,44605],
+          "nome":"Guts and Glory",
+          "tipo":"Notable"
+        },{
+          "caminho":[57039,11037],
+          "nome":"Combatant",
+          "tipo":"Notable"
+        },{
+          "caminho":[59779],
+          "nome":"Armour and Evasion",
+          "tipo":"Normal"
+        }],
+      "pede":{
+        "Dex":14,
+        "Int":5,
+        "Str":7
+      },
+      "pontos":8,
+      "principal":[44605,59779,2455,59915,13081,11037,57039,48588],
+      "rajada":96.143227996276,
+      "res":[-38,-38,-38,0],
+      "suportes":["Concentrated Area","Fire Attunement"],
+      "sustenta":1,
+      "vida":292
+    },{
+      "ascensaoNos":[],
+      "atr":{
+        "Dex":28,
+        "Int":14,
+        "Str":48
+      },
+      "dps":429.7637807476,
+      "ehp":560.23887051869,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Braced Sabatons",
+          "slot":"Boots"
+        },{
+          "base":"Iron Buckler",
+          "slot":"Weapon 2"
+        },{
+          "base":"Wide Belt",
+          "slot":"Belt"
+        },{
+          "base":"Topaz Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Topaz Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Lunar Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Winged Spear",
+          "slot":"Weapon 1"
+        },{
+          "base":"Visored Helm",
+          "slot":"Helmet"
+        },{
+          "base":"Layered Gauntlets",
+          "slot":"Gloves"
+        },{
+          "base":"Vagabond Armour",
+          "slot":"Body Armour"
+        }],
+      "nivel":16,
+      "nivelGema":5,
+      "nota":9.7356652112427,
+      "passivas":[{
+          "caminho":[38779,44836,47150,56910],
+          "nome":"Untouchable",
+          "tipo":"Notable"
+        },{
+          "caminho":[59881,28556,16489,10909,33053,17726,11826],
+          "nome":"Heavy Ammunition",
+          "tipo":"Notable"
+        }],
+      "pede":{
+        "Dex":28,
+        "Int":10,
+        "Str":17
+      },
+      "pontos":19,
+      "principal":[47150,10909,59779,28556,16489,11826,17726,59881,44605,33053,2455,44836,48588,56910,57039,13081,11037,59915,38779],
+      "rajada":429.7637807476,
+      "res":[-30,-30,-30,11],
+      "suportes":["Elemental Penetration","Concentrated Area","Elemental Armament II"],
+      "sustenta":1,
+      "vida":498
+    },{
+      "ascensaoNos":[42459,635],
+      "atr":{
+        "Dex":51,
+        "Int":17,
+        "Str":56
+      },
+      "dps":1589.123815341,
+      "ehp":1002.492658519,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Braced Sabatons",
+          "slot":"Boots"
+        },{
+          "base":"Spiked Buckler",
+          "slot":"Weapon 2"
+        },{
+          "base":"Plate Belt",
+          "slot":"Belt"
+        },{
+          "base":"Emerald Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Emerald Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Stellar Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Forked Spear",
+          "slot":"Weapon 1"
+        },{
+          "base":"Cowled Helm",
+          "slot":"Helmet"
+        },{
+          "base":"Layered Gauntlets",
+          "slot":"Gloves"
+        },{
+          "base":"Cloaked Mail",
+          "slot":"Body Armour"
+        }],
+      "nivel":28,
+      "nivelGema":8,
+      "nota":11.428066091914,
+      "passivas":[{
+          "caminho":[4844,58013,50795],
+          "nome":"Careful Aim",
+          "tipo":"Notable"
+        },{
+          "caminho":[9941,38888],
+          "nome":"Unerring Impact",
+          "tipo":"Notable"
+        },{
+          "caminho":[48401,35987,29582,19104,43923,28992,22795,42781],
+          "nome":"Clean Shot",
+          "tipo":"Notable"
+        },{
+          "caminho":[13783,30695],
+          "nome":"Vile Wounds",
+          "tipo":"Notable"
+        },{
+          "caminho":[55429],
+          "nome":"Projectile Damage",
+          "tipo":"Normal"
+        }],
+      "pede":{
+        "Dex":48,
+        "Int":10,
+        "Str":25
+      },
+      "pontos":35,
+      "principal":[10909,43923,16489,55429,11826,58013,17726,44605,33053,48588,56910,57039,50795,4844,38779,47150,9941,59779,28556,22795,59881,30695,48401,44836,29582,19104,35987,38888,59915,2455,13783,13081,11037,28992,42781],
+      "rajada":1589.123815341,
+      "res":[-15,-15,-15,18],
+      "suportes":["Elemental Penetration","Concentrated Area","Elemental Armament II"],
+      "sustenta":1,
+      "vida":772
+    },{
+      "ascensaoNos":[42459,635],
+      "atr":{
+        "Dex":69,
+        "Int":20,
+        "Str":89
+      },
+      "dps":6980.8586590279,
+      "ehp":1651.0892277987,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Stacked Sabatons",
+          "slot":"Boots"
+        },{
+          "base":"Edged Buckler",
+          "slot":"Weapon 2"
+        },{
+          "base":"Mail Belt",
+          "slot":"Belt"
+        },{
+          "base":"Gold Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Gold Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Corona Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Broad Spear",
+          "slot":"Weapon 1"
+        },{
+          "base":"Shielded Helm",
+          "slot":"Helmet"
+        },{
+          "base":"Doubled Gauntlets",
+          "slot":"Gloves"
+        },{
+          "base":"Scale Mail",
+          "slot":"Body Armour"
+        }],
+      "nivel":40,
+      "nivelGema":10,
+      "nota":13.242927726816,
+      "passivas":[{
+          "caminho":[22049,60505,65009,45712,12887,14044,40709,19391],
+          "nome":"Sweeping Flame",
+          "tipo":"Notable"
+        },{
+          "caminho":[28050,63888,35901,27500,11825,47374,18049,5802],
+          "nome":"Stand and Deliver",
+          "tipo":"Notable"
+        }],
+      "pede":{
+        "Dex":65,
+        "Int":5,
+        "Str":34
+      },
+      "pontos":51,
+      "principal":[10909,40709,43923,16489,55429,11826,58013,45712,17726,18049,44605,33053,2455,28050,56910,57039,14044,50795,29582,63888,44836,47150,9941,35901,59779,27500,11825,28556,22795,47374,5802,22049,60505,65009,12887,19391,59881,42781,30695,28992,48401,13081,35987,38888,59915,38779,13783,4844,11037,48588,19104],
+      "rajada":6980.8586590279,
+      "res":[2,2,2,27],
+      "suportes":["Concentrated Area","Elemental Armament II","Fire Attunement","Deliberation"],
+      "sustenta":1,
+      "vida":1095
+    },{
+      "ascensaoNos":[42459,45394,635,30726],
+      "atr":{
+        "Dex":82,
+        "Int":23,
+        "Str":92
+      },
+      "dps":13609.483994051,
+      "ehp":2550.4804621881,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Soldiering Sabatons",
+          "slot":"Boots"
+        },{
+          "base":"Pearl Buckler",
+          "slot":"Weapon 2"
+        },{
+          "base":"Heavy Belt",
+          "slot":"Belt"
+        },{
+          "base":"Oneiric Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Oneiric Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Corona Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Coursing Spear",
+          "slot":"Weapon 1"
+        },{
+          "base":"Engraved Helm",
+          "slot":"Helmet"
+        },{
+          "base":"Ironmail Gauntlets",
+          "slot":"Gloves"
+        },{
+          "base":"Ancestral Mail",
+          "slot":"Body Armour"
+        }],
+      "nivel":50,
+      "nivelGema":12,
+      "nota":14.319477701311,
+      "passivas":[{
+          "caminho":[62464,17854],
+          "nome":"Escape Velocity",
+          "tipo":"Notable"
+        },{
+          "caminho":[26068,37389,28061,35878,50884],
+          "nome":"Primal Sundering",
+          "tipo":"Notable"
+        },{
+          "caminho":[42794,31433],
+          "nome":"Catalysis",
+          "tipo":"Notable"
+        },{
+          "caminho":[29517,32701,43877,47895,56493],
+          "nome":"Agile Succession",
+          "tipo":"Notable"
+        }],
+      "pede":{
+        "Dex":82,
+        "Int":5,
+        "Str":44
+      },
+      "pontos":65,
+      "principal":[10909,43923,19104,35901,58013,56493,12887,56910,13081,35878,26068,38779,47150,9941,62464,28556,43877,32701,59881,30695,35987,38888,13783,5802,40709,55429,11826,37389,50884,17726,17854,44605,33053,2455,65009,14044,50795,29582,44836,28061,59779,29517,31433,22795,47895,42794,11825,63888,60505,47374,27500,28050,19391,42781,28992,48401,22049,4844,48588,59915,57039,18049,11037,45712,16489],
+      "rajada":13609.483994051,
+      "res":[13,13,13,33],
+      "suportes":["Concentrated Area","Elemental Armament II","Fire Attunement","Deliberation","Rapid Attacks II"],
+      "sustenta":1,
+      "vida":1314
+    },{
+      "ascensaoNos":[42459,30726,635,45394],
+      "atr":{
+        "Dex":104,
+        "Int":25,
+        "Str":94
+      },
+      "dps":25147.618038363,
+      "ehp":3846.6484061441,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Flexile Sabatons",
+          "slot":"Boots"
+        },{
+          "base":"Ornate Buckler",
+          "slot":"Weapon 2"
+        },{
+          "base":"Utility Belt",
+          "slot":"Belt"
+        },{
+          "base":"Biostatic Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Biostatic Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Corona Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Branched Spear",
+          "slot":"Weapon 1"
+        },{
+          "base":"Cabalist Helm",
+          "slot":"Helmet"
+        },{
+          "base":"Burnished Gauntlets",
+          "slot":"Gloves"
+        },{
+          "base":"Gladiator Armour",
+          "slot":"Body Armour"
+        }],
+      "nivel":58,
+      "nivelGema":14,
+      "nota":15.434859562595,
+      "passivas":[{
+          "caminho":[21495,43044,7526,61976,18923,46402,37220,17955],
+          "nome":"Careful Consideration",
+          "tipo":"Notable"
+        },{
+          "caminho":[21572,6660,39050],
+          "nome":"Exploit",
+          "tipo":"Notable"
+        },{
+          "caminho":[28101],
+          "nome":"Fire Penetration",
+          "tipo":"Normal"
+        }],
+      "pede":{
+        "Dex":103,
+        "Int":5,
+        "Str":51
+      },
+      "pontos":77,
+      "principal":[21495,10909,43923,19104,35901,58013,56493,12887,6660,56910,13081,35878,4844,38779,48401,9941,21572,7526,62464,28556,18923,43877,32701,59881,30695,28050,27500,13783,37220,5802,40709,55429,11826,37389,50884,17726,18049,44605,33053,48588,28101,17955,65009,57039,14044,50795,29582,39050,63888,28992,61976,47374,28061,59779,46402,31433,22795,16489,45712,43044,17854,47150,38888,35987,44836,29517,47895,42794,11825,60505,59915,19391,26068,42781,11037,2455,22049],
+      "rajada":25147.618038363,
+      "res":[25,25,25,39],
+      "suportes":["Concentrated Area","Elemental Armament II","Fire Attunement","Deliberation","Close Combat II"],
+      "sustenta":1,
+      "vida":1488
+    },{
+      "ascensaoNos":[45394,27144,1276,635,30726,42459],
+      "atr":{
+        "Dex":114,
+        "Int":25,
+        "Str":94
+      },
+      "dps":35115.912278154,
+      "ehp":6375.4750218988,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Veteran Sabatons",
+          "slot":"Boots"
+        },{
+          "base":"Ornate Buckler",
+          "slot":"Weapon 2"
+        },{
+          "base":"Fine Belt",
+          "slot":"Belt"
+        },{
+          "base":"Biostatic Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Biostatic Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Corona Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Massive Spear",
+          "slot":"Weapon 1"
+        },{
+          "base":"Warded Helm",
+          "slot":"Helmet"
+        },{
+          "base":"Steelmail Gauntlets",
+          "slot":"Gloves"
+        },{
+          "base":"Dastard Armour",
+          "slot":"Body Armour"
+        }],
+      "nivel":65,
+      "nivelGema":15,
+      "nota":16.527381991771,
+      "passivas":[{
+          "caminho":[34061],
+          "nome":"Armour and Evasion",
+          "tipo":"Normal"
+        },{
+          "caminho":[17118,38814,43431,32555,9535],
+          "nome":"Brinerot Ferocity",
+          "tipo":"Notable"
+        },{
+          "caminho":[20779,50239],
+          "nome":"Mutewind Agility",
+          "tipo":"Notable"
+        },{
+          "caminho":[24963,42169,61309],
+          "nome":"Redblade Discipline",
+          "tipo":"Notable"
+        }],
+      "pede":{
+        "Dex":113,
+        "Int":5,
+        "Str":67
+      },
+      "pontos":88,
+      "principal":[21495,10909,28101,43923,50239,19104,35901,58013,56493,12887,6660,56910,13081,35878,4844,38779,47150,9941,21572,38814,7526,62464,28556,18923,43877,32701,59881,46402,28050,27500,13783,34061,37220,42169,5802,40709,24963,61309,43431,20779,55429,11826,32555,37389,16489,45712,17726,17854,44605,33053,48588,17118,17955,65009,57039,14044,50795,29582,63888,47374,28061,59779,22049,2455,31433,22795,50884,42781,26068,19391,43044,30695,60505,11825,42794,47895,29517,44836,35987,38888,18049,59915,39050,61976,48401,11037,9535,28992],
+      "rajada":35115.912278154,
+      "res":[41,41,41,43],
+      "suportes":["Concentrated Area","Elemental Armament II","Fire Attunement","Deliberation","Close Combat II"],
+      "sustenta":1,
+      "vida":1638
+    }],
+  "spec":{
+    "abre":1,
+    "arma":"spear",
+    "dps":51.941234535126,
+    "ehp":278.16778187694,
+    "gema":"Explosive Spear",
+    "id":"Metadata/Items/Gems/SkillGemExplosiveSpear",
+    "nota":6.6714236518154,
+    "suportes":[],
+    "sustenta":1,
+    "tags":"Projectile, AoE, Fire, Duration, Detonator, Repeatable",
+    "tipo":"Attack"
+  }
+}

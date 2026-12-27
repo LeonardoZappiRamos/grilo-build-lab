@@ -1,0 +1,94 @@
+{
+  "armadura":1555,
+  "asc":"Stormweaver",
+  "bloqueio":0,
+  "classe":"Sorceress",
+  "cobertura":{
+    "com":81894.055427109,
+    "dura":1.584,
+    "fica":1,
+    "parte":0.9041868,
+    "porSegundo":0.570825,
+    "sem":81894.055427109,
+    "vale":0.053395675191386,
+    "volta":81894.055427109
+  },
+  "comum":{
+    "area":10,
+    "dps":80325.555821994,
+    "porAcerto":27787.844979,
+    "velocidade":1.72,
+    "vida":32956
+  },
+  "conferido":86266.8438108,
+  "custo":0,
+  "custoVida":0,
+  "dps":86266.8438108,
+  "ehp":10888.882783634,
+  "escudo":5427,
+  "estados":[],
+  "evasao":232,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "habilidade":81894.055427109,
+  "invest":"entrada",
+  "mana":714,
+  "manaPorSegundo":52,
+  "manaPorUso":0,
+  "movimento":1.258,
+  "rajada":86266.8438108,
+  "recargaEscudo":678.4,
+  "regenVida":0,
+  "res":[25,-15,25,73],
+  "spec":{
+    "arma":"wand",
+    "disparada":"Essence Drain",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":379838.37697602,
+    "familia":"magia",
+    "gatilho":"Spellslinger",
+    "gema":"Bone Blast",
+    "id":"Metadata/Items/Gems/SkillGemBoneBlast",
+    "itens":["Doedre's Tenure","Atsak's Sight","Loreweave"],
+    "linhagem":"Uul-Netol's Embrace",
+    "naBusca":379559.01638096,
+    "nome":"Bone Blast + Spellslinger + Essence Drain (wand)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Spellslinger + Essence Drain",
+        "tipo":"partida"
+      },{
+        "antes":178641,
+        "depois":250833,
+        "peca":"Uul-Netol's Embrace",
+        "tipo":"linhagem"
+      },{
+        "antes":250833,
+        "depois":290614,
+        "peca":"Doedre's Tenure",
+        "tipo":"item"
+      },{
+        "antes":290614,
+        "depois":339402,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":339402,
+        "depois":379559,
+        "peca":"Loreweave",
+        "tipo":"item"
+      }],
+    "supoe":"taxa feita por nós a partir do texto do jogo; o Path of Building não calcula",
+    "suportes":["Extraction","Concentrated Area","Brutality II"],
+    "sustenta":1,
+    "tipo":"Spell"
+  },
+  "sustenta":1,
+  "velocidade":1.72,
+  "vida":1853
+}

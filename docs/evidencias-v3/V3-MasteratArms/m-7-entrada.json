@@ -1,0 +1,419 @@
+{
+  "ascensaoNos":[42459,27144,50042,30726,45394,1276,34463,34566,49874,18262],
+  "atributos":{
+    "Dex":10,
+    "Int":22,
+    "Str":5
+  },
+  "comuns":{
+    "disparo":145.92610560096,
+    "dps":149382.14422445,
+    "habilidade":149236.21811885,
+    "porAcerto":86152.152375,
+    "porSegundo":0.05856,
+    "velocidade":0.6732,
+    "vidaDoMonstro":32956
+  },
+  "efeitos":[{
+      "espirito":0,
+      "gema":"Enfeeble",
+      "nivelGema":20
+    },{
+      "espirito":30,
+      "gema":"Withering Presence",
+      "nivelGema":20
+    },{
+      "espirito":60,
+      "gema":"Elemental Conflux",
+      "nivelGema":20
+    }],
+  "fases":[{
+      "critico":7,
+      "danoPorDisparo":644.86374,
+      "disparo":171.69223026702,
+      "disparosPorSegundo":0.07134,
+      "dps":164933.80864339,
+      "ehp":8118.4010798132,
+      "energiaPorDisparo":80,
+      "energiaPorSegundo":6.8614812,
+      "escudo":81,
+      "espirito":110,
+      "espiritoLivre":100,
+      "falta":0,
+      "fase":"árvore",
+      "gelo":0,
+      "habilidade":164762.11641312,
+      "mana":748,
+      "manaCusto":0,
+      "manaPorSegundo":128,
+      "manaRecupera":38.9,
+      "nota":17.818158935604,
+      "rajada":164933.80864339,
+      "res":[-10,30,72,40],
+      "segundos":292,
+      "sustenta":1,
+      "velocidade":0.69768,
+      "vida":1938
+    },{
+      "critico":7,
+      "danoPorDisparo":710.11014,
+      "disparo":207.76882120688,
+      "disparosPorSegundo":0.07134,
+      "dps":193523.28238749,
+      "ehp":9903.0041796612,
+      "energiaPorDisparo":80,
+      "energiaPorSegundo":6.8614812,
+      "escudo":81,
+      "espirito":110,
+      "espiritoLivre":10,
+      "falta":0,
+      "fase":"com efeitos e maldições",
+      "gelo":0,
+      "habilidade":193315.51356629,
+      "mana":748,
+      "manaCusto":0,
+      "manaPorSegundo":128,
+      "manaRecupera":38.9,
+      "nota":18.3754037582,
+      "rajada":193523.28238749,
+      "res":[-10,30,72,40],
+      "segundos":311,
+      "sustenta":1,
+      "velocidade":0.69768,
+      "vida":1938
+    }],
+  "final":{
+    "critico":7,
+    "danoPorDisparo":710.11014,
+    "disparo":207.76882120688,
+    "disparosPorSegundo":0.07134,
+    "dps":193523.28238749,
+    "ehp":9903.0041796612,
+    "energiaPorDisparo":80,
+    "energiaPorSegundo":6.8614812,
+    "escudo":81,
+    "espirito":110,
+    "espiritoLivre":10,
+    "falta":0,
+    "fase":"com efeitos e maldições",
+    "gelo":0,
+    "habilidade":193315.51356629,
+    "mana":748,
+    "manaCusto":0,
+    "manaPorSegundo":128,
+    "manaRecupera":38.9,
+    "nota":18.3754037582,
+    "rajada":193523.28238749,
+    "res":[-10,30,72,40],
+    "segundos":311,
+    "sustenta":1,
+    "velocidade":0.69768,
+    "vida":1938
+  },
+  "invest":"entrada",
+  "isolado":{
+    "semGatilho":192793.56228239,
+    "semItem":[{
+        "disparo":180.04133342168,
+        "dps":175716.55169245,
+        "ehp":16896.7552457,
+        "item":"Atsak's Sight",
+        "porSegundo":0.06765,
+        "slot":"Helmet"
+      },{
+        "disparo":73.586149331148,
+        "dps":71969.170709843,
+        "ehp":19338.733336701,
+        "item":"Edyrn's Tusks",
+        "porSegundo":0.07134,
+        "slot":"Body Armour"
+      },{
+        "disparo":182.31256833579,
+        "dps":171464.10272006,
+        "ehp":17106.979381208,
+        "item":"Icefang Orbit",
+        "porSegundo":0.06642,
+        "slot":"Ring 1"
+      }]
+  },
+  "joiasPostas":[],
+  "nosQueNaoCouberam":[],
+  "ordem":[{
+      "alvo":59915,
+      "caminho":[59915],
+      "ganho":0.085329573917956,
+      "nome":"Attack Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":10909,
+      "caminho":[7741,42500,59881,28556,16489,10909],
+      "ganho":0.034168835585752,
+      "nome":"Intelligence",
+      "tipo":"Normal"
+    },{
+      "alvo":4313,
+      "caminho":[48401,35987,29582,19104,43923,28992,4313],
+      "ganho":0.022102932551674,
+      "nome":"Projectile Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":28370,
+      "caminho":[54417,49657,63526,28370],
+      "ganho":0.026187784116955,
+      "nome":"Intelligence",
+      "tipo":"Normal"
+    },{
+      "alvo":3999,
+      "caminho":[48635,21755,56608,15182,54818,59480,3999],
+      "ganho":0.011522711818432,
+      "nome":"Area Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":44605,
+      "caminho":[44605],
+      "ganho":0.063084035540097,
+      "nome":"Guts and Glory",
+      "tipo":"Notable"
+    },{
+      "alvo":30695,
+      "caminho":[13783,30695],
+      "ganho":0.060331384803995,
+      "nome":"Vile Wounds",
+      "tipo":"Notable"
+    },{
+      "alvo":35739,
+      "caminho":[37665,35739],
+      "ganho":0.044744306071394,
+      "nome":"Crushing Judgement",
+      "tipo":"Notable"
+    },{
+      "alvo":4716,
+      "caminho":[24009,16744,24748,4716],
+      "ganho":0.037227798099451,
+      "nome":"Afterimage",
+      "tipo":"Notable"
+    },{
+      "alvo":51446,
+      "caminho":[36522,54099,23888,29399,51446],
+      "ganho":0.038485104560433,
+      "nome":"Leather Bound Gauntlets",
+      "tipo":"Notable"
+    },{
+      "alvo":14343,
+      "caminho":[2847,55802,58814,51048,17702,27262,49110,54746,14343],
+      "ganho":0.021307471557484,
+      "nome":"Deterioration",
+      "tipo":"Notable"
+    },{
+      "alvo":35359,
+      "caminho":[20952,35359],
+      "ganho":0.019441475239969,
+      "nome":"Physical Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":22817,
+      "caminho":[38463,30657,58848,22962,22817],
+      "ganho":0.016461561864411,
+      "nome":"Barbed Head",
+      "tipo":"Notable"
+    },{
+      "alvo":5802,
+      "caminho":[24786,24287,34015,54984,11825,47374,18049,5802],
+      "ganho":0.019655182279389,
+      "nome":"Stand and Deliver",
+      "tipo":"Notable"
+    },{
+      "alvo":9020,
+      "caminho":[244,63731,37767,9020],
+      "ganho":0.050075163459908,
+      "nome":"Giantslayer",
+      "tipo":"Notable"
+    },{
+      "alvo":17955,
+      "caminho":[34201,24922,18923,46402,37220,17955],
+      "ganho":0.037987114458362,
+      "nome":"Careful Consideration",
+      "tipo":"Notable"
+    },{
+      "alvo":49661,
+      "caminho":[39570,33391,49661],
+      "ganho":0.064837254317423,
+      "nome":"Perfectly Placed Knife",
+      "tipo":"Notable"
+    },{
+      "alvo":51213,
+      "caminho":[61976,36298,40918,1773,51213],
+      "ganho":0.038550444386361,
+      "nome":"Wasting",
+      "tipo":"Notable"
+    },{
+      "alvo":23786,
+      "caminho":[23786],
+      "ganho":0.034099945081614,
+      "nome":"Critical Bleeding Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":49394,
+      "caminho":[49394],
+      "ganho":0.032975381028283,
+      "nome":"Critical Bleeding Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":24736,
+      "caminho":[2864,61657,45808,35623,24736],
+      "ganho":0.031304084309118,
+      "nome":"Knight of Chitus",
+      "tipo":"Notable"
+    },{
+      "alvo":9863,
+      "caminho":[3191,9863],
+      "ganho":0.041842796999525,
+      "nome":"Knight of Izaro",
+      "tipo":"Notable"
+    },{
+      "alvo":35743,
+      "caminho":[58109,59281,14394,35743],
+      "ganho":0.039654674104223,
+      "nome":"Saqawal's Hide",
+      "tipo":"Notable"
+    },{
+      "alvo":62237,
+      "caminho":[1221,62237],
+      "ganho":0.072357083555596,
+      "nome":"Saqawal's Talon",
+      "tipo":"Notable"
+    },{
+      "alvo":1861,
+      "caminho":[65324,1861],
+      "ganho":0.040773843870827,
+      "nome":"Knight of Tarcus",
+      "tipo":"Notable"
+    },{
+      "alvo":32354,
+      "caminho":[34433,32354],
+      "ganho":0.042510027868131,
+      "nome":"Defiance",
+      "tipo":"Notable"
+    },{
+      "alvo":42103,
+      "caminho":[32891,331,42103],
+      "ganho":0.042276942572917,
+      "nome":"Enduring Deflection",
+      "tipo":"Notable"
+    },{
+      "alvo":53853,
+      "caminho":[7628,36170,53853],
+      "ganho":0.039625610190033,
+      "nome":"Backup Plan",
+      "tipo":"Notable"
+    },{
+      "alvo":52354,
+      "caminho":[52354],
+      "ganho":0.03635360366318,
+      "nome":"Attack Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":15625,
+      "caminho":[15625],
+      "ganho":0.034469880764586,
+      "nome":"Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":658,
+      "caminho":[658],
+      "ganho":0.035285386403018,
+      "nome":"Armour applies to Elemental Damage and Deflection",
+      "tipo":"Normal"
+    },{
+      "alvo":17750,
+      "caminho":[17750],
+      "ganho":0.041835572744993,
+      "nome":"Armour applies to Elemental Damage and Deflection",
+      "tipo":"Normal"
+    },{
+      "alvo":37244,
+      "caminho":[30143,33445,37244],
+      "ganho":0.032992818701775,
+      "nome":"Shield Expertise",
+      "tipo":"Notable"
+    }],
+  "ordemAsc":[{
+      "alvo":18262,
+      "caminho":[34463,50042,18262],
+      "ganho":0.10874383976041,
+      "nome":"Weapon Mastery: Consideration",
+      "tipo":"Notable"
+    },{
+      "alvo":27144,
+      "caminho":[45394,30726,27144],
+      "ganho":0.057103747646088,
+      "nome":"Attack Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":49874,
+      "caminho":[34566,49874],
+      "ganho":0.1161048350014,
+      "nome":"Karui Artefacts",
+      "tipo":"Normal"
+    },{
+      "alvo":1276,
+      "caminho":[1276],
+      "ganho":0.03421401563743,
+      "nome":"Armour and Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":42459,
+      "caminho":[42459],
+      "ganho":0.028167020547361,
+      "nome":"Attack Speed",
+      "tipo":"Normal"
+    }],
+  "principal":[10909,2847,43923,49657,30143,16489,63526,33445,58814,17750,35359,3999,24748,42500,15625,52354,65324,4716,7628,51048,63731,30657,27262,32891,331,61657,28992,42103,2864,45808,40918,39570,34433,18923,24786,49661,21755,20952,16744,62237,4313,59881,54818,30695,9863,48635,24287,28556,35987,49394,32354,28370,13783,51213,37220,37767,36522,22817,23786,5802,11825,35739,58848,1221,55802,1773,54417,56608,51446,35743,58109,59480,54984,24009,44605,18049,34201,658,24736,17955,54099,38463,35623,29582,61976,34015,14343,22962,47374,7741,49110,36170,36298,9020,3191,23888,59281,37244,24922,53853,17702,48401,46402,244,37665,14394,59915,33391,54746,1861,15182,29399,19104],
+  "segundos":322,
+  "spec":{
+    "arma":"bow",
+    "disparada":"Frost Bomb",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":344222.48934361,
+    "familia":"ataque",
+    "gatilho":"Cast on Block",
+    "gema":"Snipe",
+    "id":"Metadata/Items/Gems/SkillGemSnipe",
+    "itens":["Edyrn's Tusks","Atsak's Sight","Icefang Orbit"],
+    "linhagem":"Uul-Netol's Embrace",
+    "naBusca":338932.15792546,
+    "nome":"Snipe + Cast on Block + Frost Bomb (bow)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Block + Frost Bomb",
+        "tipo":"partida"
+      },{
+        "antes":109293,
+        "depois":171853,
+        "peca":"Edyrn's Tusks",
+        "tipo":"item"
+      },{
+        "antes":178725,
+        "depois":226428,
+        "peca":"Uul-Netol's Embrace",
+        "tipo":"linhagem"
+      },{
+        "antes":224973,
+        "depois":300804,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":310294,
+        "depois":338932,
+        "peca":"Icefang Orbit",
+        "tipo":"item"
+      }],
+    "suportes":["Window of Opportunity II","Concentrated Area","Brutality II"],
+    "sustenta":0.97127371273713,
+    "tipo":"Attack"
+  },
+  "suportes":["Uul-Netol's Embrace","Window of Opportunity II","Concentrated Area","Brutality II","Heft"],
+  "suportesDisparo":["Clarity I","Potent Exposure","Brutality I","Boundless Energy I","Exploit Weakness"]
+}

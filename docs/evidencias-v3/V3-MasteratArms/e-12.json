@@ -1,0 +1,339 @@
+{
+  "feitas":[{
+      "arma":"staff",
+      "contas":6457,
+      "entrou":["melhor magia"],
+      "etapas":[{
+          "frente":13,
+          "seguem":8,
+          "testadas":988
+        },{
+          "frente":20,
+          "seguem":8,
+          "testadas":2559
+        },{
+          "frente":23,
+          "seguem":8,
+          "testadas":1688
+        },{
+          "frente":24,
+          "seguem":8,
+          "testadas":768
+        }],
+      "gema":"Incinerate",
+      "id":"Metadata/Items/Gems/SkillGemIncinerate",
+      "melhores":[{
+          "conferido":253753.6363423,
+          "dependencias":[{
+              "peca":"Blackflame",
+              "semEla":0.44194202731772,
+              "sozinha":2.9561485387278
+            },{
+              "peca":"Doedre's Tenure",
+              "semEla":0.73005632990031,
+              "sozinha":1.2511596175822
+            },{
+              "encadeada":true,
+              "peca":"Atsak's Sight",
+              "semEla":0.78697588286091,
+              "sozinha":1.0005352189778
+            },{
+              "peca":"Cast on Elemental Ailment + Frost Bomb",
+              "semEla":0.91328809048713,
+              "sozinha":1.3065454450455
+            },{
+              "peca":"Xoph's Pyre",
+              "semEla":0.60089611740677,
+              "sozinha":1.3058271815875
+            }],
+          "disparada":"Frost Bomb",
+          "disparo":348.93809523763,
+          "ehp":5047.7558191046,
+          "energia":3.4272,
+          "gatilho":"Cast on Elemental Ailment",
+          "itens":["Blackflame","Doedre's Tenure","Atsak's Sight"],
+          "linhagem":"Xoph's Pyre",
+          "nos":[],
+          "passos":[{
+              "peca":"Cast on Elemental Ailment + Frost Bomb",
+              "tipo":"partida"
+            },{
+              "antes":57311,
+              "depois":75319,
+              "peca":"Xoph's Pyre",
+              "tipo":"linhagem"
+            },{
+              "antes":74751,
+              "depois":178349,
+              "peca":"Blackflame",
+              "tipo":"item"
+            },{
+              "antes":175658,
+              "depois":218429,
+              "peca":"Doedre's Tenure",
+              "tipo":"item"
+            },{
+              "antes":218037,
+              "depois":277057,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            }],
+          "porSegundo":0.04271186440678,
+          "porque":"maior dano",
+          "rajada":277057.58219414,
+          "sustenta":1,
+          "total":277057.58219414
+        },{
+          "conferido":266475.74804294,
+          "dependencias":[{
+              "peca":"Blackflame",
+              "semEla":0.42115499017847,
+              "sozinha":2.9561485387278
+            },{
+              "peca":"Scold's Bridle",
+              "semEla":0.77107115954303,
+              "sozinha":1.2528393934947
+            },{
+              "encadeada":true,
+              "peca":"Ming's Heart",
+              "semEla":0.8328780779061,
+              "sozinha":0.89474467226605
+            },{
+              "peca":"Cast on Elemental Ailment + Frost Bomb",
+              "semEla":0.99474715447497,
+              "sozinha":1.3065454450455
+            },{
+              "peca":"Xoph's Pyre",
+              "semEla":0.55779213649077,
+              "sozinha":1.3058271815875
+            }],
+          "disparada":"Frost Bomb",
+          "disparo":563.71478322814,
+          "ehp":4423.0322937925,
+          "energia":3.6448,
+          "gatilho":"Cast on Elemental Ailment",
+          "itens":["Blackflame","Scold's Bridle","Ming's Heart"],
+          "linhagem":"Xoph's Pyre",
+          "nos":[],
+          "passos":[{
+              "peca":"Cast on Elemental Ailment + Frost Bomb",
+              "tipo":"partida"
+            },{
+              "antes":57311,
+              "depois":132902,
+              "peca":"Blackflame",
+              "tipo":"item"
+            },{
+              "antes":130329,
+              "depois":164007,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":163591,
+              "depois":222952,
+              "peca":"Xoph's Pyre",
+              "tipo":"linhagem"
+            },{
+              "antes":222367,
+              "depois":266986,
+              "peca":"Ming's Heart",
+              "tipo":"item"
+            }],
+          "porSegundo":0.045423728813559,
+          "porque":"maior dano",
+          "rajada":266986.8491857,
+          "sustenta":1,
+          "total":266986.8491857
+        },{
+          "conferido":254439.25259938,
+          "dependencias":[{
+              "peca":"Blackflame",
+              "semEla":0.48033950931665,
+              "sozinha":2.9561485387278
+            },{
+              "encadeada":true,
+              "peca":"Atsak's Sight",
+              "semEla":0.7711179289787,
+              "sozinha":1.0005352189778
+            },{
+              "encadeada":true,
+              "peca":"Ming's Heart",
+              "semEla":0.7576399767198,
+              "sozinha":0.89474467226605
+            },{
+              "peca":"Cast on Elemental Ailment + Frost Bomb",
+              "semEla":0.9495706588286,
+              "sozinha":1.3065454450455
+            },{
+              "peca":"Xoph's Pyre",
+              "semEla":0.52409825703452,
+              "sozinha":1.3058271815875
+            }],
+          "disparada":"Frost Bomb",
+          "disparo":604.12610470248,
+          "ehp":4418.0727673901,
+          "energia":3.9984,
+          "gatilho":"Cast on Elemental Ailment",
+          "itens":["Blackflame","Atsak's Sight","Ming's Heart"],
+          "linhagem":"Xoph's Pyre",
+          "nos":[],
+          "passos":[{
+              "peca":"Cast on Elemental Ailment + Frost Bomb",
+              "tipo":"partida"
+            },{
+              "antes":57311,
+              "depois":75319,
+              "peca":"Xoph's Pyre",
+              "tipo":"linhagem"
+            },{
+              "antes":74751,
+              "depois":178349,
+              "peca":"Blackflame",
+              "tipo":"item"
+            },{
+              "antes":175658,
+              "depois":220040,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":202267,
+              "depois":266970,
+              "peca":"Ming's Heart",
+              "tipo":"item"
+            }],
+          "porSegundo":0.049830508474576,
+          "porque":"Pareto: sustenta",
+          "rajada":266970.65604091,
+          "sustenta":1,
+          "total":266970.65604091
+        },{
+          "conferido":264333.10553888,
+          "dependencias":[{
+              "peca":"Blackflame",
+              "semEla":0.41488389982963,
+              "sozinha":2.9561485387278
+            },{
+              "peca":"Scold's Bridle",
+              "semEla":0.78502895045599,
+              "sozinha":1.2528393934947
+            },{
+              "encadeada":true,
+              "peca":"Loreweave",
+              "semEla":0.84026932256772,
+              "sozinha":1.0008855078447
+            },{
+              "peca":"Cast on Elemental Ailment + Frost Bomb",
+              "semEla":0.9955560134639,
+              "sozinha":1.3065454450455
+            },{
+              "peca":"Xoph's Pyre",
+              "semEla":0.63080492287771,
+              "sozinha":1.3058271815875
+            }],
+          "disparada":"Frost Bomb",
+          "disparo":499.48881969913,
+          "ehp":7192.0780440999,
+          "energia":3.78,
+          "gatilho":"Cast on Elemental Ailment",
+          "itens":["Blackflame","Scold's Bridle","Loreweave"],
+          "linhagem":"Xoph's Pyre",
+          "nos":[],
+          "passos":[{
+              "peca":"Cast on Elemental Ailment + Frost Bomb",
+              "tipo":"partida"
+            },{
+              "antes":57311,
+              "depois":132902,
+              "peca":"Blackflame",
+              "tipo":"item"
+            },{
+              "antes":130329,
+              "depois":164007,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":163591,
+              "depois":222952,
+              "peca":"Xoph's Pyre",
+              "tipo":"linhagem"
+            },{
+              "antes":222367,
+              "depois":264638,
+              "peca":"Loreweave",
+              "tipo":"item"
+            }],
+          "porSegundo":0.04695652173913,
+          "porque":"maior dano",
+          "rajada":264638.35796893,
+          "sustenta":1,
+          "total":264638.35796893
+        },{
+          "conferido":226846.44432106,
+          "dependencias":[{
+              "peca":"Blackflame",
+              "semEla":0.33516685497145,
+              "sozinha":2.9561485387278
+            },{
+              "peca":"Scold's Bridle",
+              "semEla":0.67107083809219,
+              "sozinha":1.2528393934947
+            },{
+              "peca":"Spellslinger + Ember Fusillade",
+              "semEla":0.97708042149387,
+              "sozinha":0.93613609384735
+            },{
+              "peca":"Xoph's Pyre",
+              "semEla":0.74479013134139,
+              "sozinha":1.3058271815875
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":8655.9213835302,
+          "ehp":7740.1625594997,
+          "energia":46.096,
+          "gatilho":"Spellslinger",
+          "itens":["Blackflame","Scold's Bridle"],
+          "linhagem":"Xoph's Pyre",
+          "nos":[],
+          "passos":[{
+              "peca":"Cast on Elemental Ailment + Frost Bomb",
+              "tipo":"partida"
+            },{
+              "antes":57311,
+              "depois":132902,
+              "peca":"Blackflame",
+              "tipo":"item"
+            },{
+              "antes":130329,
+              "depois":164007,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":163591,
+              "depois":222952,
+              "peca":"Xoph's Pyre",
+              "tipo":"linhagem"
+            },{
+              "antes":222367,
+              "depois":226846,
+              "peca":"Spellslinger + Ember Fusillade",
+              "tipo":"gatilho"
+            }],
+          "porSegundo":1.1524,
+          "porque":"Pareto: disparo",
+          "rajada":230303.14081514,
+          "sustenta":0.98499066716223,
+          "total":226846.44432106
+        }],
+      "segundos":274,
+      "sozinha":{
+        "disparo":0,
+        "ehp":14171.750509795,
+        "energia":0,
+        "rajada":43864.996657096,
+        "sustenta":1,
+        "total":43864.996657096
+      },
+      "suportes":["Concentrated Area","Considered Casting","Ignite III"],
+      "tipo":"Spell"
+    }]
+}

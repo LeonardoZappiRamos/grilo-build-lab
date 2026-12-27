@@ -1,0 +1,705 @@
+{
+  "arvoreRefeita":true,
+  "ascensaoNos":[42459,27144,18262,50042,49874,30726,1276,45394,34463,34566],
+  "atributos":[30,0,14],
+  "comuns":{
+    "disparo":769.00530118125,
+    "dps":1677148.3406614,
+    "habilidade":1676379.3353602,
+    "porAcerto":378508.9535625,
+    "porSegundo":0.384225,
+    "velocidade":0.6909,
+    "vidaDoMonstro":32956
+  },
+  "efeitos":[{
+      "espirito":0,
+      "gema":"Enfeeble",
+      "nivelGema":20
+    },{
+      "espirito":30,
+      "gema":"Ravenous Swarm",
+      "nivelGema":20
+    }],
+  "fases":[{
+      "critico":11.62,
+      "danoPorDisparo":277.39277062001,
+      "disparo":1390.9976782509,
+      "disparosPorSegundo":0.3384,
+      "dps":836221.59776865,
+      "ehp":17831.00562302,
+      "energiaPorDisparo":110,
+      "energiaPorSegundo":31.5920088,
+      "escudo":129,
+      "espirito":110,
+      "espiritoLivre":110,
+      "falta":65,
+      "fase":"árvore",
+      "gelo":0,
+      "habilidade":834830.6000904,
+      "mana":687,
+      "manaCusto":151,
+      "manaPorSegundo":114.9714,
+      "manaRecupera":27.5,
+      "nota":21.015061025674,
+      "rajada":836221.59776865,
+      "res":[16,71,75,52],
+      "segundos":712,
+      "sustenta":1,
+      "velocidade":0.7614,
+      "vida":2572
+    },{
+      "critico":23.41,
+      "danoPorDisparo":936.5685,
+      "disparo":360.10477417029,
+      "disparosPorSegundo":0.384225,
+      "dps":1388557.5796705,
+      "ehp":106195.90401287,
+      "energiaPorDisparo":110,
+      "energiaPorSegundo":48.243291,
+      "escudo":129,
+      "espirito":110,
+      "espiritoLivre":110,
+      "falta":0,
+      "fase":"itens de topo",
+      "gelo":0.054799148690172,
+      "habilidade":1388197.4748964,
+      "mana":752,
+      "manaCusto":151,
+      "manaPorSegundo":104.3259,
+      "manaRecupera":30.1,
+      "nota":23.389680336845,
+      "queima":19.094727026809,
+      "rajada":1388557.5796705,
+      "res":[-42,-37,0,27],
+      "segundos":969,
+      "sustenta":1,
+      "velocidade":0.6909,
+      "vida":2285
+    },{
+      "critico":23.41,
+      "danoPorDisparo":1226.283625,
+      "disparo":471.16882581562,
+      "disparosPorSegundo":0.384225,
+      "dps":1939689.013226,
+      "ehp":121852.57595598,
+      "energiaPorDisparo":110,
+      "energiaPorSegundo":52.86936,
+      "escudo":129,
+      "espirito":110,
+      "espiritoLivre":110,
+      "falta":0,
+      "fase":"árvore refeita com os itens",
+      "gelo":0.07698347201229,
+      "habilidade":1939217.8444002,
+      "mana":823,
+      "manaCusto":187,
+      "manaPorSegundo":129.1983,
+      "manaRecupera":32.9,
+      "nota":23.751447570263,
+      "rajada":1939689.013226,
+      "res":[62,22,67,0],
+      "segundos":2165,
+      "sustenta":1,
+      "velocidade":0.6909,
+      "vida":2198
+    },{
+      "critico":23.41,
+      "danoPorDisparo":1226.283625,
+      "disparo":471.16882581562,
+      "disparosPorSegundo":0.384225,
+      "dps":2001439.9623572,
+      "ehp":148128.3382551,
+      "energiaPorDisparo":110,
+      "energiaPorSegundo":52.86936,
+      "escudo":129,
+      "espirito":110,
+      "espiritoLivre":80,
+      "falta":0,
+      "fase":"com efeitos e maldições",
+      "gelo":0.07698347201229,
+      "habilidade":2000968.7935313,
+      "mana":823,
+      "manaCusto":187,
+      "manaPorSegundo":129.1983,
+      "manaRecupera":32.9,
+      "nota":23.821840224898,
+      "rajada":2001439.9623572,
+      "res":[62,22,67,0],
+      "segundos":2226,
+      "sustenta":1,
+      "velocidade":0.6909,
+      "vida":2198
+    }],
+  "fecho":{
+    "dano":-67.167477550833,
+    "defesa":-9.1407445202681,
+    "faltaAgora":0,
+    "faltavaAntes":74
+  },
+  "final":{
+    "critico":23.41,
+    "danoPorDisparo":1226.283625,
+    "disparo":471.16882581562,
+    "disparosPorSegundo":0.384225,
+    "dps":657123.22494752,
+    "ehp":134588.30529308,
+    "energiaPorDisparo":110,
+    "energiaPorSegundo":52.86936,
+    "escudo":171,
+    "espirito":110,
+    "espiritoLivre":80,
+    "falta":0,
+    "fase":"com efeitos e maldições",
+    "gelo":0.07698347201229,
+    "habilidade":2000968.7935313,
+    "mana":823,
+    "manaCusto":187,
+    "manaPorSegundo":129.1983,
+    "manaRecupera":32.9,
+    "nota":22.688918919311,
+    "rajada":657123.22494752,
+    "res":[75,75,75,0],
+    "segundos":2226,
+    "sustenta":1,
+    "velocidade":0.6909,
+    "vida":1825
+  },
+  "finalAntes":{
+    "critico":23.41,
+    "danoPorDisparo":1226.283625,
+    "disparo":471.16882581562,
+    "disparosPorSegundo":0.384225,
+    "dps":2001439.9623572,
+    "ehp":148128.3382551,
+    "energiaPorDisparo":110,
+    "energiaPorSegundo":52.86936,
+    "escudo":129,
+    "espirito":110,
+    "espiritoLivre":80,
+    "falta":0,
+    "fase":"com efeitos e maldições",
+    "gelo":0.07698347201229,
+    "habilidade":2000968.7935313,
+    "mana":823,
+    "manaCusto":187,
+    "manaPorSegundo":129.1983,
+    "manaRecupera":32.9,
+    "nota":23.821840224898,
+    "rajada":2001439.9623572,
+    "res":[62,22,67,0],
+    "segundos":2226,
+    "sustenta":1,
+    "velocidade":0.6909,
+    "vida":2198
+  },
+  "invest":"avancado",
+  "isolado":{
+    "semGatilho":2000968.7935313,
+    "semItem":[{
+        "disparo":471.16882581562,
+        "dps":529893.27007252,
+        "ehp":202652.43042055,
+        "item":"Venopuncture",
+        "porSegundo":0.384225,
+        "slot":"Ring 1"
+      },{
+        "disparo":467.27725093125,
+        "dps":1715852.353082,
+        "ehp":204767.24368288,
+        "item":"Atsak's Sight",
+        "porSegundo":0.384225,
+        "slot":"Helmet"
+      },{
+        "disparo":471.16882581562,
+        "dps":1290761.2136499,
+        "ehp":216346.65799035,
+        "item":"Apron of Emiran",
+        "porSegundo":0.384225,
+        "slot":"Body Armour"
+      }]
+  },
+  "itens":[{
+      "base":"Giant Maul",
+      "busca":[{
+          "id":"explicit.stat_1509134228",
+          "linha":"325% increased Physical Damage",
+          "min":325
+        }],
+      "linhas":["350% increased Physical Damage","10% reduced Attack Speed","+10% to all Elemental Resistances","50% increased Mana Regeneration Rate","Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds"],
+      "naoLidas":["Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds"],
+      "raw":"Rarity: UNIQUE\nThe Hammer of Faith\nGiant Maul\nLeague: Dawn of the Hunt\nVariant: Pre 0.2.1\nVariant: Pre 0.4.0\nVariant: Current\nSelected Variant: 3\nQuality: 20\nLevelReq: 61\nImplicits: 0\n{variant:1}{range:1}(200-250)% increased Physical Damage\n{variant:2}{range:1}(250-300)% increased Physical Damage\n{variant:3}{range:1}(300-350)% increased Physical Damage\n10% reduced Attack Speed\n+10% to all Elemental Resistances\n50% increased Mana Regeneration Rate\n{variant:1,2,3}Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds",
+      "slot":"Weapon 1",
+      "tipo":"Two Hand Mace",
+      "unico":"The Hammer of Faith"
+    },{
+      "base":"Veridical Chain",
+      "busca":[{
+          "id":"explicit.stat_328541901",
+          "linha":"+30 to Intelligence",
+          "min":30
+        },{
+          "id":"explicit.stat_2375316951",
+          "linha":"40% increased Critical Hit Chance",
+          "min":40
+        }],
+      "linhas":["Grants Skill: Level 20 Midnight Zenith","+40 to maximum Runic Ward","50% increased Critical Hit Chance","+35 to Intelligence","50% increased Light Radius","Ice Crystals have (-3-3)% reduced maximum Life per 5% Cold Resistance you have"],
+      "naoLidas":["Ice Crystals have (-3-3)% reduced maximum Life per 5% Cold Resistance you have"],
+      "raw":"Rarity: UNIQUE\nEventide Petals\nVeridical Chain\nLeague: Runes of Aldur\nBase Variant: Regular Base\nBase Variant: Runemastered: +(2-3)% to Maximum Cold Resistance\nBase Variant: Runemastered: +(1-2) to Level of all Cold Skills\nBase Variant: Runemastered: (15-20)% increased maximum Runic Ward\nBase Type Id: 2=Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique1\nBase Type Id: 3=Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique2\nBase Type Id: 4=Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique3\nSelected Base Variant: 1\n{base:2,3,4}Runemastered Veridical Chain\n{base:1}Veridical Chain\nLevelReq: 55\nImplicits: 5\n{range:1}Grants Skill: Level (1-20) Midnight Zenith\n{base:1,2,3}{range:1}+(30-40) to maximum Runic Ward\n{tags:cold_resistance,elemental_resistance,elemental,cold,resistance}{base:2}{range:1}+(2-3)% to Maximum Cold Resistance\n{tags:elemental,cold,gem}{base:3}{range:1}+(1-2) to Level of all Cold Skills\n{tags:runic_ward}{base:4}{range:1}(15-20)% increased maximum Runic Ward\n{range:1}(30-50)% increased Critical Hit Chance\n{tags:attribute}{range:1}+(25-35) to Intelligence\n{range:1}(30-50)% increased Light Radius\nIce Crystals have (-3-3)% reduced maximum Life per 5% Cold Resistance you have",
+      "slot":"Amulet",
+      "tipo":"Amulet",
+      "unico":"Eventide Petals"
+    },{
+      "base":"Goldcast Cuffs",
+      "busca":[{
+          "id":"explicit.stat_328541901",
+          "linha":"+15 to Intelligence",
+          "min":15
+        }],
+      "linhas":["+20 to maximum Energy Shield","100% of Fire Damage Converted to Cold Damage","+20 to Intelligence","+30% to Fire Resistance","+30% to Cold Resistance"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nBlueflame Bracers\nGoldcast Cuffs\nArmour: 59\nEnergy Shield: 42\nBase Variant: Regular Base\nBase Variant: Runeforged\nBase Variant: Runemastered\nSelected Base Variant: 1\nVariant: Pre 0.1.1\nVariant: Current\nSelected Variant: 2\n{base:2}Runeforged Goldcast Cuffs\n{base:1}Goldcast Cuffs\n{base:3}Runemastered Goldcast Cuffs\nQuality: 20\nLevelReq: 33\nImplicits: 0\n{variant:2}+20 to maximum Energy Shield\n100% of Fire Damage Converted to Cold Damage\n{range:1}+(10-20) to Intelligence\n{range:1}+(20-30)% to Fire Resistance\n{range:1}+(20-30)% to Cold Resistance",
+      "slot":"Gloves",
+      "sub":"Armour/Energy Shield",
+      "tipo":"Gloves",
+      "unico":"Blueflame Bracers"
+    },{
+      "base":"Iron Ring",
+      "busca":[{
+          "id":"explicit.stat_2174054121",
+          "linha":"15% chance to inflict Bleeding",
+          "min":15
+        },{
+          "id":"explicit.stat_3166958180",
+          "linha":"20% increased Magnitude of Bleeding you inflict",
+          "min":20
+        },{
+          "id":"explicit.stat_3032590688",
+          "linha":"Adds 6 to 11 Physical Damage to Attacks",
+          "min":8.5
+        }],
+      "linhas":["Adds 1 to 4 Physical Damage to Attacks","Adds 7 to 13 Physical Damage to Attacks","+30 to Strength","20% chance to inflict Bleeding","25% increased Magnitude of Bleeding you inflict","All Damage taken from Hits while Bleeding Contributes to Magnitude of Chill on you","All Damage from Hits against Bleeding targets Contributes to Chill Magnitude"],
+      "naoLidas":["All Damage taken from Hits while Bleeding Contributes to Magnitude of Chill on you"],
+      "raw":"Rarity: UNIQUE\nVenopuncture\nIron Ring\nLeague: Dawn of the Hunt\nLevelReq: 36\nImplicits: 1\n{tags:physical,attack}Adds 1 to 4 Physical Damage to Attacks\n{tags:physical,attack}{range:1}Adds (5-7) to (9-13) Physical Damage to Attacks\n{tags:attribute}{range:1}+(20-30) to Strength\n{range:1}(10-20)% chance to inflict Bleeding\n{tags:physical,attack}{range:1}(15-25)% increased Magnitude of Bleeding you inflict\n{tags:cold}All Damage taken from Hits while Bleeding Contributes to Magnitude of Chill on you\n{tags:cold}All Damage from Hits against Bleeding targets Contributes to Chill Magnitude",
+      "slot":"Ring 1",
+      "tipo":"Ring",
+      "unico":"Venopuncture"
+    },{
+      "base":"Abyssal Signet",
+      "busca":[{
+          "id":"explicit.stat_656461285",
+          "linha":"6% increased Intelligence",
+          "versao":true,
+          "vezes":1
+        },{
+          "id":"explicit.stat_458438597",
+          "linha":"12% of Damage is taken from Mana before Life",
+          "min":12,
+          "versao":true,
+          "vezes":1
+        },{
+          "id":"explicit.stat_3963171183",
+          "linha":"Targets affected by Abyssal Wasting you inflict are Blinded",
+          "versao":true,
+          "vezes":1
+        },{
+          "id":"explicit.stat_2760643568",
+          "linha":"48% increased chance to inflict Ailments against Enemies affected by Abyssal Wasting",
+          "min":48,
+          "versao":true,
+          "vezes":1
+        }],
+      "linhas":["Inflict Abyssal Wasting on Hit","Gain 12% of Damage as Extra Cold Damage","6% increased Intelligence","14% of Damage is taken from Mana before Life","Targets affected by Abyssal Wasting you inflict are Blinded","50% increased chance to inflict Ailments against Enemies affected by Abyssal Wasting"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nGrip of Kulemak\nAbyssal Signet\nLeague: Rise of the Abyssal\nVariant: Amanamu Abyssal Wasting Doubled Power\nVariant: Amanamu Abyssal Wasting Hinders\nVariant: Amanamu Abyssal Wasting Increased Effect\nVariant: Amanamu Abyssal Wasting Infinite Duration\nVariant: Amanamu Abyssal Wasting Onslaught Chance\nVariant: Amanamu Abyssal Wasting Prevents Crits\nVariant: Amanamu Abyssal Wasting Rage\nVariant: Amanamu Abyssal Wasting Reduces Fire Res\nVariant: Amanamu Armour Applies To Elemental Damage\nVariant: Amanamu Damage As Extra Fire\nVariant: Amanamu Faster Cursed Activation\nVariant: Amanamu Flat Spirit If At Least 200 Strength\nVariant: Amanamu Hybrid Armour And Armour Elemental\nVariant: Amanamu Hybrid Slow And Slow On Self\nVariant: Amanamu Hybrid Strength Percent Gain As Fire\nVariant: Amanamu Ignite Magnitude\nVariant: Amanamu Increased Armour Percent\nVariant: Amanamu Increased Curse Area Of Effect\nVariant: Amanamu Increased Debuff Slow Magnitude\nVariant: Amanamu Increased Spirit Percent\nVariant: Amanamu Increased Strength Percent\nVariant: Amanamu Max Endurance Charges\nVariant: Amanamu Reduced Incoming Critical Bonus\nVariant: Amanamu Reduced Incoming Debuff Slow Potency\nVariant: Amanamu Reduced Movement Penalty\nVariant: Amanamu Skill Effect Duration\nVariant: Amanamu Spirit Efficiency\nVariant: Amanamu Thorns From Consuming Endurance\nVariant: Amanamu You And Ally Chaos Resistance\nVariant: Amanamu You And Ally Cooldown Presence\nVariant: Kurgal Abyssal Wasting Accuracy Rating Plus Percent\nVariant: Kurgal Abyssal Wasting Debilitates\nVariant: Kurgal Abyssal Wasting Instant Mana Leech Percent\nVariant: Kurgal Abyssal Wasting Phys Explode\nVariant: Kurgal Abyssal Wasting Prevents Ele Ailments\nVariant: Kurgal Abyssal Wasting Reduces Cold Res\nVariant: Kurgal Abyssal Wasting Revive Chance\nVariant: Kurgal Abyssal Wasting Volatility\nVariant: Kurgal Abyssal Wasting Wither Chance\nVariant: Kurgal Chill Magnitude\nVariant: Kurgal Critical Strike Chance Percent\nVariant: Kurgal Damage As Extra Cold\nVariant: Kurgal Damage Taken From Mana Before Life\nVariant: Kurgal Enemies Dying In Presence Recover Mana\nVariant: Kurgal Faster Start Of Energy Shield Recharge\nVariant: Kurgal Flat Spirit If At Least 200 Intelligence\nVariant: Kurgal Gain Arcane Surge On Minion Death\nVariant: Kurgal Hybrid Cast Speed And Arcane Surge On Minion Death\nVariant: Kurgal Hybrid Energy Shield And Delay\nVariant: Kurgal Hybrid Intelligence Percent Gain As Cold\nVariant: Kurgal Hybrid Mana Percent Taken Before Life\nVariant: Kurgal Increased Energy Shield Percent\nVariant: Kurgal Increased Intelligence Percent\nVariant: Kurgal Increased Spell Area Of Effect\nVariant: Kurgal Mana Regen While Surrounded\nVariant: Kurgal Maximum Mana Percent\nVariant: Kurgal Maximum Power Charges\nVariant: Kurgal Meta Skills Generate Increased Energy\nVariant: Kurgal Percent Cast Speed Per Spirit\nVariant: Kurgal Skill Cost Efficiency From Consuming Power\nVariant: Kurgal Triggered Skills Deal Increased Damage\nVariant: Kurgal You And Ally Cast Speed\nVariant: Ulaman Abyssal Wasting Ailment Chance Plus Percent\nVariant: Ulaman Abyssal Wasting Blinds\nVariant: Ulaman Abyssal Wasting Grants Flask Charges\nVariant: Ulaman Abyssal Wasting Immobilisation Buildup\nVariant: Ulaman Abyssal Wasting Instant Life Leech Percent\nVariant: Ulaman Abyssal Wasting Reduces Lightning Res\nVariant: Ulaman Additional Projectile Chance While Forking\nVariant: Ulaman Critical Damage Bonus\nVariant: Ulaman Damage As Extra Lightning\nVariant: Ulaman Enemies Dying In Presence Recover Life\nVariant: Ulaman Evasion Applies To Deflect Rating\nVariant: Ulaman Flat Spirit If At Least 200 Dexterity\nVariant: Ulaman Gain Onslaught Surge On Minion Death\nVariant: Ulaman Hybrid Attack Speed And Onslaught On Minion Death\nVariant: Ulaman Hybrid Chain Terrain And Fork\nVariant: Ulaman Hybrid Dexterity And Gain As Lightning\nVariant: Ulaman Hybrid Evasion And Deflection\nVariant: Ulaman Hybrid Life Recover Life On Death\nVariant: Ulaman Increased Attack Area Of Effect\nVariant: Ulaman Increased Dexterity Percent\nVariant: Ulaman Increased Evasion Percent\nVariant: Ulaman Life Leech Amount From Consuming Frenzy\nVariant: Ulaman Life Regen While Surrounded\nVariant: Ulaman Maximum Frenzy Charges\nVariant: Ulaman Maximum Life Percent\nVariant: Ulaman Percent Attack Speed Per Spirit\nVariant: Ulaman Projectile Chance To Chain Terrain\nVariant: Ulaman Shock Magnitude\nVariant: Ulaman You And Ally Accuracy Rating Percent\nVariant: Ulaman You And Ally Increased Attack Speed\nSelected Variant: 64\nHas Alt Variant: true\nSelected Alt Variant: 50\nHas Alt Variant Two: true\nSelected Alt Variant Two: 63\nHas Alt Variant Three: true\nSelected Alt Variant Three: 43\nLevelReq: 0\nImplicits: 1\nInflict Abyssal Wasting on Hit\n{variant:10}{range:1}Gain (8-12)% of Damage as Extra Fire Damage\n{variant:15}{range:1}Gain (8-12)% of Damage as Extra Fire Damage\n{variant:71}{range:1}Gain (8-12)% of Damage as Extra Lightning Damage\n{variant:78}{range:1}Gain (8-12)% of Damage as Extra Lightning Damage\n{variant:42}{range:1}Gain (8-12)% of Damage as Extra Cold Damage\n{variant:50}{range:1}Gain (8-12)% of Damage as Extra Cold Damage\n{variant:13}{range:1}(30-40)% increased Armour\n{variant:17}{range:1}(30-40)% increased Armour\n{variant:79}{range:1}(30-40)% increased Evasion Rating\n{variant:83}{range:1}(30-40)% increased Evasion Rating\n{variant:49}{range:1}(30-40)% increased maximum Energy Shield\n{variant:52}{range:1}(30-40)% increased maximum Energy Shield\n{variant:80}{range:1}(5-10)% increased maximum Life\n{variant:87}{range:1}(5-10)% increased maximum Life\n{variant:51}{range:1}(5-10)% increased maximum Mana\n{variant:56}{range:1}(5-10)% increased maximum Mana\n{variant:41}{range:1}(25-40)% increased Critical Hit Chance\n{variant:70}{range:1}(15-25)% increased Critical Damage Bonus\n{variant:15}{range:1}(4-6)% increased Strength\n{variant:21}{range:1}(4-6)% increased Strength\n{variant:78}{range:1}(4-6)% increased Dexterity\n{variant:82}{range:1}(4-6)% increased Dexterity\n{variant:50}{range:1}(4-6)% increased Intelligence\n{variant:53}{range:1}(4-6)% increased Intelligence\n{variant:23}{range:1}Hits against you have (20-30)% reduced Critical Damage Bonus\n{variant:9}{range:1}+(20-30)% of Armour also applies to Elemental Damage\n{variant:13}{range:1}+(20-30)% of Armour also applies to Elemental Damage\n{variant:73}{range:1}Gain Deflection Rating equal to (10-20)% of Evasion Rating\n{variant:79}{range:1}Gain Deflection Rating equal to (10-20)% of Evasion Rating\n{variant:45}{range:1}(15-25)% faster start of Energy Shield Recharge\n{variant:49}{range:1}(15-25)% faster start of Energy Shield Recharge\n{variant:16}{range:1}(30-40)% increased Ignite Magnitude\n{variant:31}{range:1}(30-40)% increased Accuracy Rating\n{variant:20}{range:1}(6-10)% increased Spirit\n{variant:22}+1 to Maximum Endurance Charges\n{variant:86}+1 to Maximum Frenzy Charges\n{variant:57}+1 to Maximum Power Charges\n{variant:26}{range:1}(10-16)% increased Skill Effect Duration\n{variant:18}{range:1}(15-25)% increased Area of Effect of Curses\n{variant:43}{range:1}(10-14)% of Damage is taken from Mana before Life\n{variant:51}{range:1}(10-14)% of Damage is taken from Mana before Life\n{variant:64}Targets affected by Abyssal Wasting you inflict are Blinded\n{variant:32}Targets affected by Abyssal Wasting you inflict are Debilitated\n{variant:2}Targets affected by Abyssal Wasting you inflict are Hindered\n{variant:35}Abyssal Wasting you inflict also prevents targets from inflicting Elemental Ailments\n{variant:6}Abyssal Wasting you inflict also prevents targets from dealing Critical Hits\n{variant:36}{range:1}Abyssal Wasting also applies -(15-10)% to Cold Resistance\n{variant:3}{range:1}(60-100)% increased Magnitude of Abyssal Wasting you inflict\n{variant:8}{range:1}Abyssal Wasting also applies -(15-10)% to Fire Resistance\n{variant:4}Abyssal Wasting you inflict has Infinite Duration\n{variant:67}{range:1}(20-30)% of Life Leeched from targets affected by Abyssal Wasting is Instant\n{variant:33}{range:1}(20-30)% of Mana Leeched from targets affected by Abyssal Wasting is Instant\n{variant:68}{range:1}Abyssal Wasting also applies -(15-10)% to Lightning Resistance\n{variant:63}{range:1}(40-50)% increased chance to inflict Ailments against Enemies affected by Abyssal Wasting\n{variant:81}{range:1}(12-18)% increased Area of Effect for Attacks\n{variant:88}1% increased Attack Speed per 20 Spirit\n{variant:14}Debuffs you inflict have (12-20)% increased Slow Magnitude\n{variant:19}Debuffs you inflict have (12-20)% increased Slow Magnitude\n{variant:14}{range:1}(10-20)% reduced Slowing Potency of Debuffs on You\n{variant:24}{range:1}(10-20)% reduced Slowing Potency of Debuffs on You\n{variant:27}{range:1}(6-10)% increased Spirit Reservation Efficiency\n{variant:59}2% increased Cast Speed per 20 Spirit\n{variant:69}{range:1}Projectiles have (40-50)% chance for an additional Projectile when Forking\n{variant:77}{range:1}Projectiles have (40-50)% chance for an additional Projectile when Forking\n{variant:39}{range:1}(5-10)% chance to inflict Withered with Hits against targets affected by Abyssal Wasting\n{variant:40}{range:1}(30-40)% increased Magnitude of Chill you inflict\n{variant:11}{range:1}(10-20)% faster Curse Activation\n{variant:34}Abyssal Wasting you inflict also gives targets 10% chance to explode on death, dealing a tenth of their life as Physical Damage\n{variant:1}Targets affected by Abyssal Wasting in your Presence have double Power\n{variant:65}Enemies you kill while they are affected by Abyssal Wasting\n{variant:65} grant 100% increased Flask Charges\n{variant:7}Gain 1 Rage when you kill an enemy affected by Abyssal Wasting\n{variant:38}Gain 1 Volatility when you kill an enemy affected by Abyssal Wasting\n{variant:5}{range:1}(10-20)% chance to gain Onslaught for 3 seconds when you kill an\n{variant:5} enemy affected by Abyssal Wasting\n{variant:37} enemy affected by Abyssal Wasting\n{variant:37}10% chance to revive one of your Persistent Minions when you kill an\n{variant:58}{range:1}Meta Skills gain (10-16)% increased Energy\n{variant:47}Gain Arcane Surge when a Minion Dies\n{variant:48}Gain Arcane Surge when a Minion Dies\n{variant:75}Gain Onslaught for 4 seconds when a Minion Dies\n{variant:76}Gain Onslaught for 4 seconds when a Minion Dies\n{variant:66}{range:1}(30-40)% increased Immobilisation buildup against targets affected by Abyssal Wasting\n{variant:84}{range:1}(20-30)% increased amount of Life Leeched if you've consumed a Frenzy Charge Recently\n{variant:85}{range:1}(30-40)% increased Life Regeneration rate while Surrounded\n{variant:55}{range:1}(40-60)% increased Mana Regeneration Rate while Surrounded\n{variant:25}{range:1}(5-8)% reduced Movement Speed Penalty from using Skills while moving\n{variant:77}{range:1}Projectiles have (15-20)% chance to Chain an additional time from terrain\n{variant:89}{range:1}Projectiles have (10-16)% chance to Chain an additional time from terrain\n{variant:72}Recover (2-3)% of your maximum Life when an Enemy dies in your Presence\n{variant:80}Recover (2-3)% of your maximum Life when an Enemy dies in your Presence\n{variant:44}Recover (3-5)% of your maximum Mana when an Enemy dies in your Presence\n{variant:90}{range:1}(30-40)% increased Magnitude of Shock you inflict\n{variant:60}{range:1}(10-20)% increased Cost Efficiency of Skills if you've consumed a Power Charge Recently\n{variant:54}{range:1}Spell Skills have (12-18)% increased Area of Effect\n{variant:74}{range:1}+(20-25) to Spirit while you have at least 200 Dexterity\n{variant:46}{range:1}+(20-25) to Spirit while you have at least 200 Intelligence\n{variant:12}{range:1}+(20-25) to Spirit while you have at least 200 Strength\n{variant:28}{range:1}(80-100)% increased Thorns damage if you've consumed an Endurance Charge Recently\n{variant:61}{range:1}Triggered Spells deal (25-40)% increased Spell Damage\n{variant:91}{range:1}You and Allies in your Presence have (20-28)% increased Accuracy Rating\n{variant:76}{range:1}You and Allies in your Presence have (7-12)% increased Attack Speed\n{variant:92}{range:1}You and Allies in your Presence have (7-12)% increased Attack Speed\n{variant:48}{range:1}You and Allies in your Presence have (11-16)% increased Cast Speed\n{variant:62}{range:1}You and Allies in your Presence have (11-16)% increased Cast Speed\n{variant:29}{range:1}You and Allies in your Presence have +(17-23)% to Chaos Resistance\n{variant:30}{range:1}You and Allies in your Presence have (10-14)% increased Cooldown Recovery Rate",
+      "slot":"Ring 2",
+      "tipo":"Ring",
+      "unico":"Grip of Kulemak"
+    },{
+      "base":"Utility Belt",
+      "busca":[{
+          "id":"explicit.stat_264262054|3",
+          "linha":"Legacy of Bismuth",
+          "versao":true,
+          "vezes":2
+        },{
+          "id":"explicit.stat_264262054|7",
+          "linha":"Legacy of Jade",
+          "versao":true,
+          "vezes":1
+        },{
+          "id":"explicit.stat_264262054|13",
+          "linha":"Legacy of Sulphur",
+          "versao":true,
+          "vezes":1
+        },{
+          "id":"explicit.stat_3874491706",
+          "linha":"All Mage's Legacies have 38% increased effect per duplicate Mage's Legacy you have",
+          "min":38
+        }],
+      "linhas":["Has 3 Charm Slot","20% of Flask Recovery applied Instantly","All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have","Legacy of Bismuth","Legacy of Jade","Legacy of Sulphur"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nMageblood\nUtility Belt\nCharm Slots: 3\nLeague: Runes of Aldur\nVariant: Legacy of Amethyst\nVariant: Legacy of Basalt\nVariant: Legacy of Bismuth\nVariant: Legacy of Diamond\nVariant: Legacy of Gold\nVariant: Legacy of Granite\nVariant: Legacy of Jade\nVariant: Legacy of Quicksilver\nVariant: Legacy of Ruby\nVariant: Legacy of Sapphire\nVariant: Legacy of Silver\nVariant: Legacy of Stibnite\nVariant: Legacy of Sulphur\nVariant: Legacy of Topaz\nSelected Variant: 7\nHas Alt Variant: true\nSelected Alt Variant: 3\nHas Alt Variant Two: true\nSelected Alt Variant Two: 3\nHas Alt Variant Three: true\nSelected Alt Variant Three: 13\nAllow Duplicate Variants: true\nLevelReq: 55\nImplicits: 2\n{range:1}Has (1-3) Charm Slot\n20% of Flask Recovery applied Instantly\n{range:1}All Mage's Legacies have (25-50)% increased effect per duplicate Mage's Legacy you have\n{variant:1}Legacy of Amethyst\n{variant:2}Legacy of Basalt\n{variant:3}Legacy of Bismuth\n{variant:4}Legacy of Diamond\n{variant:5}Legacy of Gold\n{variant:6}Legacy of Granite\n{variant:7}Legacy of Jade\n{variant:8}Legacy of Quicksilver\n{variant:9}Legacy of Ruby\n{variant:10}Legacy of Sapphire\n{variant:11}Legacy of Silver\n{variant:12}Legacy of Stibnite\n{variant:13}Legacy of Sulphur\n{variant:14}Legacy of Topaz",
+      "slot":"Belt",
+      "tipo":"Belt",
+      "unico":"Mageblood"
+    },{
+      "base":"Blacksteel Sabatons",
+      "linhas":["+45% to Fire Resistance","+45% to Lightning Resistance","+45% to Cold Resistance","100% increased Armour and Evasion","+85 to Armour","+78 to Evasion Rating","42% increased Armour and Evasion","+136 to Stun Threshold"],
+      "raw":"Rarity: RARE\nGrilo Topo Boots\nBlacksteel Sabatons\nItem Level: 82\nQuality: 20\nImplicits: 0\n+45% to Fire Resistance\n+45% to Lightning Resistance\n+45% to Cold Resistance\n100% increased Armour and Evasion\n+85 to Armour\n+78 to Evasion Rating\n42% increased Armour and Evasion\n+136 to Stun Threshold",
+      "slot":"Boots",
+      "sub":"Armour/Evasion",
+      "tipo":"Boots"
+    },{
+      "base":"Veiled Mask",
+      "busca":[{
+          "id":"explicit.stat_328541901",
+          "linha":"+15 to Intelligence",
+          "min":15
+        },{
+          "id":"explicit.stat_2375316951",
+          "linha":"35% increased Critical Hit Chance",
+          "min":35
+        },{
+          "id":"explicit.stat_1999113824",
+          "linha":"150% increased Evasion and Energy Shield",
+          "min":150
+        }],
+      "linhas":["150% increased Evasion and Energy Shield","40% increased Critical Hit Chance","+20 to Dexterity","+20 to Intelligence","Critical Hits Poison the enemy"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nAtsak's Sight\nVeiled Mask\nEvasion: 202\nEnergy Shield: 73\nBase Variant: Regular Base\nBase Variant: Runeforged\nBase Variant: Runemastered\nSelected Base Variant: 1\nVariant: Pre 0.1.1\nVariant: Current\nSelected Variant: 2\n{base:2}Runeforged Veiled Mask\n{base:1}Veiled Mask\n{base:3}Runemastered Veiled Mask\nQuality: 20\nLevelReq: 28\nImplicits: 0\n{variant:2}{range:1}(100-150)% increased Evasion and Energy Shield\n{variant:1}{range:1}(20-40)% increased Critical Hit Chance\n{variant:2}{range:1}(30-40)% increased Critical Hit Chance\n{range:1}+(10-20) to Dexterity\n{range:1}+(10-20) to Intelligence\nCritical Hits Poison the enemy",
+      "slot":"Helmet",
+      "sub":"Evasion/Energy Shield",
+      "tipo":"Helmet",
+      "unico":"Atsak's Sight"
+    },{
+      "base":"Hermit Garb",
+      "busca":[{
+          "id":"explicit.stat_1999113824",
+          "linha":"135% increased Evasion and Energy Shield",
+          "min":135
+        }],
+      "linhas":["150% increased Evasion and Energy Shield","+20 to Dexterity","60% reduced Duration of Bleeding on You","Bleeding you inflict is Aggravated"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nApron of Emiran\nHermit Garb\nEvasion: 43\nEnergy Shield: 43\nBase Variant: Regular Base\nBase Variant: Runeforged\nBase Variant: Runemastered\nSelected Base Variant: 1\n{base:1}Hermit Garb\n{base:2}Runeforged Hermit Garb\n{base:3}Runemastered Hermit Garb\nQuality: 20\nLevelReq: 0\nImplicits: 0\n{range:1}(100-150)% increased Evasion and Energy Shield\n{range:1}+(10-20) to Dexterity\n{range:1}(40-60)% reduced Duration of Bleeding on You\nBleeding you inflict is Aggravated",
+      "slot":"Body Armour",
+      "sub":"Evasion/Energy Shield",
+      "tipo":"Body Armour",
+      "unico":"Apron of Emiran"
+    }],
+  "joias":{
+    "raras":{
+      "cor":"Emerald",
+      "ganho":0.29004527623734,
+      "linhas":["15% increased Damage with Hits against Rare and Unique Enemies","15% increased Evasion Rating","7% increased Duration of Damaging Ailments on Enemies"]
+    },
+    "raw":"Rarity: RARE\nGrilo Topo\nEmerald\nItem Level: 82\nImplicits: 0\n15% increased Damage with Hits against Rare and Unique Enemies\n15% increased Evasion Rating\n7% increased Duration of Damaging Ailments on Enemies",
+    "unicas":[],
+    "unicasNoJogo":[{
+        "nome":"Against the Darkness",
+        "solta":false
+      },{
+        "nome":"Controlled Metamorphosis",
+        "solta":true
+      },{
+        "nome":"Flesh Crucible",
+        "solta":false
+      },{
+        "nome":"From Nothing",
+        "solta":true
+      },{
+        "nome":"Grand Spectrum",
+        "solta":false
+      },{
+        "nome":"Grand Spectrum",
+        "solta":false
+      },{
+        "nome":"Grand Spectrum",
+        "solta":false
+      },{
+        "nome":"Heart of the Well",
+        "solta":false
+      },{
+        "nome":"Heroic Tragedy",
+        "solta":false
+      },{
+        "nome":"Megalomaniac",
+        "solta":false
+      },{
+        "nome":"Prism of Belief",
+        "solta":false
+      },{
+        "nome":"Split Personality",
+        "solta":false
+      },{
+        "nome":"The Adorned",
+        "solta":false
+      },{
+        "nome":"Undying Hate",
+        "solta":false
+      },{
+        "nome":"Voices",
+        "solta":false
+      }]
+  },
+  "joiasPostas":[{
+      "id":36044,
+      "raw":"Rarity: RARE\nGrilo Joia 36044\nEmerald\nItem Level: 82\nImplicits: 0\n15% increased Damage with Hits against Rare and Unique Enemies\n15% increased Evasion Rating\n7% increased Duration of Damaging Ailments on Enemies"
+    },{
+      "id":60735,
+      "raw":"Rarity: RARE\nGrilo Joia 60735\nEmerald\nItem Level: 82\nImplicits: 0\n15% increased Damage with Hits against Rare and Unique Enemies\n15% increased Evasion Rating\n7% increased Duration of Damaging Ailments on Enemies"
+    }],
+  "nosQueNaoCouberam":[],
+  "ordem":[{
+      "alvo":59915,
+      "caminho":[59915],
+      "ganho":0.083599561212001,
+      "nome":"Attack Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":35743,
+      "caminho":[7741,42500,59881,54417,49657,58109,59281,35743],
+      "ganho":0.05272070470693,
+      "nome":"Saqawal's Hide",
+      "tipo":"Notable"
+    },{
+      "alvo":24009,
+      "caminho":[63526,48635,21755,24009],
+      "ganho":0.077326896011808,
+      "nome":"Armour and Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":3191,
+      "caminho":[56608,15182,54818,2864,61657,45808,35623,24736,3191],
+      "ganho":0.094866003999948,
+      "nome":"Armour applies to Elemental Damage and Deflection",
+      "tipo":"Normal"
+    },{
+      "alvo":28370,
+      "caminho":[28370],
+      "ganho":0.056234068937397,
+      "nome":"Intelligence",
+      "tipo":"Normal"
+    },{
+      "alvo":9863,
+      "caminho":[9863],
+      "ganho":0.19515960444366,
+      "nome":"Knight of Izaro",
+      "tipo":"Notable"
+    },{
+      "alvo":44605,
+      "caminho":[44605],
+      "ganho":0.07636275596586,
+      "nome":"Guts and Glory",
+      "tipo":"Notable"
+    },{
+      "alvo":62237,
+      "caminho":[1221,62237],
+      "ganho":0.057962673382432,
+      "nome":"Saqawal's Talon",
+      "tipo":"Notable"
+    },{
+      "alvo":32354,
+      "caminho":[34433,32354],
+      "ganho":0.055209351361778,
+      "nome":"Defiance",
+      "tipo":"Notable"
+    },{
+      "alvo":41512,
+      "caminho":[17686,43575,41512],
+      "ganho":0.049801204441177,
+      "nome":"Heavy Weaponry",
+      "tipo":"Notable"
+    },{
+      "alvo":1861,
+      "caminho":[65324,1861],
+      "ganho":0.049199321644924,
+      "nome":"Knight of Tarcus",
+      "tipo":"Notable"
+    },{
+      "alvo":36044,
+      "caminho":[56978,21274,1019,21438,10998,61396,2843,36044],
+      "ganho":0.03881759156342,
+      "nome":"Jewel Socket",
+      "tipo":"Socket"
+    },{
+      "alvo":65322,
+      "caminho":[65322],
+      "ganho":0.037846760267321,
+      "nome":"Bleeding Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":46182,
+      "caminho":[14340,26786,18882,29941,28268,61104,60735,33838,46182],
+      "ganho":0.035334274532576,
+      "nome":"Intense Dose",
+      "tipo":"Notable"
+    },{
+      "alvo":46874,
+      "caminho":[42460,11882,63888,26068,37389,37644,46874],
+      "ganho":0.021903365543739,
+      "nome":"Physical Attack Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":42118,
+      "caminho":[35901,27500,26432,12890,42118],
+      "ganho":0.0079961117462508,
+      "nome":"Strength",
+      "tipo":"Normal"
+    },{
+      "alvo":51213,
+      "caminho":[64747,51213],
+      "ganho":0.07646153272635,
+      "nome":"Wasting",
+      "tipo":"Notable"
+    },{
+      "alvo":9736,
+      "caminho":[61318,9736],
+      "ganho":0.050055495220436,
+      "nome":"Insulated Treads",
+      "tipo":"Notable"
+    },{
+      "alvo":49661,
+      "caminho":[42250,16484,18923,39570,33391,49661],
+      "ganho":0.043494996189953,
+      "nome":"Perfectly Placed Knife",
+      "tipo":"Notable"
+    },{
+      "alvo":14343,
+      "caminho":[24922,34201,20952,17702,27262,49110,54746,14343],
+      "ganho":0.023317858920285,
+      "nome":"Deterioration",
+      "tipo":"Notable"
+    },{
+      "alvo":36630,
+      "caminho":[36630],
+      "ganho":0.039541902489642,
+      "nome":"Non Lethal",
+      "tipo":"Notable"
+    },{
+      "alvo":23786,
+      "caminho":[23786],
+      "ganho":0.037936690546157,
+      "nome":"Critical Bleeding Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":49394,
+      "caminho":[49394],
+      "ganho":0.03654994631788,
+      "nome":"Critical Bleeding Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":58426,
+      "caminho":[2408,35696,24070,58397,19338,60,58426],
+      "ganho":0.035514272139731,
+      "nome":"Pocket Sand",
+      "tipo":"Notable"
+    },{
+      "alvo":1801,
+      "caminho":[1801],
+      "ganho":0.13388123827988,
+      "nome":"Blind Effect",
+      "tipo":"Normal"
+    },{
+      "alvo":38459,
+      "caminho":[28050,60505,65009,61373,5988,38459],
+      "ganho":0.047204982729494,
+      "nome":"Disorientation",
+      "tipo":"Notable"
+    },{
+      "alvo":53938,
+      "caminho":[29517,32701,21746,43691,24647,56045,38676,27910,53938],
+      "ganho":0.0088108664300021,
+      "nome":"Attack Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":36931,
+      "caminho":[36931],
+      "ganho":0.061567304861988,
+      "nome":"Concussive Attack",
+      "tipo":"Notable"
+    },{
+      "alvo":53150,
+      "caminho":[41017,45012,64462,53150],
+      "ganho":0.038661481601325,
+      "nome":"Honed Blade",
+      "tipo":"Notable"
+    }],
+  "ordemAsc":[{
+      "alvo":45394,
+      "caminho":[45394],
+      "ganho":0.17241928869824,
+      "nome":"Armour and Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":18262,
+      "caminho":[34463,50042,18262],
+      "ganho":0.10834001458454,
+      "nome":"Weapon Mastery: Consideration",
+      "tipo":"Notable"
+    },{
+      "alvo":49874,
+      "caminho":[30726,27144,34566,49874],
+      "ganho":0.090688680698004,
+      "nome":"Karui Artefacts",
+      "tipo":"Normal"
+    },{
+      "alvo":1276,
+      "caminho":[1276],
+      "ganho":0.11568722907516,
+      "nome":"Armour and Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":42459,
+      "caminho":[42459],
+      "ganho":0.023390836673162,
+      "nome":"Attack Speed",
+      "tipo":"Normal"
+    }],
+  "principal":[58397,26786,18882,2843,49657,1801,63526,41017,59881,21274,64462,49661,65322,42500,29517,27262,65324,53150,32701,21746,43691,54746,21438,26068,56045,42250,56978,38459,2864,24647,28268,60,34433,18923,38676,27910,12890,19338,35696,53938,17686,54818,28050,9863,60505,45808,42118,56608,27500,32354,28370,36630,51213,36931,62237,9736,45012,20952,61396,24922,49394,61318,1861,10998,54417,64747,21755,35743,58109,43575,24070,24009,44605,61373,34201,39570,14340,3191,65009,2408,61657,35623,35901,46874,63888,14343,41512,37389,7741,49110,5988,24736,36044,42460,59281,29941,37644,23786,17702,26432,48635,60735,16484,33838,1221,46182,59915,33391,58426,61104,15182,1019,11882],
+  "segundos":2257,
+  "spec":{
+    "arma":"mace2",
+    "disparada":"Arc",
+    "encadeada":["Apron of Emiran"],
+    "entrou":"melhor com peças que só rendem juntas",
+    "estimado":330644.67573689,
+    "familia":"ataque",
+    "gatilho":"Thundergod's Wrath",
+    "gema":"Hammer of the Gods",
+    "id":"Metadata/Items/Gems/SkillGemHammerOfTheGods",
+    "itens":["Atsak's Sight","Venopuncture","Apron of Emiran"],
+    "naBusca":330644.67573689,
+    "nome":"Hammer of the Gods + Thundergod's Wrath + Arc (mace2)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Fire Spell on Hit + Firestorm",
+        "tipo":"partida"
+      },{
+        "antes":143464,
+        "depois":201689,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":201689,
+        "depois":265148,
+        "peca":"Venopuncture",
+        "tipo":"item"
+      },{
+        "antes":265148,
+        "depois":331503,
+        "peca":"Apron of Emiran",
+        "tipo":"item"
+      },{
+        "antes":331503,
+        "depois":330644,
+        "peca":"Thundergod's Wrath + Arc",
+        "tipo":"gatilho"
+      }],
+    "suportes":["Brutality II","Concentrated Area","Heavy Swing"],
+    "sustenta":0.99483846979922,
+    "tipo":"Attack"
+  },
+  "suportes":["Concentrated Area","Brutality II","Heavy Swing","Heft","Withering Touch"],
+  "suportesDisparo":["Blinding Potency","Living Lightning I","Bone Shrapnel","Bursting Plague","Coursing Current"]
+}

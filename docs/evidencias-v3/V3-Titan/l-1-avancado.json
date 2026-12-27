@@ -1,0 +1,112 @@
+{
+  "armadura":0,
+  "asc":"Titan",
+  "bloqueio":0,
+  "classe":"Warrior",
+  "cobertura":{
+    "com":3378753.3786018,
+    "dura":4.884,
+    "fica":1,
+    "parte":1,
+    "porSegundo":0.39434175,
+    "sem":3378753.3786018,
+    "vale":0.0029230706543346,
+    "volta":3378753.3786018
+  },
+  "comum":{
+    "area":20,
+    "dps":3389771.6221472,
+    "porAcerto":996941.12724687,
+    "velocidade":0.7191,
+    "vida":32956
+  },
+  "conferido":3388629.713451,
+  "custo":129,
+  "custoVida":8,
+  "dps":3388629.713451,
+  "ehp":26433.1733587,
+  "escudo":159,
+  "estados":[],
+  "evasao":19735,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":140,
+    "custoMana":0,
+    "dano":25045.115941247,
+    "disparada":"Firestorm",
+    "fontes":[{
+        "energia":38,
+        "nome":"evento",
+        "porUso":2.1935294117647
+      }],
+    "guardaSobra":false,
+    "maximo":140,
+    "meioCusto":0,
+    "nome":"Fire Spell on Hit",
+    "reembolso":0,
+    "taxa":0.39434175,
+    "taxaPob":0.39434175
+  },
+  "habilidade":3378753.3786018,
+  "invest":"avancado",
+  "mana":869,
+  "manaPorSegundo":17.4,
+  "manaPorUso":0,
+  "movimento":1.261,
+  "rajada":3388629.713451,
+  "rajadaCondicional":4407213.8902233,
+  "recargaEscudo":19.9,
+  "regenVida":10.4,
+  "res":[75,75,75,0],
+  "spec":{
+    "arma":"mace2",
+    "disparada":"Firestorm",
+    "encadeada":["Apron of Emiran"],
+    "entrou":"melhor ataque",
+    "estimado":404712.16269018,
+    "familia":"ataque",
+    "gatilho":"Fire Spell on Hit",
+    "gema":"Hammer of the Gods",
+    "id":"Metadata/Items/Gems/SkillGemHammerOfTheGods",
+    "itens":["Atsak's Sight","Venopuncture","Apron of Emiran","Rondel of Fragility"],
+    "naBusca":404712.16269018,
+    "nome":"Hammer of the Gods + Fire Spell on Hit + Firestorm (mace2)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Fire Spell on Hit + Firestorm",
+        "tipo":"partida"
+      },{
+        "antes":151858,
+        "depois":211063,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":211063,
+        "depois":282111,
+        "peca":"Venopuncture",
+        "tipo":"item"
+      },{
+        "antes":282111,
+        "depois":356213,
+        "peca":"Apron of Emiran",
+        "tipo":"item"
+      },{
+        "antes":356213,
+        "depois":404712,
+        "peca":"Rondel of Fragility",
+        "tipo":"item"
+      }],
+    "suportes":["Brutality II","Concentrated Area","Heavy Swing"],
+    "sustenta":0.9582635260566,
+    "tipo":"Attack"
+  },
+  "sustenta":1,
+  "velocidade":0.7191,
+  "vida":2071
+}

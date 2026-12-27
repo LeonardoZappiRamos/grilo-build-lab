@@ -1,0 +1,117 @@
+{
+  "armadura":328,
+  "asc":"Invoker",
+  "bloqueio":41,
+  "canaliza":1.3836870578444,
+  "classe":"Monk",
+  "cobertura":{
+    "com":1382823.5905416,
+    "dura":12,
+    "fica":1,
+    "parte":1,
+    "porSegundo":0.09466752,
+    "sem":1382385.093024,
+    "vale":0.00058061949683297,
+    "volta":1382823.5905416
+  },
+  "comum":{
+    "area":20,
+    "dps":1164101.9885084,
+    "encadeia":0,
+    "perfura":0,
+    "porAcerto":190637.62577976,
+    "projeteis":1,
+    "velocidade":0.9612,
+    "vida":32956
+  },
+  "conferido":1383187.7327611,
+  "custo":118.60174781523,
+  "custoVida":0,
+  "dps":1383187.7327611,
+  "dpsEfeitoFixo":1383187.7327611,
+  "ehp":39729.685346345,
+  "escudo":1161,
+  "estados":[],
+  "evasao":27867,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":80,
+    "custoMana":118,
+    "dano":3846.5380686088,
+    "disparada":"Frost Bomb",
+    "fontes":[{
+        "energia":16.77,
+        "nome":"evento",
+        "porUso":0.49244444444444
+      }],
+    "guardaSobra":false,
+    "maximo":80,
+    "meioCusto":0,
+    "nome":"Cast on Critical",
+    "recarga":6.006,
+    "reembolso":0,
+    "taxa":0.09466752,
+    "taxaPob":0.09466752
+  },
+  "habilidade":1382823.5905416,
+  "invest":"avancado",
+  "mana":739,
+  "manaPorSegundo":37,
+  "manaPorUso":0,
+  "movimento":1.038,
+  "rajada":1383187.7327611,
+  "recargaEscudo":145.1,
+  "regenVida":0,
+  "res":[51,51,51,5],
+  "spec":{
+    "arma":"bow",
+    "disparada":"Frost Bomb",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":344916.18004876,
+    "familia":"ataque",
+    "gatilho":"Cast on Critical",
+    "gema":"Snipe",
+    "id":"Metadata/Items/Gems/SkillGemSnipe",
+    "itens":["Atsak's Sight","Venopuncture","Apron of Emiran","Rondel of Fragility"],
+    "naBusca":344853.81679184,
+    "nome":"Snipe + Cast on Critical + Frost Bomb (bow)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Critical + Frost Bomb",
+        "tipo":"partida"
+      },{
+        "antes":112153,
+        "depois":163819,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":172448,
+        "depois":229464,
+        "peca":"Venopuncture",
+        "tipo":"item"
+      },{
+        "antes":231404,
+        "depois":292568,
+        "peca":"Apron of Emiran",
+        "tipo":"item"
+      },{
+        "antes":293997,
+        "depois":344853,
+        "peca":"Rondel of Fragility",
+        "tipo":"item"
+      }],
+    "suportes":["Window of Opportunity II","Concentrated Area","Brutality II"],
+    "sustenta":1,
+    "tipo":"Attack"
+  },
+  "sustenta":1,
+  "velocidade":0.9612,
+  "vida":1516
+}

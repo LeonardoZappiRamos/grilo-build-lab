@@ -1,0 +1,1040 @@
+{
+ "pasta": "V3-Titan",
+ "candidatas": [
+  {
+   "arquivo": "m-4-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Hammer of the Gods + Thundergod's Wrath + Arc (mace2)",
+   "invest": "avancado",
+   "familia": "ataque",
+   "gema": "Hammer of the Gods",
+   "arma": "mace2",
+   "gatilho": "Thundergod's Wrath",
+   "disparada": "Arc",
+   "itens": [
+    "Atsak's Sight",
+    "Venopuncture",
+    "Apron of Emiran"
+   ],
+   "entrou": "melhor com peças que só rendem juntas",
+   "motor": 5006863.4580566,
+   "rajadaMotor": 5006863.4580566,
+   "rajada": 4687691.868304207,
+   "sustentado": {
+    "10": 4922064.194121517,
+    "30": 4922111.628833413,
+    "60": 3398605.228915642
+   },
+   "acumulado": {
+    "3": 14063075.60491262,
+    "10": 49220641.94121517,
+    "30": 147663348.8650024,
+    "60": 203916313.73493853
+   },
+   "chefe": 4922111.628833413,
+   "disparosPorSegundo": 0.25916666666666666,
+   "limpeza": {
+    "dps": 4792151.3736261,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.71205,
+    "area": 22
+   },
+   "sobrevivencia": {
+    "ehp": 21034.067222388,
+    "vida": 2824,
+    "escudo": 129,
+    "res": [
+     74,
+     75,
+     82,
+     54
+    ],
+    "regenVida": 14.1,
+    "recargaEscudo": 16.1
+   },
+   "mobilidade": {
+    "velocidade": 0.97,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "o gatilho Thundergod's Wrath acrescenta só 0,0% do dano: pode ficar de fora",
+    "tem rajada maior que só vale em janela curta",
+    "fica sem mana: ataca 69% de um minuto"
+   ],
+   "simulacaoContraMotor": -0.01692713011512459,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-1-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Hammer of the Gods + Fire Spell on Hit + Firestorm (mace2)",
+   "invest": "avancado",
+   "familia": "ataque",
+   "gema": "Hammer of the Gods",
+   "arma": "mace2",
+   "gatilho": "Fire Spell on Hit",
+   "disparada": "Firestorm",
+   "itens": [
+    "Atsak's Sight",
+    "Venopuncture",
+    "Apron of Emiran",
+    "Rondel of Fragility"
+   ],
+   "entrou": "melhor ataque",
+   "motor": 3388629.713451,
+   "rajadaMotor": 3388629.713451,
+   "rajada": 3140739.2110865135,
+   "sustentado": {
+    "10": 3297563.2881553373,
+    "30": 3298302.1190756024,
+    "60": 2434544.5716089387
+   },
+   "acumulado": {
+    "3": 9422217.63325954,
+    "10": 32975632.881553374,
+    "30": 98949063.57226807,
+    "60": 146072674.29653633
+   },
+   "chefe": 3298302.1190756024,
+   "disparosPorSegundo": 0.2771666666666667,
+   "limpeza": {
+    "dps": 3389771.6221472,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.7191,
+    "area": 20
+   },
+   "sobrevivencia": {
+    "ehp": 26433.1733587,
+    "vida": 2071,
+    "escudo": 159,
+    "res": [
+     75,
+     75,
+     75,
+     0
+    ],
+    "regenVida": 10.4,
+    "recargaEscudo": 19.9
+   },
+   "mobilidade": {
+    "velocidade": 1.261,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "o gatilho Fire Spell on Hit acrescenta só 0,3% do dano: pode ficar de fora",
+    "tem rajada maior que só vale em janela curta",
+    "fica sem mana: ataca 73% de um minuto"
+   ],
+   "simulacaoContraMotor": -0.02665608284577292,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-2-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Flameblast + Cast on Elemental Ailment + Frost Bomb (staff)",
+   "invest": "avancado",
+   "familia": "magia",
+   "gema": "Flameblast",
+   "arma": "staff",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Frost Bomb",
+   "itens": [
+    "Doedre's Tenure",
+    "Atsak's Sight",
+    "Loreweave"
+   ],
+   "linhagem": "Xoph's Pyre",
+   "entrou": "melhor magia",
+   "motor": 2485097.2797906,
+   "rajadaMotor": 2485097.2797906,
+   "rajada": 1821948.714714716,
+   "sustentado": {
+    "10": 2188448.9948109267,
+    "30": 2371347.3786668284,
+    "60": 2462796.5705947867
+   },
+   "acumulado": {
+    "3": 5465846.144144148,
+    "10": 21884489.94810927,
+    "30": 71140421.36000486,
+    "60": 147767794.2356872
+   },
+   "chefe": 2371347.3786668284,
+   "seDisparoNaoPagaMana": 2371347.3786668284,
+   "disparosPorSegundo": 0.15,
+   "limpeza": {
+    "dps": 4226020.4574447,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.45401629802095
+   },
+   "sobrevivencia": {
+    "ehp": 155738.74161302,
+    "vida": 2157,
+    "escudo": 705,
+    "res": [
+     80,
+     80,
+     80,
+     54
+    ],
+    "regenVida": 10.8,
+    "recargaEscudo": 88.1
+   },
+   "mobilidade": {
+    "velocidade": 0.96,
+    "paradoParaAtacar": true
+   },
+   "condicoes": [
+    "carrega 10 estágios por uso",
+    "precisa ficar parado canalizando",
+    "depende do gatilho Cast on Elemental Ailment"
+   ],
+   "simulacaoContraMotor": -0.045772816238950687,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-6-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Snipe + Cast on Critical + Frost Bomb (bow)",
+   "invest": "avancado",
+   "familia": "ataque",
+   "gema": "Snipe",
+   "arma": "bow",
+   "gatilho": "Cast on Critical",
+   "disparada": "Frost Bomb",
+   "itens": [
+    "Venopuncture",
+    "Apron of Emiran",
+    "Atsak's Sight"
+   ],
+   "linhagem": "Uul-Netol's Embrace",
+   "entrou": "entre as maiores",
+   "motor": 1319026.651915,
+   "rajadaMotor": 1319026.651915,
+   "rajada": 1177881.8613217024,
+   "sustentado": {
+    "10": 1236790.1417681517,
+    "30": 1281356.385346289,
+    "60": 833873.9906511582
+   },
+   "acumulado": {
+    "3": 3533645.5839651073,
+    "10": 12367901.417681517,
+    "30": 38440691.56038867,
+    "60": 50032439.43906949
+   },
+   "chefe": 1281356.385346289,
+   "seDisparoNaoPagaMana": 1295788.2756235527,
+   "disparosPorSegundo": 0.0285,
+   "limpeza": {
+    "dps": 1195501.5138244,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.74646,
+    "area": 20,
+    "projeteis": 1
+   },
+   "sobrevivencia": {
+    "ehp": 102019.56665743,
+    "vida": 2642,
+    "escudo": 129,
+    "res": [
+     74,
+     34,
+     34,
+     27
+    ],
+    "regenVida": 26.4,
+    "recargaEscudo": 16.1
+   },
+   "mobilidade": {
+    "velocidade": 0.97,
+    "paradoParaAtacar": true
+   },
+   "condicoes": [
+    "precisa ficar parado canalizando",
+    "o gatilho Cast on Critical acrescenta só 0,0% do dano: pode ficar de fora",
+    "o efeito da magia disparada só fica no alvo 69% do tempo",
+    "fica sem mana: ataca 65% de um minuto"
+   ],
+   "simulacaoContraMotor": -0.028559139812694645,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-4-entrada.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Hammer of the Gods + Thundergod's Wrath + Arc (mace2)",
+   "invest": "entrada",
+   "familia": "ataque",
+   "gema": "Hammer of the Gods",
+   "arma": "mace2",
+   "gatilho": "Thundergod's Wrath",
+   "disparada": "Arc",
+   "itens": [
+    "Atsak's Sight",
+    "Venopuncture",
+    "Apron of Emiran"
+   ],
+   "entrou": "melhor com peças que só rendem juntas",
+   "motor": 1154498.4693798,
+   "rajadaMotor": 1154498.4693798,
+   "rajada": 728513.4779665936,
+   "sustentado": {
+    "10": 1095072.8745914693,
+    "30": 1095333.061895601,
+    "60": 1022267.0595730359
+   },
+   "acumulado": {
+    "3": 2185540.4338997807,
+    "10": 10950728.745914692,
+    "30": 32859991.85686803,
+    "60": 61336023.574382156
+   },
+   "chefe": 1095333.061895601,
+   "disparosPorSegundo": 0.3055,
+   "limpeza": {
+    "dps": 1154901.6693763,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.527,
+    "area": 20
+   },
+   "sobrevivencia": {
+    "ehp": 7402.5731372895,
+    "vida": 2381,
+    "escudo": 129,
+    "res": [
+     18,
+     53,
+     75,
+     40
+    ],
+    "regenVida": 11.9,
+    "recargaEscudo": 16.1
+   },
+   "mobilidade": {
+    "velocidade": 1.213,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "o gatilho Thundergod's Wrath acrescenta só 0,2% do dano: pode ficar de fora",
+    "tem rajada maior que só vale em janela curta",
+    "fica sem mana: ataca 91% de um minuto"
+   ],
+   "simulacaoContraMotor": -0.05124771409699902,
+   "naFrente": false
+  },
+  {
+   "arquivo": "m-1-entrada.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Hammer of the Gods + Fire Spell on Hit + Firestorm (mace2)",
+   "invest": "entrada",
+   "familia": "ataque",
+   "gema": "Hammer of the Gods",
+   "arma": "mace2",
+   "gatilho": "Fire Spell on Hit",
+   "disparada": "Firestorm",
+   "itens": [
+    "Atsak's Sight",
+    "Venopuncture",
+    "Apron of Emiran",
+    "Rondel of Fragility"
+   ],
+   "entrou": "melhor ataque",
+   "motor": 1089283.7682802,
+   "rajadaMotor": 1089283.7682802,
+   "rajada": 619556.645467514,
+   "sustentado": {
+    "10": 933638.7544747632,
+    "30": 1058894.792061413,
+    "60": 1058979.2857768903
+   },
+   "acumulado": {
+    "3": 1858669.936402542,
+    "10": 9336387.544747632,
+    "30": 31766843.76184239,
+    "60": 63538757.14661343
+   },
+   "chefe": 1058894.792061413,
+   "disparosPorSegundo": 0.26575,
+   "limpeza": {
+    "dps": 1091105.3562128,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.5828,
+    "area": 20
+   },
+   "sobrevivencia": {
+    "ehp": 6852.5835550346,
+    "vida": 2207,
+    "escudo": 188,
+    "res": [
+     1,
+     43,
+     48,
+     40
+    ],
+    "regenVida": 11,
+    "recargaEscudo": 23.5
+   },
+   "mobilidade": {
+    "velocidade": 1.213,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "o gatilho Fire Spell on Hit acrescenta só 0,6% do dano: pode ficar de fora",
+    "tem rajada maior que só vale em janela curta"
+   ],
+   "simulacaoContraMotor": -0.027898126368637866,
+   "naFrente": false
+  },
+  {
+   "arquivo": "m-5-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Flameblast + Elemental Invocation + Frost Bomb (staff)",
+   "invest": "avancado",
+   "familia": "magia",
+   "gema": "Flameblast",
+   "arma": "staff",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Frost Bomb",
+   "itens": [
+    "Scold's Bridle",
+    "Loreweave"
+   ],
+   "linhagem": "Xoph's Pyre",
+   "entrou": "entre as maiores",
+   "motor": 827203.60183202,
+   "rajadaMotor": 827203.60183202,
+   "rajada": 579522.7688601632,
+   "sustentado": {
+    "10": 696417.3497170713,
+    "30": 812675.4845908454,
+    "60": 812824.4937694352
+   },
+   "acumulado": {
+    "3": 1738568.3065804895,
+    "10": 6964173.497170713,
+    "30": 24380264.537725363,
+    "60": 48769469.62616611
+   },
+   "chefe": 812675.4845908454,
+   "seDisparoNaoPagaMana": 812675.4845908454,
+   "disparosPorSegundo": 0.14775,
+   "limpeza": {
+    "dps": 1515894.6637717,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.47482837528604
+   },
+   "sobrevivencia": {
+    "ehp": 108029.41129478,
+    "vida": 2804,
+    "escudo": 1309,
+    "res": [
+     82,
+     82,
+     82,
+     82
+    ],
+    "regenVida": 28,
+    "recargaEscudo": 163.6
+   },
+   "mobilidade": {
+    "velocidade": 0.96,
+    "paradoParaAtacar": true
+   },
+   "condicoes": [
+    "carrega 10 estágios por uso",
+    "precisa ficar parado canalizando",
+    "depende do gatilho Elemental Invocation"
+   ],
+   "simulacaoContraMotor": -0.01756292792850389,
+   "naFrente": false
+  },
+  {
+   "arquivo": "m-7-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Reap + Spellslinger + Essence Drain (staff)",
+   "invest": "avancado",
+   "familia": "magia",
+   "gema": "Reap",
+   "arma": "staff",
+   "gatilho": "Spellslinger",
+   "disparada": "Essence Drain",
+   "itens": [
+    "Atsak's Sight",
+    "Doedre's Tenure",
+    "Edyrn's Tusks"
+   ],
+   "linhagem": "Uul-Netol's Embrace",
+   "entrou": "entre as maiores",
+   "motor": 704038.76623969,
+   "rajadaMotor": 704038.76623969,
+   "rajada": 536144.0994366392,
+   "sustentado": {
+    "10": 643639.3084508994,
+    "30": 697280.3573072591,
+    "60": 697315.8758575132
+   },
+   "acumulado": {
+    "3": 1608432.2983099176,
+    "10": 6436393.084508995,
+    "30": 20918410.719217774,
+    "60": 41838952.55145079
+   },
+   "chefe": 697280.3573072591,
+   "disparosPorSegundo": 0,
+   "limpeza": {
+    "dps": 1029961.979464,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.875,
+    "area": 17
+   },
+   "sobrevivencia": {
+    "ehp": 124096.84770475,
+    "vida": 2058,
+    "escudo": 139,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "regenVida": 10.3,
+    "recargaEscudo": 17.4
+   },
+   "mobilidade": {
+    "velocidade": 0.95,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "taxa feita por nós a partir do texto do jogo; o Path of Building não calcula",
+    "o gatilho Spellslinger acrescenta só 0,3% do dano: pode ficar de fora",
+    "o efeito da magia disparada só fica no alvo 46% do tempo"
+   ],
+   "simulacaoContraMotor": -0.009599484085979992,
+   "naFrente": false
+  },
+  {
+   "arquivo": "m-8-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Bone Blast + Cast on Critical + Essence Drain (wand)",
+   "invest": "avancado",
+   "familia": "magia",
+   "gema": "Bone Blast",
+   "arma": "wand",
+   "gatilho": "Cast on Critical",
+   "disparada": "Essence Drain",
+   "itens": [
+    "Atsak's Sight",
+    "Doedre's Tenure",
+    "Loreweave"
+   ],
+   "linhagem": "Uul-Netol's Embrace",
+   "entrou": "entre as maiores",
+   "motor": 485427.38689491,
+   "rajadaMotor": 485427.38689491,
+   "rajada": 428566.4909372847,
+   "sustentado": {
+    "10": 482989.44343556167,
+    "30": 483196.8196834082,
+    "60": 483226.02760564
+   },
+   "acumulado": {
+    "3": 1285699.4728118542,
+    "10": 4829894.434355617,
+    "30": 14495904.590502245,
+    "60": 28993561.6563384
+   },
+   "chefe": 483196.8196834082,
+   "seDisparoNaoPagaMana": 483196.8196834082,
+   "disparosPorSegundo": 0.1955,
+   "limpeza": {
+    "dps": 471723.76999285,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 1.5066666666667,
+    "area": 10
+   },
+   "sobrevivencia": {
+    "ehp": 120487.21291016,
+    "vida": 1963,
+    "escudo": 932,
+    "res": [
+     82,
+     82,
+     82,
+     0
+    ],
+    "regenVida": 9.8,
+    "recargaEscudo": 116.5
+   },
+   "mobilidade": {
+    "velocidade": 1.152,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "o gatilho Cast on Critical acrescenta só 0,4% do dano: pode ficar de fora",
+    "o efeito da magia disparada só fica no alvo 27% do tempo"
+   ],
+   "simulacaoContraMotor": -0.004595058440707067,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-3-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Skeletal Sniper (sceptre)",
+   "invest": "avancado",
+   "familia": "lacaio",
+   "gema": "Skeletal Sniper",
+   "arma": "sceptre",
+   "itens": [
+    "Bones of Ullr",
+    "Enfolding Dawn",
+    "Evergrasping Ring"
+   ],
+   "linhagem": "Dialla's Desire",
+   "entrou": "melhor lacaio",
+   "motor": 346765.0545,
+   "rajadaMotor": 346765.0545,
+   "rajada": 231176.70299999937,
+   "sustentado": {
+    "10": 312088.5490499986,
+    "30": 335206.21934999834,
+    "60": 340985.6369249985
+   },
+   "acumulado": {
+    "3": 693530.1089999981,
+    "10": 3120885.490499986,
+    "30": 10056186.58049995,
+    "60": 20459138.215499908
+   },
+   "chefe": 335206.21934999834,
+   "disparosPorSegundo": 0,
+   "limpeza": {
+    "dps": 346765.0545,
+    "golpesPorMonstro": null,
+    "monstrosPorSegundo": null
+   },
+   "sobrevivencia": {
+    "ehp": 139467.54569234,
+    "vida": 2059,
+    "escudo": 1901,
+    "res": [
+     75,
+     75,
+     75,
+     54
+    ],
+    "regenVida": 10.3,
+    "recargaEscudo": 237.6
+   },
+   "mobilidade": {
+    "velocidade": 1.104,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [],
+   "simulacaoContraMotor": -0.03333333333333821,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-6-entrada.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Snipe + Cast on Critical + Frost Bomb (bow)",
+   "invest": "entrada",
+   "familia": "ataque",
+   "gema": "Snipe",
+   "arma": "bow",
+   "gatilho": "Cast on Critical",
+   "disparada": "Frost Bomb",
+   "itens": [
+    "Venopuncture",
+    "Apron of Emiran",
+    "Atsak's Sight"
+   ],
+   "linhagem": "Uul-Netol's Embrace",
+   "entrou": "entre as maiores",
+   "motor": 159491.92389125,
+   "rajadaMotor": 159491.92389125,
+   "rajada": 156516.778387005,
+   "sustentado": {
+    "10": 140865.287538144,
+    "30": 156048.1006710987,
+    "60": 101013.16895552824
+   },
+   "acumulado": {
+    "3": 469550.33516101504,
+    "10": 1408652.8753814402,
+    "30": 4681443.020132962,
+    "60": 6060790.137331694
+   },
+   "chefe": 156048.1006710987,
+   "seDisparoNaoPagaMana": 156518.02498594022,
+   "disparosPorSegundo": 0.0030833333333333333,
+   "limpeza": {
+    "dps": 162449.00104005,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.67932,
+    "area": 20,
+    "projeteis": 1
+   },
+   "sobrevivencia": {
+    "ehp": 9573.5804026196,
+    "vida": 2159,
+    "escudo": 267,
+    "res": [
+     25,
+     40,
+     75,
+     40
+    ],
+    "regenVida": 21.6,
+    "recargaEscudo": 33.4
+   },
+   "mobilidade": {
+    "velocidade": 1.213,
+    "paradoParaAtacar": true
+   },
+   "condicoes": [
+    "precisa ficar parado canalizando",
+    "o gatilho Cast on Critical acrescenta só 0,4% do dano: pode ficar de fora",
+    "o efeito da magia disparada só fica no alvo 14% do tempo",
+    "fica sem mana: ataca 64% de um minuto"
+   ],
+   "simulacaoContraMotor": -0.021592461462183188,
+   "naFrente": false
+  },
+  {
+   "arquivo": "m-7-entrada.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Reap + Spellslinger + Essence Drain (staff)",
+   "invest": "entrada",
+   "familia": "magia",
+   "gema": "Reap",
+   "arma": "staff",
+   "gatilho": "Spellslinger",
+   "disparada": "Essence Drain",
+   "itens": [
+    "Atsak's Sight",
+    "Doedre's Tenure",
+    "Edyrn's Tusks"
+   ],
+   "linhagem": "Uul-Netol's Embrace",
+   "entrou": "entre as maiores",
+   "motor": 139071.43330784,
+   "rajadaMotor": 139071.43330784,
+   "rajada": 122565.20319674893,
+   "sustentado": {
+    "10": 135601.57150443137,
+    "30": 135938.8030668129,
+    "60": 137999.12059729896
+   },
+   "acumulado": {
+    "3": 367695.6095902468,
+    "10": 1356015.7150443136,
+    "30": 4078164.0920043867,
+    "60": 8279947.235837937
+   },
+   "chefe": 135938.8030668129,
+   "disparosPorSegundo": 0,
+   "limpeza": {
+    "dps": 189402.39921702,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 1.125,
+    "area": 18
+   },
+   "sobrevivencia": {
+    "ehp": 7135.7575238652,
+    "vida": 2108,
+    "escudo": 1135,
+    "res": [
+     30,
+     -10,
+     30,
+     73
+    ],
+    "regenVida": 36.9,
+    "recargaEscudo": 141.9
+   },
+   "mobilidade": {
+    "velocidade": 1.216,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "taxa feita por nós a partir do texto do jogo; o Path of Building não calcula",
+    "depende do gatilho Spellslinger",
+    "o efeito da magia disparada só fica no alvo 59% do tempo"
+   ],
+   "simulacaoContraMotor": -0.022525332244853646,
+   "naFrente": false
+  },
+  {
+   "arquivo": "m-2-entrada.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Flameblast + Cast on Elemental Ailment + Frost Bomb (staff)",
+   "invest": "entrada",
+   "familia": "magia",
+   "gema": "Flameblast",
+   "arma": "staff",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Frost Bomb",
+   "itens": [
+    "Doedre's Tenure",
+    "Atsak's Sight",
+    "Loreweave"
+   ],
+   "linhagem": "Xoph's Pyre",
+   "entrou": "melhor magia",
+   "motor": 134696.98739508,
+   "rajadaMotor": 134696.98739508,
+   "rajada": 105766.12698568885,
+   "sustentado": {
+    "10": 127938.97060395163,
+    "30": 128278.84334432651,
+    "60": 133567.14969361096
+   },
+   "acumulado": {
+    "3": 317298.38095706655,
+    "10": 1279389.7060395163,
+    "30": 3848365.300329795,
+    "60": 8014028.981616657
+   },
+   "chefe": 128278.84334432651,
+   "seDisparoNaoPagaMana": 128278.84334432651,
+   "disparosPorSegundo": 0.13333333333333333,
+   "limpeza": {
+    "dps": 209619.96114871,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.41916167664671
+   },
+   "sobrevivencia": {
+    "ehp": 25576.245302046,
+    "vida": 2260,
+    "escudo": 2435,
+    "res": [
+     30,
+     -10,
+     30,
+     73
+    ],
+    "regenVida": 11.3,
+    "recargaEscudo": 304.4
+   },
+   "mobilidade": {
+    "velocidade": 1.229,
+    "paradoParaAtacar": true
+   },
+   "condicoes": [
+    "carrega 10 estágios por uso",
+    "precisa ficar parado canalizando",
+    "depende do gatilho Cast on Elemental Ailment"
+   ],
+   "simulacaoContraMotor": -0.04764875722074191,
+   "naFrente": false
+  },
+  {
+   "arquivo": "m-3-entrada.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Skeletal Sniper (sceptre)",
+   "invest": "entrada",
+   "familia": "lacaio",
+   "gema": "Skeletal Sniper",
+   "arma": "sceptre",
+   "itens": [
+    "Bones of Ullr",
+    "Enfolding Dawn",
+    "Evergrasping Ring"
+   ],
+   "linhagem": "Dialla's Desire",
+   "entrou": "melhor lacaio",
+   "motor": 68633.488,
+   "rajadaMotor": 68633.488,
+   "rajada": 45755.658666666604,
+   "sustentado": {
+    "10": 61770.13920000015,
+    "30": 66345.70506666685,
+    "60": 67489.5965333336
+   },
+   "acumulado": {
+    "3": 137266.97599999982,
+    "10": 617701.3920000015,
+    "30": 1990371.1520000054,
+    "60": 4049375.792000016
+   },
+   "chefe": 66345.70506666685,
+   "disparosPorSegundo": 0,
+   "limpeza": {
+    "dps": 68633.488,
+    "golpesPorMonstro": null,
+    "monstrosPorSegundo": null
+   },
+   "sobrevivencia": {
+    "ehp": 19927.130884077,
+    "vida": 2516,
+    "escudo": 271,
+    "res": [
+     25,
+     75,
+     60,
+     40
+    ],
+    "regenVida": 40.3,
+    "recargaEscudo": 33.9
+   },
+   "mobilidade": {
+    "velocidade": 1.104,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [],
+   "simulacaoContraMotor": -0.03333333333333066,
+   "naFrente": false
+  },
+  {
+   "arquivo": "m-8-entrada.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Bone Blast + Cast on Critical + Essence Drain (wand)",
+   "invest": "entrada",
+   "familia": "magia",
+   "gema": "Bone Blast",
+   "arma": "wand",
+   "gatilho": "Cast on Critical",
+   "disparada": "Essence Drain",
+   "itens": [
+    "Atsak's Sight",
+    "Doedre's Tenure",
+    "Loreweave"
+   ],
+   "linhagem": "Uul-Netol's Embrace",
+   "entrou": "entre as maiores",
+   "motor": 36789.521307708,
+   "rajadaMotor": 36789.521307708,
+   "rajada": 28161.494923691618,
+   "sustentado": {
+    "10": 33887.09019115497,
+    "30": 35944.89599933625,
+    "60": 36469.45454867661
+   },
+   "acumulado": {
+    "3": 84484.48477107486,
+    "10": 338870.90191154974,
+    "30": 1078346.8799800875,
+    "60": 2188167.2729205964
+   },
+   "chefe": 35944.89599933625,
+   "seDisparoNaoPagaMana": 35944.89599933625,
+   "disparosPorSegundo": 0.07050000000000001,
+   "limpeza": {
+    "dps": 33830.532473612,
+    "golpesPorMonstro": 2,
+    "monstrosPorSegundo": 0.64666666666665,
+    "area": 11
+   },
+   "sobrevivencia": {
+    "ehp": 27019.53154031,
+    "vida": 2097,
+    "escudo": 4043,
+    "res": [
+     25,
+     -15,
+     25,
+     60
+    ],
+    "regenVida": 33.6,
+    "recargaEscudo": 505.4
+   },
+   "mobilidade": {
+    "velocidade": 1.229,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "o gatilho Cast on Critical acrescenta só 1,0% do dano: pode ficar de fora",
+    "o efeito da magia disparada só fica no alvo 12% do tempo"
+   ],
+   "simulacaoContraMotor": -0.022958311996160274,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-5-entrada.json",
+   "valida": false,
+   "faltaAtributo": 33,
+   "nome": "Flameblast + Elemental Invocation + Frost Bomb (staff)",
+   "invest": "entrada",
+   "familia": "magia",
+   "gema": "Flameblast",
+   "arma": "staff",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Frost Bomb",
+   "itens": [
+    "Scold's Bridle",
+    "Loreweave"
+   ],
+   "linhagem": "Xoph's Pyre",
+   "entrou": "entre as maiores",
+   "motor": 202002.78395639,
+   "rajadaMotor": 202002.78395639,
+   "rajada": 150517.5682528683,
+   "sustentado": {
+    "10": 181710.29062944234,
+    "30": 197125.11703006356,
+    "60": 197125.11703006356
+   },
+   "acumulado": {
+    "3": 451552.70475860493,
+    "10": 1817102.9062944234,
+    "30": 5913753.5109019065,
+    "60": 11827507.021803813
+   },
+   "chefe": 197125.11703006356,
+   "seDisparoNaoPagaMana": 197125.11703006356,
+   "disparosPorSegundo": 0.13333333333333333,
+   "limpeza": {
+    "dps": 347560.35631828,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.44333529066353
+   },
+   "sobrevivencia": {
+    "ehp": 25986.042666771,
+    "vida": 2147,
+    "escudo": 3281,
+    "res": [
+     30,
+     30,
+     70,
+     73
+    ],
+    "regenVida": 10.7,
+    "recargaEscudo": 410.1
+   },
+   "mobilidade": {
+    "velocidade": 1.229,
+    "paradoParaAtacar": true
+   },
+   "condicoes": [
+    "NÃO FUNCIONA assim: faltam 33 de atributo para usar o equipamento",
+    "carrega 10 estágios por uso",
+    "precisa ficar parado canalizando",
+    "depende do gatilho Elemental Invocation"
+   ],
+   "simulacaoContraMotor": -0.024146533185302355,
+   "naFrente": false
+  }
+ ],
+ "melhores": {
+  "rajada": "Hammer of the Gods + Thundergod's Wrath + Arc (mace2) [avancado]",
+  "umMinuto": "Hammer of the Gods + Thundergod's Wrath + Arc (mace2) [avancado]",
+  "limpeza": "Hammer of the Gods + Thundergod's Wrath + Arc (mace2) [avancado]",
+  "sobrevivencia": "Flameblast + Cast on Elemental Ailment + Frost Bomb (staff) [avancado]",
+  "equilibrio": "Flameblast + Cast on Elemental Ailment + Frost Bomb (staff) [avancado]"
+ }
+}

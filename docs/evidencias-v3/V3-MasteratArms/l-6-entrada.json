@@ -1,0 +1,94 @@
+{
+  "armadura":7182,
+  "asc":"Master at Arms",
+  "bloqueio":21,
+  "classe":"Duelist",
+  "cobertura":{
+    "com":58501.8972642,
+    "dura":1.584,
+    "fica":1,
+    "parte":0.771012,
+    "porSegundo":0.48675,
+    "sem":58501.8972642,
+    "vale":0.077673424437186,
+    "volta":58501.8972642
+  },
+  "comum":{
+    "area":17,
+    "dps":83960.036959792,
+    "porAcerto":37642.1452875,
+    "velocidade":0.91666666666667,
+    "vida":32956
+  },
+  "conferido":63045.939960782,
+  "custo":0,
+  "custoVida":0,
+  "dps":63045.939960782,
+  "ehp":17664.107934882,
+  "escudo":1600,
+  "estados":[],
+  "evasao":1155,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "habilidade":58501.8972642,
+  "invest":"entrada",
+  "mana":790,
+  "manaPorSegundo":15.8,
+  "manaPorUso":0,
+  "movimento":1.229,
+  "rajada":63045.939960782,
+  "recargaEscudo":200,
+  "regenVida":11,
+  "res":[25,-15,25,60],
+  "spec":{
+    "arma":"staff",
+    "disparada":"Essence Drain",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":350320.51201708,
+    "familia":"magia",
+    "gatilho":"Spellslinger",
+    "gema":"Reap",
+    "id":"Metadata/Items/Gems/SkillGemReap",
+    "itens":["Loreweave","Atsak's Sight","Doedre's Tenure"],
+    "linhagem":"Uul-Netol's Embrace",
+    "naBusca":350320.51201708,
+    "nome":"Reap + Spellslinger + Essence Drain (staff)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Spellslinger + Essence Drain",
+        "tipo":"partida"
+      },{
+        "antes":128594,
+        "depois":152204,
+        "peca":"Loreweave",
+        "tipo":"item"
+      },{
+        "antes":152389,
+        "depois":218721,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":218721,
+        "depois":296475,
+        "peca":"Uul-Netol's Embrace",
+        "tipo":"linhagem"
+      },{
+        "antes":296475,
+        "depois":350320,
+        "peca":"Doedre's Tenure",
+        "tipo":"item"
+      }],
+    "supoe":"taxa feita por nós a partir do texto do jogo; o Path of Building não calcula",
+    "suportes":["Extraction","Concentrated Area","Brutality II"],
+    "sustenta":1,
+    "tipo":"Spell"
+  },
+  "sustenta":1,
+  "velocidade":0.91666666666667,
+  "vida":2190
+}

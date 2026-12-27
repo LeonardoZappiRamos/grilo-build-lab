@@ -1,0 +1,94 @@
+{
+  "armadura":1519,
+  "asc":"Lich",
+  "bloqueio":0,
+  "classe":"Witch",
+  "cobertura":{
+    "com":74020.858491591,
+    "dura":1.32,
+    "fica":1,
+    "parte":1,
+    "porSegundo":1.12395,
+    "sem":74020.858491591,
+    "vale":0.23455405109343,
+    "volta":74020.858491591
+  },
+  "comum":{
+    "area":16,
+    "dps":120903.48899926,
+    "porAcerto":43902.0221875,
+    "velocidade":1.0583333333333,
+    "vida":32956
+  },
+  "conferido":121715.61508289,
+  "custo":0,
+  "custoVida":0,
+  "dps":91382.750716206,
+  "ehp":12877.866086263,
+  "escudo":4549,
+  "estados":[],
+  "evasao":278,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "habilidade":74020.858491591,
+  "invest":"entrada",
+  "mana":737,
+  "manaPorSegundo":38.15,
+  "manaPorUso":0,
+  "movimento":1.229,
+  "rajada":91382.750716206,
+  "recargaEscudo":568.6,
+  "regenVida":0,
+  "res":[50,-10,30,73],
+  "spec":{
+    "arma":"staff",
+    "disparada":"Ember Fusillade",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":354658.42106623,
+    "familia":"magia",
+    "gatilho":"Spellslinger",
+    "gema":"Reap",
+    "id":"Metadata/Items/Gems/SkillGemReap",
+    "itens":["Atsak's Sight","Loreweave","Doedre's Tenure"],
+    "linhagem":"Uul-Netol's Embrace",
+    "naBusca":354658.42106623,
+    "nome":"Reap + Spellslinger + Ember Fusillade (staff)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Spellslinger + Ember Fusillade",
+        "tipo":"partida"
+      },{
+        "antes":158209,
+        "depois":201317,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":201317,
+        "depois":270554,
+        "peca":"Uul-Netol's Embrace",
+        "tipo":"linhagem"
+      },{
+        "antes":270554,
+        "depois":302614,
+        "peca":"Loreweave",
+        "tipo":"item"
+      },{
+        "antes":303002,
+        "depois":354658,
+        "peca":"Doedre's Tenure",
+        "tipo":"item"
+      }],
+    "supoe":"taxa feita por nós a partir do texto do jogo; o Path of Building não calcula",
+    "suportes":["Extraction","Concentrated Area","Brutality II"],
+    "sustenta":1,
+    "tipo":"Spell"
+  },
+  "sustenta":1,
+  "velocidade":1.0583333333333,
+  "vida":1864
+}

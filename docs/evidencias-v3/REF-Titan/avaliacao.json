@@ -1,0 +1,132 @@
+{
+ "pasta": "REF-Titan",
+ "candidatas": [
+  {
+   "arquivo": "m-2-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Earthshatter (mace1, peças do guia)",
+   "invest": "avancado",
+   "familia": "ataque",
+   "gema": "Earthshatter",
+   "arma": "mace1",
+   "itens": [
+    "Chernobog's Pillar",
+    "The Honoured Dead",
+    "Headhunter",
+    "Mageblood"
+   ],
+   "linhagem": "Uul-Netol's Embrace",
+   "entrou": "guia real, peças do guia",
+   "motor": 416608.47159617,
+   "rajadaMotor": 416608.47159617,
+   "rajada": 409845.66660012543,
+   "sustentado": {
+    "10": 393451.8399361174,
+    "30": 409845.6666001251,
+    "60": 278695.0532880856
+   },
+   "acumulado": {
+    "3": 1229536.9998003764,
+    "10": 3934518.399361174,
+    "30": 12295369.998003753,
+    "60": 16721703.197285138
+   },
+   "chefe": 409845.6666001251,
+   "disparosPorSegundo": 0,
+   "limpeza": {
+    "dps": 547084.19466132,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 1.6941680960549,
+    "area": 7
+   },
+   "sobrevivencia": {
+    "ehp": 97157.864660632,
+    "vida": 3270,
+    "escudo": 716,
+    "res": [
+     82,
+     82,
+     82,
+     56
+    ],
+    "regenVida": -32.7,
+    "recargaEscudo": 89.5
+   },
+   "mobilidade": {
+    "velocidade": 0.93,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "tem rajada maior que só vale em janela curta",
+    "fica sem mana: ataca 67% de um minuto"
+   ],
+   "simulacaoContraMotor": -0.016232999223789846,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-1-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Earthshatter (mace1)",
+   "invest": "avancado",
+   "familia": "ataque",
+   "gema": "Earthshatter",
+   "arma": "mace1",
+   "itens": [],
+   "entrou": "guia real, peças livres",
+   "motor": 335441.40800532,
+   "rajadaMotor": 337479.32990123,
+   "rajada": 284743.22418671753,
+   "sustentado": {
+    "10": 320336.1272100565,
+    "30": 327454.7078147247,
+    "60": 206438.83753536883
+   },
+   "acumulado": {
+    "3": 854229.6725601526,
+    "10": 3203361.272100565,
+    "30": 9823641.23444174,
+    "60": 12386330.25212213
+   },
+   "chefe": 327454.7078147247,
+   "disparosPorSegundo": 0,
+   "limpeza": {
+    "dps": 263337.28532118,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 1.5802744425386,
+    "area": 7
+   },
+   "sobrevivencia": {
+    "ehp": 199333.33333333,
+    "vida": 3513,
+    "escudo": 264,
+    "res": [
+     82,
+     82,
+     82,
+     81
+    ],
+    "regenVida": 17.6,
+    "recargaEscudo": 33
+   },
+   "mobilidade": {
+    "velocidade": 0.93,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "tem rajada maior que só vale em janela curta",
+    "fica sem mana: ataca 62% de um minuto"
+   ],
+   "simulacaoContraMotor": -0.0238095238095013,
+   "naFrente": true
+  }
+ ],
+ "melhores": {
+  "rajada": "Earthshatter (mace1, peças do guia) [avancado]",
+  "umMinuto": "Earthshatter (mace1, peças do guia) [avancado]",
+  "limpeza": "Earthshatter (mace1, peças do guia) [avancado]",
+  "sobrevivencia": "Earthshatter (mace1) [avancado]",
+  "equilibrio": "Earthshatter (mace1, peças do guia) [avancado]"
+ }
+}

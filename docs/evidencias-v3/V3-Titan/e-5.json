@@ -1,0 +1,397 @@
+{
+  "feitas":[{
+      "arma":"mace1d",
+      "contas":6322,
+      "entrou":["melhor ataque"],
+      "etapas":[{
+          "frente":7,
+          "seguem":8,
+          "testadas":1009
+        },{
+          "frente":23,
+          "seguem":8,
+          "testadas":2513
+        },{
+          "frente":20,
+          "seguem":8,
+          "testadas":1591
+        },{
+          "frente":24,
+          "seguem":8,
+          "testadas":668
+        }],
+      "gema":"Rolling Slam",
+      "id":"Metadata/Items/Gems/SkillGemRollingSlam",
+      "melhores":[{
+          "conferido":264740.88071516,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.729200686293,
+              "sozinha":1.4003822683802
+            },{
+              "peca":"Loreweave",
+              "semEla":0.85139516875859,
+              "sozinha":1.166178483121
+            },{
+              "peca":"Venopuncture",
+              "semEla":0.857150462762,
+              "sozinha":1.2396280008578
+            },{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "semEla":0.93758918895195,
+              "sozinha":1.0144905628686
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.71835646765019,
+              "sozinha":1.506113445755
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":2553.847704416,
+          "ehp":5603.3200777462,
+          "energia":74.529,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Atsak's Sight","Loreweave","Venopuncture"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":106934,
+              "depois":159547,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":160283,
+              "depois":213209,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":213209,
+              "depois":239694,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":239693,
+              "depois":279639,
+              "peca":"Venopuncture",
+              "tipo":"item"
+            }],
+          "porSegundo":1.05625,
+          "porque":"maior dano",
+          "rajada":279639.56506775,
+          "sustenta":1,
+          "total":279639.56506775
+        },{
+          "conferido":267278.57729369,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.758757973529,
+              "sozinha":1.4003822683802
+            },{
+              "peca":"Venopuncture",
+              "semEla":0.76328860780557,
+              "sozinha":1.2396280008578
+            },{
+              "encadeada":true,
+              "peca":"Apron of Emiran",
+              "semEla":0.85233856593768,
+              "sozinha":1
+            },{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "semEla":0.95115263580907,
+              "sozinha":1.0144905628686
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.73224933874342,
+              "sozinha":1.506113445755
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":1593.063470965,
+          "ehp":5092.7439757121,
+          "energia":55.55875,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Atsak's Sight","Venopuncture","Apron of Emiran"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":106934,
+              "depois":159547,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":160283,
+              "depois":213209,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":213209,
+              "depois":252681,
+              "peca":"Venopuncture",
+              "tipo":"item"
+            },{
+              "antes":238083,
+              "depois":279330,
+              "peca":"Apron of Emiran",
+              "tipo":"item"
+            }],
+          "porSegundo":1.05625,
+          "porque":"maior dano",
+          "rajada":279330.05053046,
+          "sustenta":1,
+          "total":279330.05053046
+        },{
+          "conferido":271304.97137305,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.77619368184854,
+              "sozinha":1.4003822683802
+            },{
+              "peca":"Edyrn's Tusks",
+              "semEla":0.88793171555141,
+              "sozinha":1.3005928940923
+            },{
+              "peca":"Ming's Heart",
+              "semEla":0.91731959749011,
+              "sozinha":1.1821863687749
+            },{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "semEla":0.99628755865769,
+              "sozinha":1.0144905628686
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.77935753030573,
+              "sozinha":1.506113445755
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":3129.5557173173,
+          "ehp":3998.6075785869,
+          "energia":76.240125,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Atsak's Sight","Edyrn's Tusks","Ming's Heart"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":106934,
+              "depois":159547,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":160283,
+              "depois":213209,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":213209,
+              "depois":263774,
+              "peca":"Edyrn's Tusks",
+              "tipo":"item"
+            },{
+              "antes":246919,
+              "depois":269174,
+              "peca":"Ming's Heart",
+              "tipo":"item"
+            }],
+          "porSegundo":1.05625,
+          "porque":"maior dano",
+          "rajada":269174.71098109,
+          "sustenta":1,
+          "total":269174.71098109
+        },{
+          "conferido":265255.82079188,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.74000220352199,
+              "sozinha":1.4003822683802
+            },{
+              "peca":"Loreweave",
+              "semEla":0.90106082969906,
+              "sozinha":1.166178483121
+            },{
+              "peca":"Ming's Heart",
+              "semEla":0.90364108564931,
+              "sozinha":1.1821863687749
+            },{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "semEla":0.98459145177652,
+              "sozinha":1.0144905628686
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.76384839254032,
+              "sozinha":1.506113445755
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":4090.3399507684,
+          "ehp":4366.8815701718,
+          "energia":83.2325,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Atsak's Sight","Loreweave","Ming's Heart"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":106934,
+              "depois":159547,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":160283,
+              "depois":213209,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":213209,
+              "depois":239694,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":239693,
+              "depois":265252,
+              "peca":"Ming's Heart",
+              "tipo":"item"
+            }],
+          "porSegundo":1.05625,
+          "porque":"Pareto: sustenta",
+          "rajada":265252.6389193,
+          "sustenta":1,
+          "total":265252.6389193
+        },{
+          "conferido":239659.09740904,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.78356292429553,
+              "sozinha":1.4003822683802
+            },{
+              "peca":"Edyrn's Tusks",
+              "semEla":0.86680703151726,
+              "sozinha":1.3005928940923
+            },{
+              "peca":"Blood Rush",
+              "semEla":1.0314328684555,
+              "sozinha":0.98159292035398
+            },{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "semEla":0.99457141859872,
+              "sozinha":1.0144905628686
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.74004008708501,
+              "sozinha":1.506113445755
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":1664.1319227954,
+          "ehp":6992.6539124199,
+          "energia":59.443215,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Atsak's Sight","Edyrn's Tusks"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[{
+              "dist":10,
+              "id":39083,
+              "nome":"Blood Rush"
+            }],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":106934,
+              "depois":159547,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":160283,
+              "depois":213209,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":213209,
+              "depois":263774,
+              "peca":"Edyrn's Tusks",
+              "tipo":"item"
+            },{
+              "antes":246919,
+              "depois":239394,
+              "peca":"Blood Rush",
+              "tipo":"ponto"
+            }],
+          "porSegundo":1.10695,
+          "rajada":254674.87798859,
+          "sustenta":1,
+          "total":239394.38530927
+        },{
+          "conferido":245859.39948072,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.77665830720242,
+              "sozinha":1.4003822683802
+            },{
+              "peca":"Edyrn's Tusks",
+              "semEla":0.86288995980943,
+              "sozinha":1.3005928940923
+            },{
+              "peca":"Thundergod's Wrath + Arc",
+              "semEla":0.9978311774082,
+              "sozinha":1.0048226706855
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.73966589256365,
+              "sozinha":1.506113445755
+            }],
+          "disparada":"Arc",
+          "disparo":533.22542,
+          "ehp":6992.6539124199,
+          "energia":52.17875,
+          "gatilho":"Thundergod's Wrath",
+          "itens":["Atsak's Sight","Edyrn's Tusks"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":106934,
+              "depois":159547,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":160283,
+              "depois":213209,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":213209,
+              "depois":263774,
+              "peca":"Edyrn's Tusks",
+              "tipo":"item"
+            },{
+              "antes":246919,
+              "depois":245859,
+              "peca":"Thundergod's Wrath + Arc",
+              "tipo":"gatilho"
+            }],
+          "porSegundo":0.4225,
+          "rajada":245859.39948072,
+          "sustenta":1,
+          "total":245859.39948072
+        }],
+      "segundos":400,
+      "sozinha":{
+        "disparo":0,
+        "ehp":9991.2295126898,
+        "energia":0,
+        "rajada":105407.5004597,
+        "sustenta":1,
+        "total":105407.5004597
+      },
+      "suportes":["Brutality II","Concentrated Area","Heavy Swing"],
+      "tipo":"Attack"
+    }]
+}

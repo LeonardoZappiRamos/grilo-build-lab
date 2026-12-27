@@ -1,0 +1,132 @@
+{
+ "pasta": "REF-Deadeye",
+ "candidatas": [
+  {
+   "arquivo": "m-1-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Glacial Lance (spear)",
+   "invest": "avancado",
+   "familia": "ataque",
+   "gema": "Glacial Lance",
+   "arma": "spear",
+   "itens": [],
+   "entrou": "guia real, peças livres",
+   "motor": 567528.999645,
+   "rajadaMotor": 567528.999645,
+   "rajada": 454559.58002042567,
+   "sustentado": {
+    "10": 545471.4960245108,
+    "30": 556835.48552502,
+    "60": 369329.6587665951
+   },
+   "acumulado": {
+    "3": 1363678.740061277,
+    "10": 5454714.960245108,
+    "30": 16705064.5657506,
+    "60": 22159779.52599571
+   },
+   "chefe": 556835.48552502,
+   "disparosPorSegundo": 0,
+   "limpeza": {
+    "dps": 557148.56958832,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 1.6647,
+    "area": 16,
+    "projeteis": 1
+   },
+   "sobrevivencia": {
+    "ehp": 126142.39168297,
+    "vida": 1887,
+    "escudo": 0,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 0
+   },
+   "mobilidade": {
+    "velocidade": 1.038,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "tem rajada maior que só vale em janela curta",
+    "fica sem mana: ataca 66% de um minuto"
+   ],
+   "simulacaoContraMotor": -0.018842233835925426,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-2-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Glacial Lance (spear, peças do guia)",
+   "invest": "avancado",
+   "familia": "ataque",
+   "gema": "Glacial Lance",
+   "arma": "spear",
+   "itens": [
+    "Mageblood",
+    "Headhunter"
+   ],
+   "linhagem": "Olroth's Conviction",
+   "entrou": "guia real, peças do guia",
+   "motor": 478717.02938476,
+   "rajadaMotor": 478717.02938476,
+   "rajada": 401561.0829137172,
+   "sustentado": {
+    "10": 451756.21827793197,
+    "30": 471834.27242361824,
+    "60": 336307.40694023814
+   },
+   "acumulado": {
+    "3": 1204683.2487411515,
+    "10": 4517562.18277932,
+    "30": 14155028.172708547,
+    "60": 20178444.416414287
+   },
+   "chefe": 471834.27242361824,
+   "disparosPorSegundo": 0,
+   "limpeza": {
+    "dps": 452072.46172069,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 1.58952,
+    "area": 16,
+    "projeteis": 1
+   },
+   "sobrevivencia": {
+    "ehp": 111979.00300463,
+    "vida": 1841,
+    "escudo": 0,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 0
+   },
+   "mobilidade": {
+    "velocidade": 0.989,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "tem rajada maior que só vale em janela curta",
+    "fica sem mana: ataca 71% de um minuto"
+   ],
+   "simulacaoContraMotor": -0.014377505997619111,
+   "naFrente": false
+  }
+ ],
+ "melhores": {
+  "rajada": "Glacial Lance (spear) [avancado]",
+  "umMinuto": "Glacial Lance (spear) [avancado]",
+  "limpeza": "Glacial Lance (spear) [avancado]",
+  "sobrevivencia": "Glacial Lance (spear) [avancado]",
+  "equilibrio": "Glacial Lance (spear) [avancado]"
+ }
+}

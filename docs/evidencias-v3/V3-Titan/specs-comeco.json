@@ -1,0 +1,237 @@
+[
+ {
+  "abre": 1,
+  "arma": "sword1",
+  "dps": 21.355932182768,
+  "ehp": 308.31972755748,
+  "gema": "Bloodied Blade",
+  "id": "Metadata/Items/Gems/SkillGemBloodiedBlade",
+  "nota": 6.0148782639389,
+  "suportes": [],
+  "sustenta": 1,
+  "tags": "Sword, Melee, Strike, AoE, Physical, Channelling",
+  "tipo": "Attack"
+ },
+ {
+  "abre": 1,
+  "arma": "wand",
+  "dps": 31.751605051681,
+  "ehp": 220.67537659742,
+  "gema": "Volcano",
+  "id": "Metadata/Items/Gems/SkillGemVolcano",
+  "nota": 5.7288758940158,
+  "suportes": [],
+  "sustenta": 1,
+  "tags": "Projectile, AoE, Sustained, Fire, Duration, Channelling",
+  "tipo": "Spell"
+ },
+ {
+  "abre": 1,
+  "arma": "spear",
+  "dps": 14.651890984426,
+  "ehp": 284.67908902691,
+  "gema": "Spear Throw",
+  "id": "Metadata/Items/Gems/SkillGemPlayerDefaultSpearThrow",
+  "nota": 5.4990434855246,
+  "suportes": [],
+  "sustenta": 1,
+  "tags": "Projectile, AoE, Repeatable",
+  "tipo": "Attack"
+ },
+ {
+  "abre": 1,
+  "arma": "dagger",
+  "dps": 28.524671747045,
+  "ehp": 206.53958734918,
+  "gema": "Viper Strike",
+  "id": "Metadata/Items/Gems/SkillGemViperStrike",
+  "nota": 5.492995851356,
+  "suportes": [],
+  "sustenta": 1,
+  "tags": "Trigger, Melee, Strike, AoE, Chaos",
+  "tipo": "Attack"
+ },
+ {
+  "abre": 1,
+  "arma": "quarterstaff",
+  "dps": 27.324012282507,
+  "ehp": 206.53958734918,
+  "gema": "Killing Palm",
+  "id": "Metadata/Items/Gems/SkillGemKillingPalm",
+  "nota": 5.4514795425638,
+  "suportes": [],
+  "sustenta": 1,
+  "tags": "Melee, Strike, AoE, Physical",
+  "tipo": "Attack"
+ },
+ {
+  "nome": "Hammer of the Gods + Fire Spell on Hit + Firestorm (mace2)",
+  "gema": "Hammer of the Gods",
+  "id": "Metadata/Items/Gems/SkillGemHammerOfTheGods",
+  "arma": "mace2",
+  "tipo": "Attack",
+  "familia": "ataque",
+  "suportes": [
+   "Brutality II",
+   "Concentrated Area",
+   "Heavy Swing"
+  ],
+  "itens": [
+   "Atsak's Sight",
+   "Venopuncture",
+   "Apron of Emiran",
+   "Rondel of Fragility"
+  ],
+  "nos": [],
+  "nomesDosNos": [],
+  "gatilho": "Fire Spell on Hit",
+  "disparada": "Firestorm",
+  "estimado": 404712.16269018,
+  "naBusca": 404712.16269018,
+  "sustenta": 0.9582635260566,
+  "encadeada": [
+   "Apron of Emiran"
+  ],
+  "passos": [
+   {
+    "peca": "Fire Spell on Hit + Firestorm",
+    "tipo": "partida"
+   },
+   {
+    "antes": 151858,
+    "depois": 211063,
+    "peca": "Atsak's Sight",
+    "tipo": "item"
+   },
+   {
+    "antes": 211063,
+    "depois": 282111,
+    "peca": "Venopuncture",
+    "tipo": "item"
+   },
+   {
+    "antes": 282111,
+    "depois": 356213,
+    "peca": "Apron of Emiran",
+    "tipo": "item"
+   },
+   {
+    "antes": 356213,
+    "depois": 404712,
+    "peca": "Rondel of Fragility",
+    "tipo": "item"
+   }
+  ],
+  "entrou": "melhor ataque"
+ },
+ {
+  "nome": "Flameblast + Cast on Elemental Ailment + Frost Bomb (staff)",
+  "gema": "Flameblast",
+  "id": "Metadata/Items/Gems/SkillGemFlameblast",
+  "arma": "staff",
+  "tipo": "Spell",
+  "familia": "magia",
+  "suportes": [
+   "Extraction",
+   "Concentrated Area",
+   "Elemental Penetration"
+  ],
+  "itens": [
+   "Doedre's Tenure",
+   "Atsak's Sight",
+   "Loreweave"
+  ],
+  "nos": [],
+  "nomesDosNos": [],
+  "linhagem": "Xoph's Pyre",
+  "gatilho": "Cast on Elemental Ailment",
+  "disparada": "Frost Bomb",
+  "estimado": 465548.35814674,
+  "naBusca": 465548.35814674,
+  "sustenta": 1,
+  "encadeada": [],
+  "passos": [
+   {
+    "peca": "Cast on Elemental Ailment + Frost Bomb",
+    "tipo": "partida"
+   },
+   {
+    "antes": 206133,
+    "depois": 274428,
+    "peca": "Xoph's Pyre",
+    "tipo": "linhagem"
+   },
+   {
+    "antes": 274428,
+    "depois": 327829,
+    "peca": "Doedre's Tenure",
+    "tipo": "item"
+   },
+   {
+    "antes": 327829,
+    "depois": 388603,
+    "peca": "Atsak's Sight",
+    "tipo": "item"
+   },
+   {
+    "antes": 388603,
+    "depois": 465548,
+    "peca": "Loreweave",
+    "tipo": "item"
+   }
+  ],
+  "entrou": "melhor magia"
+ },
+ {
+  "nome": "Skeletal Sniper (sceptre)",
+  "gema": "Skeletal Sniper",
+  "id": "Metadata/Items/Gems/SkillGemSkeletalSniper",
+  "arma": "sceptre",
+  "tipo": "Minion",
+  "familia": "lacaio",
+  "suportes": [
+   "Feeding Frenzy II",
+   "Brutality II",
+   "Heft"
+  ],
+  "itens": [
+   "Bones of Ullr",
+   "Enfolding Dawn",
+   "Evergrasping Ring"
+  ],
+  "nos": [],
+  "nomesDosNos": [],
+  "linhagem": "Dialla's Desire",
+  "estimado": 57583.145054343,
+  "naBusca": 57583.145054343,
+  "sustenta": 1,
+  "encadeada": [],
+  "passos": [
+   {
+    "antes": 21043,
+    "depois": 27500,
+    "peca": "Dialla's Desire",
+    "tipo": "linhagem"
+   },
+   {
+    "antes": 27500,
+    "depois": 36667,
+    "peca": "Bones of Ullr",
+    "tipo": "item"
+   },
+   {
+    "antes": 36667,
+    "depois": 48125,
+    "peca": "Enfolding Dawn",
+    "tipo": "item"
+   },
+   {
+    "antes": 48125,
+    "depois": 57583,
+    "peca": "Evergrasping Ring",
+    "tipo": "item"
+   }
+  ],
+  "entrou": "melhor lacaio"
+ }
+]

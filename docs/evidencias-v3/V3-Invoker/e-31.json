@@ -1,0 +1,292 @@
+{
+  "feitas":[{
+      "arma":"staff",
+      "contas":5891,
+      "entrou":["fraca sozinha, cresce com uma peça"],
+      "etapas":[{
+          "frente":14,
+          "seguem":8,
+          "testadas":631
+        },{
+          "frente":20,
+          "seguem":8,
+          "testadas":2395
+        },{
+          "frente":21,
+          "seguem":8,
+          "testadas":1536
+        },{
+          "frente":11,
+          "seguem":8,
+          "testadas":662
+        }],
+      "gema":"Skeletal Brute",
+      "id":"Metadata/Items/Gems/SkillGemSkeletalBrute",
+      "melhores":[{
+          "conferido":15224.649942147,
+          "dependencias":[{
+              "peca":"The Raven's Flock",
+              "semEla":0.28075809257311,
+              "sozinha":4.4258918961081
+            },{
+              "peca":"Bones of Ullr",
+              "semEla":0.85714285714286,
+              "sozinha":1.6666666666667
+            },{
+              "peca":"Evergrasping Ring",
+              "semEla":0.85537598510528,
+              "sozinha":1.2081585684895
+            },{
+              "peca":"Dialla's Desire",
+              "semEla":0.74949194100732,
+              "sozinha":1.5540470978659
+            }],
+          "disparo":0,
+          "ehp":5737.8020667239,
+          "energia":0,
+          "itens":["The Raven's Flock","Bones of Ullr","Evergrasping Ring"],
+          "linhagem":"Dialla's Desire",
+          "nos":[],
+          "passos":[{
+              "antes":1832,
+              "depois":8111,
+              "peca":"The Raven's Flock",
+              "tipo":"item"
+            },{
+              "antes":8111,
+              "depois":9734,
+              "peca":"Bones of Ullr",
+              "tipo":"item"
+            },{
+              "antes":9734,
+              "depois":13022,
+              "peca":"Dialla's Desire",
+              "tipo":"linhagem"
+            },{
+              "antes":13022,
+              "depois":15224,
+              "peca":"Evergrasping Ring",
+              "tipo":"item"
+            }],
+          "porque":"maior dano",
+          "rajada":15224.649942147,
+          "sustenta":1,
+          "total":15224.649942147
+        },{
+          "conferido":13022.799942147,
+          "dependencias":[{
+              "peca":"The Raven's Flock",
+              "semEla":0.23921560508942,
+              "sozinha":4.4258918961081
+            },{
+              "peca":"Bones of Ullr",
+              "semEla":0.75,
+              "sozinha":1.6666666666667
+            },{
+              "encadeada":true,
+              "peca":"Cospri's Will",
+              "semEla":0.875,
+              "sozinha":1
+            },{
+              "peca":"Dialla's Desire",
+              "semEla":0.65402954200304,
+              "sozinha":1.5540470978659
+            }],
+          "disparo":0,
+          "ehp":8669.2841960012,
+          "energia":0,
+          "itens":["The Raven's Flock","Bones of Ullr","Cospri's Will"],
+          "linhagem":"Dialla's Desire",
+          "nos":[],
+          "passos":[{
+              "antes":1832,
+              "depois":8111,
+              "peca":"The Raven's Flock",
+              "tipo":"item"
+            },{
+              "antes":8111,
+              "depois":9734,
+              "peca":"Bones of Ullr",
+              "tipo":"item"
+            },{
+              "antes":9734,
+              "depois":13022,
+              "peca":"Dialla's Desire",
+              "tipo":"linhagem"
+            },{
+              "antes":13022,
+              "depois":14883,
+              "peca":"Cospri's Will",
+              "tipo":"item"
+            }],
+          "porque":"maior dano",
+          "rajada":14883.199933882,
+          "sustenta":1,
+          "total":14883.199933882
+        },{
+          "conferido":14883.199933882,
+          "dependencias":[{
+              "peca":"The Raven's Flock",
+              "semEla":0.23921560508942,
+              "sozinha":4.4258918961081
+            },{
+              "peca":"Bones of Ullr",
+              "semEla":0.75,
+              "sozinha":1.6666666666667
+            },{
+              "peca":"Morior Invictus",
+              "semEla":0.875,
+              "sozinha":1.3333333333333
+            },{
+              "peca":"Dialla's Desire",
+              "semEla":0.76303446567022,
+              "sozinha":1.5540470978659
+            }],
+          "disparo":0,
+          "ehp":8838.5203032729,
+          "energia":0,
+          "itens":["The Raven's Flock","Bones of Ullr","Morior Invictus"],
+          "linhagem":"Dialla's Desire",
+          "nos":[],
+          "passos":[{
+              "antes":1832,
+              "depois":8111,
+              "peca":"The Raven's Flock",
+              "tipo":"item"
+            },{
+              "antes":8111,
+              "depois":9734,
+              "peca":"Bones of Ullr",
+              "tipo":"item"
+            },{
+              "antes":9734,
+              "depois":13022,
+              "peca":"Dialla's Desire",
+              "tipo":"linhagem"
+            },{
+              "antes":13022,
+              "depois":14883,
+              "peca":"Morior Invictus",
+              "tipo":"item"
+            }],
+          "porque":"Pareto: sustenta",
+          "rajada":14883.199933882,
+          "sustenta":1,
+          "total":14883.199933882
+        },{
+          "conferido":14883.199933882,
+          "dependencias":[{
+              "peca":"The Raven's Flock",
+              "semEla":0.23921560508942,
+              "sozinha":4.4258918961081
+            },{
+              "peca":"Bones of Ullr",
+              "semEla":0.75,
+              "sozinha":1.6666666666667
+            },{
+              "peca":"Forgotten Warden",
+              "semEla":0.875,
+              "sozinha":1.3333333333333
+            },{
+              "peca":"Dialla's Desire",
+              "semEla":0.76303446567022,
+              "sozinha":1.5540470978659
+            }],
+          "disparo":0,
+          "ehp":8564.3023941569,
+          "energia":0,
+          "itens":["The Raven's Flock","Bones of Ullr","Forgotten Warden"],
+          "linhagem":"Dialla's Desire",
+          "nos":[],
+          "passos":[{
+              "antes":1832,
+              "depois":8111,
+              "peca":"The Raven's Flock",
+              "tipo":"item"
+            },{
+              "antes":8111,
+              "depois":9734,
+              "peca":"Bones of Ullr",
+              "tipo":"item"
+            },{
+              "antes":9734,
+              "depois":13022,
+              "peca":"Dialla's Desire",
+              "tipo":"linhagem"
+            },{
+              "antes":13022,
+              "depois":14883,
+              "peca":"Forgotten Warden",
+              "tipo":"item"
+            }],
+          "porque":"maior dano",
+          "rajada":14883.199933882,
+          "sustenta":1,
+          "total":14883.199933882
+        },{
+          "conferido":13186.515141419,
+          "dependencias":[{
+              "peca":"The Raven's Flock",
+              "semEla":0.23921560508942,
+              "sozinha":4.4258918961081
+            },{
+              "peca":"Bones of Ullr",
+              "semEla":0.75,
+              "sozinha":1.6666666666667
+            },{
+              "peca":"Evocational Practitioner",
+              "semEla":0.98758465011287,
+              "sozinha":1.1813333333333
+            },{
+              "peca":"Dialla's Desire",
+              "semEla":0.76303446567022,
+              "sozinha":1.5540470978659
+            }],
+          "disparo":0,
+          "ehp":8674.9268542121,
+          "energia":0,
+          "itens":["The Raven's Flock","Bones of Ullr"],
+          "linhagem":"Dialla's Desire",
+          "nos":[{
+              "dist":19,
+              "id":41753,
+              "nome":"Evocational Practitioner"
+            }],
+          "passos":[{
+              "antes":1832,
+              "depois":8111,
+              "peca":"The Raven's Flock",
+              "tipo":"item"
+            },{
+              "antes":8111,
+              "depois":9734,
+              "peca":"Bones of Ullr",
+              "tipo":"item"
+            },{
+              "antes":9734,
+              "depois":13022,
+              "peca":"Dialla's Desire",
+              "tipo":"linhagem"
+            },{
+              "antes":13022,
+              "depois":13186,
+              "peca":"Evocational Practitioner",
+              "tipo":"ponto"
+            }],
+          "rajada":14883.199933882,
+          "sustenta":1,
+          "total":13186.515141419
+        }],
+      "segundos":260,
+      "sozinha":{
+        "disparo":0,
+        "ehp":11565.119515179,
+        "energia":0,
+        "rajada":1832.78547104,
+        "sustenta":1,
+        "total":1832.78547104
+      },
+      "suportes":["Feeding Frenzy II","Brutality II","Heavy Swing"],
+      "tipo":"Minion"
+    }]
+}

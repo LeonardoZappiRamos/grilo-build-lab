@@ -1,0 +1,239 @@
+{
+  "feitas":[{
+      "arma":"staff",
+      "contas":5990,
+      "entrou":["fraca sozinha, cresce com uma peça"],
+      "etapas":[{
+          "frente":14,
+          "seguem":8,
+          "testadas":639
+        },{
+          "frente":15,
+          "seguem":8,
+          "testadas":2486
+        },{
+          "frente":20,
+          "seguem":8,
+          "testadas":1560
+        },{
+          "frente":11,
+          "seguem":8,
+          "testadas":672
+        }],
+      "gema":"Skeletal Sniper",
+      "id":"Metadata/Items/Gems/SkillGemSkeletalSniper",
+      "melhores":[{
+          "conferido":15805.832884594,
+          "dependencias":[{
+              "peca":"The Raven's Flock",
+              "semEla":0.28358223566285,
+              "sozinha":4.2741929233277
+            },{
+              "peca":"Bones of Ullr",
+              "semEla":0.81818181818182,
+              "sozinha":1.3333333333333
+            },{
+              "peca":"Evergrasping Ring",
+              "semEla":0.8545821649019,
+              "sozinha":1.3021839329125
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.76762376099901,
+              "sozinha":1.4828252507422
+            }],
+          "disparo":0,
+          "ehp":5737.8020667239,
+          "energia":0,
+          "itens":["The Raven's Flock","Bones of Ullr","Evergrasping Ring"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "antes":1883,
+              "depois":8049,
+              "peca":"The Raven's Flock",
+              "tipo":"item"
+            },{
+              "antes":8049,
+              "depois":11051,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":11051,
+              "depois":13507,
+              "peca":"Bones of Ullr",
+              "tipo":"item"
+            },{
+              "antes":13507,
+              "depois":15805,
+              "peca":"Evergrasping Ring",
+              "tipo":"item"
+            }],
+          "porque":"maior dano",
+          "rajada":15805.832884594,
+          "sustenta":1,
+          "total":15805.832884594
+        },{
+          "conferido":14679.799113607,
+          "dependencias":[{
+              "peca":"The Raven's Flock",
+              "semEla":0.2730503778897,
+              "sozinha":4.2741929233277
+            },{
+              "peca":"Evergrasping Ring",
+              "semEla":0.81720117698936,
+              "sozinha":1.3021839329125
+            },{
+              "peca":"Bones of Ullr",
+              "semEla":0.90909090909091,
+              "sozinha":1.3333333333333
+            },{
+              "peca":"Dialla's Desire",
+              "semEla":0.82650537590444,
+              "sozinha":1.2427950210434
+            }],
+          "disparo":0,
+          "ehp":5737.8020667239,
+          "energia":0,
+          "itens":["The Raven's Flock","Evergrasping Ring","Bones of Ullr"],
+          "linhagem":"Dialla's Desire",
+          "nos":[],
+          "passos":[{
+              "antes":1883,
+              "depois":8049,
+              "peca":"The Raven's Flock",
+              "tipo":"item"
+            },{
+              "antes":8049,
+              "depois":10905,
+              "peca":"Dialla's Desire",
+              "tipo":"linhagem"
+            },{
+              "antes":10905,
+              "depois":13345,
+              "peca":"Evergrasping Ring",
+              "tipo":"item"
+            },{
+              "antes":13345,
+              "depois":14679,
+              "peca":"Bones of Ullr",
+              "tipo":"item"
+            }],
+          "porque":"maior dano",
+          "rajada":14679.799113607,
+          "sustenta":1,
+          "total":14679.799113607
+        },{
+          "conferido":13345.271921461,
+          "dependencias":[{
+              "peca":"The Raven's Flock",
+              "semEla":0.20478778341728,
+              "sozinha":4.2741929233277
+            },{
+              "peca":"Evergrasping Ring",
+              "semEla":0.74291016089942,
+              "sozinha":1.3021839329125
+            },{
+              "encadeada":true,
+              "peca":"Cospri's Will",
+              "semEla":0.90909090909091,
+              "sozinha":0.83333333333333
+            },{
+              "peca":"Dialla's Desire",
+              "semEla":0.60109481883959,
+              "sozinha":1.2427950210434
+            }],
+          "disparo":0,
+          "ehp":8699.8740394772,
+          "energia":0,
+          "itens":["The Raven's Flock","Evergrasping Ring","Cospri's Will"],
+          "linhagem":"Dialla's Desire",
+          "nos":[],
+          "passos":[{
+              "antes":1883,
+              "depois":8049,
+              "peca":"The Raven's Flock",
+              "tipo":"item"
+            },{
+              "antes":8049,
+              "depois":10905,
+              "peca":"Dialla's Desire",
+              "tipo":"linhagem"
+            },{
+              "antes":10905,
+              "depois":13345,
+              "peca":"Evergrasping Ring",
+              "tipo":"item"
+            },{
+              "antes":13345,
+              "depois":14679,
+              "peca":"Cospri's Will",
+              "tipo":"item"
+            }],
+          "porque":"maior dano",
+          "rajada":14679.799113607,
+          "sustenta":1,
+          "total":14679.799113607
+        },{
+          "conferido":11495.151188795,
+          "dependencias":[{
+              "peca":"The Raven's Flock",
+              "semEla":0.19496278701821,
+              "sozinha":4.2741929233277
+            },{
+              "peca":"Evergrasping Ring",
+              "semEla":0.68366573192152,
+              "sozinha":1.3021839329125
+            },{
+              "encadeada":true,
+              "peca":"Cospri's Will",
+              "semEla":0.9,
+              "sozinha":0.83333333333333
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.61409900879921,
+              "sozinha":1.4828252507422
+            }],
+          "disparo":0,
+          "ehp":8699.8740394772,
+          "energia":0,
+          "itens":["The Raven's Flock","Evergrasping Ring","Cospri's Will"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "antes":1883,
+              "depois":8049,
+              "peca":"The Raven's Flock",
+              "tipo":"item"
+            },{
+              "antes":8049,
+              "depois":9926,
+              "peca":"Evergrasping Ring",
+              "tipo":"item"
+            },{
+              "antes":9926,
+              "depois":12932,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":12932,
+              "depois":14368,
+              "peca":"Cospri's Will",
+              "tipo":"item"
+            }],
+          "rajada":14368.938985994,
+          "sustenta":1,
+          "total":14368.938985994
+        }],
+      "segundos":256,
+      "sozinha":{
+        "disparo":0,
+        "ehp":11565.119515179,
+        "energia":0,
+        "rajada":1883.2900694449,
+        "sustenta":1,
+        "total":1883.2900694449
+      },
+      "suportes":["Chaos Attunement","Feeding Frenzy II","Brutality II"],
+      "tipo":"Minion"
+    }]
+}

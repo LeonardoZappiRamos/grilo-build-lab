@@ -1,0 +1,119 @@
+{
+  "armadura":0,
+  "asc":"Lich",
+  "bloqueio":0,
+  "canaliza":1.6556291390728,
+  "classe":"Witch",
+  "cobertura":{
+    "com":207112.52088668,
+    "dura":12,
+    "fica":1,
+    "parte":1,
+    "porSegundo":0.16650016650017,
+    "sem":174119.00170531,
+    "vale":0.20112059290321,
+    "volta":207112.52088668
+  },
+  "comum":{
+    "dps":218127.69016699,
+    "porAcerto":215288.23344,
+    "velocidade":6.04,
+    "vida":32956
+  },
+  "conferido":209137.918564,
+  "custo":18.377483443709,
+  "custoVida":1.4900662251656,
+  "dps":209137.918564,
+  "dpsEfeitoFixo":209137.918564,
+  "ehp":13648.746396502,
+  "escudo":6178,
+  "estados":[],
+  "estagios":10,
+  "evasao":241,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":80,
+    "custoMana":221,
+    "dano":12164.53845,
+    "disparada":"Frost Bomb",
+    "fontes":[{
+        "energia":34.4,
+        "nome":"Shock",
+        "porUso":0.038415022251834
+      },{
+        "energia":34.4,
+        "nome":"Ignite",
+        "porUso":0.84105960264901
+      }],
+    "guardaSobra":true,
+    "maximo":80,
+    "meioCusto":0,
+    "nome":"Elemental Invocation",
+    "recarga":6.006,
+    "reembolso":0,
+    "taxa":0.16650016650017,
+    "taxaPob":0.16650016650017
+  },
+  "habilidade":207112.52088668,
+  "invest":"entrada",
+  "mana":702,
+  "manaPorSegundo":58.2,
+  "manaPorUso":0,
+  "movimento":1.242,
+  "rajada":209137.918564,
+  "recargaEscudo":772.3,
+  "regenVida":0,
+  "res":[30,-10,30,60],
+  "spec":{
+    "arma":"staff",
+    "disparada":"Frost Bomb",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":478783.22219367,
+    "familia":"magia",
+    "gatilho":"Elemental Invocation",
+    "gema":"Flameblast",
+    "id":"Metadata/Items/Gems/SkillGemFlameblast",
+    "itens":["Atsak's Sight","Doedre's Tenure"],
+    "linhagem":"Xoph's Pyre",
+    "naBusca":478783.22219367,
+    "nome":"Flameblast + Elemental Invocation + Frost Bomb (staff)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Elemental Ailment + Frost Bomb",
+        "tipo":"partida"
+      },{
+        "antes":243507,
+        "depois":292270,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":292270,
+        "depois":397742,
+        "peca":"Xoph's Pyre",
+        "tipo":"linhagem"
+      },{
+        "antes":397742,
+        "depois":478783,
+        "peca":"Doedre's Tenure",
+        "tipo":"item"
+      },{
+        "antes":478783,
+        "depois":478783,
+        "peca":"Elemental Invocation + Frost Bomb",
+        "tipo":"gatilho"
+      }],
+    "suportes":["Extraction","Concentrated Area","Elemental Penetration"],
+    "sustenta":1,
+    "tipo":"Spell"
+  },
+  "sustenta":1,
+  "velocidade":0.44333529066353,
+  "vida":1928
+}

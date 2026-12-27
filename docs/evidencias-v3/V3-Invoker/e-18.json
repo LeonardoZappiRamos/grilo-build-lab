@@ -1,0 +1,277 @@
+{
+  "feitas":[{
+      "arma":"mace1",
+      "contas":6378,
+      "entrou":["melhor com mace1"],
+      "etapas":[{
+          "frente":9,
+          "seguem":8,
+          "testadas":1042
+        },{
+          "frente":26,
+          "seguem":8,
+          "testadas":2647
+        },{
+          "frente":28,
+          "seguem":8,
+          "testadas":1684
+        },{
+          "frente":42,
+          "seguem":8,
+          "testadas":742
+        }],
+      "gema":"Hammer of the Gods",
+      "id":"Metadata/Items/Gems/SkillGemHammerOfTheGods",
+      "melhores":[{
+          "conferido":285363.95183394,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.77430713787829,
+              "sozinha":1.4412358322848
+            },{
+              "peca":"Venopuncture",
+              "semEla":0.63193152527598,
+              "sozinha":1.4130039213408
+            },{
+              "encadeada":true,
+              "peca":"Apron of Emiran",
+              "semEla":0.8092169728001,
+              "sozinha":1
+            },{
+              "peca":"Rondel of Fragility",
+              "semEla":0.89393810215586,
+              "sozinha":1.1446159746521
+            },{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "semEla":0.98956182790342,
+              "sozinha":1.0233101014762
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":2981.3840983598,
+          "ehp":6665.1491737571,
+          "energia":71.95851,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Atsak's Sight","Venopuncture","Apron of Emiran","Rondel of Fragility"],
+          "nos":[],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":110283,
+              "depois":158095,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":158095,
+              "depois":204979,
+              "peca":"Venopuncture",
+              "tipo":"item"
+            },{
+              "antes":204979,
+              "depois":255097,
+              "peca":"Apron of Emiran",
+              "tipo":"item"
+            },{
+              "antes":255097,
+              "depois":285363,
+              "peca":"Rondel of Fragility",
+              "tipo":"item"
+            }],
+          "porSegundo":1.1205,
+          "porque":"maior dano",
+          "rajada":285623.19827399,
+          "sustenta":0.99909234809492,
+          "total":285363.95183394
+        },{
+          "conferido":282393.73264419,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.77149416272948,
+              "sozinha":1.4412358322848
+            },{
+              "peca":"Venopuncture",
+              "semEla":0.70825195193401,
+              "sozinha":1.4130039213408
+            },{
+              "encadeada":true,
+              "peca":"Apron of Emiran",
+              "semEla":0.84114738215043,
+              "sozinha":1
+            },{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "semEla":0.99121365833622,
+              "sozinha":1.0233101014762
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.90334054915992,
+              "sozinha":1.2934572280995
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":2772.1030582235,
+          "ehp":9439.6384052366,
+          "energia":62.76875,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Atsak's Sight","Venopuncture","Apron of Emiran"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":110283,
+              "depois":158095,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":158095,
+              "depois":204979,
+              "peca":"Venopuncture",
+              "tipo":"item"
+            },{
+              "antes":204979,
+              "depois":255097,
+              "peca":"Apron of Emiran",
+              "tipo":"item"
+            },{
+              "antes":255097,
+              "depois":282393,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            }],
+          "porSegundo":1.0375,
+          "porque":"maior dano",
+          "rajada":315501.39572311,
+          "sustenta":0.8950633387753,
+          "total":282393.73264419
+        },{
+          "conferido":278040.57868612,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.77733006301826,
+              "sozinha":1.4412358322848
+            },{
+              "peca":"Venopuncture",
+              "semEla":0.6685750291637,
+              "sozinha":1.4130039213408
+            },{
+              "encadeada":true,
+              "peca":"Apron of Emiran",
+              "semEla":0.82703486417742,
+              "sozinha":1
+            },{
+              "peca":"Ming's Heart",
+              "semEla":0.91748373827873,
+              "sozinha":1.1665036869559
+            },{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "semEla":0.98464465087872,
+              "sozinha":1.0233101014762
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":4269.4101556091,
+          "ehp":5781.0353814726,
+          "energia":78.3935,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Atsak's Sight","Venopuncture","Apron of Emiran","Ming's Heart"],
+          "nos":[],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":110283,
+              "depois":158095,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":158095,
+              "depois":204979,
+              "peca":"Venopuncture",
+              "tipo":"item"
+            },{
+              "antes":204979,
+              "depois":255097,
+              "peca":"Apron of Emiran",
+              "tipo":"item"
+            },{
+              "antes":255097,
+              "depois":278040,
+              "peca":"Ming's Heart",
+              "tipo":"item"
+            }],
+          "porSegundo":1.0375,
+          "porque":"maior dano",
+          "rajada":278040.57868612,
+          "sustenta":1,
+          "total":278040.57868612
+        },{
+          "conferido":277793.17374622,
+          "dependencias":[{
+              "peca":"Edyrn's Tusks",
+              "semEla":0.77444471910966,
+              "sozinha":1.5309256427953
+            },{
+              "peca":"Atsak's Sight",
+              "semEla":0.72795057265495,
+              "sozinha":1.4412358322848
+            },{
+              "peca":"Rondel of Fragility",
+              "semEla":0.88246706690719,
+              "sozinha":1.1446159746521
+            },{
+              "peca":"Ming's Heart",
+              "semEla":0.8847526278776,
+              "sozinha":1.1665036869559
+            },{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "semEla":0.9714004880398,
+              "sozinha":1.0233101014762
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":7951.9668128424,
+          "ehp":5134.906394501,
+          "energia":90.6737733,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Edyrn's Tusks","Atsak's Sight","Rondel of Fragility","Ming's Heart"],
+          "nos":[],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":110283,
+              "depois":167501,
+              "peca":"Edyrn's Tusks",
+              "tipo":"item"
+            },{
+              "antes":167501,
+              "depois":219965,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":219965,
+              "depois":245778,
+              "peca":"Rondel of Fragility",
+              "tipo":"item"
+            },{
+              "antes":245778,
+              "depois":277793,
+              "peca":"Ming's Heart",
+              "tipo":"item"
+            }],
+          "porSegundo":2.21859,
+          "rajada":278045.5423124,
+          "sustenta":0.99909234809492,
+          "total":277793.17374622
+        }],
+      "segundos":343,
+      "sozinha":{
+        "disparo":0,
+        "ehp":20031.996425775,
+        "energia":0,
+        "rajada":107771.11012553,
+        "sustenta":1,
+        "total":107771.11012553
+      },
+      "suportes":["Brutality II","Concentrated Area","Heavy Swing"],
+      "tipo":"Attack"
+    }]
+}

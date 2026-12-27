@@ -1,0 +1,741 @@
+{
+  "arvoreRevista":true,
+  "ascensaoNos":[8143,23415,7621,57181,17268,44357,16100,63713],
+  "atributos":{
+    "Dex":18,
+    "Int":14,
+    "Str":2
+  },
+  "comuns":{
+    "disparo":205.44125158744,
+    "dps":1164101.9885084,
+    "habilidade":1163896.5472568,
+    "porAcerto":190637.62577976,
+    "porSegundo":0.067619657142857,
+    "velocidade":0.9612,
+    "vidaDoMonstro":32956
+  },
+  "efeitos":[{
+      "espirito":0,
+      "gema":"Enfeeble",
+      "nivelGema":20
+    }],
+  "fases":[{
+      "choque":6.0109333664671,
+      "critico":12.87,
+      "danoPorDisparo":682.364595,
+      "disparo":53.372801532068,
+      "disparosPorSegundo":0.078217425,
+      "dps":1065327.9469955,
+      "ehp":7749.267308855,
+      "energiaPorDisparo":80,
+      "energiaPorSegundo":6.420086244,
+      "escudo":1116,
+      "espirito":108,
+      "espiritoLivre":17,
+      "falta":40,
+      "fase":"árvore",
+      "gelo":0,
+      "habilidade":1065274.574194,
+      "mana":635,
+      "manaCusto":0,
+      "manaPorSegundo":123,
+      "manaRecupera":37.8,
+      "nota":19.590582382525,
+      "rajada":1065327.9469955,
+      "res":[-15,35,30,57],
+      "segundos":533,
+      "sustenta":1,
+      "velocidade":1.09395,
+      "vida":1893
+    },{
+      "choque":3.4726438771777,
+      "critico":22.16,
+      "danoPorDisparo":526.44437983778,
+      "disparo":242.07870917346,
+      "disparosPorSegundo":0.0788896,
+      "dps":1061545.0303704,
+      "ehp":35498.652416944,
+      "energiaPorDisparo":80,
+      "energiaPorSegundo":6.337990464,
+      "escudo":1577,
+      "espirito":108,
+      "espiritoLivre":17,
+      "falta":0,
+      "fase":"itens de topo",
+      "gelo":0,
+      "habilidade":1061302.9516612,
+      "mana":676,
+      "manaCusto":0,
+      "manaPorSegundo":114,
+      "manaRecupera":40.3,
+      "nota":22.257059470174,
+      "rajada":1061545.0303704,
+      "res":[51,51,51,5],
+      "segundos":651,
+      "sustenta":1,
+      "velocidade":0.9612,
+      "vida":1527
+    },{
+      "critico":20.5,
+      "danoPorDisparo":897.58413024005,
+      "disparo":358.98082401353,
+      "disparosPorSegundo":0.1148,
+      "dps":789660.50225679,
+      "ehp":41968.674914018,
+      "energiaPorDisparo":80,
+      "energiaPorSegundo":10.376772,
+      "escudo":1040,
+      "espirito":108,
+      "espiritoLivre":25,
+      "falta":0,
+      "fase":"árvore refeita com os itens",
+      "gelo":0,
+      "habilidade":789301.52143278,
+      "mana":746,
+      "manaCusto":0,
+      "manaPorSegundo":87.692307692308,
+      "manaRecupera":29.8,
+      "nota":22.095121742962,
+      "rajada":789660.50225679,
+      "res":[75,75,73,5],
+      "segundos":1244,
+      "sustenta":1,
+      "velocidade":0.756,
+      "vida":1829
+    },{
+      "choque":3.7641901123375,
+      "critico":22.16,
+      "danoPorDisparo":577.71513811352,
+      "disparo":364.14221954079,
+      "disparosPorSegundo":0.09466752,
+      "dps":1383187.7327611,
+      "ehp":33346.150034695,
+      "energiaPorDisparo":80,
+      "energiaPorSegundo":7.937871552,
+      "escudo":1161,
+      "espirito":108,
+      "espiritoLivre":17,
+      "falta":0,
+      "fase":"pontos revistos com as joias",
+      "gelo":0,
+      "habilidade":1382823.5905416,
+      "mana":739,
+      "manaCusto":0,
+      "manaPorSegundo":114,
+      "manaRecupera":37,
+      "nota":22.47168414071,
+      "rajada":1383187.7327611,
+      "res":[51,51,51,5],
+      "segundos":1362,
+      "sustenta":1,
+      "velocidade":0.9612,
+      "vida":1516
+    },{
+      "choque":3.7641901123375,
+      "critico":22.16,
+      "danoPorDisparo":577.71513811352,
+      "disparo":364.14221954079,
+      "disparosPorSegundo":0.09466752,
+      "dps":1383187.7327611,
+      "ehp":39729.685346345,
+      "energiaPorDisparo":80,
+      "energiaPorSegundo":7.937871552,
+      "escudo":1161,
+      "espirito":108,
+      "espiritoLivre":17,
+      "falta":0,
+      "fase":"com efeitos e maldições",
+      "gelo":0,
+      "habilidade":1382823.5905416,
+      "mana":739,
+      "manaCusto":0,
+      "manaPorSegundo":114,
+      "manaRecupera":37,
+      "nota":22.611805346546,
+      "rajada":1383187.7327611,
+      "res":[51,51,51,5],
+      "segundos":1370,
+      "sustenta":1,
+      "velocidade":0.9612,
+      "vida":1516
+    }],
+  "fecho":{
+    "dano":-12.543889556519,
+    "defesa":8.0364827536511,
+    "faltaAgora":0,
+    "faltavaAntes":72,
+    "recusado":true
+  },
+  "final":{
+    "choque":3.7641901123375,
+    "critico":22.16,
+    "danoPorDisparo":577.71513811352,
+    "disparo":364.14221954079,
+    "disparosPorSegundo":0.09466752,
+    "dps":1383187.7327611,
+    "ehp":39729.685346345,
+    "energiaPorDisparo":80,
+    "energiaPorSegundo":7.937871552,
+    "escudo":1161,
+    "espirito":108,
+    "espiritoLivre":17,
+    "falta":0,
+    "fase":"com efeitos e maldições",
+    "gelo":0,
+    "habilidade":1382823.5905416,
+    "mana":739,
+    "manaCusto":0,
+    "manaPorSegundo":114,
+    "manaRecupera":37,
+    "nota":22.611805346546,
+    "rajada":1383187.7327611,
+    "res":[51,51,51,5],
+    "segundos":1370,
+    "sustenta":1,
+    "velocidade":0.9612,
+    "vida":1516
+  },
+  "invest":"avancado",
+  "isolado":{
+    "semGatilho":1382337.4036854,
+    "semItem":[{
+        "disparo":253.00993819324,
+        "dps":1084066.1673592,
+        "ehp":57220.115951501,
+        "item":"Atsak's Sight",
+        "porSegundo":0.08048448,
+        "slot":"Helmet"
+      },{
+        "disparo":98.785145968407,
+        "dps":329682.56334497,
+        "ehp":54887.490210426,
+        "item":"Venopuncture",
+        "porSegundo":0.09466752,
+        "slot":"Ring 1"
+      },{
+        "disparo":231.4636827546,
+        "dps":881379.22880066,
+        "ehp":67651.333909405,
+        "item":"Apron of Emiran",
+        "porSegundo":0.09466752,
+        "slot":"Body Armour"
+      },{
+        "disparo":377.81485236081,
+        "dps":1394342.2859051,
+        "ehp":61316.023628297,
+        "item":"Rondel of Fragility",
+        "porSegundo":0.09773568,
+        "slot":"Amulet"
+      }]
+  },
+  "itens":[{
+      "base":"Warmonger Bow",
+      "linhas":["179% increased Physical Damage","Adds 39 to 66 Physical Damage","+4 to Level of all Projectile Skills","79% increased Physical Damage","+200 to Accuracy Rating","66% increased Critical Hit Chance","45% increased Magnitude of Damaging Ailments you inflict"],
+      "raw":"Rarity: RARE\nGrilo Topo Weapon 1\nWarmonger Bow\nItem Level: 82\nQuality: 20\nImplicits: 0\n179% increased Physical Damage\nAdds 39 to 66 Physical Damage\n+4 to Level of all Projectile Skills\n79% increased Physical Damage\n+200 to Accuracy Rating\n66% increased Critical Hit Chance\n45% increased Magnitude of Damaging Ailments you inflict",
+      "slot":"Weapon 1",
+      "tipo":"Bow"
+    },{
+      "base":"Blunt Quiver",
+      "busca":[{
+          "id":"explicit.stat_1702195217",
+          "linha":"+20% to Block chance",
+          "min":20
+        },{
+          "id":"explicit.stat_3032590688",
+          "linha":"Adds 9 to 17 Physical Damage to Attacks",
+          "min":13
+        },{
+          "id":"explicit.stat_809229260",
+          "linha":"+175 to Armour",
+          "min":175
+        }],
+      "linhas":["40% increased Stun Buildup","Adds 11 to 20 Physical Damage to Attacks","+200 to Armour","30% increased Projectile Speed","+25% to Block chance"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nRearguard\nBlunt Quiver\nLeague: Dawn of the Hunt\nVariant: Pre 0.3.0\nVariant: Current\nSelected Variant: 2\nLevelReq: 32\nImplicits: 2\n{variant:2}{range:1}(25-40)% increased Stun Buildup\n{variant:1}{range:1}(20-30)% increased Stun Buildup\n{range:1}Adds (7-11) to (14-20) Physical Damage to Attacks\n{range:1}+(150-200) to Armour\n{range:1}(20-30)% increased Projectile Speed\n{range:1}+(15-25)% to Block chance",
+      "slot":"Weapon 2",
+      "tipo":"Quiver",
+      "unico":"Rearguard"
+    },{
+      "base":"Lunar Amulet",
+      "busca":[{
+          "id":"explicit.stat_2154246560",
+          "linha":"25% increased Damage",
+          "min":25
+        },{
+          "id":"explicit.stat_2375316951",
+          "linha":"14% increased Critical Hit Chance",
+          "min":14
+        }],
+      "linhas":["+30 to maximum Energy Shield","10% increased Skill Speed","15% increased Critical Hit Chance","-10% to all Elemental Resistances","30% increased Damage"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nRondel of Fragility\nLunar Amulet\nLevelReq: 14\nImplicits: 1\n{tags:defences}{range:1}+(20-30) to maximum Energy Shield\n{tags:speed}10% increased Skill Speed\n{range:1}(12-15)% increased Critical Hit Chance\n{tags:fire,cold,lightning}-10% to all Elemental Resistances\n{range:1}(20-30)% increased Damage",
+      "slot":"Amulet",
+      "tipo":"Amulet",
+      "unico":"Rondel of Fragility"
+    },{
+      "base":"Polished Bracers",
+      "linhas":["+176 to Evasion Rating","100% increased Evasion Rating","+45% to Cold Resistance","+45% to Fire Resistance","+45% to Lightning Resistance","42% increased Evasion Rating","+49 to maximum Life"],
+      "raw":"Rarity: RARE\nGrilo Topo Gloves\nPolished Bracers\nItem Level: 82\nQuality: 20\nImplicits: 0\n+176 to Evasion Rating\n100% increased Evasion Rating\n+45% to Cold Resistance\n+45% to Fire Resistance\n+45% to Lightning Resistance\n42% increased Evasion Rating\n+49 to maximum Life",
+      "slot":"Gloves",
+      "sub":"Evasion",
+      "tipo":"Gloves"
+    },{
+      "base":"Iron Ring",
+      "busca":[{
+          "id":"explicit.stat_2174054121",
+          "linha":"15% chance to inflict Bleeding",
+          "min":15
+        },{
+          "id":"explicit.stat_3166958180",
+          "linha":"20% increased Magnitude of Bleeding you inflict",
+          "min":20
+        },{
+          "id":"explicit.stat_4080418644",
+          "linha":"+25 to Strength",
+          "min":25
+        }],
+      "linhas":["Adds 1 to 4 Physical Damage to Attacks","Adds 7 to 13 Physical Damage to Attacks","+30 to Strength","20% chance to inflict Bleeding","25% increased Magnitude of Bleeding you inflict","All Damage taken from Hits while Bleeding Contributes to Magnitude of Chill on you","All Damage from Hits against Bleeding targets Contributes to Chill Magnitude"],
+      "naoLidas":["All Damage taken from Hits while Bleeding Contributes to Magnitude of Chill on you"],
+      "raw":"Rarity: UNIQUE\nVenopuncture\nIron Ring\nLeague: Dawn of the Hunt\nLevelReq: 36\nImplicits: 1\n{tags:physical,attack}Adds 1 to 4 Physical Damage to Attacks\n{tags:physical,attack}{range:1}Adds (5-7) to (9-13) Physical Damage to Attacks\n{tags:attribute}{range:1}+(20-30) to Strength\n{range:1}(10-20)% chance to inflict Bleeding\n{tags:physical,attack}{range:1}(15-25)% increased Magnitude of Bleeding you inflict\n{tags:cold}All Damage taken from Hits while Bleeding Contributes to Magnitude of Chill on you\n{tags:cold}All Damage from Hits against Bleeding targets Contributes to Chill Magnitude",
+      "slot":"Ring 1",
+      "tipo":"Ring",
+      "unico":"Venopuncture"
+    },{
+      "base":"Biostatic Ring",
+      "linhas":["+33 to Intelligence","+13 to all Attributes","+16% to all Elemental Resistances","+233 to Evasion Rating","+139 to maximum Life","Adds 19 to 32 Physical Damage to Attacks"],
+      "raw":"Rarity: RARE\nGrilo Topo Ring 2\nBiostatic Ring\nItem Level: 82\nQuality: 20\nImplicits: 0\n+33 to Intelligence\n+13 to all Attributes\n+16% to all Elemental Resistances\n+233 to Evasion Rating\n+139 to maximum Life\nAdds 19 to 32 Physical Damage to Attacks",
+      "slot":"Ring 2",
+      "tipo":"Ring"
+    },{
+      "base":"Utility Belt",
+      "busca":[{
+          "id":"explicit.stat_264262054|4",
+          "linha":"Legacy of Diamond",
+          "versao":true,
+          "vezes":2
+        },{
+          "id":"explicit.stat_264262054|7",
+          "linha":"Legacy of Jade",
+          "versao":true,
+          "vezes":1
+        },{
+          "id":"explicit.stat_264262054|11",
+          "linha":"Legacy of Silver",
+          "versao":true,
+          "vezes":1
+        },{
+          "id":"explicit.stat_3874491706",
+          "linha":"All Mage's Legacies have 38% increased effect per duplicate Mage's Legacy you have",
+          "min":38
+        }],
+      "linhas":["Has 3 Charm Slot","20% of Flask Recovery applied Instantly","All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have","Legacy of Diamond","Legacy of Jade","Legacy of Silver"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nMageblood\nUtility Belt\nCharm Slots: 3\nLeague: Runes of Aldur\nVariant: Legacy of Amethyst\nVariant: Legacy of Basalt\nVariant: Legacy of Bismuth\nVariant: Legacy of Diamond\nVariant: Legacy of Gold\nVariant: Legacy of Granite\nVariant: Legacy of Jade\nVariant: Legacy of Quicksilver\nVariant: Legacy of Ruby\nVariant: Legacy of Sapphire\nVariant: Legacy of Silver\nVariant: Legacy of Stibnite\nVariant: Legacy of Sulphur\nVariant: Legacy of Topaz\nSelected Variant: 7\nHas Alt Variant: true\nSelected Alt Variant: 11\nHas Alt Variant Two: true\nSelected Alt Variant Two: 4\nHas Alt Variant Three: true\nSelected Alt Variant Three: 4\nAllow Duplicate Variants: true\nLevelReq: 55\nImplicits: 2\n{range:1}Has (1-3) Charm Slot\n20% of Flask Recovery applied Instantly\n{range:1}All Mage's Legacies have (25-50)% increased effect per duplicate Mage's Legacy you have\n{variant:1}Legacy of Amethyst\n{variant:2}Legacy of Basalt\n{variant:3}Legacy of Bismuth\n{variant:4}Legacy of Diamond\n{variant:5}Legacy of Gold\n{variant:6}Legacy of Granite\n{variant:7}Legacy of Jade\n{variant:8}Legacy of Quicksilver\n{variant:9}Legacy of Ruby\n{variant:10}Legacy of Sapphire\n{variant:11}Legacy of Silver\n{variant:12}Legacy of Stibnite\n{variant:13}Legacy of Sulphur\n{variant:14}Legacy of Topaz",
+      "slot":"Belt",
+      "tipo":"Belt",
+      "unico":"Mageblood"
+    },{
+      "base":"Daggerfoot Shoes",
+      "linhas":["100% increased Evasion and Energy Shield","+78 to Evasion Rating","+25 to maximum Energy Shield","+45% to Cold Resistance","+45% to Fire Resistance","+45% to Lightning Resistance","42% increased Evasion and Energy Shield","+136 to Stun Threshold"],
+      "raw":"Rarity: RARE\nGrilo Topo Boots\nDaggerfoot Shoes\nItem Level: 82\nQuality: 20\nImplicits: 0\n100% increased Evasion and Energy Shield\n+78 to Evasion Rating\n+25 to maximum Energy Shield\n+45% to Cold Resistance\n+45% to Fire Resistance\n+45% to Lightning Resistance\n42% increased Evasion and Energy Shield\n+136 to Stun Threshold",
+      "slot":"Boots",
+      "sub":"Evasion/Energy Shield",
+      "tipo":"Boots"
+    },{
+      "base":"Veiled Mask",
+      "busca":[{
+          "id":"explicit.stat_3261801346",
+          "linha":"+15 to Dexterity",
+          "min":15
+        },{
+          "id":"explicit.stat_2375316951",
+          "linha":"35% increased Critical Hit Chance",
+          "min":35
+        },{
+          "id":"explicit.stat_1999113824",
+          "linha":"125% increased Evasion and Energy Shield",
+          "min":125
+        }],
+      "linhas":["150% increased Evasion and Energy Shield","40% increased Critical Hit Chance","+20 to Dexterity","+20 to Intelligence","Critical Hits Poison the enemy"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nAtsak's Sight\nVeiled Mask\nEvasion: 202\nEnergy Shield: 73\nBase Variant: Regular Base\nBase Variant: Runeforged\nBase Variant: Runemastered\nSelected Base Variant: 1\nVariant: Pre 0.1.1\nVariant: Current\nSelected Variant: 2\n{base:2}Runeforged Veiled Mask\n{base:3}Runemastered Veiled Mask\n{base:1}Veiled Mask\nQuality: 20\nLevelReq: 28\nImplicits: 0\n{variant:2}{range:1}(100-150)% increased Evasion and Energy Shield\n{variant:1}{range:1}(20-40)% increased Critical Hit Chance\n{variant:2}{range:1}(30-40)% increased Critical Hit Chance\n{range:1}+(10-20) to Dexterity\n{range:1}+(10-20) to Intelligence\nCritical Hits Poison the enemy",
+      "slot":"Helmet",
+      "sub":"Evasion/Energy Shield",
+      "tipo":"Helmet",
+      "unico":"Atsak's Sight"
+    },{
+      "base":"Hermit Garb",
+      "busca":[{
+          "id":"explicit.stat_3261801346",
+          "linha":"+15 to Dexterity",
+          "min":15
+        },{
+          "id":"explicit.stat_1999113824",
+          "linha":"125% increased Evasion and Energy Shield",
+          "min":125
+        }],
+      "linhas":["150% increased Evasion and Energy Shield","+20 to Dexterity","60% reduced Duration of Bleeding on You","Bleeding you inflict is Aggravated"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nApron of Emiran\nHermit Garb\nEvasion: 43\nEnergy Shield: 43\nBase Variant: Regular Base\nBase Variant: Runeforged\nBase Variant: Runemastered\nSelected Base Variant: 1\n{base:1}Hermit Garb\n{base:2}Runeforged Hermit Garb\n{base:3}Runemastered Hermit Garb\nQuality: 20\nLevelReq: 0\nImplicits: 0\n{range:1}(100-150)% increased Evasion and Energy Shield\n{range:1}+(10-20) to Dexterity\n{range:1}(40-60)% reduced Duration of Bleeding on You\nBleeding you inflict is Aggravated",
+      "slot":"Body Armour",
+      "sub":"Evasion/Energy Shield",
+      "tipo":"Body Armour",
+      "unico":"Apron of Emiran"
+    }],
+  "joias":{
+    "raras":{
+      "cor":"Emerald",
+      "ganho":0.24664849756046,
+      "linhas":["15% increased Damage with Hits against Rare and Unique Enemies","15% increased Evasion Rating","7% increased Duration of Damaging Ailments on Enemies"]
+    },
+    "raw":"Rarity: RARE\nGrilo Topo\nEmerald\nItem Level: 82\nImplicits: 0\n15% increased Damage with Hits against Rare and Unique Enemies\n15% increased Evasion Rating\n7% increased Duration of Damaging Ailments on Enemies",
+    "unicas":[],
+    "unicasNoJogo":[{
+        "nome":"Against the Darkness",
+        "solta":false
+      },{
+        "nome":"Controlled Metamorphosis",
+        "solta":true
+      },{
+        "nome":"Flesh Crucible",
+        "solta":false
+      },{
+        "nome":"From Nothing",
+        "solta":true
+      },{
+        "nome":"Grand Spectrum",
+        "solta":false
+      },{
+        "nome":"Grand Spectrum",
+        "solta":false
+      },{
+        "nome":"Grand Spectrum",
+        "solta":false
+      },{
+        "nome":"Heart of the Well",
+        "solta":false
+      },{
+        "nome":"Heroic Tragedy",
+        "solta":false
+      },{
+        "nome":"Megalomaniac",
+        "solta":false
+      },{
+        "nome":"Prism of Belief",
+        "solta":false
+      },{
+        "nome":"Split Personality",
+        "solta":false
+      },{
+        "nome":"The Adorned",
+        "solta":false
+      },{
+        "nome":"Undying Hate",
+        "solta":false
+      },{
+        "nome":"Voices",
+        "solta":false
+      }]
+  },
+  "joiasPostas":[{
+      "id":60735,
+      "raw":"Rarity: RARE\nGrilo Joia 60735\nEmerald\nItem Level: 82\nImplicits: 0\n15% increased Damage with Hits against Rare and Unique Enemies\n15% increased Evasion Rating\n7% increased Duration of Damaging Ailments on Enemies"
+    }],
+  "nosQueNaoCouberam":[],
+  "ordem":[{
+      "alvo":10364,
+      "caminho":[10364],
+      "ganho":0.055852180296522,
+      "nome":"Attack Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":42857,
+      "caminho":[42857],
+      "ganho":0.052880366394003,
+      "nome":"Attack Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":62984,
+      "caminho":[7576,33866,49220,21336,62984],
+      "ganho":0.054698126093237,
+      "nome":"Mindful Awareness",
+      "tipo":"Notable"
+    },{
+      "alvo":12761,
+      "caminho":[53960,8975,61196,56045,62841,17367,12761],
+      "ganho":0.027265307212744,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":48030,
+      "caminho":[58329,31950,8569,47177,11672,48030],
+      "ganho":0.019465469463486,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":15975,
+      "caminho":[15975],
+      "ganho":0.053135737138874,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":29361,
+      "caminho":[48198,29361],
+      "ganho":0.035772792756526,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":17548,
+      "caminho":[13419,17548],
+      "ganho":0.030400085073566,
+      "nome":"Moment of Truth",
+      "tipo":"Notable"
+    },{
+      "alvo":46034,
+      "caminho":[46034],
+      "ganho":0.030227756980867,
+      "nome":"Intelligence",
+      "tipo":"Normal"
+    },{
+      "alvo":14958,
+      "caminho":[14958],
+      "ganho":0.024600608987502,
+      "nome":"Critical Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":13711,
+      "caminho":[41029,25557,24165,8908,13711],
+      "ganho":0.024414659414172,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":29306,
+      "caminho":[4328,3463,42379,4552,29306],
+      "ganho":0.02926813496925,
+      "nome":"Chakra of Thought",
+      "tipo":"Notable"
+    },{
+      "alvo":49356,
+      "caminho":[16705,16387,24958,41877,33463,58593,18314,60239,49356],
+      "ganho":0.027522211175296,
+      "nome":"First Principle of the Hollow",
+      "tipo":"Notable"
+    },{
+      "alvo":35696,
+      "caminho":[49996,32183,12253,35696],
+      "ganho":0.0087006376480956,
+      "nome":"Dexterity",
+      "tipo":"Normal"
+    },{
+      "alvo":5802,
+      "caminho":[2408,42118,24269,1448,6530,11825,47374,18049,5802],
+      "ganho":0.025688446274094,
+      "nome":"Stand and Deliver",
+      "tipo":"Notable"
+    },{
+      "alvo":50817,
+      "caminho":[50817],
+      "ganho":0.060988105095536,
+      "nome":"Damage from Mana",
+      "tipo":"Normal"
+    },{
+      "alvo":61355,
+      "caminho":[61355],
+      "ganho":0.064729453874065,
+      "nome":"Damage from Mana",
+      "tipo":"Normal"
+    },{
+      "alvo":59657,
+      "caminho":[26556,59657],
+      "ganho":0.050231594952507,
+      "nome":"First Teachings of the Keeper",
+      "tipo":"Notable"
+    },{
+      "alvo":53150,
+      "caminho":[41017,45012,64462,53150],
+      "ganho":0.045088101644334,
+      "nome":"Honed Blade",
+      "tipo":"Notable"
+    },{
+      "alvo":51213,
+      "caminho":[27500,35901,63888,11882,42460,46182,33838,64747,51213],
+      "ganho":0.03228973747893,
+      "nome":"Wasting",
+      "tipo":"Notable"
+    },{
+      "alvo":49661,
+      "caminho":[1773,40918,36298,61976,18923,39570,33391,49661],
+      "ganho":0.047909350543043,
+      "nome":"Perfectly Placed Knife",
+      "tipo":"Notable"
+    },{
+      "alvo":62464,
+      "caminho":[62464],
+      "ganho":0.042555717743976,
+      "nome":"Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":23786,
+      "caminho":[23786],
+      "ganho":0.041942264998156,
+      "nome":"Critical Bleeding Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":17955,
+      "caminho":[46402,37220,17955],
+      "ganho":0.086359249397682,
+      "nome":"Careful Consideration",
+      "tipo":"Notable"
+    },{
+      "alvo":49394,
+      "caminho":[49394],
+      "ganho":0.042986872776201,
+      "nome":"Critical Bleeding Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":17854,
+      "caminho":[17854],
+      "ganho":0.041702705763552,
+      "nome":"Escape Velocity",
+      "tipo":"Notable"
+    },{
+      "alvo":63762,
+      "caminho":[47831,44522,63762],
+      "ganho":0.035727701363759,
+      "nome":"Deflection",
+      "tipo":"Normal"
+    },{
+      "alvo":1995,
+      "caminho":[61356,12498,30341,1995],
+      "ganho":0.034434823445453,
+      "nome":"Projectile Ailment Chance",
+      "tipo":"Normal"
+    },{
+      "alvo":60138,
+      "caminho":[25851,52695,60138],
+      "ganho":0.032266824176171,
+      "nome":"Stylebender",
+      "tipo":"Notable"
+    },{
+      "alvo":60735,
+      "caminho":[60735],
+      "ganho":0.062583233375651,
+      "nome":"Jewel Socket",
+      "tipo":"Socket"
+    },{
+      "alvo":30562,
+      "caminho":[30562],
+      "ganho":0.054507608858248,
+      "nome":"Inner Faith",
+      "tipo":"Notable"
+    },{
+      "alvo":30132,
+      "caminho":[1020,54631,30132],
+      "ganho":0.038939161832309,
+      "nome":"Wrapped Quiver",
+      "tipo":"Notable"
+    },{
+      "alvo":4709,
+      "caminho":[64064,15301,4709],
+      "ganho":0.036868222908279,
+      "nome":"Near Sighted",
+      "tipo":"Notable"
+    },{
+      "alvo":61104,
+      "caminho":[61104],
+      "ganho":0.036201330968559,
+      "nome":"Staggering Wounds",
+      "tipo":"Notable"
+    },{
+      "alvo":36630,
+      "caminho":[28268,36630],
+      "ganho":0.033072890128453,
+      "nome":"Non Lethal",
+      "tipo":"Notable"
+    },{
+      "alvo":630,
+      "caminho":[630],
+      "ganho":0.031600463658439,
+      "nome":"Critical Damage",
+      "tipo":"Normal"
+    }],
+  "ordemAsc":[{
+      "alvo":23415,
+      "caminho":[23415],
+      "ganho":0.042610919456083,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":44357,
+      "caminho":[44357],
+      "ganho":0.027602473450326,
+      "nome":"Critical Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":16100,
+      "caminho":[8143,16100],
+      "ganho":0.024103311066417,
+      "nome":"Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":57181,
+      "caminho":[63713,57181],
+      "ganho":0.013816519396784,
+      "nome":"Critical Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":7621,
+      "caminho":[17268,7621],
+      "ganho":0.0098008996939267,
+      "nome":"I am the Thunder...",
+      "tipo":"Notable"
+    }],
+  "principal":[8975,36630,53960,14958,4552,50817,58593,33463,29306,11882,49661,630,28268,58329,64064,15301,53150,47177,21336,37220,42857,12253,13711,10364,56045,30562,60138,1773,1020,4709,62464,18923,12761,33391,6530,47831,35696,61196,61355,46402,15975,16705,35901,8569,49394,27500,25557,62984,32183,51213,25851,26556,17367,45012,52695,5802,11825,42460,4328,41017,64747,48198,24165,7576,42379,61976,24958,64462,3463,17854,60735,41877,46034,2408,17955,23786,62841,49220,1995,30132,13419,63888,41029,18049,47374,31950,63762,29361,8908,36298,49996,11672,49356,33838,24269,1448,59657,44522,16387,61356,46182,33866,54631,17548,39570,12498,30341,18314,40918,61104,48030,42118,60239],
+  "segundos":1383,
+  "spec":{
+    "arma":"bow",
+    "disparada":"Frost Bomb",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":344916.18004876,
+    "familia":"ataque",
+    "gatilho":"Cast on Critical",
+    "gema":"Snipe",
+    "id":"Metadata/Items/Gems/SkillGemSnipe",
+    "itens":["Atsak's Sight","Venopuncture","Apron of Emiran","Rondel of Fragility"],
+    "naBusca":344853.81679184,
+    "nome":"Snipe + Cast on Critical + Frost Bomb (bow)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Critical + Frost Bomb",
+        "tipo":"partida"
+      },{
+        "antes":112153,
+        "depois":163819,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":172448,
+        "depois":229464,
+        "peca":"Venopuncture",
+        "tipo":"item"
+      },{
+        "antes":231404,
+        "depois":292568,
+        "peca":"Apron of Emiran",
+        "tipo":"item"
+      },{
+        "antes":293997,
+        "depois":344853,
+        "peca":"Rondel of Fragility",
+        "tipo":"item"
+      }],
+    "suportes":["Window of Opportunity II","Concentrated Area","Brutality II"],
+    "sustenta":1,
+    "tipo":"Attack"
+  },
+  "suportes":["Window of Opportunity II","Concentrated Area","Brutality II","Heft","Withering Touch"],
+  "suportesDisparo":["Brutality I"]
+}

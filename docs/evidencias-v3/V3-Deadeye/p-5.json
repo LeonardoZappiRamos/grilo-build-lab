@@ -1,0 +1,633 @@
+{
+  "abre":1,
+  "etapas":[{
+      "ascensaoNos":[],
+      "atr":{
+        "Dex":19,
+        "Int":11,
+        "Str":11
+      },
+      "dps":22.003607724495,
+      "ehp":110.61880157602,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Shabby Hood",
+          "slot":"Helmet"
+        },{
+          "base":"Broadhead Quiver",
+          "slot":"Weapon 2"
+        },{
+          "base":"Suede Bracers",
+          "slot":"Gloves"
+        },{
+          "base":"Rawhide Boots",
+          "slot":"Boots"
+        },{
+          "base":"Rawhide Belt",
+          "slot":"Belt"
+        },{
+          "base":"Iron Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Iron Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Crimson Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Quilted Vest",
+          "slot":"Body Armour"
+        },{
+          "base":"Crude Bow",
+          "slot":"Weapon 1"
+        }],
+      "nivel":4,
+      "nivelGema":2,
+      "nota":4.207881896152,
+      "passivas":[{
+          "caminho":[56651],
+          "nome":"Projectile Damage",
+          "tipo":"Normal"
+        },{
+          "caminho":[35234],
+          "nome":"Projectile Damage",
+          "tipo":"Normal"
+        },{
+          "caminho":[6789],
+          "nome":"Projectile Damage",
+          "tipo":"Normal"
+        }],
+      "pede":{
+        "Dex":10,
+        "Int":5,
+        "Str":0
+      },
+      "pontos":3,
+      "principal":[6789,56651,35234],
+      "rajada":22.003607724495,
+      "res":[-44,-44,-44,0],
+      "suportes":["Escalating Poison","Concentrated Area"],
+      "sustenta":1,
+      "vida":143
+    },{
+      "ascensaoNos":[],
+      "atr":{
+        "Dex":29,
+        "Int":11,
+        "Str":11
+      },
+      "dps":69.136848687094,
+      "ehp":196.4781602,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Shabby Hood",
+          "slot":"Helmet"
+        },{
+          "base":"Fire Quiver",
+          "slot":"Weapon 2"
+        },{
+          "base":"Suede Bracers",
+          "slot":"Gloves"
+        },{
+          "base":"Rawhide Boots",
+          "slot":"Boots"
+        },{
+          "base":"Rawhide Belt",
+          "slot":"Belt"
+        },{
+          "base":"Ruby Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Ruby Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Amber Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Quilted Vest",
+          "slot":"Body Armour"
+        },{
+          "base":"Shortbow",
+          "slot":"Weapon 1"
+        }],
+      "nivel":9,
+      "nivelGema":3,
+      "nota":6.2585336533521,
+      "passivas":[{
+          "caminho":[4313,28992,13783,30695],
+          "nome":"Vile Wounds",
+          "tipo":"Notable"
+        },{
+          "caminho":[22795],
+          "nome":"Projectile Damage",
+          "tipo":"Normal"
+        }],
+      "pede":{
+        "Dex":14,
+        "Int":5,
+        "Str":0
+      },
+      "pontos":8,
+      "principal":[28992,30695,22795,4313,13783,56651,6789,35234],
+      "rajada":69.136848687094,
+      "res":[-38,-38,-38,0],
+      "suportes":["Escalating Poison","Concentrated Area"],
+      "sustenta":1,
+      "vida":246
+    },{
+      "ascensaoNos":[],
+      "atr":{
+        "Dex":32,
+        "Int":14,
+        "Str":34
+      },
+      "dps":300.79993124453,
+      "ehp":378.80455057528,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Lace Hood",
+          "slot":"Helmet"
+        },{
+          "base":"Sacral Quiver",
+          "slot":"Weapon 2"
+        },{
+          "base":"Bound Bracers",
+          "slot":"Gloves"
+        },{
+          "base":"Embossed Boots",
+          "slot":"Boots"
+        },{
+          "base":"Wide Belt",
+          "slot":"Belt"
+        },{
+          "base":"Topaz Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Topaz Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Lunar Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Shrouded Vest",
+          "slot":"Body Armour"
+        },{
+          "base":"Recurve Bow",
+          "slot":"Weapon 1"
+        }],
+      "nivel":16,
+      "nivelGema":5,
+      "nota":8.5978663515367,
+      "passivas":[{
+          "caminho":[42781],
+          "nome":"Clean Shot",
+          "tipo":"Notable"
+        },{
+          "caminho":[19808,60505,65009,35644,33815,4083,43677],
+          "nome":"Crippling Toxins",
+          "tipo":"Notable"
+        },{
+          "caminho":[31855,37408],
+          "nome":"Staunching",
+          "tipo":"Notable"
+        },{
+          "caminho":[22049],
+          "nome":"Projectile Damage",
+          "tipo":"Normal"
+        }],
+      "pede":{
+        "Dex":31,
+        "Int":5,
+        "Str":0
+      },
+      "pontos":19,
+      "principal":[28992,42781,35644,22795,4313,4083,6789,33815,35234,30695,37408,19808,65009,31855,13783,43677,22049,60505,56651],
+      "rajada":300.79993124453,
+      "res":[-30,-30,-30,11],
+      "suportes":["Escalating Poison","Deadly Poison I","Concentrated Area"],
+      "sustenta":1,
+      "vida":436
+    },{
+      "ascensaoNos":[61461,42416],
+      "atr":{
+        "Dex":55,
+        "Int":17,
+        "Str":52
+      },
+      "dps":1049.0072312358,
+      "ehp":720.79922597544,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Swathed Cap",
+          "slot":"Helmet"
+        },{
+          "base":"Two-Point Quiver",
+          "slot":"Weapon 2"
+        },{
+          "base":"Sectioned Bracers",
+          "slot":"Gloves"
+        },{
+          "base":"Studded Boots",
+          "slot":"Boots"
+        },{
+          "base":"Plate Belt",
+          "slot":"Belt"
+        },{
+          "base":"Emerald Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Emerald Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Stellar Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Studded Vest",
+          "slot":"Body Armour"
+        },{
+          "base":"Dualstring Bow",
+          "slot":"Weapon 1"
+        }],
+      "nivel":28,
+      "nivelGema":8,
+      "nota":10.35359434825,
+      "passivas":[{
+          "caminho":[28050,63888,35901,6951,23608,24401,63759],
+          "nome":"Stacking Toxins",
+          "tipo":"Notable"
+        },{
+          "caminho":[27500,11825,54984,34015,14882,5048,261],
+          "nome":"Toxic Sludge",
+          "tipo":"Notable"
+        },{
+          "caminho":[61741],
+          "nome":"Lasting Toxins",
+          "tipo":"Notable"
+        },{
+          "caminho":[47374],
+          "nome":"Projectile Damage",
+          "tipo":"Normal"
+        }],
+      "pede":{
+        "Dex":52,
+        "Int":5,
+        "Str":0
+      },
+      "pontos":35,
+      "principal":[42781,11825,35644,4313,35901,4083,56651,33815,35234,23608,6951,65009,43677,22049,63759,63888,28992,47374,31855,22795,6789,19808,5048,261,30695,37408,28050,27500,61741,34015,13783,54984,14882,60505,24401],
+      "rajada":1049.0072312358,
+      "res":[-15,-15,-15,18],
+      "suportes":["Escalating Poison","Deadly Poison I","Concentrated Area"],
+      "sustenta":1,
+      "vida":722
+    },{
+      "ascensaoNos":[61461,42416],
+      "atr":{
+        "Dex":73,
+        "Int":20,
+        "Str":45
+      },
+      "dps":4825.7931525002,
+      "ehp":1162.6103549419,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Viper Cap",
+          "slot":"Helmet"
+        },{
+          "base":"Toxic Quiver",
+          "slot":"Weapon 2"
+        },{
+          "base":"Spined Bracers",
+          "slot":"Gloves"
+        },{
+          "base":"Lizardscale Boots",
+          "slot":"Boots"
+        },{
+          "base":"Mail Belt",
+          "slot":"Belt"
+        },{
+          "base":"Gold Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Gold Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Corona Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Serpentscale Coat",
+          "slot":"Body Armour"
+        },{
+          "base":"Zealot Bow",
+          "slot":"Weapon 1"
+        }],
+      "nivel":40,
+      "nivelGema":10,
+      "nota":12.172463444094,
+      "passivas":[{
+          "caminho":[18049,5802],
+          "nome":"Stand and Deliver",
+          "tipo":"Notable"
+        },{
+          "caminho":[62464,17854],
+          "nome":"Escape Velocity",
+          "tipo":"Notable"
+        },{
+          "caminho":[36576,25055,41580],
+          "nome":"Maiming Strike",
+          "tipo":"Notable"
+        },{
+          "caminho":[45193],
+          "nome":"Faster Poison",
+          "tipo":"Normal"
+        },{
+          "caminho":[48116,21112,328,60764],
+          "nome":"Feathered Fletching",
+          "tipo":"Notable"
+        },{
+          "caminho":[1073],
+          "nome":"Ignite Magnitude and Poison Magnitude",
+          "tipo":"Normal"
+        },{
+          "caminho":[34612],
+          "nome":"Bow Damage",
+          "tipo":"Normal"
+        },{
+          "caminho":[21788],
+          "nome":"Bow Damage",
+          "tipo":"Normal"
+        },{
+          "caminho":[8573],
+          "nome":"Bow Damage",
+          "tipo":"Normal"
+        }],
+      "pede":{
+        "Dex":70,
+        "Int":5,
+        "Str":5
+      },
+      "pontos":51,
+      "principal":[42781,11825,35644,4313,61741,4083,56651,33815,35234,23608,18049,6951,36576,65009,1073,14882,43677,22049,63759,34015,28992,34612,47374,8573,48116,31855,62464,21112,22795,41580,328,60764,6789,19808,45193,5048,261,30695,37408,25055,17854,5802,28050,27500,24401,60505,13783,54984,21788,63888,35901],
+      "rajada":4825.7931525002,
+      "res":[2,2,2,27],
+      "suportes":["Escalating Poison","Deadly Poison I","Concentrated Area","Brutality II"],
+      "sustenta":1,
+      "vida":953
+    },{
+      "ascensaoNos":[39723,61461,46854,42416],
+      "atr":{
+        "Dex":91,
+        "Int":23,
+        "Str":63
+      },
+      "dps":10913.22848766,
+      "ehp":2054.2147700622,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Leatherbound Hood",
+          "slot":"Helmet"
+        },{
+          "base":"Serrated Quiver",
+          "slot":"Weapon 2"
+        },{
+          "base":"Hunting Bracers",
+          "slot":"Gloves"
+        },{
+          "base":"Bound Boots",
+          "slot":"Boots"
+        },{
+          "base":"Heavy Belt",
+          "slot":"Belt"
+        },{
+          "base":"Oneiric Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Oneiric Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Corona Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Hunting Coat",
+          "slot":"Body Armour"
+        },{
+          "base":"Tribal Bow",
+          "slot":"Weapon 1"
+        }],
+      "nivel":50,
+      "nivelGema":12,
+      "nota":13.666004190864,
+      "passivas":[{
+          "caminho":[55275],
+          "nome":"Evasion",
+          "tipo":"Normal"
+        },{
+          "caminho":[42658,63566,43044,7526,61976,18923,46402,37220,17955],
+          "nome":"Careful Consideration",
+          "tipo":"Notable"
+        },{
+          "caminho":[36298,8510,13030,55],
+          "nome":"Fast Acting Toxins",
+          "tipo":"Notable"
+        }],
+      "pede":{
+        "Dex":89,
+        "Int":10,
+        "Str":5
+      },
+      "pontos":65,
+      "principal":[55275,42781,45193,4313,35901,4083,35234,23608,36576,43677,22049,63759,28992,7526,62464,18923,48116,6789,261,46402,37408,28050,27500,13783,37220,11825,35644,61741,56651,33815,1073,55,18049,6951,17955,65009,63566,34015,61976,8573,31855,36298,22795,41580,8510,13030,43044,19808,42658,5048,328,14882,21112,47374,34612,60764,24401,5802,25055,30695,60505,54984,21788,63888,17854],
+      "rajada":10913.22848766,
+      "res":[13,13,13,33],
+      "suportes":["Deadly Poison II","Escalating Poison","Brutality II","Concentrated Area","Withering Touch"],
+      "sustenta":1,
+      "vida":1197
+    },{
+      "ascensaoNos":[39723,61461,46854,42416],
+      "atr":{
+        "Dex":103,
+        "Int":25,
+        "Str":55
+      },
+      "dps":17184.399710542,
+      "ehp":3151.9624117976,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Covert Hood",
+          "slot":"Helmet"
+        },{
+          "base":"Penetrating Quiver",
+          "slot":"Weapon 2"
+        },{
+          "base":"Refined Bracers",
+          "slot":"Gloves"
+        },{
+          "base":"Studded Boots",
+          "slot":"Boots"
+        },{
+          "base":"Utility Belt",
+          "slot":"Belt"
+        },{
+          "base":"Biostatic Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Biostatic Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Corona Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Hardleather Coat",
+          "slot":"Body Armour"
+        },{
+          "base":"Rider Bow",
+          "slot":"Weapon 1"
+        }],
+      "nivel":58,
+      "nivelGema":14,
+      "nota":14.655808652154,
+      "passivas":[{
+          "caminho":[40918,1773,51213],
+          "nome":"Wasting",
+          "tipo":"Notable"
+        },{
+          "caminho":[38966,30210],
+          "nome":"Evasion Rating",
+          "tipo":"Normal"
+        },{
+          "caminho":[49993,64434,3893],
+          "nome":"Evasion",
+          "tipo":"Normal"
+        },{
+          "caminho":[50342],
+          "nome":"Evasion",
+          "tipo":"Normal"
+        },{
+          "caminho":[28038,48889],
+          "nome":"Deflection",
+          "tipo":"Normal"
+        },{
+          "caminho":[37951],
+          "nome":"Deflection",
+          "tipo":"Normal"
+        }],
+      "pede":{
+        "Dex":103,
+        "Int":10,
+        "Str":5
+      },
+      "pontos":77,
+      "principal":[55275,42781,45193,28038,60505,35901,4083,35234,23608,36576,30210,43677,22049,63759,28992,1773,40918,7526,62464,64434,18923,48116,6789,261,30695,37408,28050,27500,13783,51213,37220,11825,3893,35644,61741,56651,33815,1073,55,18049,6951,17955,25055,63566,37951,34015,48889,50342,47374,8573,49993,31855,41580,36298,22795,8510,63888,17854,43044,19808,60764,5048,328,65009,38966,13030,46402,42658,24401,14882,21112,61976,34612,54984,21788,5802,4313],
+      "rajada":17184.399710542,
+      "res":[25,25,25,39],
+      "suportes":["Deadly Poison II","Escalating Poison","Brutality II","Concentrated Area","Withering Touch"],
+      "sustenta":1,
+      "vida":1344
+    },{
+      "ascensaoNos":[61461,46854,3987,39723,42416,30],
+      "atr":{
+        "Dex":123,
+        "Int":25,
+        "Str":40
+      },
+      "dps":23462.262146884,
+      "ehp":5178.2045644983,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Woven Cap",
+          "slot":"Helmet"
+        },{
+          "base":"Visceral Quiver",
+          "slot":"Weapon 2"
+        },{
+          "base":"Stalking Bracers",
+          "slot":"Gloves"
+        },{
+          "base":"Cinched Boots",
+          "slot":"Boots"
+        },{
+          "base":"Fine Belt",
+          "slot":"Belt"
+        },{
+          "base":"Biostatic Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Biostatic Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Corona Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Swiftstalker Coat",
+          "slot":"Body Armour"
+        },{
+          "base":"Militant Bow",
+          "slot":"Weapon 1"
+        }],
+      "nivel":65,
+      "nivelGema":15,
+      "nota":15.708163609862,
+      "passivas":[{
+          "caminho":[3994,9089],
+          "nome":"Evasion Rating",
+          "tipo":"Normal"
+        },{
+          "caminho":[34908],
+          "nome":"Staunch Deflection",
+          "tipo":"Notable"
+        },{
+          "caminho":[40632],
+          "nome":"Deflection",
+          "tipo":"Normal"
+        },{
+          "caminho":[41020],
+          "nome":"Deflection",
+          "tipo":"Normal"
+        },{
+          "caminho":[2582,53272,2560,20044,30736,52180],
+          "nome":"Trained Deflection",
+          "tipo":"Notable"
+        }],
+      "pede":{
+        "Dex":121,
+        "Int":10,
+        "Str":5
+      },
+      "pontos":88,
+      "principal":[55275,42781,2582,45193,28038,60505,35901,4083,41020,35234,23608,9089,36576,50342,30210,43677,22049,63759,28992,53272,1773,40918,7526,62464,64434,18923,48116,20044,6789,261,30695,37408,28050,27500,13783,51213,37220,11825,3893,35644,61741,60764,33815,2560,1073,55,18049,6951,48889,52180,41580,34908,17955,25055,63566,21112,14882,61976,34015,4313,47374,8573,5802,31855,63888,36298,22795,8510,40632,34612,43044,19808,3994,5048,328,38966,13030,42658,46402,24401,65009,37951,30736,49993,54984,21788,17854,56651],
+      "rajada":23462.262146884,
+      "res":[33,33,33,43],
+      "suportes":["Deadly Poison II","Escalating Poison","Brutality II","Concentrated Area","Withering Touch"],
+      "sustenta":1,
+      "vida":1458
+    }],
+  "spec":{
+    "abre":1,
+    "arma":"bow",
+    "dps":37.792959667726,
+    "ehp":196.4781602,
+    "gema":"Poisonburst Arrow",
+    "id":"Metadata/Items/Gems/SkillGemPoisonBurstArrow",
+    "nota":5.6663241168495,
+    "suportes":[],
+    "sustenta":1,
+    "tags":"Projectile, AoE, Chaos, Duration, Repeatable",
+    "tipo":"Attack"
+  }
+}

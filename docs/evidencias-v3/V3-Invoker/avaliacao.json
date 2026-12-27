@@ -1,0 +1,1033 @@
+{
+ "pasta": "V3-Invoker",
+ "candidatas": [
+  {
+   "arquivo": "m-2-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Flameblast + Cast on Elemental Ailment + Frost Bomb (staff)",
+   "invest": "avancado",
+   "familia": "magia",
+   "gema": "Flameblast",
+   "arma": "staff",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Frost Bomb",
+   "itens": [
+    "Doedre's Tenure",
+    "Atsak's Sight",
+    "Loreweave"
+   ],
+   "linhagem": "Xoph's Pyre",
+   "entrou": "melhor magia",
+   "motor": 3929276.9062796,
+   "rajadaMotor": 3929276.9062796,
+   "rajada": 2325108.867346438,
+   "sustentado": {
+    "10": 3493030.4541101255,
+    "30": 3727259.1858637733,
+    "60": 3843559.1329880487
+   },
+   "acumulado": {
+    "3": 6975326.602039315,
+    "10": 34930304.541101255,
+    "30": 111817775.5759132,
+    "60": 230613547.97928292
+   },
+   "chefe": 3727259.1858637733,
+   "seDisparoNaoPagaMana": 3727259.1858637733,
+   "disparosPorSegundo": 0.1335,
+   "limpeza": {
+    "dps": 4244759.1581856,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.56203605514316
+   },
+   "sobrevivencia": {
+    "ehp": 194784.87732626,
+    "vida": 1418,
+    "escudo": 496,
+    "res": [
+     80,
+     80,
+     80,
+     40
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 62
+   },
+   "mobilidade": {
+    "velocidade": 1.027,
+    "paradoParaAtacar": true
+   },
+   "condicoes": [
+    "carrega 10 estágios por uso",
+    "precisa ficar parado canalizando",
+    "o gatilho Cast on Elemental Ailment acrescenta só 0,4% do dano: pode ficar de fora"
+   ],
+   "simulacaoContraMotor": -0.05141345983862089,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-5-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Flameblast + Elemental Invocation + Frost Bomb (staff)",
+   "invest": "avancado",
+   "familia": "magia",
+   "gema": "Flameblast",
+   "arma": "staff",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Frost Bomb",
+   "itens": [
+    "Loreweave",
+    "Scold's Bridle"
+   ],
+   "linhagem": "Xoph's Pyre",
+   "entrou": "entre as maiores",
+   "motor": 3659498.7464929,
+   "rajadaMotor": 3659498.7464929,
+   "rajada": 2543649.9459487856,
+   "sustentado": {
+    "10": 3055380.516835872,
+    "30": 3565555.786209826,
+    "60": 3565595.7939657895
+   },
+   "acumulado": {
+    "3": 7630949.837846357,
+    "10": 30553805.16835872,
+    "30": 106966673.58629477,
+    "60": 213935747.63794738
+   },
+   "chefe": 3565555.786209826,
+   "seDisparoNaoPagaMana": 3565555.786209826,
+   "disparosPorSegundo": 0.14950000000000002,
+   "limpeza": {
+    "dps": 6304431.8480559,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.47890535917902
+   },
+   "sobrevivencia": {
+    "ehp": 111043.17399505,
+    "vida": 1581,
+    "escudo": 3550,
+    "res": [
+     82,
+     82,
+     82,
+     27
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 443.8
+   },
+   "mobilidade": {
+    "velocidade": 0.998,
+    "paradoParaAtacar": true
+   },
+   "condicoes": [
+    "carrega 10 estágios por uso",
+    "precisa ficar parado canalizando",
+    "depende do gatilho Elemental Invocation"
+   ],
+   "simulacaoContraMotor": -0.02567099124520944,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-6-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Plasma Blast + Cast on Elemental Ailment + Frost Bomb (crossbow)",
+   "invest": "avancado",
+   "familia": "ataque",
+   "gema": "Plasma Blast",
+   "arma": "crossbow",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Frost Bomb",
+   "itens": [
+    "Atsak's Sight",
+    "Ming's Heart",
+    "Loreweave"
+   ],
+   "linhagem": "Xoph's Pyre",
+   "entrou": "entre as maiores",
+   "motor": 1635606.729595,
+   "rajadaMotor": 1635606.729595,
+   "rajada": 1202518.6819473498,
+   "sustentado": {
+    "10": 1443154.3000353922,
+    "30": 1563432.5445698418,
+    "60": 1623573.0550654726
+   },
+   "acumulado": {
+    "3": 3607556.045842049,
+    "10": 14431543.000353921,
+    "30": 46902976.33709525,
+    "60": 97414383.30392836
+   },
+   "chefe": 1563432.5445698418,
+   "seDisparoNaoPagaMana": 1563432.5445698418,
+   "disparosPorSegundo": 0.15,
+   "limpeza": {
+    "dps": 2452749.9591075,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.4533234859675,
+    "projeteis": 1
+   },
+   "sobrevivencia": {
+    "ehp": 132377.73915593,
+    "vida": 1240,
+    "escudo": 2051,
+    "res": [
+     82,
+     82,
+     82,
+     40
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 256.4
+   },
+   "mobilidade": {
+    "velocidade": 1.046,
+    "paradoParaAtacar": true
+   },
+   "condicoes": [
+    "precisa ficar parado canalizando",
+    "depende do gatilho Cast on Elemental Ailment"
+   ],
+   "simulacaoContraMotor": -0.04412685746470946,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-1-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Hammer of the Gods + Fire Spell on Hit + Ember Fusillade (mace2)",
+   "invest": "avancado",
+   "familia": "ataque",
+   "gema": "Hammer of the Gods",
+   "arma": "mace2",
+   "gatilho": "Fire Spell on Hit",
+   "disparada": "Ember Fusillade",
+   "itens": [
+    "Atsak's Sight",
+    "Venopuncture",
+    "Apron of Emiran",
+    "Rondel of Fragility"
+   ],
+   "entrou": "melhor ataque",
+   "motor": 1588454.4839787,
+   "rajadaMotor": 1588454.4839787,
+   "rajada": 1341138.0772057713,
+   "sustentado": {
+    "10": 1408196.850806516,
+    "30": 1542323.123463459,
+    "60": 1575846.9010424672
+   },
+   "acumulado": {
+    "3": 4023414.2316173143,
+    "10": 14081968.508065159,
+    "30": 46269693.70390377,
+    "60": 94550814.06254803
+   },
+   "chefe": 1542323.123463459,
+   "disparosPorSegundo": 1.7344166666666667,
+   "limpeza": {
+    "dps": 1423717.5856748,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.7896,
+    "area": 19
+   },
+   "sobrevivencia": {
+    "ehp": 38527.304311494,
+    "vida": 1723,
+    "escudo": 1065,
+    "res": [
+     75,
+     75,
+     70,
+     5
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 133.1
+   },
+   "mobilidade": {
+    "velocidade": 1.019,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "o gatilho Fire Spell on Hit acrescenta só 0,8% do dano: pode ficar de fora"
+   ],
+   "simulacaoContraMotor": -0.029041663441115917,
+   "naFrente": false
+  },
+  {
+   "arquivo": "m-8-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Snipe + Cast on Critical + Frost Bomb (bow)",
+   "invest": "avancado",
+   "familia": "ataque",
+   "gema": "Snipe",
+   "arma": "bow",
+   "gatilho": "Cast on Critical",
+   "disparada": "Frost Bomb",
+   "itens": [
+    "Atsak's Sight",
+    "Venopuncture",
+    "Apron of Emiran",
+    "Rondel of Fragility"
+   ],
+   "entrou": "entre as maiores",
+   "motor": 1383187.7327611,
+   "rajadaMotor": 1383187.7327611,
+   "rajada": 959095.290984605,
+   "sustentado": {
+    "10": 1294967.1231945744,
+    "30": 1343034.0784374692,
+    "60": 927060.1563225683
+   },
+   "acumulado": {
+    "3": 2877285.872953815,
+    "10": 12949671.231945744,
+    "30": 40291022.353124075,
+    "60": 55623609.3793541
+   },
+   "chefe": 1343034.0784374692,
+   "seDisparoNaoPagaMana": 1343034.0784374692,
+   "disparosPorSegundo": 0.05575,
+   "limpeza": {
+    "dps": 1164101.9885084,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.9612,
+    "area": 20,
+    "projeteis": 1
+   },
+   "sobrevivencia": {
+    "ehp": 39729.685346345,
+    "vida": 1516,
+    "escudo": 1161,
+    "res": [
+     51,
+     51,
+     51,
+     5
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 145.1
+   },
+   "mobilidade": {
+    "velocidade": 1.038,
+    "paradoParaAtacar": true
+   },
+   "condicoes": [
+    "precisa ficar parado canalizando",
+    "o gatilho Cast on Critical acrescenta só 0,1% do dano: pode ficar de fora",
+    "fica sem mana: ataca 69% de um minuto"
+   ],
+   "simulacaoContraMotor": -0.029029793550494065,
+   "naFrente": false
+  },
+  {
+   "arquivo": "m-7-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Plasma Blast + Elemental Invocation + Frost Bomb (crossbow)",
+   "invest": "avancado",
+   "familia": "ataque",
+   "gema": "Plasma Blast",
+   "arma": "crossbow",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Frost Bomb",
+   "itens": [
+    "Atsak's Sight",
+    "Loreweave"
+   ],
+   "linhagem": "Xoph's Pyre",
+   "entrou": "entre as maiores",
+   "motor": 1340780.296907,
+   "rajadaMotor": 1340780.296907,
+   "rajada": 691901.6680653052,
+   "sustentado": {
+    "10": 1246181.9603414969,
+    "30": 1315231.959261615,
+    "60": 1315231.9592616162
+   },
+   "acumulado": {
+    "3": 2075705.0041959155,
+    "10": 12461819.60341497,
+    "30": 39456958.77784845,
+    "60": 78913917.55569698
+   },
+   "chefe": 1315231.959261615,
+   "seDisparoNaoPagaMana": 1315231.959261615,
+   "disparosPorSegundo": 0.16666666666666666,
+   "limpeza": {
+    "dps": 1912683.7612169,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.64564254062038,
+    "projeteis": 1
+   },
+   "sobrevivencia": {
+    "ehp": 274286.51041072,
+    "vida": 2052,
+    "escudo": 445,
+    "res": [
+     82,
+     82,
+     82,
+     54
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 55.6
+   },
+   "mobilidade": {
+    "velocidade": 0.989,
+    "paradoParaAtacar": true
+   },
+   "condicoes": [
+    "precisa ficar parado canalizando",
+    "depende do gatilho Elemental Invocation"
+   ],
+   "simulacaoContraMotor": -0.019054827777766126,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-4-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Hammer of the Gods + Thundergod's Wrath + Arc (mace2)",
+   "invest": "avancado",
+   "familia": "ataque",
+   "gema": "Hammer of the Gods",
+   "arma": "mace2",
+   "gatilho": "Thundergod's Wrath",
+   "disparada": "Arc",
+   "itens": [
+    "Atsak's Sight",
+    "Venopuncture",
+    "Apron of Emiran"
+   ],
+   "entrou": "melhor com peças que só rendem juntas",
+   "motor": 621675.2194029,
+   "rajadaMotor": 621675.2194029,
+   "rajada": 586331.3216118811,
+   "sustentado": {
+    "10": 615908.3500192745,
+    "30": 615936.4554626576,
+    "60": 615943.829663149
+   },
+   "acumulado": {
+    "3": 1758993.9648356435,
+    "10": 6159083.500192746,
+    "30": 18478093.66387973,
+    "60": 36956629.77978894
+   },
+   "chefe": 615936.4554626576,
+   "disparosPorSegundo": 0.30325,
+   "limpeza": {
+    "dps": 525782.34631909,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.7065,
+    "area": 21
+   },
+   "sobrevivencia": {
+    "ehp": 98294.742964918,
+    "vida": 1902,
+    "escudo": 1158,
+    "res": [
+     75,
+     75,
+     75,
+     0
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 144.8
+   },
+   "mobilidade": {
+    "velocidade": 1.009,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "o gatilho Thundergod's Wrath acrescenta só 0,1% do dano: pode ficar de fora"
+   ],
+   "simulacaoContraMotor": -0.009231128668365174,
+   "naFrente": false
+  },
+  {
+   "arquivo": "m-3-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Skeletal Sniper (sceptre)",
+   "invest": "avancado",
+   "familia": "lacaio",
+   "gema": "Skeletal Sniper",
+   "arma": "sceptre",
+   "itens": [
+    "Bones of Ullr",
+    "Carrion Call",
+    "Evergrasping Ring"
+   ],
+   "linhagem": "Dialla's Desire",
+   "entrou": "melhor lacaio",
+   "motor": 510612.68939287,
+   "rajadaMotor": 510612.68939287,
+   "rajada": 340408.4595952458,
+   "sustentado": {
+    "10": 459551.42045358394,
+    "30": 493592.2664131063,
+    "60": 502102.47790298605
+   },
+   "acumulado": {
+    "3": 1021225.3787857373,
+    "10": 4595514.204535839,
+    "30": 14807767.992393188,
+    "60": 30126148.674179163
+   },
+   "chefe": 493592.2664131063,
+   "disparosPorSegundo": 0,
+   "limpeza": {
+    "dps": 510612.68939287,
+    "golpesPorMonstro": null,
+    "monstrosPorSegundo": null
+   },
+   "sobrevivencia": {
+    "ehp": 121671.75104593,
+    "vida": 1351,
+    "escudo": 5993,
+    "res": [
+     75,
+     75,
+     75,
+     59
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 899
+   },
+   "mobilidade": {
+    "velocidade": 1.2,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [],
+   "simulacaoContraMotor": -0.03333333333333599,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-2-entrada.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Flameblast + Cast on Elemental Ailment + Frost Bomb (staff)",
+   "invest": "entrada",
+   "familia": "magia",
+   "gema": "Flameblast",
+   "arma": "staff",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Frost Bomb",
+   "itens": [
+    "Doedre's Tenure",
+    "Atsak's Sight",
+    "Loreweave"
+   ],
+   "linhagem": "Xoph's Pyre",
+   "entrou": "melhor magia",
+   "motor": 166667.06864599,
+   "rajadaMotor": 166667.06864599,
+   "rajada": 146717.1755670867,
+   "sustentado": {
+    "10": 132809.6326907548,
+    "30": 162650.16729322448,
+    "60": 162764.40754847237
+   },
+   "acumulado": {
+    "3": 440151.5267012601,
+    "10": 1328096.3269075481,
+    "30": 4879505.0187967345,
+    "60": 9765864.452908343
+   },
+   "chefe": 162650.16729322448,
+   "seDisparoNaoPagaMana": 162650.16729322448,
+   "disparosPorSegundo": 0.18333333333333332,
+   "limpeza": {
+    "dps": 229872.39649742,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.37507749535028
+   },
+   "sobrevivencia": {
+    "ehp": 10036.457384428,
+    "vida": 1940,
+    "escudo": 3346,
+    "res": [
+     30,
+     -10,
+     30,
+     60
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 418.3
+   },
+   "mobilidade": {
+    "velocidade": 1.267,
+    "paradoParaAtacar": true
+   },
+   "condicoes": [
+    "carrega 10 estágios por uso",
+    "precisa ficar parado canalizando",
+    "depende do gatilho Cast on Elemental Ailment"
+   ],
+   "simulacaoContraMotor": -0.024101349987126874,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-8-entrada.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Snipe + Cast on Critical + Frost Bomb (bow)",
+   "invest": "entrada",
+   "familia": "ataque",
+   "gema": "Snipe",
+   "arma": "bow",
+   "gatilho": "Cast on Critical",
+   "disparada": "Frost Bomb",
+   "itens": [
+    "Atsak's Sight",
+    "Venopuncture",
+    "Apron of Emiran",
+    "Rondel of Fragility"
+   ],
+   "entrou": "entre as maiores",
+   "motor": 116511.87037232,
+   "rajadaMotor": 116511.87037232,
+   "rajada": 90648.52140355603,
+   "sustentado": {
+    "10": 108778.53786425598,
+    "30": 113315.33445427575,
+    "60": 76284.52895095527
+   },
+   "acumulado": {
+    "3": 271945.5642106681,
+    "10": 1087785.3786425598,
+    "30": 3399460.033628273,
+    "60": 4577071.737057316
+   },
+   "chefe": 113315.33445427575,
+   "seDisparoNaoPagaMana": 113315.33445427575,
+   "disparosPorSegundo": 0.006083333333333333,
+   "limpeza": {
+    "dps": 121737.12266606,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.8568,
+    "area": 20,
+    "projeteis": 1
+   },
+   "sobrevivencia": {
+    "ehp": 7780.4970496868,
+    "vida": 1452,
+    "escudo": 2772,
+    "res": [
+     -15,
+     20,
+     25,
+     40
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 346.5
+   },
+   "mobilidade": {
+    "velocidade": 1.251,
+    "paradoParaAtacar": true
+   },
+   "condicoes": [
+    "precisa ficar parado canalizando",
+    "o gatilho Cast on Critical acrescenta só 0,6% do dano: pode ficar de fora",
+    "o efeito da magia disparada só fica no alvo 20% do tempo",
+    "fica sem mana: ataca 66% de um minuto"
+   ],
+   "simulacaoContraMotor": -0.02743528112482907,
+   "naFrente": false
+  },
+  {
+   "arquivo": "m-5-entrada.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Flameblast + Elemental Invocation + Frost Bomb (staff)",
+   "invest": "entrada",
+   "familia": "magia",
+   "gema": "Flameblast",
+   "arma": "staff",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Frost Bomb",
+   "itens": [
+    "Loreweave",
+    "Scold's Bridle"
+   ],
+   "linhagem": "Xoph's Pyre",
+   "entrou": "entre as maiores",
+   "motor": 89996.986279633,
+   "rajadaMotor": 89996.986279633,
+   "rajada": 77646.32046910709,
+   "sustentado": {
+    "10": 70789.69602469643,
+    "30": 86332.58023255569,
+    "60": 86470.2947189347
+   },
+   "acumulado": {
+    "3": 232938.96140732124,
+    "10": 707896.9602469644,
+    "30": 2589977.4069766705,
+    "60": 5188217.683136082
+   },
+   "chefe": 86332.58023255569,
+   "seDisparoNaoPagaMana": 86332.58023255569,
+   "disparosPorSegundo": 0.11666666666666667,
+   "limpeza": {
+    "dps": 129264.27323741,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.3798641136504
+   },
+   "sobrevivencia": {
+    "ehp": 18391.097466172,
+    "vida": 1846,
+    "escudo": 4367,
+    "res": [
+     30,
+     30,
+     70,
+     82
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 545.9
+   },
+   "mobilidade": {
+    "velocidade": 1.248,
+    "paradoParaAtacar": true
+   },
+   "condicoes": [
+    "carrega 10 estágios por uso",
+    "precisa ficar parado canalizando",
+    "depende do gatilho Elemental Invocation"
+   ],
+   "simulacaoContraMotor": -0.040716986185420634,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-6-entrada.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Plasma Blast + Cast on Elemental Ailment + Frost Bomb (crossbow)",
+   "invest": "entrada",
+   "familia": "ataque",
+   "gema": "Plasma Blast",
+   "arma": "crossbow",
+   "gatilho": "Cast on Elemental Ailment",
+   "disparada": "Frost Bomb",
+   "itens": [
+    "Atsak's Sight",
+    "Ming's Heart",
+    "Loreweave"
+   ],
+   "linhagem": "Xoph's Pyre",
+   "entrou": "entre as maiores",
+   "motor": 50682.668551417,
+   "rajadaMotor": 50682.668551417,
+   "rajada": 38837.080641983695,
+   "sustentado": {
+    "10": 46725.79578636044,
+    "30": 46790.84018623352,
+    "60": 48759.063569632744
+   },
+   "acumulado": {
+    "3": 116511.24192595108,
+    "10": 467257.95786360436,
+    "30": 1403725.2055870057,
+    "60": 2925543.814177965
+   },
+   "chefe": 46790.84018623352,
+   "seDisparoNaoPagaMana": 46790.84018623352,
+   "disparosPorSegundo": 0.08066666666666666,
+   "limpeza": {
+    "dps": 67321.356047121,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.43273835437527,
+    "projeteis": 1
+   },
+   "sobrevivencia": {
+    "ehp": 14719.672808616,
+    "vida": 1344,
+    "escudo": 4461,
+    "res": [
+     28,
+     43,
+     78,
+     53
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 557.6
+   },
+   "mobilidade": {
+    "velocidade": 1.238,
+    "paradoParaAtacar": true
+   },
+   "condicoes": [
+    "precisa ficar parado canalizando",
+    "depende do gatilho Cast on Elemental Ailment"
+   ],
+   "simulacaoContraMotor": -0.07678815019843055,
+   "naFrente": false
+  },
+  {
+   "arquivo": "m-3-entrada.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Skeletal Sniper (sceptre)",
+   "invest": "entrada",
+   "familia": "lacaio",
+   "gema": "Skeletal Sniper",
+   "arma": "sceptre",
+   "itens": [
+    "Bones of Ullr",
+    "Carrion Call",
+    "Evergrasping Ring"
+   ],
+   "linhagem": "Dialla's Desire",
+   "entrou": "melhor lacaio",
+   "motor": 45101.26775,
+   "rajadaMotor": 45101.26775,
+   "rajada": 30067.51183333328,
+   "sustentado": {
+    "10": 40591.14097499997,
+    "30": 43597.892158333445,
+    "60": 44349.57995416696
+   },
+   "acumulado": {
+    "3": 90202.53549999984,
+    "10": 405911.4097499997,
+    "30": 1307936.7647500033,
+    "60": 2660974.7972500175
+   },
+   "chefe": 43597.892158333445,
+   "disparosPorSegundo": 0,
+   "limpeza": {
+    "dps": 45101.26775,
+    "golpesPorMonstro": null,
+    "monstrosPorSegundo": null
+   },
+   "sobrevivencia": {
+    "ehp": 27982.702831637,
+    "vida": 1930,
+    "escudo": 3684,
+    "res": [
+     -5,
+     70,
+     46,
+     66
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 552.6
+   },
+   "mobilidade": {
+    "velocidade": 1.203,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [],
+   "simulacaoContraMotor": -0.03333333333333088,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-7-entrada.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Plasma Blast + Elemental Invocation + Frost Bomb (crossbow)",
+   "invest": "entrada",
+   "familia": "ataque",
+   "gema": "Plasma Blast",
+   "arma": "crossbow",
+   "gatilho": "Elemental Invocation",
+   "disparada": "Frost Bomb",
+   "itens": [
+    "Atsak's Sight",
+    "Loreweave"
+   ],
+   "linhagem": "Xoph's Pyre",
+   "entrou": "entre as maiores",
+   "motor": 40726.581277942,
+   "rajadaMotor": 40726.581277942,
+   "rajada": 34106.99597753098,
+   "sustentado": {
+    "10": 30742.99640660789,
+    "30": 37620.435634310124,
+    "60": 39355.70804297044
+   },
+   "acumulado": {
+    "3": 102320.98793259295,
+    "10": 307429.9640660789,
+    "30": 1128613.0690293037,
+    "60": 2361342.4825782264
+   },
+   "chefe": 37620.435634310124,
+   "seDisparoNaoPagaMana": 37620.435634310124,
+   "disparosPorSegundo": 0.06391666666666666,
+   "limpeza": {
+    "dps": 51158.517704034,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.39616891597736,
+    "projeteis": 1
+   },
+   "sobrevivencia": {
+    "ehp": 18415.936447205,
+    "vida": 1728,
+    "escudo": 4333,
+    "res": [
+     46,
+     46,
+     81,
+     60
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 541.6
+   },
+   "mobilidade": {
+    "velocidade": 1.238,
+    "paradoParaAtacar": true
+   },
+   "condicoes": [
+    "precisa ficar parado canalizando",
+    "depende do gatilho Elemental Invocation"
+   ],
+   "simulacaoContraMotor": -0.07626826377676343,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-4-entrada.json",
+   "valida": false,
+   "faltaAtributo": 17,
+   "nome": "Hammer of the Gods + Thundergod's Wrath + Arc (mace2)",
+   "invest": "entrada",
+   "familia": "ataque",
+   "gema": "Hammer of the Gods",
+   "arma": "mace2",
+   "gatilho": "Thundergod's Wrath",
+   "disparada": "Arc",
+   "itens": [
+    "Atsak's Sight",
+    "Venopuncture",
+    "Apron of Emiran"
+   ],
+   "entrou": "melhor com peças que só rendem juntas",
+   "motor": 732472.41721181,
+   "rajadaMotor": 732472.41721181,
+   "rajada": 707874.2721887548,
+   "sustentado": {
+    "10": 638329.0741341698,
+    "30": 709433.5598434464,
+    "60": 585333.0211564262
+   },
+   "acumulado": {
+    "3": 2123622.8165662643,
+    "10": 6383290.741341699,
+    "30": 21283006.79530339,
+    "60": 35119981.26938557
+   },
+   "chefe": 709433.5598434464,
+   "disparosPorSegundo": 0.22825,
+   "limpeza": {
+    "dps": 662410.98717516,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.6882,
+    "area": 19
+   },
+   "sobrevivencia": {
+    "ehp": 7281.6673363072,
+    "vida": 1940,
+    "escudo": 1048,
+    "res": [
+     -5,
+     30,
+     70,
+     45
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 131
+   },
+   "mobilidade": {
+    "velocidade": 1.242,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "NÃO FUNCIONA assim: faltam 17 de atributo para usar o equipamento",
+    "o gatilho Thundergod's Wrath acrescenta só 0,2% do dano: pode ficar de fora",
+    "fica sem mana: ataca 82% de um minuto"
+   ],
+   "simulacaoContraMotor": -0.03145354941290779,
+   "naFrente": false
+  },
+  {
+   "arquivo": "m-1-entrada.json",
+   "valida": false,
+   "faltaAtributo": 39,
+   "nome": "Hammer of the Gods + Fire Spell on Hit + Ember Fusillade (mace2)",
+   "invest": "entrada",
+   "familia": "ataque",
+   "gema": "Hammer of the Gods",
+   "arma": "mace2",
+   "gatilho": "Fire Spell on Hit",
+   "disparada": "Ember Fusillade",
+   "itens": [
+    "Atsak's Sight",
+    "Venopuncture",
+    "Apron of Emiran",
+    "Rondel of Fragility"
+   ],
+   "entrou": "melhor ataque",
+   "motor": 400628.43388113,
+   "rajadaMotor": 400628.43388113,
+   "rajada": 309531.2803173894,
+   "sustentado": {
+    "10": 371806.8683628781,
+    "30": 387377.6616285024,
+    "60": 294407.71132382116
+   },
+   "acumulado": {
+    "3": 928593.8409521682,
+    "10": 3718068.6836287812,
+    "30": 11621329.848855073,
+    "60": 17664462.67942927
+   },
+   "chefe": 387377.6616285024,
+   "disparosPorSegundo": 0.7959166666666667,
+   "limpeza": {
+    "dps": 359582.24048065,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.8618,
+    "area": 19
+   },
+   "sobrevivencia": {
+    "ehp": 8271.3180454375,
+    "vida": 1869,
+    "escudo": 1791,
+    "res": [
+     -15,
+     20,
+     25,
+     45
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 223.9
+   },
+   "mobilidade": {
+    "velocidade": 1.251,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "NÃO FUNCIONA assim: faltam 39 de atributo para usar o equipamento",
+    "o gatilho Fire Spell on Hit acrescenta só 1,0% do dano: pode ficar de fora",
+    "fica sem mana: ataca 74% de um minuto"
+   ],
+   "simulacaoContraMotor": -0.03307496705677959,
+   "naFrente": false
+  }
+ ],
+ "melhores": {
+  "rajada": "Flameblast + Elemental Invocation + Frost Bomb (staff) [avancado]",
+  "umMinuto": "Flameblast + Cast on Elemental Ailment + Frost Bomb (staff) [avancado]",
+  "limpeza": "Flameblast + Elemental Invocation + Frost Bomb (staff) [avancado]",
+  "sobrevivencia": "Plasma Blast + Elemental Invocation + Frost Bomb (crossbow) [avancado]",
+  "equilibrio": "Flameblast + Cast on Elemental Ailment + Frost Bomb (staff) [avancado]"
+ }
+}

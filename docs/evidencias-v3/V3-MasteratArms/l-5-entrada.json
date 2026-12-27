@@ -1,0 +1,114 @@
+{
+  "armadura":7221,
+  "asc":"Master at Arms",
+  "bloqueio":29,
+  "canaliza":2.5773195876289,
+  "classe":"Duelist",
+  "cobertura":{
+    "com":78317.368677624,
+    "dura":12,
+    "fica":1,
+    "parte":1,
+    "porSegundo":0.15736534717716,
+    "sem":78317.368677624,
+    "vale":0.011083834925607,
+    "volta":78317.368677624
+  },
+  "comum":{
+    "dps":79369.296608624,
+    "porAcerto":97180.86864,
+    "velocidade":3.88,
+    "vida":32956
+  },
+  "conferido":79185.425463855,
+  "custo":22.680412371134,
+  "custoVida":2.319587628866,
+  "dps":79185.425463855,
+  "ehp":23258.742564765,
+  "escudo":2202,
+  "estados":[],
+  "estagios":10,
+  "evasao":1265,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":80,
+    "custoMana":174,
+    "dano":5516.18766013,
+    "disparada":"Frost Bomb",
+    "fontes":[{
+        "energia":43,
+        "nome":"Ignite",
+        "porUso":1
+      }],
+    "guardaSobra":false,
+    "maximo":80,
+    "meioCusto":0,
+    "nome":"Cast on Elemental Ailment",
+    "recarga":6.006,
+    "reembolso":0,
+    "taxa":0.15736534717716,
+    "taxaPob":0.16650016650017
+  },
+  "habilidade":78317.368677624,
+  "invest":"entrada",
+  "mana":790,
+  "manaPorSegundo":15.8,
+  "manaPorUso":0,
+  "movimento":1.2,
+  "rajada":79185.425463855,
+  "recargaEscudo":275.3,
+  "regenVida":10.5,
+  "res":[25,-15,25,60],
+  "spec":{
+    "arma":"wand",
+    "disparada":"Frost Bomb",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":435963.72525344,
+    "familia":"magia",
+    "gatilho":"Cast on Elemental Ailment",
+    "gema":"Flameblast",
+    "id":"Metadata/Items/Gems/SkillGemFlameblast",
+    "itens":["Atsak's Sight","Doedre's Tenure","Loreweave"],
+    "linhagem":"Xoph's Pyre",
+    "naBusca":435963.72525344,
+    "nome":"Flameblast + Cast on Elemental Ailment + Frost Bomb (wand)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Elemental Ailment + Frost Bomb",
+        "tipo":"partida"
+      },{
+        "antes":196140,
+        "depois":262462,
+        "peca":"Xoph's Pyre",
+        "tipo":"linhagem"
+      },{
+        "antes":262462,
+        "depois":307659,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":307659,
+        "depois":364522,
+        "peca":"Doedre's Tenure",
+        "tipo":"item"
+      },{
+        "antes":364522,
+        "depois":435963,
+        "peca":"Loreweave",
+        "tipo":"item"
+      }],
+    "suportes":["Extraction","Concentrated Area","Elemental Penetration"],
+    "sustenta":1,
+    "tipo":"Spell"
+  },
+  "sustenta":1,
+  "velocidade":0.31473069435432,
+  "vida":2106
+}

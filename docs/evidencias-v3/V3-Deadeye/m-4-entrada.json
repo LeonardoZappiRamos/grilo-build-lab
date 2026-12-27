@@ -1,0 +1,402 @@
+{
+  "ascensaoNos":[3987,39723,61461,5817,46854,30,42416,12033],
+  "atributos":{
+    "Dex":3,
+    "Int":17,
+    "Str":19
+  },
+  "comuns":{
+    "disparo":2523.8322743218,
+    "dps":580230.86020928,
+    "habilidade":577707.02793495,
+    "porAcerto":147586.704375,
+    "porSegundo":0.2604,
+    "velocidade":0.7812,
+    "vidaDoMonstro":32956
+  },
+  "efeitos":[{
+      "espirito":0,
+      "gema":"Enfeeble",
+      "nivelGema":19
+    },{
+      "espirito":30,
+      "gema":"Ravenous Swarm",
+      "nivelGema":19
+    }],
+  "fases":[{
+      "critico":7,
+      "danoPorDisparo":476.87322472828,
+      "disparo":3010.1991339366,
+      "disparosPorSegundo":0.26866666666667,
+      "dps":697914.18670121,
+      "ehp":5460.8664672136,
+      "energiaPorDisparo":110,
+      "energiaPorSegundo":33.3684,
+      "escudo":191,
+      "espirito":100,
+      "espiritoLivre":100,
+      "falta":3,
+      "fase":"árvore",
+      "gelo":0,
+      "habilidade":694903.98756728,
+      "mana":737,
+      "manaCusto":131,
+      "manaPorSegundo":105.586,
+      "manaRecupera":35.4,
+      "nota":18.467702667975,
+      "rajada":697914.18670121,
+      "res":[-10,25,65,40],
+      "segundos":885,
+      "sustenta":1,
+      "velocidade":0.806,
+      "vida":1930
+    },{
+      "critico":7,
+      "danoPorDisparo":837.679475,
+      "disparo":3107.1357465096,
+      "disparosPorSegundo":0.26866666666667,
+      "dps":726855.84853115,
+      "ehp":6447.8050701516,
+      "energiaPorDisparo":110,
+      "energiaPorSegundo":33.3684,
+      "escudo":191,
+      "espirito":100,
+      "espiritoLivre":70,
+      "falta":1,
+      "fase":"com efeitos e maldições",
+      "gelo":0,
+      "habilidade":723748.71278464,
+      "mana":737,
+      "manaCusto":131,
+      "manaPorSegundo":105.586,
+      "manaRecupera":35.4,
+      "nota":18.840576818569,
+      "rajada":726855.84853115,
+      "res":[-10,25,65,40],
+      "segundos":906,
+      "sustenta":1,
+      "velocidade":0.806,
+      "vida":1940
+    }],
+  "final":{
+    "critico":7,
+    "danoPorDisparo":837.679475,
+    "disparo":3107.1357465096,
+    "disparosPorSegundo":0.26866666666667,
+    "dps":726855.84853115,
+    "ehp":6447.8050701516,
+    "energiaPorDisparo":110,
+    "energiaPorSegundo":33.3684,
+    "escudo":191,
+    "espirito":100,
+    "espiritoLivre":70,
+    "falta":1,
+    "fase":"com efeitos e maldições",
+    "gelo":0,
+    "habilidade":723748.71278464,
+    "mana":737,
+    "manaCusto":131,
+    "manaPorSegundo":105.586,
+    "manaRecupera":35.4,
+    "nota":18.840576818569,
+    "rajada":726855.84853115,
+    "res":[-10,25,65,40],
+    "segundos":906,
+    "sustenta":1,
+    "velocidade":0.806,
+    "vida":1940
+  },
+  "invest":"entrada",
+  "isolado":{
+    "semGatilho":723748.71278464,
+    "semItem":[{
+        "disparo":1711.4040819126,
+        "dps":458350.62691879,
+        "ehp":11385.283071002,
+        "item":"Apron of Emiran",
+        "porSegundo":0.26866666666667,
+        "slot":"Body Armour"
+      },{
+        "disparo":315.67241731553,
+        "dps":158176.81400133,
+        "ehp":10524.113271295,
+        "item":"Venopuncture",
+        "porSegundo":0.26866666666667,
+        "slot":"Ring 1"
+      },{
+        "disparo":2848.7206233963,
+        "dps":631467.86229803,
+        "ehp":9685.9362569558,
+        "item":"Atsak's Sight",
+        "porSegundo":0.26866666666667,
+        "slot":"Helmet"
+      }]
+  },
+  "joiasPostas":[],
+  "nosQueNaoCouberam":[],
+  "ordem":[{
+      "alvo":48585,
+      "caminho":[13828,1140,15507,48401,35987,29843,20831,48585],
+      "ganho":0.021226426614109,
+      "nome":"Evasion and Reduced Movement Penalty",
+      "tipo":"Normal"
+    },{
+      "alvo":46874,
+      "caminho":[61312,21280,28050,63888,26068,37389,37644,46874],
+      "ganho":0.040786283985096,
+      "nome":"Physical Attack Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":1773,
+      "caminho":[11882,42460,46182,33838,64747,51213,1773],
+      "ganho":0.021852078394483,
+      "nome":"Ailment Effect and Duration",
+      "tipo":"Normal"
+    },{
+      "alvo":55,
+      "caminho":[40918,36298,8510,13030,55],
+      "ganho":0.035272110250521,
+      "nome":"Fast Acting Toxins",
+      "tipo":"Notable"
+    },{
+      "alvo":49379,
+      "caminho":[61976,18923,24922,34201,20952,35359,49379],
+      "ganho":0.019341754981171,
+      "nome":"Physical Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":17955,
+      "caminho":[46402,37220,17955],
+      "ganho":0.089997932834114,
+      "nome":"Careful Consideration",
+      "tipo":"Notable"
+    },{
+      "alvo":30695,
+      "caminho":[60505,19808,30695],
+      "ganho":0.083513432432649,
+      "nome":"Vile Wounds",
+      "tipo":"Notable"
+    },{
+      "alvo":27910,
+      "caminho":[65009,29517,32701,21746,43691,24647,56045,38676,27910],
+      "ganho":0.0092479163407254,
+      "nome":"Attack Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":17088,
+      "caminho":[11604,17088],
+      "ganho":0.016465776922407,
+      "nome":"Intelligence",
+      "tipo":"Normal"
+    },{
+      "alvo":33866,
+      "caminho":[61196,8975,53960,49220,33866],
+      "ganho":0.015279442621011,
+      "nome":"Attack Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":49661,
+      "caminho":[39570,56330,33391,49661],
+      "ganho":0.092397738894319,
+      "nome":"Perfectly Placed Knife",
+      "tipo":"Notable"
+    },{
+      "alvo":62984,
+      "caminho":[21336,62984],
+      "ganho":0.056208452265771,
+      "nome":"Mindful Awareness",
+      "tipo":"Notable"
+    },{
+      "alvo":36931,
+      "caminho":[53938,36931],
+      "ganho":0.051513304731861,
+      "nome":"Concussive Attack",
+      "tipo":"Notable"
+    },{
+      "alvo":23786,
+      "caminho":[23786],
+      "ganho":0.047755075269077,
+      "nome":"Critical Bleeding Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":49394,
+      "caminho":[49394],
+      "ganho":0.045578095085389,
+      "nome":"Critical Bleeding Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":56493,
+      "caminho":[43877,47895,56493],
+      "ganho":0.041310607040314,
+      "nome":"Agile Succession",
+      "tipo":"Notable"
+    },{
+      "alvo":15975,
+      "caminho":[15975],
+      "ganho":0.040047744344868,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":51891,
+      "caminho":[16387,51741,57821,31765,59538,47976,49976,62936,51891],
+      "ganho":0.036985793963875,
+      "nome":"Lucidity",
+      "tipo":"Notable"
+    },{
+      "alvo":48736,
+      "caminho":[14446,61403,48736],
+      "ganho":0.015881021160735,
+      "nome":"Intelligence",
+      "tipo":"Normal"
+    },{
+      "alvo":29306,
+      "caminho":[16705,42379,4552,17215,17668,29306],
+      "ganho":0.042498273645774,
+      "nome":"Chakra of Thought",
+      "tipo":"Notable"
+    },{
+      "alvo":61355,
+      "caminho":[61355],
+      "ganho":0.094518655070626,
+      "nome":"Damage from Mana",
+      "tipo":"Normal"
+    },{
+      "alvo":60138,
+      "caminho":[57230,52695,60138],
+      "ganho":0.038862732899986,
+      "nome":"Stylebender",
+      "tipo":"Notable"
+    },{
+      "alvo":17548,
+      "caminho":[13419,17548],
+      "ganho":0.032408746938896,
+      "nome":"Moment of Truth",
+      "tipo":"Notable"
+    },{
+      "alvo":14958,
+      "caminho":[14958],
+      "ganho":0.026126938758637,
+      "nome":"Critical Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":20916,
+      "caminho":[46782,53698,20916],
+      "ganho":0.034245494084741,
+      "nome":"Blinding Strike",
+      "tipo":"Notable"
+    },{
+      "alvo":16452,
+      "caminho":[16452],
+      "ganho":0.028955751138028,
+      "nome":"Physical Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":14343,
+      "caminho":[17702,27262,49110,54746,14343],
+      "ganho":0.028950737996034,
+      "nome":"Deterioration",
+      "tipo":"Notable"
+    },{
+      "alvo":9020,
+      "caminho":[51048,58814,244,63731,37767,9020],
+      "ganho":0.031860387832528,
+      "nome":"Giantslayer",
+      "tipo":"Notable"
+    },{
+      "alvo":52354,
+      "caminho":[52354],
+      "ganho":0.032508946029587,
+      "nome":"Attack Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":630,
+      "caminho":[630],
+      "ganho":0.022550802770805,
+      "nome":"Critical Damage",
+      "tipo":"Normal"
+    }],
+  "ordemAsc":[{
+      "alvo":3987,
+      "caminho":[3987],
+      "ganho":0.043483625207948,
+      "nome":"Skill Speed",
+      "tipo":"Normal"
+    },{
+      "alvo":42416,
+      "caminho":[61461,42416],
+      "ganho":0.00054118881266341,
+      "nome":"Point Blank",
+      "tipo":"Notable"
+    },{
+      "alvo":39723,
+      "caminho":[39723],
+      "ganho":0.00025725799228127,
+      "nome":"Projectile Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":30,
+      "caminho":[30],
+      "ganho":0,
+      "nome":"Gathering Winds",
+      "tipo":"Notable"
+    },{
+      "alvo":5817,
+      "caminho":[5817],
+      "ganho":0,
+      "nome":"Mirage Deadeye",
+      "tipo":"Notable"
+    },{
+      "alvo":12033,
+      "caminho":[46854,12033],
+      "ganho":0,
+      "nome":"Endless Munitions",
+      "tipo":"Notable"
+    }],
+  "principal":[8975,1140,58814,53960,51891,21336,57821,27910,29306,56330,48585,38676,56493,51741,52354,51048,57230,13828,54746,244,23786,26068,56045,42379,48401,9020,1773,46782,40918,21280,39570,42460,18923,43877,27262,20831,32701,17548,13030,60138,61355,46402,61403,48736,47895,35987,43691,33838,62984,60505,51213,37220,37767,49976,37644,24922,59538,53938,4552,49394,21746,35359,64747,52695,37389,47976,36931,61196,55,49661,29843,65009,34201,15507,62936,17955,49379,29517,49220,17215,17088,46874,63888,14343,13419,61976,63731,630,49110,11604,36298,17668,8510,28050,20916,16705,19808,15975,17702,16387,53698,33866,16452,14958,30695,46182,14446,33391,24647,20952,61312,31765,11882],
+  "segundos":932,
+  "spec":{
+    "arma":"mace2",
+    "disparada":"Arc",
+    "encadeada":["Apron of Emiran"],
+    "entrou":"melhor com peças que só rendem juntas",
+    "estimado":306210.73114247,
+    "familia":"ataque",
+    "gatilho":"Thundergod's Wrath",
+    "gema":"Hammer of the Gods",
+    "id":"Metadata/Items/Gems/SkillGemHammerOfTheGods",
+    "itens":["Venopuncture","Atsak's Sight","Apron of Emiran"],
+    "naBusca":306210.73114247,
+    "nome":"Hammer of the Gods + Thundergod's Wrath + Arc (mace2)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Fire Spell on Hit + Firestorm",
+        "tipo":"partida"
+      },{
+        "antes":128536,
+        "depois":184899,
+        "peca":"Venopuncture",
+        "tipo":"item"
+      },{
+        "antes":184899,
+        "depois":243924,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":243924,
+        "depois":307119,
+        "peca":"Apron of Emiran",
+        "tipo":"item"
+      },{
+        "antes":307119,
+        "depois":306210,
+        "peca":"Thundergod's Wrath + Arc",
+        "tipo":"gatilho"
+      }],
+    "suportes":["Brutality II","Concentrated Area","Heavy Swing"],
+    "sustenta":0.99483846979922,
+    "tipo":"Attack"
+  },
+  "suportes":["Brutality II","Concentrated Area","Heavy Swing","Heft","Withering Touch"],
+  "suportesDisparo":["Brutality I","Deep Cuts II","Boundless Energy I","Swift Affliction II","Deliberation"]
+}

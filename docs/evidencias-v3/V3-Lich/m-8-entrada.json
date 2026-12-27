@@ -1,0 +1,441 @@
+{
+  "ascensaoNos":[33141,58751,33570,28431,39241,51142,26085,36696],
+  "atributos":{
+    "Dex":0,
+    "Int":9,
+    "Str":19
+  },
+  "comuns":{
+    "disparo":19753.663180238,
+    "dps":120903.48899926,
+    "habilidade":101149.82581902,
+    "porAcerto":43902.0221875,
+    "porSegundo":1.12395,
+    "velocidade":1.0583333333333,
+    "vidaDoMonstro":32956
+  },
+  "efeitos":[{
+      "espirito":0,
+      "gema":"Enfeeble",
+      "nivelGema":20
+    },{
+      "espirito":30,
+      "gema":"Withering Presence",
+      "nivelGema":20
+    },{
+      "espirito":60,
+      "gema":"Elemental Conflux",
+      "nivelGema":20
+    }],
+  "fases":[{
+      "critico":29.4,
+      "danoPorDisparo":13431.251345,
+      "disparo":17354.519862875,
+      "disparosPorSegundo":1.2921,
+      "dps":113092.19692979,
+      "ehp":10651.014675834,
+      "energiaPorDisparo":40,
+      "energiaPorSegundo":51.684,
+      "escudo":4536,
+      "espirito":100,
+      "espiritoLivre":100,
+      "falta":0,
+      "fase":"árvore",
+      "gelo":0,
+      "habilidade":95737.677066913,
+      "mana":790,
+      "manaCusto":0,
+      "manaPorSegundo":0,
+      "manaRecupera":48.1,
+      "nota":17.9838413183,
+      "queima":5.3793262462075,
+      "rajada":113092.19692979,
+      "res":[50,-10,30,73],
+      "segundos":204,
+      "sustenta":1,
+      "velocidade":1.2166666666667,
+      "vida":1812
+    },{
+      "critico":29.4,
+      "danoPorDisparo":15447.210485,
+      "disparo":19959.340667669,
+      "disparosPorSegundo":1.2921,
+      "dps":121715.61508289,
+      "ehp":12877.866086263,
+      "energiaPorDisparo":40,
+      "energiaPorSegundo":51.684,
+      "escudo":4549,
+      "espirito":100,
+      "espiritoLivre":10,
+      "falta":0,
+      "fase":"com efeitos e maldições",
+      "gelo":0,
+      "habilidade":101756.27441522,
+      "mana":737,
+      "manaCusto":0,
+      "manaPorSegundo":0,
+      "manaRecupera":53.15,
+      "nota":18.437021352655,
+      "queima":6.508620469452,
+      "rajada":121715.61508289,
+      "res":[50,-10,30,73],
+      "segundos":222,
+      "sustenta":1,
+      "velocidade":1.2166666666667,
+      "vida":1864
+    }],
+  "final":{
+    "critico":29.4,
+    "danoPorDisparo":15447.210485,
+    "disparo":19959.340667669,
+    "disparosPorSegundo":1.2921,
+    "dps":121715.61508289,
+    "ehp":12877.866086263,
+    "energiaPorDisparo":40,
+    "energiaPorSegundo":51.684,
+    "escudo":4549,
+    "espirito":100,
+    "espiritoLivre":10,
+    "falta":0,
+    "fase":"com efeitos e maldições",
+    "gelo":0,
+    "habilidade":101756.27441522,
+    "mana":737,
+    "manaCusto":0,
+    "manaPorSegundo":0,
+    "manaRecupera":53.15,
+    "nota":18.437021352655,
+    "queima":6.508620469452,
+    "rajada":121715.61508289,
+    "res":[50,-10,30,73],
+    "segundos":222,
+    "sustenta":1,
+    "velocidade":1.2166666666667,
+    "vida":1864
+  },
+  "invest":"entrada",
+  "isolado":{
+    "semGatilho":101756.27441522,
+    "semItem":[{
+        "disparo":19799.470593449,
+        "dps":92163.631773175,
+        "ehp":19352.163502897,
+        "item":"Atsak's Sight",
+        "porSegundo":1.2921,
+        "slot":"Helmet"
+      },{
+        "disparo":17969.952815417,
+        "dps":106347.86030131,
+        "ehp":23109.56805441,
+        "item":"Doedre's Tenure",
+        "porSegundo":1.47795,
+        "slot":"Gloves"
+      },{
+        "disparo":17466.569923327,
+        "dps":107787.54985426,
+        "ehp":36167.213886137,
+        "item":"Loreweave",
+        "porSegundo":1.28325,
+        "slot":"Body Armour"
+      }]
+  },
+  "joiasPostas":[],
+  "nosQueNaoCouberam":[],
+  "ordem":[{
+      "alvo":4739,
+      "caminho":[4739],
+      "ganho":0.05074009053024,
+      "nome":"Spell and Minion Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":5501,
+      "caminho":[22419,18407,47555,51184,29502,36302,22290,32404,5501],
+      "ganho":0.029305742836986,
+      "nome":"Critical Overload",
+      "tipo":"Notable"
+    },{
+      "alvo":3215,
+      "caminho":[15618,57710,11672,48030,62436,3215],
+      "ganho":0.053209393830329,
+      "nome":"Melding",
+      "tipo":"Notable"
+    },{
+      "alvo":8483,
+      "caminho":[40783,15358,10320,14548,3443,55180,28544,8483],
+      "ganho":0.015481096861493,
+      "nome":"Ruin",
+      "tipo":"Notable"
+    },{
+      "alvo":14355,
+      "caminho":[14355],
+      "ganho":0.03226813440034,
+      "nome":"Spell Area Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":2254,
+      "caminho":[47307,2254],
+      "ganho":0.074849403056225,
+      "nome":"Pure Energy",
+      "tipo":"Notable"
+    },{
+      "alvo":15408,
+      "caminho":[15408],
+      "ganho":0.060720201460496,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":34006,
+      "caminho":[34006],
+      "ganho":0.058930919400638,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":116,
+      "caminho":[41372,6715,116],
+      "ganho":0.045272855741701,
+      "nome":"Insightfulness",
+      "tipo":"Notable"
+    },{
+      "alvo":45918,
+      "caminho":[53697,3041,19240,46358,30979,44733,1433,31238,45918],
+      "ganho":0.037468417257232,
+      "nome":"Mind Over Matter",
+      "tipo":"Keystone"
+    },{
+      "alvo":1878,
+      "caminho":[10452,1878],
+      "ganho":0.040755851099157,
+      "nome":"Energy Shield and Armour applies to Elemental Damage Hits",
+      "tipo":"Normal"
+    },{
+      "alvo":10295,
+      "caminho":[48552,44495,23382,17505,52106,10295],
+      "ganho":0.025004264887756,
+      "nome":"Overzealous",
+      "tipo":"Notable"
+    },{
+      "alvo":27491,
+      "caminho":[29432,4061,27491],
+      "ganho":0.081898439680199,
+      "nome":"Heavy Buffer",
+      "tipo":"Notable"
+    },{
+      "alvo":14934,
+      "caminho":[4847,6294,52429,58930,14934],
+      "ganho":0.059297409371971,
+      "nome":"Spiral into Mania",
+      "tipo":"Notable"
+    },{
+      "alvo":24483,
+      "caminho":[8631,32660,24483],
+      "ganho":0.05098937566018,
+      "nome":"Direct Approach",
+      "tipo":"Notable"
+    },{
+      "alvo":44299,
+      "caminho":[50104,47168,6006,38105,44299],
+      "ganho":0.050680910037208,
+      "nome":"Enhanced Barrier",
+      "tipo":"Notable"
+    },{
+      "alvo":46554,
+      "caminho":[54521,45885,59362,62677,46554],
+      "ganho":0.0052889371397642,
+      "nome":"Strength",
+      "tipo":"Normal"
+    },{
+      "alvo":62230,
+      "caminho":[50816,37974,62230],
+      "ganho":0.046715705871039,
+      "nome":"Patient Barrier",
+      "tipo":"Notable"
+    },{
+      "alvo":2244,
+      "caminho":[43036,2244],
+      "ganho":0.038161210144757,
+      "nome":"Arcane Surge on Critical Hit",
+      "tipo":"Normal"
+    },{
+      "alvo":13537,
+      "caminho":[13537],
+      "ganho":0.035115237199005,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":36994,
+      "caminho":[36994],
+      "ganho":0.034167158125843,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":49455,
+      "caminho":[49455],
+      "ganho":0.03392971502705,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":7424,
+      "caminho":[7424],
+      "ganho":0.033363691405548,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":3472,
+      "caminho":[8616,46819,3472],
+      "ganho":0.033304521006457,
+      "nome":"Spell Damage if Critically Hit recently",
+      "tipo":"Normal"
+    },{
+      "alvo":19355,
+      "caminho":[19355],
+      "ganho":0.032683779428037,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":58016,
+      "caminho":[43893,55101,58016],
+      "ganho":0.030710933830772,
+      "nome":"All Natural",
+      "tipo":"Notable"
+    },{
+      "alvo":11366,
+      "caminho":[23091,39515,23450,558,11366],
+      "ganho":0.027899800720182,
+      "nome":"Volcanic Skin",
+      "tipo":"Notable"
+    },{
+      "alvo":2138,
+      "caminho":[858,58387,52454,46604,2138],
+      "ganho":0.025371074562055,
+      "nome":"Spiral into Insanity",
+      "tipo":"Notable"
+    },{
+      "alvo":10398,
+      "caminho":[26682,10398],
+      "ganho":0.06352390057171,
+      "nome":"Sudden Escalation",
+      "tipo":"Notable"
+    },{
+      "alvo":9642,
+      "caminho":[14666,9642],
+      "ganho":0.030080852375534,
+      "nome":"Dampening Shield",
+      "tipo":"Notable"
+    },{
+      "alvo":19125,
+      "caminho":[53975,33254,55104,19125],
+      "ganho":0.028977458778898,
+      "nome":"Potent Incantation",
+      "tipo":"Notable"
+    },{
+      "alvo":48821,
+      "caminho":[48821],
+      "ganho":0.028633214571244,
+      "nome":"Spell Critical Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":56640,
+      "caminho":[56640],
+      "ganho":0.027837068612794,
+      "nome":"Spell Critical Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":59256,
+      "caminho":[59256],
+      "ganho":0.027084026388366,
+      "nome":"Critical Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":14328,
+      "caminho":[14328],
+      "ganho":0.025329612521727,
+      "nome":"Energy Shield and Armour applies to Elemental Damage Hits",
+      "tipo":"Normal"
+    },{
+      "alvo":32597,
+      "caminho":[59795,10156,28950,12777,32597],
+      "ganho":0.022612810813253,
+      "nome":"Armour and Energy Shield",
+      "tipo":"Normal"
+    }],
+  "ordemAsc":[{
+      "alvo":39241,
+      "caminho":[39241],
+      "ganho":0.10896286015453,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":58751,
+      "caminho":[58751],
+      "ganho":0.10419985422281,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":26085,
+      "caminho":[51142,26085],
+      "ganho":0.085060650141352,
+      "nome":"Necromantic Conduit",
+      "tipo":"Notable"
+    },{
+      "alvo":33141,
+      "caminho":[33141],
+      "ganho":0.04037603995353,
+      "nome":"Life",
+      "tipo":"Normal"
+    },{
+      "alvo":28431,
+      "caminho":[33570,36696,28431],
+      "ganho":0.037896931942178,
+      "nome":"Eternal Life",
+      "tipo":"Notable"
+    }],
+  "principal":[11672,55180,6006,32660,32597,47555,34006,59795,62677,8483,13537,4739,5501,11366,37974,10398,36994,47307,54521,23382,59256,15358,56640,29502,48552,51184,32404,36302,55101,6715,33254,19355,12777,10320,23091,46819,23450,3472,53697,1433,14328,58387,29432,55104,558,14548,27491,50104,3443,59362,8616,52429,8631,14355,2254,24483,7424,47168,15408,10452,3041,43893,30979,58016,41372,4847,15618,46554,62230,6294,10156,2138,44733,58930,40783,43036,17505,46358,22290,14934,19125,31238,22419,38105,48821,53975,9642,26682,10295,4061,50816,57710,1878,116,45885,14666,45918,18407,44299,49455,3215,858,52106,52454,28950,46604,39515,44495,62436,19240,48030,28544,2244],
+  "segundos":227,
+  "spec":{
+    "arma":"staff",
+    "disparada":"Ember Fusillade",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":354658.42106623,
+    "familia":"magia",
+    "gatilho":"Spellslinger",
+    "gema":"Reap",
+    "id":"Metadata/Items/Gems/SkillGemReap",
+    "itens":["Atsak's Sight","Loreweave","Doedre's Tenure"],
+    "linhagem":"Uul-Netol's Embrace",
+    "naBusca":354658.42106623,
+    "nome":"Reap + Spellslinger + Ember Fusillade (staff)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Spellslinger + Ember Fusillade",
+        "tipo":"partida"
+      },{
+        "antes":158209,
+        "depois":201317,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":201317,
+        "depois":270554,
+        "peca":"Uul-Netol's Embrace",
+        "tipo":"linhagem"
+      },{
+        "antes":270554,
+        "depois":302614,
+        "peca":"Loreweave",
+        "tipo":"item"
+      },{
+        "antes":303002,
+        "depois":354658,
+        "peca":"Doedre's Tenure",
+        "tipo":"item"
+      }],
+    "supoe":"taxa feita por nós a partir do texto do jogo; o Path of Building não calcula",
+    "suportes":["Extraction","Concentrated Area","Brutality II"],
+    "sustenta":1,
+    "tipo":"Spell"
+  },
+  "suportes":["Uul-Netol's Embrace","Concentrated Area","Extraction","Considered Casting","Physical Mastery"],
+  "suportesDisparo":["Exploit Weakness","Elemental Penetration","Deliberation","Elemental Focus","Fire Attunement"]
+}

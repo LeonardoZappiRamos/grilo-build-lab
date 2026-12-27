@@ -1,0 +1,284 @@
+{
+  "feitas":[{
+      "arma":"staff",
+      "contas":6103,
+      "entrou":["melhor com Cast on Dodge"],
+      "etapas":[{
+          "frente":24,
+          "seguem":8,
+          "testadas":994
+        },{
+          "frente":29,
+          "seguem":8,
+          "testadas":2477
+        },{
+          "frente":37,
+          "seguem":8,
+          "testadas":1459
+        },{
+          "frente":28,
+          "seguem":8,
+          "testadas":690
+        }],
+      "gema":"Flame Wall",
+      "id":"Metadata/Items/Gems/SkillGemFlameWall",
+      "melhores":[{
+          "conferido":25951.394884582,
+          "dependencias":[{
+              "peca":"Loreweave",
+              "semEla":0.84967650147873,
+              "sozinha":1.0118367137809
+            },{
+              "peca":"Scold's Bridle",
+              "semEla":0.81896217716536,
+              "sozinha":1.1668026436151
+            },{
+              "peca":"Doedre's Tenure",
+              "semEla":0.90545929662935,
+              "sozinha":1.1180572878886
+            },{
+              "peca":"Blackflame Covenant",
+              "semEla":0.87422602701697,
+              "sozinha":1.335186014156
+            },{
+              "peca":"Spellslinger + Ember Fusillade",
+              "semEla":0.37806068727548,
+              "sozinha":2.9773830516968
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":17973.488528685,
+          "ehp":4245.6787086574,
+          "energia":34.8867,
+          "gatilho":"Spellslinger",
+          "itens":["Loreweave","Scold's Bridle","Doedre's Tenure"],
+          "nos":[{
+              "dist":17,
+              "id":42680,
+              "nome":"Blackflame Covenant"
+            }],
+          "passos":[{
+              "peca":"Spellslinger + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":13829,
+              "depois":15642,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":15877,
+              "depois":21351,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":21351,
+              "depois":22687,
+              "peca":"Doedre's Tenure",
+              "tipo":"item"
+            },{
+              "antes":22687,
+              "depois":25951,
+              "peca":"Blackflame Covenant",
+              "tipo":"ponto"
+            }],
+          "porSegundo":0.8721675,
+          "porque":"maior dano",
+          "rajada":28899.103434946,
+          "sustenta":1,
+          "total":25951.394884582
+        },{
+          "conferido":25876.363069618,
+          "dependencias":[{
+              "peca":"Scold's Bridle",
+              "semEla":0.7173665320201,
+              "sozinha":1.1668026436151
+            },{
+              "encadeada":true,
+              "peca":"Cloak of Defiance",
+              "semEla":0.76560777633029,
+              "sozinha":1.0037832192178
+            },{
+              "peca":"Blackflame",
+              "semEla":0.83483280991003,
+              "sozinha":1.4916203169717
+            },{
+              "peca":"Spellslinger + Ember Fusillade",
+              "semEla":0.46544526325988,
+              "sozinha":2.9773830516968
+            },{
+              "peca":"Dialla's Desire",
+              "semEla":0.92149346440586,
+              "sozinha":1.1659348198647
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":14333.512403714,
+          "ehp":7039.3098696667,
+          "energia":43.6536,
+          "gatilho":"Spellslinger",
+          "itens":["Scold's Bridle","Cloak of Defiance","Blackflame"],
+          "linhagem":"Dialla's Desire",
+          "nos":[],
+          "passos":[{
+              "peca":"Spellslinger + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":13829,
+              "depois":18532,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":18532,
+              "depois":20772,
+              "peca":"Cloak of Defiance",
+              "tipo":"item"
+            },{
+              "antes":20772,
+              "depois":23844,
+              "peca":"Blackflame",
+              "tipo":"item"
+            },{
+              "antes":23844,
+              "depois":25876,
+              "peca":"Dialla's Desire",
+              "tipo":"linhagem"
+            }],
+          "porSegundo":1.09134,
+          "porque":"maior dano",
+          "rajada":26377.543024861,
+          "sustenta":0.98099974835523,
+          "total":25876.363069618
+        },{
+          "conferido":24927.134792627,
+          "dependencias":[{
+              "peca":"Loreweave",
+              "semEla":0.85126367829304,
+              "sozinha":1.0118367137809
+            },{
+              "peca":"Scold's Bridle",
+              "semEla":0.71291182649172,
+              "sozinha":1.1668026436151
+            },{
+              "peca":"Blackflame Covenant",
+              "semEla":0.89365132777604,
+              "sozinha":1.335186014156
+            },{
+              "peca":"Spellslinger + Ember Fusillade",
+              "semEla":0.41383265283149,
+              "sozinha":2.9773830516968
+            },{
+              "peca":"Dialla's Desire",
+              "semEla":0.94266476890453,
+              "sozinha":1.1659348198647
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":18880.326055516,
+          "ehp":6467.6015521648,
+          "energia":44.9226,
+          "gatilho":"Spellslinger",
+          "itens":["Loreweave","Scold's Bridle"],
+          "linhagem":"Dialla's Desire",
+          "nos":[{
+              "dist":17,
+              "id":42680,
+              "nome":"Blackflame Covenant"
+            }],
+          "passos":[{
+              "peca":"Spellslinger + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":13829,
+              "depois":15642,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":15877,
+              "depois":21351,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":21351,
+              "depois":23497,
+              "peca":"Blackflame Covenant",
+              "tipo":"ponto"
+            },{
+              "antes":23497,
+              "depois":24927,
+              "peca":"Dialla's Desire",
+              "tipo":"linhagem"
+            }],
+          "porSegundo":1.123065,
+          "rajada":30367.70057525,
+          "sustenta":0.91407981079963,
+          "total":24927.134792627
+        },{
+          "conferido":24508.885873827,
+          "dependencias":[{
+              "peca":"Scold's Bridle",
+              "semEla":0.72543594100249,
+              "sozinha":1.1668026436151
+            },{
+              "encadeada":true,
+              "peca":"Cloak of Defiance",
+              "semEla":0.77352988909157,
+              "sozinha":1.0037832192178
+            },{
+              "peca":"Blackflame",
+              "semEla":0.84754841686119,
+              "sozinha":1.4916203169717
+            },{
+              "peca":"Shavronne's Satchel",
+              "semEla":0.97290833920403,
+              "sozinha":1.0037832192178
+            },{
+              "peca":"Spellslinger + Ember Fusillade",
+              "semEla":0.41517078836206,
+              "sozinha":2.9773830516968
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":14333.512403714,
+          "ehp":6556.0414512782,
+          "energia":43.6536,
+          "gatilho":"Spellslinger",
+          "itens":["Scold's Bridle","Cloak of Defiance","Blackflame","Shavronne's Satchel"],
+          "nos":[],
+          "passos":[{
+              "peca":"Spellslinger + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":13829,
+              "depois":18532,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":18532,
+              "depois":20772,
+              "peca":"Cloak of Defiance",
+              "tipo":"item"
+            },{
+              "antes":20772,
+              "depois":23844,
+              "peca":"Blackflame",
+              "tipo":"item"
+            },{
+              "antes":23844,
+              "depois":24508,
+              "peca":"Shavronne's Satchel",
+              "tipo":"item"
+            }],
+          "porSegundo":1.09134,
+          "rajada":24508.885873827,
+          "sustenta":1,
+          "total":24508.885873827
+        }],
+      "segundos":279,
+      "sozinha":{
+        "disparo":0,
+        "ehp":9730.1073157609,
+        "energia":0,
+        "rajada":4662.5575816823,
+        "sustenta":0.99623103958565,
+        "total":4644.9845867272
+      },
+      "suportes":["Considered Casting","Swift Affliction II","Derange"],
+      "tipo":"Spell"
+    }]
+}

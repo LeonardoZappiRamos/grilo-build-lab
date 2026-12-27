@@ -1,0 +1,121 @@
+{
+  "armadura":1079,
+  "asc":"Stormweaver",
+  "bloqueio":20,
+  "classe":"Sorceress",
+  "cobertura":{
+    "com":20378.076968877,
+    "dura":12,
+    "fica":1,
+    "parte":1,
+    "porSegundo":0.23310023310023,
+    "sem":17895.4445866,
+    "vale":0.1566599252721,
+    "volta":20378.076968877
+  },
+  "comum":{
+    "area":15,
+    "dps":23693.858712107,
+    "encadeia":0,
+    "perfura":0.15,
+    "porAcerto":9041.3717214739,
+    "projeteis":1,
+    "velocidade":0.099681020733652,
+    "vida":32956
+  },
+  "conferido":20697.425787636,
+  "custo":164,
+  "custoVida":0,
+  "dps":20698.943598248,
+  "dpsEfeitoFixo":20698.943598248,
+  "ehp":15795.09556283,
+  "escudo":3917,
+  "estados":[],
+  "evasao":1537,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":80,
+    "custoMana":185,
+    "dano":1376.51784,
+    "disparada":"Frost Bomb",
+    "fontes":[{
+        "energia":35.351471052144,
+        "nome":"Shock",
+        "porUso":1.9372262517716
+      },{
+        "energia":3.817995496006,
+        "nome":"Ignite",
+        "porUso":43.245668092507
+      }],
+    "guardaSobra":false,
+    "maximo":80,
+    "meioCusto":0,
+    "nome":"Cast on Elemental Ailment",
+    "recarga":4.29,
+    "reembolso":0,
+    "taxa":0.23310023310023,
+    "taxaPob":0.23310023310023
+  },
+  "habilidade":20378.076968877,
+  "invest":"entrada",
+  "mana":718,
+  "manaPorSegundo":51,
+  "manaPorUso":0,
+  "movimento":1.219,
+  "rajada":20698.943598248,
+  "recargaEscudo":489.6,
+  "regenVida":0,
+  "res":[33,33,73,40],
+  "spec":{
+    "arma":"spear",
+    "disparada":"Frost Bomb",
+    "encadeada":["Soul Tether"],
+    "entrou":"melhor com peças que só rendem juntas",
+    "estimado":301796.65700085,
+    "familia":"ataque",
+    "gatilho":"Cast on Elemental Ailment",
+    "gema":"Spear of Solaris",
+    "id":"Metadata/Items/Gems/SkillGemSpearOfSolaris",
+    "itens":["Loreweave","Atsak's Sight","Soul Tether"],
+    "linhagem":"Xoph's Pyre",
+    "naBusca":301796.65700085,
+    "nome":"Spear of Solaris + Cast on Elemental Ailment + Frost Bomb (spear)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Elemental Ailment + Frost Bomb",
+        "tipo":"partida"
+      },{
+        "antes":162779,
+        "depois":209075,
+        "peca":"Xoph's Pyre",
+        "tipo":"linhagem"
+      },{
+        "antes":202665,
+        "depois":246668,
+        "peca":"Loreweave",
+        "tipo":"item"
+      },{
+        "antes":254517,
+        "depois":288729,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":290687,
+        "depois":301796,
+        "peca":"Soul Tether",
+        "tipo":"item"
+      }],
+    "suportes":["Elemental Penetration","Concentrated Area","Fire Attunement"],
+    "sustenta":1,
+    "tipo":"Attack"
+  },
+  "sustenta":1,
+  "velocidade":0.099681020733652,
+  "vida":1825
+}

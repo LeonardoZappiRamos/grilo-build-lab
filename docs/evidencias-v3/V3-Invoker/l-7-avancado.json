@@ -1,0 +1,125 @@
+{
+  "armadura":3732,
+  "asc":"Invoker",
+  "bloqueio":0,
+  "canaliza":1.548844657973,
+  "classe":"Monk",
+  "cobertura":{
+    "com":1340097.2341824,
+    "dura":12,
+    "fica":1,
+    "parte":1,
+    "porSegundo":0.16650016650017,
+    "sem":1236825.9069529,
+    "vale":0.084049330928233,
+    "volta":1340097.2341824
+  },
+  "comum":{
+    "dps":1912683.7612169,
+    "encadeia":0,
+    "perfura":100,
+    "porAcerto":2695979.2334798,
+    "projeteis":1,
+    "velocidade":0.64564254062038,
+    "vida":32956
+  },
+  "conferido":1367335.0881909,
+  "custo":0,
+  "custoVida":0,
+  "dps":1340780.296907,
+  "dpsEfeitoFixo":1340780.296907,
+  "ehp":274286.51041072,
+  "escudo":445,
+  "estados":[],
+  "evasao":755,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":80,
+    "custoMana":108,
+    "dano":4102.474724,
+    "disparada":"Frost Bomb",
+    "fontes":[{
+        "energia":33.597692307692,
+        "nome":"Shock",
+        "porUso":1
+      },{
+        "energia":33.597692307692,
+        "nome":"Ignite",
+        "porUso":1
+      },{
+        "energia":335.97692307692,
+        "nome":"Freeze",
+        "porUso":0.029411764705882
+      }],
+    "guardaSobra":true,
+    "maximo":80,
+    "meioCusto":0,
+    "nome":"Elemental Invocation",
+    "recarga":6.006,
+    "reembolso":0,
+    "taxa":0.16650016650017,
+    "taxaPob":0.16650016650017
+  },
+  "habilidade":1340097.2341824,
+  "invest":"avancado",
+  "mana":796,
+  "manaPorSegundo":43,
+  "manaPorUso":0,
+  "movimento":0.989,
+  "rajada":1340780.296907,
+  "recargaEscudo":55.6,
+  "regenVida":0,
+  "res":[82,82,82,54],
+  "spec":{
+    "arma":"crossbow",
+    "disparada":"Frost Bomb",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":356497.18973241,
+    "familia":"ataque",
+    "gatilho":"Elemental Invocation",
+    "gema":"Plasma Blast",
+    "id":"Metadata/Items/Gems/SkillGemPlasmaBlast",
+    "itens":["Atsak's Sight","Loreweave"],
+    "linhagem":"Xoph's Pyre",
+    "naBusca":356497.18973241,
+    "nome":"Plasma Blast + Elemental Invocation + Frost Bomb (crossbow)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Elemental Ailment + Frost Bomb",
+        "tipo":"partida"
+      },{
+        "antes":230467,
+        "depois":263234,
+        "peca":"Xoph's Pyre",
+        "tipo":"linhagem"
+      },{
+        "antes":266693,
+        "depois":297423,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":301456,
+        "depois":353221,
+        "peca":"Loreweave",
+        "tipo":"item"
+      },{
+        "antes":356497,
+        "depois":356497,
+        "peca":"Elemental Invocation + Frost Bomb",
+        "tipo":"gatilho"
+      }],
+    "suportes":["Elemental Penetration","Chaos Attunement","Deliberation"],
+    "sustenta":1,
+    "tipo":"Attack"
+  },
+  "sustenta":1,
+  "velocidade":0.64564254062038,
+  "vida":2052
+}

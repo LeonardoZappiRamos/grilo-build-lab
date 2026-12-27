@@ -1,0 +1,69 @@
+{
+  "arma":"mace2",
+  "etapas":{
+    "conferido":4247.6882908872,
+    "contas":175,
+    "melhor":{
+      "disparada":"Firestorm",
+      "disparo":4919.8557222222,
+      "ehp":5241.4023365775,
+      "energia":10.24518,
+      "gatilho":"Fire Spell on Hit",
+      "itens":["Original Sin","Ming's Heart"],
+      "nos":[{
+          "dist":29,
+          "id":49363,
+          "nome":"Wildsurge Incantation"
+        }],
+      "passos":[{
+          "antes":1391,
+          "depois":2628,
+          "peca":"Original Sin",
+          "tipo":"item"
+        },{
+          "antes":2628,
+          "depois":3193,
+          "peca":"Wildsurge Incantation",
+          "tipo":"ponto"
+        },{
+          "antes":3193,
+          "depois":4247,
+          "peca":"Ming's Heart",
+          "tipo":"item"
+        }],
+      "porSegundo":0.07095,
+      "porque":"maior dano",
+      "rajada":5142.4797710498,
+      "sustenta":1,
+      "total":4247.6882908872
+    },
+    "segundos":5.662
+  },
+  "exaustiva":{
+    "combinacoes":442,
+    "melhor":{
+      "disparada":"Firestorm",
+      "disparo":4919.8557222222,
+      "ehp":5241.4023365775,
+      "energia":10.24518,
+      "gatilho":"Fire Spell on Hit",
+      "itens":["Original Sin","Ming's Heart"],
+      "nos":[{
+          "dist":29,
+          "id":49363,
+          "nome":"Wildsurge Incantation"
+        }],
+      "passos":[],
+      "porSegundo":0.07095,
+      "rajada":5142.4797710498,
+      "sustenta":1,
+      "total":4247.6882908872
+    },
+    "segundos":61.208
+  },
+  "gatilho":"Fire Spell on Hit",
+  "gema":"Seismic Cry",
+  "pecas":14,
+  "perda":0,
+  "posicao":1
+}

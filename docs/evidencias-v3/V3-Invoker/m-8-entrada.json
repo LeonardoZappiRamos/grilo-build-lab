@@ -1,0 +1,387 @@
+{
+  "ascensaoNos":[23587,63713,25434,16100,23415,44357,8143,57181],
+  "atributos":{
+    "Dex":21,
+    "Int":21,
+    "Str":0
+  },
+  "comuns":{
+    "disparo":17.898730935647,
+    "dps":121737.12266606,
+    "habilidade":121719.22393512,
+    "porAcerto":90060.893423227,
+    "porSegundo":0.016642105263158,
+    "velocidade":0.8568,
+    "vidaDoMonstro":32956
+  },
+  "efeitos":[{
+      "espirito":0,
+      "gema":"Enfeeble",
+      "nivelGema":20
+    }],
+  "fases":[{
+      "critico":7.75,
+      "danoPorDisparo":624.3599775,
+      "disparo":10.390664467658,
+      "disparosPorSegundo":0.016642105263158,
+      "dps":117108.87743085,
+      "ehp":6581.2924493926,
+      "energiaPorDisparo":80,
+      "energiaPorSegundo":1.5676863157895,
+      "escudo":2772,
+      "espirito":108,
+      "espiritoLivre":25,
+      "falta":2,
+      "fase":"árvore",
+      "gelo":0,
+      "habilidade":117098.48676638,
+      "mana":692,
+      "manaCusto":0,
+      "manaPorSegundo":98.461538461538,
+      "manaRecupera":19.2,
+      "nota":17.055940115276,
+      "rajada":117108.87743085,
+      "res":[-15,20,25,40],
+      "segundos":418,
+      "sustenta":1,
+      "velocidade":0.8568,
+      "vida":1452
+    },{
+      "critico":7.75,
+      "danoPorDisparo":624.3599775,
+      "disparo":10.390664467658,
+      "disparosPorSegundo":0.016642105263158,
+      "dps":117108.87743085,
+      "ehp":7780.4970496868,
+      "energiaPorDisparo":80,
+      "energiaPorSegundo":1.5676863157895,
+      "escudo":2772,
+      "espirito":108,
+      "espiritoLivre":25,
+      "falta":0,
+      "fase":"com efeitos e maldições",
+      "gelo":0,
+      "habilidade":117098.48676638,
+      "mana":680,
+      "manaCusto":0,
+      "manaPorSegundo":98.461538461538,
+      "manaRecupera":18.9,
+      "nota":17.390699537136,
+      "rajada":117108.87743085,
+      "res":[-15,20,25,40],
+      "segundos":429,
+      "sustenta":1,
+      "velocidade":0.8568,
+      "vida":1452
+    }],
+  "final":{
+    "critico":7.75,
+    "danoPorDisparo":624.3599775,
+    "disparo":10.390664467658,
+    "disparosPorSegundo":0.016642105263158,
+    "dps":117108.87743085,
+    "ehp":7780.4970496868,
+    "energiaPorDisparo":80,
+    "energiaPorSegundo":1.5676863157895,
+    "escudo":2772,
+    "espirito":108,
+    "espiritoLivre":25,
+    "falta":0,
+    "fase":"com efeitos e maldições",
+    "gelo":0,
+    "habilidade":117098.48676638,
+    "mana":680,
+    "manaCusto":0,
+    "manaPorSegundo":98.461538461538,
+    "manaRecupera":18.9,
+    "nota":17.390699537136,
+    "rajada":117108.87743085,
+    "res":[-15,20,25,40],
+    "segundos":429,
+    "sustenta":1,
+    "velocidade":0.8568,
+    "vida":1452
+  },
+  "invest":"entrada",
+  "isolado":{
+    "semGatilho":116321.01140844,
+    "semItem":[{
+        "disparo":7.2809350749474,
+        "dps":101180.04289539,
+        "ehp":14349.349904268,
+        "item":"Rondel of Fragility",
+        "porSegundo":0.013957894736842,
+        "slot":"Amulet"
+      },{
+        "disparo":10.390664467658,
+        "dps":62003.101085155,
+        "ehp":11916.820320103,
+        "item":"Venopuncture",
+        "porSegundo":0.016642105263158,
+        "slot":"Ring 1"
+      },{
+        "disparo":7.0466031215526,
+        "dps":107578.03797747,
+        "ehp":13050.903225822,
+        "item":"Atsak's Sight",
+        "porSegundo":0.012347368421053,
+        "slot":"Helmet"
+      },{
+        "disparo":10.390664467658,
+        "dps":88137.319104801,
+        "ehp":15991.441673913,
+        "item":"Apron of Emiran",
+        "porSegundo":0.016642105263158,
+        "slot":"Body Armour"
+      }]
+  },
+  "joiasPostas":[],
+  "nosQueNaoCouberam":[],
+  "ordem":[{
+      "alvo":10364,
+      "caminho":[10364],
+      "ganho":0.075434989982778,
+      "nome":"Attack Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":42857,
+      "caminho":[42857],
+      "ganho":0.070192086452707,
+      "nome":"Attack Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":62984,
+      "caminho":[7576,33866,49220,21336,62984],
+      "ganho":0.069346312061352,
+      "nome":"Mindful Awareness",
+      "tipo":"Notable"
+    },{
+      "alvo":12249,
+      "caminho":[53960,8975,61196,56045,62841,17367,12761,12249],
+      "ganho":0.029943164552732,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":3215,
+      "caminho":[58329,31950,8569,47177,11672,48030,62436,3215],
+      "ganho":0.02757634602399,
+      "nome":"Melding",
+      "tipo":"Notable"
+    },{
+      "alvo":36931,
+      "caminho":[38676,27910,53938,36931],
+      "ganho":0.072481108404419,
+      "nome":"Concussive Attack",
+      "tipo":"Notable"
+    },{
+      "alvo":15975,
+      "caminho":[15975],
+      "ganho":0.060229124272615,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":116,
+      "caminho":[41372,6715,116],
+      "ganho":0.036349293181674,
+      "nome":"Insightfulness",
+      "tipo":"Notable"
+    },{
+      "alvo":15443,
+      "caminho":[46034,50574,19426,15443],
+      "ganho":0.035563228999558,
+      "nome":"Endured Suffering",
+      "tipo":"Notable"
+    },{
+      "alvo":30562,
+      "caminho":[41029,25557,24165,8908,13711,30562],
+      "ganho":0.032392755751593,
+      "nome":"Inner Faith",
+      "tipo":"Notable"
+    },{
+      "alvo":52971,
+      "caminho":[4328,44628,20820,40166,32399,22613,52971],
+      "ganho":0.016532777949893,
+      "nome":"The Soul Meridian",
+      "tipo":"Notable"
+    },{
+      "alvo":12778,
+      "caminho":[4059,10382,48736,3251,61905,12778],
+      "ganho":0.015977660263597,
+      "nome":"Physical Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":59362,
+      "caminho":[10131,46554,62677,59362],
+      "ganho":0.0085272141318575,
+      "nome":"Intelligence",
+      "tipo":"Normal"
+    },{
+      "alvo":45885,
+      "caminho":[45885],
+      "ganho":0.01821326545496,
+      "nome":"Dexterity",
+      "tipo":"Normal"
+    },{
+      "alvo":44299,
+      "caminho":[54521,13537,49455,44299],
+      "ganho":0.075625562373285,
+      "nome":"Enhanced Barrier",
+      "tipo":"Notable"
+    },{
+      "alvo":34493,
+      "caminho":[47168,50104,44495,23382,59093,4140,4725,49593,34493],
+      "ganho":0.011050681329296,
+      "nome":"Sentinels",
+      "tipo":"Normal"
+    },{
+      "alvo":14439,
+      "caminho":[33722,47931,32474,55888,49256,14439],
+      "ganho":0.016410906009709,
+      "nome":"Armour and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":1502,
+      "caminho":[39131,11741,30494,39710,12232,11087,42635,1502],
+      "ganho":0.019629897322093,
+      "nome":"Draiocht Cleansing",
+      "tipo":"Notable"
+    },{
+      "alvo":62376,
+      "caminho":[21568,11248,48387,34415,55422,54640,62376],
+      "ganho":0.022564441647571,
+      "nome":"Physical Damage and Reduced Duration",
+      "tipo":"Normal"
+    },{
+      "alvo":45918,
+      "caminho":[48552,31238,45918],
+      "ganho":0.12141840030288,
+      "nome":"Mind Over Matter",
+      "tipo":"Keystone"
+    },{
+      "alvo":6006,
+      "caminho":[6006],
+      "ganho":0.03163532013313,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":62230,
+      "caminho":[50755,19355,62230],
+      "ganho":0.046937359197666,
+      "nome":"Patient Barrier",
+      "tipo":"Notable"
+    },{
+      "alvo":58016,
+      "caminho":[5088,49537,58016],
+      "ganho":0.036363813275085,
+      "nome":"All Natural",
+      "tipo":"Notable"
+    },{
+      "alvo":48565,
+      "caminho":[65328,48565],
+      "ganho":0.034240080273412,
+      "nome":"Bringer of Order",
+      "tipo":"Notable"
+    },{
+      "alvo":21164,
+      "caminho":[29611,30554,18245,21164],
+      "ganho":0.030544243098811,
+      "nome":"Fleshcrafting",
+      "tipo":"Notable"
+    },{
+      "alvo":37974,
+      "caminho":[37974],
+      "ganho":0.031504969652236,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":38105,
+      "caminho":[38105],
+      "ganho":0.031449808173697,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":29361,
+      "caminho":[48198,29361],
+      "ganho":0.027735006293208,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    }],
+  "ordemAsc":[{
+      "alvo":23415,
+      "caminho":[23415],
+      "ganho":0.056800439792784,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":44357,
+      "caminho":[44357],
+      "ganho":0.01881330806361,
+      "nome":"Critical Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":16100,
+      "caminho":[8143,16100],
+      "ganho":0.017012229033854,
+      "nome":"Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":57181,
+      "caminho":[63713,57181],
+      "ganho":0.010082755126364,
+      "nome":"Critical Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":23587,
+      "caminho":[25434,23587],
+      "ganho":0.0067151344412064,
+      "nome":"I am the Blizzard...",
+      "tipo":"Notable"
+    }],
+  "principal":[8975,6715,62376,53960,6006,21336,4059,27910,10131,50755,48552,62677,11248,38676,13537,22613,47177,49537,29361,42857,54521,32474,65328,1502,56045,34493,30562,38105,37974,49256,4725,55888,12249,30554,12761,18245,11741,10382,11672,5088,13711,48387,34415,12778,4328,48736,19426,42635,30494,36931,61905,25557,62984,49455,39710,4140,44299,44628,32399,8569,47168,21568,20820,54640,48198,50104,40166,41372,49593,59362,61196,29611,33722,58016,46034,58329,21164,53938,7576,31238,49220,3251,48030,14439,41029,62230,46554,17367,31950,62841,8908,48565,15443,50574,116,45885,52971,45918,15975,19355,12232,3215,33866,59093,11087,47931,24165,44495,62436,39131,55422,23382,10364],
+  "segundos":447,
+  "spec":{
+    "arma":"bow",
+    "disparada":"Frost Bomb",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":344916.18004876,
+    "familia":"ataque",
+    "gatilho":"Cast on Critical",
+    "gema":"Snipe",
+    "id":"Metadata/Items/Gems/SkillGemSnipe",
+    "itens":["Atsak's Sight","Venopuncture","Apron of Emiran","Rondel of Fragility"],
+    "naBusca":344853.81679184,
+    "nome":"Snipe + Cast on Critical + Frost Bomb (bow)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Critical + Frost Bomb",
+        "tipo":"partida"
+      },{
+        "antes":112153,
+        "depois":163819,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":172448,
+        "depois":229464,
+        "peca":"Venopuncture",
+        "tipo":"item"
+      },{
+        "antes":231404,
+        "depois":292568,
+        "peca":"Apron of Emiran",
+        "tipo":"item"
+      },{
+        "antes":293997,
+        "depois":344853,
+        "peca":"Rondel of Fragility",
+        "tipo":"item"
+      }],
+    "suportes":["Window of Opportunity II","Concentrated Area","Brutality II"],
+    "sustenta":1,
+    "tipo":"Attack"
+  },
+  "suportes":["Window of Opportunity II","Concentrated Area","Brutality II","Heft","Close Combat II"],
+  "suportesDisparo":["Potent Exposure"]
+}

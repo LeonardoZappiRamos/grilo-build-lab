@@ -1,0 +1,280 @@
+{
+  "feitas":[{
+      "arma":"sceptre",
+      "contas":6042,
+      "entrou":["melhor com sceptre"],
+      "etapas":[{
+          "frente":11,
+          "seguem":8,
+          "testadas":1000
+        },{
+          "frente":14,
+          "seguem":8,
+          "testadas":2536
+        },{
+          "frente":21,
+          "seguem":8,
+          "testadas":1527
+        },{
+          "frente":22,
+          "seguem":8,
+          "testadas":640
+        }],
+      "gema":"Flameblast",
+      "id":"Metadata/Items/Gems/SkillGemFlameblast",
+      "melhores":[{
+          "conferido":77247.730951584,
+          "dependencias":[{
+              "peca":"Scold's Bridle",
+              "semEla":0.85033355492847,
+              "sozinha":1.2279360347921
+            },{
+              "peca":"Loreweave",
+              "semEla":0.84997526027096,
+              "sozinha":1.1889112701768
+            },{
+              "peca":"Doedre's Tenure",
+              "semEla":0.87366226326558,
+              "sozinha":1.1931156714921
+            },{
+              "peca":"Elemental Invocation + Frost Bomb",
+              "semEla":0.86888424997665,
+              "sozinha":1.1794568593037
+            },{
+              "peca":"Xoph's Pyre",
+              "semEla":0.7403247673631,
+              "sozinha":1.3505984546288
+            }],
+          "disparada":"Frost Bomb",
+          "disparo":808.62918660287,
+          "ehp":7340.3990253783,
+          "energia":19.636363636364,
+          "gatilho":"Elemental Invocation",
+          "itens":["Scold's Bridle","Loreweave","Doedre's Tenure"],
+          "linhagem":"Xoph's Pyre",
+          "nos":[],
+          "passos":[{
+              "peca":"Elemental Invocation + Frost Bomb",
+              "tipo":"partida"
+            },{
+              "antes":34890,
+              "depois":42904,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":42904,
+              "depois":50432,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":50432,
+              "depois":67488,
+              "peca":"Xoph's Pyre",
+              "tipo":"linhagem"
+            },{
+              "antes":67488,
+              "depois":77247,
+              "peca":"Doedre's Tenure",
+              "tipo":"item"
+            }],
+          "porSegundo":0.1993620414673,
+          "porque":"maior dano",
+          "rajada":77247.730951584,
+          "sustenta":1,
+          "total":77247.730951584
+        },{
+          "conferido":77229.247998747,
+          "dependencias":[{
+              "peca":"Scold's Bridle",
+              "semEla":0.85053706170082,
+              "sozinha":1.2279360347921
+            },{
+              "peca":"Loreweave",
+              "semEla":0.8497006227858,
+              "sozinha":1.1889112701768
+            },{
+              "peca":"Doedre's Tenure",
+              "semEla":0.8738713532001,
+              "sozinha":1.1931156714921
+            },{
+              "peca":"Cast on Elemental Ailment + Frost Bomb",
+              "semEla":0.86909219640924,
+              "sozinha":1.179618229165
+            },{
+              "peca":"Xoph's Pyre",
+              "semEla":0.74026262037602,
+              "sozinha":1.3505984546288
+            }],
+          "disparada":"Frost Bomb",
+          "disparo":790.14623376623,
+          "ehp":7340.3990253783,
+          "energia":20.688311688312,
+          "gatilho":"Cast on Elemental Ailment",
+          "itens":["Scold's Bridle","Loreweave","Doedre's Tenure"],
+          "linhagem":"Xoph's Pyre",
+          "nos":[],
+          "passos":[{
+              "peca":"Cast on Elemental Ailment + Frost Bomb",
+              "tipo":"partida"
+            },{
+              "antes":34895,
+              "depois":46343,
+              "peca":"Xoph's Pyre",
+              "tipo":"linhagem"
+            },{
+              "antes":46343,
+              "depois":57584,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":57584,
+              "depois":67488,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":67488,
+              "depois":77229,
+              "peca":"Doedre's Tenure",
+              "tipo":"item"
+            }],
+          "porSegundo":0.19480519480519,
+          "porque":"Pareto: sustenta",
+          "rajada":77229.247998747,
+          "sustenta":1,
+          "total":77229.247998747
+        },{
+          "conferido":77054.770729469,
+          "dependencias":[{
+              "peca":"Threaded Light",
+              "semEla":0.68896920723034,
+              "sozinha":1.1592907923702
+            },{
+              "encadeada":true,
+              "peca":"Enfolding Dawn",
+              "semEla":0.82074580381837,
+              "sozinha":1
+            },{
+              "peca":"Atsak's Sight",
+              "semEla":0.86807629040412,
+              "sozinha":1.1184839700865
+            },{
+              "peca":"Cast on Elemental Ailment + Frost Bomb",
+              "semEla":0.87477166361449,
+              "sozinha":1.179618229165
+            },{
+              "peca":"Xoph's Pyre",
+              "semEla":0.70929387329389,
+              "sozinha":1.3505984546288
+            }],
+          "disparada":"Frost Bomb",
+          "disparo":616.00864215432,
+          "ehp":6972.0746893767,
+          "energia":20.21957534956,
+          "gatilho":"Cast on Elemental Ailment",
+          "itens":["Threaded Light","Enfolding Dawn","Atsak's Sight"],
+          "linhagem":"Xoph's Pyre",
+          "nos":[],
+          "passos":[{
+              "peca":"Cast on Elemental Ailment + Frost Bomb",
+              "tipo":"partida"
+            },{
+              "antes":34895,
+              "depois":46343,
+              "peca":"Xoph's Pyre",
+              "tipo":"linhagem"
+            },{
+              "antes":46343,
+              "depois":54966,
+              "peca":"Threaded Light",
+              "tipo":"item"
+            },{
+              "antes":54966,
+              "depois":66889,
+              "peca":"Enfolding Dawn",
+              "tipo":"item"
+            },{
+              "antes":66889,
+              "depois":77054,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            }],
+          "porSegundo":0.19592611772829,
+          "porque":"maior dano",
+          "rajada":77054.770729469,
+          "sustenta":1,
+          "total":77054.770729469
+        },{
+          "conferido":74992.673476232,
+          "dependencias":[{
+              "peca":"Threaded Light",
+              "semEla":0.67045015766194,
+              "sozinha":1.1592907923702
+            },{
+              "encadeada":true,
+              "peca":"Enfolding Dawn",
+              "semEla":0.81514287533702,
+              "sozinha":1
+            },{
+              "peca":"Ming's Heart",
+              "semEla":0.89194605862368,
+              "sozinha":1.0915685603113
+            },{
+              "peca":"Cast on Elemental Ailment + Frost Bomb",
+              "semEla":0.87337879201684,
+              "sozinha":1.179618229165
+            },{
+              "peca":"Xoph's Pyre",
+              "semEla":0.72631742589696,
+              "sozinha":1.3505984546288
+            }],
+          "disparada":"Frost Bomb",
+          "disparo":868.94455755783,
+          "ehp":6300.5033008207,
+          "energia":18.782140935987,
+          "gatilho":"Cast on Elemental Ailment",
+          "itens":["Threaded Light","Enfolding Dawn","Ming's Heart"],
+          "linhagem":"Xoph's Pyre",
+          "nos":[],
+          "passos":[{
+              "peca":"Cast on Elemental Ailment + Frost Bomb",
+              "tipo":"partida"
+            },{
+              "antes":34895,
+              "depois":46343,
+              "peca":"Xoph's Pyre",
+              "tipo":"linhagem"
+            },{
+              "antes":46343,
+              "depois":54966,
+              "peca":"Threaded Light",
+              "tipo":"item"
+            },{
+              "antes":54966,
+              "depois":66889,
+              "peca":"Enfolding Dawn",
+              "tipo":"item"
+            },{
+              "antes":66889,
+              "depois":74992,
+              "peca":"Ming's Heart",
+              "tipo":"item"
+            }],
+          "porSegundo":0.1819974896898,
+          "porque":"maior dano",
+          "rajada":74992.673476232,
+          "sustenta":1,
+          "total":74992.673476232
+        }],
+      "segundos":270,
+      "sozinha":{
+        "disparo":0,
+        "ehp":14821.360922679,
+        "energia":0,
+        "rajada":29582.129421278,
+        "sustenta":1,
+        "total":29582.129421278
+      },
+      "suportes":["Extraction","Concentrated Area","Elemental Penetration"],
+      "tipo":"Spell"
+    }]
+}

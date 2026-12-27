@@ -1,0 +1,301 @@
+{
+  "feitas":[{
+      "arma":"mace2",
+      "contas":6285,
+      "entrou":["fraca sozinha, cresce com uma peça"],
+      "etapas":[{
+          "frente":6,
+          "seguem":8,
+          "testadas":1009
+        },{
+          "frente":19,
+          "seguem":8,
+          "testadas":2595
+        },{
+          "frente":25,
+          "seguem":8,
+          "testadas":1635
+        },{
+          "frente":20,
+          "seguem":8,
+          "testadas":732
+        }],
+      "gema":"Seismic Cry",
+      "id":"Metadata/Items/Gems/SkillGemSeismicCry",
+      "melhores":[{
+          "conferido":5552.0441585556,
+          "dependencias":[{
+              "encadeada":true,
+              "peca":"Original Sin",
+              "semEla":0.62225386353167,
+              "sozinha":0.96780665479235
+            },{
+              "encadeada":true,
+              "peca":"Atsak's Sight",
+              "semEla":0.76506745436121,
+              "sozinha":1
+            },{
+              "peca":"Ming's Heart",
+              "semEla":0.75263698061414,
+              "sozinha":1.5150935233223
+            },{
+              "encadeada":true,
+              "peca":"Wildsurge Incantation",
+              "semEla":0.82038944858029,
+              "sozinha":0.826
+            },{
+              "peca":"Fire Spell on Hit + Firestorm",
+              "semEla":0.033120677552293,
+              "sozinha":8.8671079976178
+            }],
+          "disparada":"Firestorm",
+          "disparo":6498.9790486973,
+          "ehp":3720.6378546478,
+          "energia":10.55736,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Original Sin","Atsak's Sight","Ming's Heart"],
+          "nos":[{
+              "dist":29,
+              "id":49363,
+              "nome":"Wildsurge Incantation"
+            }],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Firestorm",
+              "tipo":"partida"
+            },{
+              "antes":1391,
+              "depois":2628,
+              "peca":"Original Sin",
+              "tipo":"item"
+            },{
+              "antes":2628,
+              "depois":3423,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":3423,
+              "depois":4554,
+              "peca":"Ming's Heart",
+              "tipo":"item"
+            },{
+              "antes":4554,
+              "depois":5552,
+              "peca":"Wildsurge Incantation",
+              "tipo":"ponto"
+            }],
+          "porSegundo":0.074684210526316,
+          "porque":"maior dano",
+          "rajada":6721.603097525,
+          "sustenta":1,
+          "total":5552.0441585556
+        },{
+          "conferido":5376.2410623077,
+          "dependencias":[{
+              "encadeada":true,
+              "peca":"Original Sin",
+              "semEla":0.68915035604036,
+              "sozinha":0.96780665479235
+            },{
+              "encadeada":true,
+              "peca":"Atsak's Sight",
+              "semEla":0.7692220993254,
+              "sozinha":1
+            },{
+              "peca":"Loreweave",
+              "semEla":0.8472161856105,
+              "sozinha":1.3829897964358
+            },{
+              "peca":"Ming's Heart",
+              "semEla":0.79884893705904,
+              "sozinha":1.5150935233223
+            },{
+              "peca":"Fire Spell on Hit + Firestorm",
+              "semEla":0.050219902709967,
+              "sozinha":8.8671079976178
+            }],
+          "disparada":"Firestorm",
+          "disparo":5106.2467592133,
+          "ehp":3224.3305228101,
+          "energia":13.6224,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Original Sin","Atsak's Sight","Loreweave","Ming's Heart"],
+          "nos":[],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Firestorm",
+              "tipo":"partida"
+            },{
+              "antes":1391,
+              "depois":2628,
+              "peca":"Original Sin",
+              "tipo":"item"
+            },{
+              "antes":2628,
+              "depois":3423,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":3423,
+              "depois":4294,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":4294,
+              "depois":5376,
+              "peca":"Ming's Heart",
+              "tipo":"item"
+            }],
+          "porSegundo":0.0946,
+          "porque":"maior dano",
+          "rajada":5376.2410623077,
+          "sustenta":1,
+          "total":5376.2410623077
+        },{
+          "conferido":5258.5959307507,
+          "dependencias":[{
+              "peca":"Ming's Heart",
+              "semEla":0.73397477061306,
+              "sozinha":1.5150935233223
+            },{
+              "encadeada":true,
+              "peca":"Atsak's Sight",
+              "semEla":0.77873738258237,
+              "sozinha":1
+            },{
+              "encadeada":true,
+              "peca":"Blackflame Covenant",
+              "semEla":0.65697782709585,
+              "sozinha":0.85
+            },{
+              "encadeada":true,
+              "peca":"Wildsurge Incantation",
+              "semEla":0.82698390813144,
+              "sozinha":0.826
+            },{
+              "peca":"Fire Spell on Hit + Firestorm",
+              "semEla":0.030555193602756,
+              "sozinha":8.8671079976178
+            }],
+          "disparada":"Firestorm",
+          "disparo":7541.2995769349,
+          "ehp":4821.2503211218,
+          "energia":12.65748,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Ming's Heart","Atsak's Sight"],
+          "nos":[{
+              "dist":25,
+              "id":42680,
+              "nome":"Blackflame Covenant"
+            },{
+              "dist":29,
+              "id":49363,
+              "nome":"Wildsurge Incantation"
+            }],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Firestorm",
+              "tipo":"partida"
+            },{
+              "antes":1391,
+              "depois":2462,
+              "peca":"Ming's Heart",
+              "tipo":"item"
+            },{
+              "antes":2462,
+              "depois":3383,
+              "peca":"Blackflame Covenant",
+              "tipo":"ponto"
+            },{
+              "antes":3383,
+              "depois":4348,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":4348,
+              "depois":5258,
+              "peca":"Wildsurge Incantation",
+              "tipo":"ponto"
+            }],
+          "porSegundo":0.0886875,
+          "porque":"Pareto: disparo",
+          "rajada":7778.9880632407,
+          "sustenta":1,
+          "total":5258.5959307507
+        },{
+          "conferido":5236.3677547903,
+          "dependencias":[{
+              "encadeada":true,
+              "peca":"Original Sin",
+              "semEla":0.55073557755522,
+              "sozinha":0.96780665479235
+            },{
+              "encadeada":true,
+              "peca":"Atsak's Sight",
+              "semEla":0.76489802363609,
+              "sozinha":1
+            },{
+              "peca":"Loreweave",
+              "semEla":0.79800998467095,
+              "sozinha":1.3829897964358
+            },{
+              "encadeada":true,
+              "peca":"Wildsurge Incantation",
+              "semEla":0.82018770627191,
+              "sozinha":0.826
+            },{
+              "peca":"Fire Spell on Hit + Firestorm",
+              "semEla":0.032425136141785,
+              "sozinha":8.8671079976178
+            }],
+          "disparada":"Firestorm",
+          "disparo":6133.8714497007,
+          "ehp":5800.4321523772,
+          "energia":11.11077,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Original Sin","Atsak's Sight","Loreweave"],
+          "nos":[{
+              "dist":29,
+              "id":49363,
+              "nome":"Wildsurge Incantation"
+            }],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Firestorm",
+              "tipo":"partida"
+            },{
+              "antes":1391,
+              "depois":2628,
+              "peca":"Original Sin",
+              "tipo":"item"
+            },{
+              "antes":2628,
+              "depois":3423,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":3423,
+              "depois":4294,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":4294,
+              "depois":5236,
+              "peca":"Wildsurge Incantation",
+              "tipo":"ponto"
+            }],
+          "porSegundo":0.078833333333333,
+          "porque":"Pareto: sustenta",
+          "rajada":6339.4282745645,
+          "sustenta":1,
+          "total":5236.3677547903
+        }],
+      "segundos":248,
+      "sozinha":{
+        "disparo":0,
+        "ehp":11286.080026772,
+        "energia":0,
+        "rajada":156.88040549776,
+        "sustenta":1,
+        "total":156.88040549776
+      },
+      "suportes":["Chaos Attunement","Concentrated Area","Cooldown Recovery II"],
+      "tipo":"Warcry"
+    }]
+}

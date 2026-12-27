@@ -1,0 +1,293 @@
+{
+  "feitas":[{
+      "arma":"staff",
+      "contas":5654,
+      "entrou":["forte em rajada, falta mana"],
+      "etapas":[{
+          "frente":19,
+          "seguem":8,
+          "testadas":611
+        },{
+          "frente":30,
+          "seguem":8,
+          "testadas":2369
+        },{
+          "frente":29,
+          "seguem":8,
+          "testadas":1361
+        },{
+          "frente":19,
+          "seguem":8,
+          "testadas":635
+        }],
+      "gema":"Tornado",
+      "id":"Metadata/Items/Gems/SkillGemTornado",
+      "melhores":[{
+          "conferido":35573.528281613,
+          "dependencias":[{
+              "peca":"Doedre's Tenure",
+              "semEla":0.8171181589866,
+              "sozinha":1.5651525579261
+            },{
+              "peca":"Scold's Bridle",
+              "semEla":0.80978188470224,
+              "sozinha":1.6098462004196
+            },{
+              "peca":"Wildsurge Incantation",
+              "semEla":0.67734281812059,
+              "sozinha":2.0111469714947
+            },{
+              "peca":"Spellslinger + Comet",
+              "semEla":0.92256178129109,
+              "sozinha":1.0786354826874
+            },{
+              "peca":"Dialla's Desire",
+              "semEla":0.87134877532875,
+              "sozinha":1.1803763297158
+            }],
+          "disparada":"Comet",
+          "disparo":3335.0492292,
+          "ehp":5128.6923965034,
+          "energia":26.144,
+          "gatilho":"Spellslinger",
+          "itens":["Doedre's Tenure","Scold's Bridle"],
+          "linhagem":"Dialla's Desire",
+          "nos":[{
+              "dist":29,
+              "id":49363,
+              "nome":"Wildsurge Incantation"
+            }],
+          "passos":[{
+              "peca":"Spellslinger + Comet",
+              "tipo":"partida"
+            },{
+              "antes":9088,
+              "depois":19093,
+              "peca":"Wildsurge Incantation",
+              "tipo":"ponto"
+            },{
+              "antes":19093,
+              "depois":25145,
+              "peca":"Doedre's Tenure",
+              "tipo":"item"
+            },{
+              "antes":25145,
+              "depois":30996,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":30996,
+              "depois":35573,
+              "peca":"Dialla's Desire",
+              "tipo":"linhagem"
+            }],
+          "porSegundo":0.10893333333333,
+          "porque":"maior dano",
+          "rajada":43067.225522533,
+          "sustenta":1,
+          "total":35573.528281613
+        },{
+          "conferido":33751.700965625,
+          "dependencias":[{
+              "peca":"Doedre's Tenure",
+              "semEla":0.78745000397771,
+              "sozinha":1.5651525579261
+            },{
+              "peca":"Scold's Bridle",
+              "semEla":0.74423348513633,
+              "sozinha":1.6098462004196
+            },{
+              "encadeada":true,
+              "peca":"Original Sin",
+              "semEla":0.91838187159442,
+              "sozinha":0.78641890341822
+            },{
+              "peca":"Wildsurge Incantation",
+              "semEla":0.54701477510023,
+              "sozinha":2.0111469714947
+            },{
+              "peca":"Spellslinger + Comet",
+              "semEla":0.83676374318884,
+              "sozinha":1.0786354826874
+            }],
+          "disparada":"Comet",
+          "disparo":6670.0984584,
+          "ehp":4059.3850186106,
+          "energia":26.144,
+          "gatilho":"Spellslinger",
+          "itens":["Doedre's Tenure","Scold's Bridle","Original Sin"],
+          "nos":[{
+              "dist":29,
+              "id":49363,
+              "nome":"Wildsurge Incantation"
+            }],
+          "passos":[{
+              "peca":"Spellslinger + Comet",
+              "tipo":"partida"
+            },{
+              "antes":9088,
+              "depois":19093,
+              "peca":"Wildsurge Incantation",
+              "tipo":"ponto"
+            },{
+              "antes":19093,
+              "depois":25145,
+              "peca":"Doedre's Tenure",
+              "tipo":"item"
+            },{
+              "antes":25145,
+              "depois":30996,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":30996,
+              "depois":33751,
+              "peca":"Original Sin",
+              "tipo":"item"
+            }],
+          "porSegundo":0.10893333333333,
+          "porque":"maior dano",
+          "rajada":40861.623445067,
+          "sustenta":1,
+          "total":33751.700965625
+        },{
+          "conferido":33200.724415146,
+          "dependencias":[{
+              "peca":"Doedre's Tenure",
+              "semEla":0.78456014797126,
+              "sozinha":1.5651525579261
+            },{
+              "peca":"Scold's Bridle",
+              "semEla":0.74264374485356,
+              "sozinha":1.6098462004196
+            },{
+              "encadeada":true,
+              "peca":"Ming's Heart",
+              "semEla":0.9336227099962,
+              "sozinha":0.78641890341822
+            },{
+              "peca":"Wildsurge Incantation",
+              "semEla":0.54351498834775,
+              "sozinha":2.0111469714947
+            },{
+              "peca":"Spellslinger + Comet",
+              "semEla":0.8506501028665,
+              "sozinha":1.0786354826874
+            }],
+          "disparada":"Comet",
+          "disparo":6003.0566297333,
+          "ehp":3006.4443745762,
+          "energia":26.144,
+          "gatilho":"Spellslinger",
+          "itens":["Doedre's Tenure","Scold's Bridle","Ming's Heart"],
+          "nos":[{
+              "dist":29,
+              "id":49363,
+              "nome":"Wildsurge Incantation"
+            }],
+          "passos":[{
+              "peca":"Spellslinger + Comet",
+              "tipo":"partida"
+            },{
+              "antes":9088,
+              "depois":19093,
+              "peca":"Wildsurge Incantation",
+              "tipo":"ponto"
+            },{
+              "antes":19093,
+              "depois":25145,
+              "peca":"Doedre's Tenure",
+              "tipo":"item"
+            },{
+              "antes":25145,
+              "depois":30996,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":30996,
+              "depois":33200,
+              "peca":"Ming's Heart",
+              "tipo":"item"
+            }],
+          "porSegundo":0.10893333333333,
+          "porque":"maior dano",
+          "rajada":40194.5816164,
+          "sustenta":1,
+          "total":33200.724415146
+        },{
+          "conferido":32550.378965434,
+          "dependencias":[{
+              "peca":"Doedre's Tenure",
+              "semEla":0.8319909049012,
+              "sozinha":1.5651525579261
+            },{
+              "peca":"Scold's Bridle",
+              "semEla":0.81956820967922,
+              "sozinha":1.6098462004196
+            },{
+              "peca":"Loreweave",
+              "semEla":0.95584992275384,
+              "sozinha":1.0165671521487
+            },{
+              "peca":"Wildsurge Incantation",
+              "semEla":0.69446049762965,
+              "sozinha":2.0111469714947
+            },{
+              "peca":"Spellslinger + Comet",
+              "semEla":0.87090194616068,
+              "sozinha":1.0786354826874
+            }],
+          "disparada":"Comet",
+          "disparo":5068.3769315667,
+          "ehp":4607.7511461486,
+          "energia":26.488,
+          "gatilho":"Spellslinger",
+          "itens":["Doedre's Tenure","Scold's Bridle","Loreweave"],
+          "nos":[{
+              "dist":29,
+              "id":49363,
+              "nome":"Wildsurge Incantation"
+            }],
+          "passos":[{
+              "peca":"Spellslinger + Comet",
+              "tipo":"partida"
+            },{
+              "antes":9088,
+              "depois":19093,
+              "peca":"Wildsurge Incantation",
+              "tipo":"ponto"
+            },{
+              "antes":19093,
+              "depois":25145,
+              "peca":"Doedre's Tenure",
+              "tipo":"item"
+            },{
+              "antes":25145,
+              "depois":30996,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":30996,
+              "depois":32428,
+              "peca":"Loreweave",
+              "tipo":"item"
+            }],
+          "porSegundo":0.11036666666667,
+          "porque":"Pareto: sustenta",
+          "rajada":39259.901918233,
+          "sustenta":1,
+          "total":32428.678984461
+        }],
+      "segundos":175,
+      "sozinha":{
+        "disparo":0,
+        "ehp":9748.1900752884,
+        "energia":0,
+        "rajada":13692.969576,
+        "sustenta":0.61533032185206,
+        "total":8425.6993763106
+      },
+      "suportes":["Considered Casting","Derange","Pure Brutality"],
+      "tipo":"Spell"
+    }]
+}

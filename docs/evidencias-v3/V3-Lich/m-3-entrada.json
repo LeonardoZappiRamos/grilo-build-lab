@@ -1,0 +1,449 @@
+{
+  "ascensaoNos":[33141,36696,33570,28431,58751,39241,51142,26085],
+  "atributos":{
+    "Dex":0,
+    "Int":19,
+    "Str":10
+  },
+  "comuns":{
+    "dps":160852.50825,
+    "habilidade":160852.50825,
+    "porAcerto":0,
+    "velocidade":0,
+    "vidaDoMonstro":32956
+  },
+  "efeitos":[{
+      "espirito":0,
+      "gema":"Enfeeble",
+      "nivelGema":20
+    },{
+      "espirito":30,
+      "gema":"Ravenous Swarm",
+      "nivelGema":20
+    }],
+  "fases":[{
+      "critico":0,
+      "disparo":0,
+      "dps":120137.89319777,
+      "ehp":14407.138342642,
+      "escudo":6375,
+      "espirito":350,
+      "espiritoLivre":332,
+      "falta":0,
+      "fase":"árvore",
+      "gelo":0,
+      "habilidade":120137.89319777,
+      "mana":480,
+      "manaCusto":0,
+      "manaPorSegundo":0,
+      "manaRecupera":41.7,
+      "nota":18.648395303407,
+      "rajada":120137.89319777,
+      "res":[28,75,63,48],
+      "segundos":104,
+      "sustenta":1,
+      "velocidade":0,
+      "vida":1756
+    },{
+      "critico":0,
+      "disparo":0,
+      "dps":160852.50825,
+      "ehp":17095.06672951,
+      "escudo":6375,
+      "espirito":350,
+      "espiritoLivre":305,
+      "falta":0,
+      "fase":"com efeitos e maldições",
+      "gelo":0,
+      "habilidade":160852.50825,
+      "mana":480,
+      "manaCusto":0,
+      "manaPorSegundo":0,
+      "manaRecupera":41.1,
+      "nota":19.282364369511,
+      "rajada":160852.50825,
+      "res":[28,75,63,48],
+      "segundos":119,
+      "sustenta":1,
+      "velocidade":0,
+      "vida":1745
+    }],
+  "final":{
+    "critico":0,
+    "disparo":0,
+    "dps":160852.50825,
+    "ehp":17095.06672951,
+    "escudo":6375,
+    "espirito":350,
+    "espiritoLivre":305,
+    "falta":0,
+    "fase":"com efeitos e maldições",
+    "gelo":0,
+    "habilidade":160852.50825,
+    "mana":480,
+    "manaCusto":0,
+    "manaPorSegundo":0,
+    "manaRecupera":41.1,
+    "nota":19.282364369511,
+    "rajada":160852.50825,
+    "res":[28,75,63,48],
+    "segundos":119,
+    "sustenta":1,
+    "velocidade":0,
+    "vida":1745
+  },
+  "invest":"entrada",
+  "isolado":{
+    "semItem":[{
+        "dps":132466.7715,
+        "ehp":27448.372562373,
+        "item":"Bones of Ullr",
+        "slot":"Boots"
+      },{
+        "dps":141928.68375,
+        "ehp":25712.428126911,
+        "item":"Enfolding Dawn",
+        "slot":"Body Armour"
+      },{
+        "dps":144767.69475,
+        "ehp":26363.734275317,
+        "item":"Evergrasping Ring",
+        "slot":"Ring 1"
+      }]
+  },
+  "joiasPostas":[],
+  "nosQueNaoCouberam":[],
+  "ordem":[{
+      "alvo":4739,
+      "caminho":[4739],
+      "ganho":0.058622528122953,
+      "nome":"Spell and Minion Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":34553,
+      "caminho":[22419,18407,47555,39886,56935,34058,36286,14033,34553],
+      "ganho":0.028124079821152,
+      "nome":"Emboldening Lead",
+      "tipo":"Notable"
+    },{
+      "alvo":3215,
+      "caminho":[57710,39037,11672,48030,62436,3215],
+      "ganho":0.065281917286438,
+      "nome":"Melding",
+      "tipo":"Notable"
+    },{
+      "alvo":6715,
+      "caminho":[41372,6715],
+      "ganho":0.04919267282431,
+      "nome":"Energy Shield and Mana Regeneration",
+      "tipo":"Normal"
+    },{
+      "alvo":47591,
+      "caminho":[59376,46358,30979,44733,13500,41044,47591],
+      "ganho":0.014428292373471,
+      "nome":"Mana Recoup",
+      "tipo":"Normal"
+    },{
+      "alvo":27491,
+      "caminho":[29432,4061,27491],
+      "ganho":0.12159284935202,
+      "nome":"Heavy Buffer",
+      "tipo":"Notable"
+    },{
+      "alvo":116,
+      "caminho":[116],
+      "ganho":0.071011527158912,
+      "nome":"Insightfulness",
+      "tipo":"Notable"
+    },{
+      "alvo":51184,
+      "caminho":[51184],
+      "ganho":0.069943021178858,
+      "nome":"Raw Destruction",
+      "tipo":"Notable"
+    },{
+      "alvo":3823,
+      "caminho":[60230,10192,3823],
+      "ganho":0.061513243539048,
+      "nome":"Power of the Dead",
+      "tipo":"Notable"
+    },{
+      "alvo":36994,
+      "caminho":[36994],
+      "ganho":0.057822597820405,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":1823,
+      "caminho":[7424,1823],
+      "ganho":0.078242043985967,
+      "nome":"Illuminated Crown",
+      "tipo":"Notable"
+    },{
+      "alvo":45918,
+      "caminho":[1433,31238,45918],
+      "ganho":0.03654446685547,
+      "nome":"Mind Over Matter",
+      "tipo":"Keystone"
+    },{
+      "alvo":8983,
+      "caminho":[48552,44495,50104,37594,8983],
+      "ganho":0.018100878160121,
+      "nome":"Minion Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":54964,
+      "caminho":[23382,59093,4140,4725,49593,34493,54964],
+      "ganho":0.014844597718913,
+      "nome":"Sentinels",
+      "tipo":"Normal"
+    },{
+      "alvo":22697,
+      "caminho":[33722,47931,32474,29611,41768,53123,5862,22697],
+      "ganho":0.011483997655594,
+      "nome":"Lightning Resistance",
+      "tipo":"Normal"
+    },{
+      "alvo":44299,
+      "caminho":[47168,6006,38105,44299],
+      "ganho":0.046570760681852,
+      "nome":"Enhanced Barrier",
+      "tipo":"Notable"
+    },{
+      "alvo":9642,
+      "caminho":[517,9642],
+      "ganho":0.045463125407847,
+      "nome":"Dampening Shield",
+      "tipo":"Notable"
+    },{
+      "alvo":2254,
+      "caminho":[14666,2254],
+      "ganho":0.046441694156416,
+      "nome":"Pure Energy",
+      "tipo":"Notable"
+    },{
+      "alvo":15408,
+      "caminho":[15408],
+      "ganho":0.044872607454593,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":34006,
+      "caminho":[34006],
+      "ganho":0.043887885130712,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":49455,
+      "caminho":[49455],
+      "ganho":0.042945455514225,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":13537,
+      "caminho":[13537],
+      "ganho":0.042380865115192,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":48565,
+      "caminho":[65328,48565],
+      "ganho":0.040469128054678,
+      "nome":"Bringer of Order",
+      "tipo":"Notable"
+    },{
+      "alvo":34818,
+      "caminho":[54982,34818],
+      "ganho":0.034700282043422,
+      "nome":"Fire Resistance",
+      "tipo":"Normal"
+    },{
+      "alvo":1928,
+      "caminho":[95,8737,56284,1928],
+      "ganho":0.033137194564404,
+      "nome":"Minion Attack and Cast Speed",
+      "tipo":"Normal"
+    },{
+      "alvo":55888,
+      "caminho":[55888],
+      "ganho":0.032870604964124,
+      "nome":"Armour and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":21164,
+      "caminho":[30554,18245,21164],
+      "ganho":0.032733167440114,
+      "nome":"Fleshcrafting",
+      "tipo":"Notable"
+    },{
+      "alvo":49256,
+      "caminho":[49256],
+      "ganho":0.033606537001411,
+      "nome":"Armour and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":14342,
+      "caminho":[14342],
+      "ganho":0.033051156688817,
+      "nome":"Armour and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":14439,
+      "caminho":[14439],
+      "ganho":0.026793620017258,
+      "nome":"Armour and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":50423,
+      "caminho":[50423],
+      "ganho":0.01717378595693,
+      "nome":"Strength",
+      "tipo":"Normal"
+    },{
+      "alvo":1878,
+      "caminho":[10452,1878],
+      "ganho":0.027450320223574,
+      "nome":"Energy Shield and Armour applies to Elemental Damage Hits",
+      "tipo":"Normal"
+    },{
+      "alvo":33240,
+      "caminho":[22331,40200,61842,33240],
+      "ganho":0.042847624266615,
+      "nome":"Lord of Horrors",
+      "tipo":"Notable"
+    },{
+      "alvo":33612,
+      "caminho":[33612],
+      "ganho":0.028720313538248,
+      "nome":"Minion Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":1546,
+      "caminho":[38856,21081,25745,31890,38827,1546],
+      "ganho":0.024755991069734,
+      "nome":"Spiral into Depression",
+      "tipo":"Notable"
+    },{
+      "alvo":14328,
+      "caminho":[14328],
+      "ganho":0.029323419378567,
+      "nome":"Energy Shield and Armour applies to Elemental Damage Hits",
+      "tipo":"Normal"
+    },{
+      "alvo":58016,
+      "caminho":[43893,55101,58016],
+      "ganho":0.023965444863692,
+      "nome":"All Natural",
+      "tipo":"Notable"
+    },{
+      "alvo":9065,
+      "caminho":[9065],
+      "ganho":0.023580655386976,
+      "nome":"Minion Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":18845,
+      "caminho":[18845],
+      "ganho":0.022879830613494,
+      "nome":"Spell and Minion Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":22821,
+      "caminho":[22821],
+      "ganho":0.022379633779025,
+      "nome":"Minion Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":41130,
+      "caminho":[41130],
+      "ganho":0.021820714213657,
+      "nome":"Spell and Minion Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":35408,
+      "caminho":[35408],
+      "ganho":0.019761819057944,
+      "nome":"Focus Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":4931,
+      "caminho":[42825,21404,4931],
+      "ganho":0.019494065577282,
+      "nome":"Dependable Ward",
+      "tipo":"Notable"
+    },{
+      "alvo":24767,
+      "caminho":[24767],
+      "ganho":0.019036574076448,
+      "nome":"Focus Energy Shield",
+      "tipo":"Normal"
+    }],
+  "ordemAsc":[{
+      "alvo":39241,
+      "caminho":[39241],
+      "ganho":0.13294896914794,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":58751,
+      "caminho":[58751],
+      "ganho":0.12465943562335,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":26085,
+      "caminho":[51142,26085],
+      "ganho":0.10234583803151,
+      "nome":"Necromantic Conduit",
+      "tipo":"Notable"
+    },{
+      "alvo":28431,
+      "caminho":[33141,33570,36696,28431],
+      "ganho":0.041841138513636,
+      "nome":"Eternal Life",
+      "tipo":"Notable"
+    }],
+  "principal":[11672,22331,6715,14033,6006,49593,8737,56935,40200,1823,1546,13537,4739,27491,29432,33722,4931,21404,38827,23382,39886,34553,1928,34493,36994,517,49256,4725,55101,37594,55888,54982,51184,59093,3823,60230,33612,25745,95,21081,14328,44299,18845,41044,1433,8983,13500,56284,39037,41130,2254,4140,34006,1878,50104,10452,47168,15408,47591,4061,53123,43893,30979,54964,41372,33240,36286,22821,29611,9642,61842,58016,44733,21164,14342,42825,31238,46358,24767,32474,14439,22419,38105,9065,41768,34818,18245,22697,48565,7424,57710,59376,116,35408,14666,45918,18407,65328,10192,49455,3215,31890,47555,34058,38856,47931,50423,44495,62436,30554,48030,5862,48552],
+  "segundos":121,
+  "spec":{
+    "arma":"sceptre",
+    "encadeada":[],
+    "entrou":"melhor lacaio",
+    "estimado":71200.190174343,
+    "familia":"lacaio",
+    "gema":"Skeletal Sniper",
+    "id":"Metadata/Items/Gems/SkillGemSkeletalSniper",
+    "itens":["Bones of Ullr","Enfolding Dawn","Evergrasping Ring"],
+    "linhagem":"Dialla's Desire",
+    "naBusca":71200.190174343,
+    "nome":"Skeletal Sniper (sceptre)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "antes":27584,
+        "depois":35802,
+        "peca":"Dialla's Desire",
+        "tipo":"linhagem"
+      },{
+        "antes":35802,
+        "depois":47736,
+        "peca":"Bones of Ullr",
+        "tipo":"item"
+      },{
+        "antes":47736,
+        "depois":61291,
+        "peca":"Enfolding Dawn",
+        "tipo":"item"
+      },{
+        "antes":61291,
+        "depois":71200,
+        "peca":"Evergrasping Ring",
+        "tipo":"item"
+      }],
+    "suportes":["Feeding Frenzy II","Brutality II","Heft"],
+    "sustenta":1,
+    "tipo":"Minion"
+  },
+  "suportes":["Dialla's Desire","Feeding Frenzy II","Brutality II","Heavy Projectiles II","Rapid Attacks II"],
+  "suportesDisparo":[]
+}

@@ -1,0 +1,121 @@
+{
+  "armadura":9213,
+  "asc":"Master at Arms",
+  "bloqueio":17,
+  "canaliza":2.5437430786268,
+  "classe":"Duelist",
+  "cobertura":{
+    "com":47546.361157868,
+    "dura":12,
+    "fica":1,
+    "parte":1,
+    "porSegundo":0.1382101376209,
+    "sem":41131.198061019,
+    "vale":0.16082095940386,
+    "volta":47546.361157868
+  },
+  "comum":{
+    "dps":70931.054233174,
+    "encadeia":0,
+    "perfura":100,
+    "porAcerto":146326.9592486,
+    "projeteis":1,
+    "velocidade":0.39312146277754,
+    "vida":32956
+  },
+  "conferido":47688.489569112,
+  "custo":0,
+  "custoVida":0,
+  "dps":47745.956794622,
+  "dpsEfeitoFixo":47745.956794622,
+  "ehp":16533.03123253,
+  "escudo":241,
+  "estados":[],
+  "evasao":6044,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":80,
+    "custoMana":130,
+    "dano":1444.14614,
+    "disparada":"Frost Bomb",
+    "fontes":[{
+        "energia":35.988930839352,
+        "nome":"Shock",
+        "porUso":0.13735012089253
+      },{
+        "energia":30.793413289465,
+        "nome":"Ignite",
+        "porUso":0.91736312201515
+      }],
+    "guardaSobra":false,
+    "maximo":80,
+    "meioCusto":0,
+    "nome":"Cast on Elemental Ailment",
+    "recarga":6.006,
+    "reembolso":0,
+    "taxa":0.1382101376209,
+    "taxaPob":0.1382101376209
+  },
+  "habilidade":47546.361157868,
+  "invest":"entrada",
+  "mana":790,
+  "manaPorSegundo":31.6,
+  "manaPorUso":0,
+  "movimento":1.267,
+  "rajada":47745.956794622,
+  "recargaEscudo":30.1,
+  "regenVida":0,
+  "res":[-2,38,78,61],
+  "spec":{
+    "arma":"crossbow",
+    "disparada":"Frost Bomb",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":332256.53647685,
+    "familia":"ataque",
+    "gatilho":"Cast on Elemental Ailment",
+    "gema":"Plasma Blast",
+    "id":"Metadata/Items/Gems/SkillGemPlasmaBlast",
+    "itens":["Atsak's Sight","Ming's Heart","Loreweave"],
+    "linhagem":"Xoph's Pyre",
+    "naBusca":330506.38033496,
+    "nome":"Plasma Blast + Cast on Elemental Ailment + Frost Bomb (crossbow)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Elemental Ailment + Frost Bomb",
+        "tipo":"partida"
+      },{
+        "antes":177081,
+        "depois":210776,
+        "peca":"Xoph's Pyre",
+        "tipo":"linhagem"
+      },{
+        "antes":214085,
+        "depois":238900,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":242505,
+        "depois":279237,
+        "peca":"Ming's Heart",
+        "tipo":"item"
+      },{
+        "antes":282981,
+        "depois":330506,
+        "peca":"Loreweave",
+        "tipo":"item"
+      }],
+    "suportes":["Elemental Penetration","Chaos Attunement","Deliberation"],
+    "sustenta":1,
+    "tipo":"Attack"
+  },
+  "sustenta":1,
+  "velocidade":0.39312146277754,
+  "vida":1629
+}

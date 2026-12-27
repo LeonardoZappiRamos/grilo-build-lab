@@ -1,0 +1,689 @@
+{
+  "cortes":[],
+  "triadas":[{
+      "arma":"sceptre",
+      "contas":322,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Comet",
+          "disparo":43.11426122449,
+          "energia":5.4767142857143,
+          "porSegundo":0.019897959183673,
+          "total":22999.654435188
+        }
+      },
+      "gema":"Skeletal Sniper",
+      "id":"Metadata/Items/Gems/SkillGemSkeletalSniper",
+      "melhor":30608.720231951,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Cast on Block + Comet",
+          "total":22999.654435188
+        },
+        "item":{
+          "peca":"Enfolding Dawn",
+          "total":30608.720231951
+        },
+        "linhagem":{
+          "peca":"Uul-Netol's Embrace",
+          "total":30390.335213963
+        },
+        "ponto":{
+          "peca":"Trarthan Ingenuity",
+          "total":21303.669281438
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":16753.872355833,
+        "energia":0,
+        "rajada":22956.540173963,
+        "sustenta":1,
+        "total":22956.540173963
+      },
+      "suportes":["Feeding Frenzy II","Brutality II","Heft"],
+      "tags":"Persistent, Physical, Fire, Chaos, Undead",
+      "tipo":"Minion"
+    },{
+      "arma":"mace2",
+      "contas":330,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Ember Fusillade",
+          "disparo":40.663690878223,
+          "energia":5.7294857142857,
+          "porSegundo":0.072857142857143,
+          "total":43574.206123148
+        },
+        "Cast on Critical":{
+          "disparada":"Ember Fusillade",
+          "disparo":51.73323881915,
+          "energia":7.3224306846626,
+          "porSegundo":0.11659921472393,
+          "total":42143.940868178
+        },
+        "Fire Spell on Hit":{
+          "disparada":"Firestorm",
+          "disparo":1246.7504813132,
+          "energia":52.539887116564,
+          "porSegundo":0.35120245398773,
+          "total":44777.939108338
+        },
+        "Thundergod's Wrath":{
+          "disparada":"Arc",
+          "disparo":363.449105712,
+          "energia":39.78589104,
+          "porSegundo":0.3565044,
+          "total":43896.361588289
+        }
+      },
+      "gema":"Earthshatter",
+      "id":"Metadata/Items/Gems/SkillGemEarthshatter",
+      "melhor":61436.288773893,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Fire Spell on Hit + Firestorm",
+          "total":44777.939108338
+        },
+        "item":{
+          "peca":"Atsak's Sight",
+          "total":61436.288773893
+        },
+        "linhagem":{
+          "peca":"Uul-Netol's Embrace",
+          "total":53611.161151999
+        },
+        "ponto":{
+          "peca":"Blood Rush",
+          "total":41470.901034178
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":13757.45143567,
+        "energia":0,
+        "rajada":43618.748367589,
+        "sustenta":0.99804839480647,
+        "total":43533.62179174
+      },
+      "suportes":["Brutality II","Concentrated Area","Heavy Swing"],
+      "tags":"Melee, Slam, AoE, Duration",
+      "tipo":"Attack"
+    },{
+      "arma":"wand",
+      "contas":340,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Frost Bomb",
+          "disparo":168.29462553153,
+          "energia":5.0133,
+          "porSegundo":0.0425,
+          "total":32135.659966554
+        },
+        "Cast on Critical":{
+          "disparada":"Frost Bomb",
+          "disparo":228.32708924624,
+          "energia":6.1774292714528,
+          "porSegundo":0.072098847706032,
+          "total":31134.899661006
+        },
+        "Cast on Elemental Ailment":{
+          "disparada":"Frost Bomb",
+          "disparo":449.04205049888,
+          "energia":9.452863818336,
+          "porSegundo":0.11339807843493,
+          "total":30756.415094795
+        },
+        "Elemental Invocation":{
+          "disparada":"Frost Bomb",
+          "disparo":457.12480740786,
+          "energia":9.2351395077409,
+          "porSegundo":0.11543924384676,
+          "total":30735.560204665
+        },
+        "Spellslinger":{
+          "disparada":"Frost Bomb",
+          "disparo":2464.034411149,
+          "energia":49.88,
+          "porSegundo":0.6235,
+          "total":26504.88818363
+        }
+      },
+      "gema":"Ember Fusillade",
+      "id":"Metadata/Items/Gems/SkillGemEmberFusillade",
+      "melhor":34271.820752581,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Cast on Block + Frost Bomb",
+          "total":32135.659966554
+        },
+        "item":{
+          "peca":"Scold's Bridle",
+          "total":34271.820752581
+        },
+        "linhagem":{
+          "peca":"Dialla's Desire",
+          "total":31347.756247769
+        },
+        "ponto":{
+          "peca":"Price of Freedom",
+          "total":26457.874056453
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":14125.110232869,
+        "energia":0,
+        "rajada":29463.11142144,
+        "sustenta":0.93682124455014,
+        "total":27601.668710153
+      },
+      "suportes":["Extraction","Elemental Penetration","Concentrated Area"],
+      "tags":"Projectile, AoE, Fire, Duration, Repeatable",
+      "tipo":"Spell"
+    },{
+      "arma":"sceptre",
+      "contas":338,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Frost Bomb",
+          "disparo":103.53134540125,
+          "energia":5.0133,
+          "porSegundo":0.0425,
+          "total":20728.797635261
+        },
+        "Cast on Critical":{
+          "disparada":"Frost Bomb",
+          "disparo":68.340004032964,
+          "energia":2.8251234375,
+          "porSegundo":0.035072916666667,
+          "total":20480.293490924
+        },
+        "Cast on Elemental Ailment":{
+          "disparada":"Frost Bomb",
+          "disparo":3.0720738202431,
+          "energia":0.43381759483454,
+          "porSegundo":0.0012610976594027,
+          "total":20628.33836368
+        },
+        "Elemental Invocation":{
+          "disparada":"Frost Bomb",
+          "disparo":12.902710045021,
+          "energia":0.42372881355932,
+          "porSegundo":0.0052966101694915,
+          "total":20638.168999905
+        },
+        "Spellslinger":{
+          "disparada":"Comet",
+          "disparo":1133.5287073542,
+          "energia":43,
+          "porSegundo":0.17916666666667,
+          "total":15221.153388798
+        }
+      },
+      "gema":"Comet",
+      "id":"Metadata/Items/Gems/SkillGemComet",
+      "melhor":21741.889015191,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Cast on Block + Frost Bomb",
+          "total":20728.797635261
+        },
+        "item":{
+          "peca":"Plaguefinger",
+          "total":21741.889015191
+        },
+        "linhagem":{
+          "peca":"Dialla's Desire",
+          "total":20718.178333721
+        },
+        "ponto":{
+          "peca":"Blood Rush",
+          "total":17090.004830558
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":14142.418112692,
+        "energia":0,
+        "rajada":18039.000572686,
+        "sustenta":1,
+        "total":18039.000572686
+      },
+      "suportes":["Extraction","Elemental Penetration","Concentrated Area"],
+      "tags":"AoE, Cold, Repeatable",
+      "tipo":"Spell"
+    },{
+      "arma":"wand",
+      "contas":337,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Frost Bomb",
+          "disparo":83.599781917103,
+          "energia":4.8700628571429,
+          "porSegundo":0.041285714285714,
+          "total":14392.075450637
+        },
+        "Cast on Critical":{
+          "disparada":"Ember Fusillade",
+          "disparo":0.88354178326298,
+          "energia":0,
+          "porSegundo":0,
+          "total":12385.368190799
+        },
+        "Cast on Elemental Ailment":{
+          "disparada":"Frost Bomb",
+          "disparo":8.3302438776908,
+          "energia":0.7126612912269,
+          "porSegundo":0.0041138871511135,
+          "total":14316.805912598
+        },
+        "Elemental Invocation":{
+          "disparada":"Frost Bomb",
+          "disparo":17.61398782535,
+          "energia":0.69589279025685,
+          "porSegundo":0.0086986598782107,
+          "total":14326.089656545
+        },
+        "Spellslinger":{
+          "disparada":"Frost Bomb",
+          "disparo":1349.21947745,
+          "energia":53.32,
+          "porSegundo":0.6665,
+          "total":12199.695837295
+        }
+      },
+      "gema":"Shard of Winter",
+      "id":"Metadata/Items/Gems/SkillGemShardOfWinter",
+      "melhor":14392.075450637,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Cast on Block + Frost Bomb",
+          "total":14392.075450637
+        },
+        "item":{
+          "peca":"Loreweave",
+          "total":14011.031353525
+        },
+        "linhagem":{
+          "peca":"Dialla's Desire",
+          "total":14077.763710799
+        },
+        "ponto":{
+          "peca":"Blood Rush",
+          "total":11629.17279852
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":14253.121977425,
+        "energia":0,
+        "rajada":12384.484649015,
+        "sustenta":1,
+        "total":12384.484649015
+      },
+      "suportes":["Extraction","Elemental Penetration","Controlled Destruction"],
+      "tags":"Trigger, Projectile, AoE, Cold, Duration, Repeatable, Fragment",
+      "tipo":"Spell"
+    },{
+      "arma":"staff",
+      "contas":330,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Essence Drain",
+          "disparo":172.52351961,
+          "energia":5.7294857142857,
+          "porSegundo":0.048571428571429,
+          "total":8638.3407472797
+        },
+        "Cast on Critical":{
+          "disparada":"Ember Fusillade",
+          "disparo":96.940390872039,
+          "energia":2.4681375,
+          "porSegundo":0.055178571428571,
+          "total":8562.7576185418
+        },
+        "Spellslinger":{
+          "disparada":"Essence Drain",
+          "disparo":1909.1757133313,
+          "energia":43,
+          "porSegundo":0.5375,
+          "total":9317.7829521943
+        }
+      },
+      "gema":"Thrashing Vines",
+      "id":"Metadata/Items/Gems/SkillGemThrashingVines",
+      "melhor":13803.430546355,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Spellslinger + Essence Drain",
+          "total":9317.7829521943
+        },
+        "item":{
+          "peca":"Atsak's Sight",
+          "total":13803.430546355
+        },
+        "linhagem":{
+          "peca":"Uul-Netol's Embrace",
+          "total":11585.06623519
+        },
+        "ponto":{
+          "peca":"Wildsurge Incantation",
+          "total":10946.21905258
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":12527.110250366,
+        "energia":0,
+        "rajada":8465.8172276697,
+        "sustenta":1,
+        "total":8465.8172276697
+      },
+      "suportes":["Extraction","Concentrated Area","Brutality II"],
+      "tags":"AoE, Sustained, Physical, Duration, Plant",
+      "tipo":"Spell"
+    },{
+      "arma":"sword1d",
+      "contas":326,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Frost Bomb",
+          "disparo":36.254829,
+          "energia":5.0133,
+          "porSegundo":0.0425,
+          "total":12725.133418962
+        },
+        "Cast on Critical":{
+          "disparada":"Frost Bomb",
+          "disparo":28.227461982092,
+          "energia":3.4960938793773,
+          "porSegundo":0.041373892063636,
+          "total":12717.106051944
+        },
+        "Cast on Elemental Ailment":{
+          "disparada":"Frost Bomb",
+          "disparo":0.76947838697137,
+          "energia":0.093089177313633,
+          "porSegundo":0.00090202691195381,
+          "total":12689.648068349
+        },
+        "Elemental Invocation":{
+          "disparada":"Frost Bomb",
+          "disparo":0.96954276758393,
+          "energia":0.090924312724944,
+          "porSegundo":0.0011365539090618,
+          "total":12689.84813273
+        },
+        "Fire Spell on Hit":{
+          "disparada":"Firestorm",
+          "disparo":1246.7504813132,
+          "energia":34.744099720909,
+          "porSegundo":0.22658210330579,
+          "total":13892.109447954
+        },
+        "Thundergod's Wrath":{
+          "disparada":"Arc",
+          "disparo":282.32834994,
+          "energia":31.952608208182,
+          "porSegundo":0.27693368181818,
+          "total":12927.68731658
+        }
+      },
+      "gema":"Haemorrhage",
+      "id":"Metadata/Items/Gems/SkillGemHaemorrhage",
+      "melhor":21962.801777041,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Fire Spell on Hit + Firestorm",
+          "total":13892.109447954
+        },
+        "item":{
+          "peca":"Loreweave",
+          "total":16650.470457686
+        },
+        "linhagem":{
+          "peca":"Uul-Netol's Embrace",
+          "total":21962.801777041
+        },
+        "ponto":{
+          "peca":"Blood Rush",
+          "total":11891.729519501
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":13652.074831195,
+        "energia":0,
+        "rajada":12645.35896664,
+        "sustenta":1,
+        "total":12645.35896664
+      },
+      "suportes":["Chaos Attunement","Brutality II","Close Combat II"],
+      "tags":"Sword, Melee, Strike, AoE, Physical, Payoff",
+      "tipo":"Attack"
+    },{
+      "arma":"sword1d",
+      "contas":324,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Frost Bomb",
+          "disparo":37.808607385714,
+          "energia":5.2281557142857,
+          "porSegundo":0.044321428571429,
+          "total":17430.845729175
+        },
+        "Cast on Critical":{
+          "disparada":"Frost Bomb",
+          "disparo":48.331400287337,
+          "energia":5.8656245466,
+          "porSegundo":0.070840876166667,
+          "total":17441.368522076
+        },
+        "Cast on Elemental Ailment":{
+          "disparada":"Frost Bomb",
+          "disparo":5.077134203584,
+          "energia":0.4779222583916,
+          "porSegundo":0.0059517093199452,
+          "total":17398.114255993
+        },
+        "Elemental Invocation":{
+          "disparada":"Frost Bomb",
+          "disparo":5.003515757632,
+          "energia":0.46923276278448,
+          "porSegundo":0.005865409534806,
+          "total":17398.040637547
+        },
+        "Fire Spell on Hit":{
+          "disparada":"Ember Fusillade",
+          "disparo":1892.3344062538,
+          "energia":69.50928075,
+          "porSegundo":1.5979145,
+          "total":18330.302729567
+        },
+        "Thundergod's Wrath":{
+          "disparada":"Arc",
+          "disparo":543.01395815333,
+          "energia":63.91658,
+          "porSegundo":0.53263816666667,
+          "total":16980.982281466
+        }
+      },
+      "gema":"Cyclone",
+      "id":"Metadata/Items/Gems/SkillGemCyclone",
+      "melhor":25801.5660386,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Fire Spell on Hit + Ember Fusillade",
+          "total":18330.302729567
+        },
+        "item":{
+          "peca":"Loreweave",
+          "total":21041.245252384
+        },
+        "linhagem":{
+          "peca":"Uul-Netol's Embrace",
+          "total":25801.5660386
+        },
+        "ponto":{
+          "peca":"Blood Rush",
+          "total":15490.210505227
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":12516.807417969,
+        "energia":0,
+        "rajada":16437.968323313,
+        "sustenta":1,
+        "total":16437.968323313
+      },
+      "suportes":["Chaos Attunement","Fire Attunement","Deliberation"],
+      "tags":"Sword, Melee, Strike, AoE, Sustained, Duration, Channelling, Wind",
+      "tipo":"Attack"
+    },{
+      "arma":"wand",
+      "contas":344,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Frost Bomb",
+          "disparo":191.42436692462,
+          "energia":5.0133,
+          "porSegundo":0.0425,
+          "total":950.98392407951
+        },
+        "Cast on Critical":{
+          "disparada":"Frost Bomb",
+          "disparo":9.4576724198233,
+          "energia":0.2108925,
+          "porSegundo":0.002625,
+          "total":769.01722957472
+        },
+        "Cast on Dodge":{
+          "disparada":"Ember Fusillade",
+          "disparo":155.74533123155,
+          "energia":17.198488305662,
+          "porSegundo":0.42132504423474,
+          "total":766.64856205625
+        },
+        "Cast on Elemental Ailment":{
+          "disparada":"Frost Bomb",
+          "disparo":0.35232370170238,
+          "energia":0.027109212406913,
+          "porSegundo":7.8222838413502e-05,
+          "total":759.9118808566
+        },
+        "Elemental Invocation":{
+          "disparada":"Frost Bomb",
+          "disparo":1.4915022184334,
+          "energia":0.026491442150991,
+          "porSegundo":0.00033114302688739,
+          "total":761.05105937333
+        },
+        "Spellslinger":{
+          "disparada":"Ember Fusillade",
+          "disparo":2937.3331833437,
+          "energia":43,
+          "porSegundo":1.075,
+          "total":2936.0798427217
+        }
+      },
+      "gema":"Eye of Winter",
+      "id":"Metadata/Items/Gems/SkillGemEyeOfWinter",
+      "melhor":2936.0798427217,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Spellslinger + Ember Fusillade",
+          "total":2936.0798427217
+        },
+        "item":{
+          "peca":"Plaguefinger",
+          "total":816.23220177415
+        },
+        "linhagem":{
+          "peca":"Dialla's Desire",
+          "total":737.91669761458
+        },
+        "ponto":{
+          "peca":"Blood Rush",
+          "total":627.56544371676
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":13688.369455184,
+        "energia":0,
+        "rajada":662.40377054223,
+        "sustenta":1,
+        "total":662.40377054223
+      },
+      "suportes":["Extraction","Elemental Penetration","Deliberation"],
+      "tags":"Projectile, Cold",
+      "tipo":"Spell"
+    },{
+      "arma":"mace2",
+      "contas":327,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Ember Fusillade",
+          "disparo":40.600299133024,
+          "energia":4.5639285714286,
+          "porSegundo":0.058035714285714,
+          "total":1469.123675639
+        },
+        "Cast on Critical":{
+          "disparada":"Ember Fusillade",
+          "disparo":54.548450893084,
+          "energia":6.163663,
+          "porSegundo":0.0981475,
+          "total":1483.0718273991
+        },
+        "Fire Spell on Hit":{
+          "disparada":"Firestorm",
+          "disparo":1305.1101518639,
+          "energia":24.9822045,
+          "porSegundo":0.16723928571429,
+          "total":2733.6335283699
+        },
+        "Thundergod's Wrath":{
+          "disparada":"Arc",
+          "disparo":209.459902575,
+          "energia":22.98035025,
+          "porSegundo":0.1951125,
+          "total":1637.983279081
+        }
+      },
+      "gema":"Poison Trap",
+      "id":"Metadata/Items/Gems/SkillGemPoisonTrap",
+      "melhor":2733.6335283699,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Fire Spell on Hit + Firestorm",
+          "total":2733.6335283699
+        },
+        "item":{
+          "peca":"Ming's Heart",
+          "total":1984.6261408846
+        },
+        "linhagem":{
+          "peca":"Uul-Netol's Embrace",
+          "total":2062.35091249
+        },
+        "ponto":{
+          "peca":"Trarthan Ingenuity",
+          "total":1325.6696933975
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":14562.014375858,
+        "energia":0,
+        "rajada":1428.523376506,
+        "sustenta":1,
+        "total":1428.523376506
+      },
+      "suportes":["Delayed Reaction","Maim","Fire Exposure"],
+      "tags":"Trigger, Trap, AoE, Fire, Chaos, Duration, Hazard",
+      "tipo":"Attack"
+    }]
+}

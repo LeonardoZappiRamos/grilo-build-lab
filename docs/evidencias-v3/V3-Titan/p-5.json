@@ -1,0 +1,580 @@
+{
+  "abre":1,
+  "etapas":[{
+      "ascensaoNos":[],
+      "atr":{
+        "Dex":11,
+        "Int":11,
+        "Str":19
+      },
+      "dps":24.049342099745,
+      "ehp":121.68351914268,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Iron Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Iron Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Crimson Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Fur Plate",
+          "slot":"Body Armour"
+        },{
+          "base":"Rusted Greathelm",
+          "slot":"Helmet"
+        },{
+          "base":"Stocky Mitts",
+          "slot":"Gloves"
+        },{
+          "base":"Rough Greaves",
+          "slot":"Boots"
+        },{
+          "base":"Long Quarterstaff",
+          "slot":"Weapon 1"
+        },{
+          "base":"Rawhide Belt",
+          "slot":"Belt"
+        }],
+      "nivel":4,
+      "nivelGema":2,
+      "nota":4.4830934088351,
+      "passivas":[{
+          "caminho":[3936,46325],
+          "nome":"Melee Damage",
+          "tipo":"Normal"
+        },{
+          "caminho":[33556],
+          "nome":"Melee Damage",
+          "tipo":"Normal"
+        }],
+      "pede":{
+        "Dex":9,
+        "Int":5,
+        "Str":10
+      },
+      "pontos":3,
+      "principal":[3936,33556,46325],
+      "rajada":24.049342099745,
+      "res":[-44,-44,-44,0],
+      "suportes":["Fire Attunement","Concentrated Area"],
+      "sustenta":1,
+      "vida":160
+    },{
+      "ascensaoNos":[],
+      "atr":{
+        "Dex":11,
+        "Int":11,
+        "Str":29
+      },
+      "dps":47.666472001641,
+      "ehp":223.03134147212,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Ruby Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Ruby Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Amber Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Fur Plate",
+          "slot":"Body Armour"
+        },{
+          "base":"Rusted Greathelm",
+          "slot":"Helmet"
+        },{
+          "base":"Stocky Mitts",
+          "slot":"Gloves"
+        },{
+          "base":"Rough Greaves",
+          "slot":"Boots"
+        },{
+          "base":"Long Quarterstaff",
+          "slot":"Weapon 1"
+        },{
+          "base":"Rawhide Belt",
+          "slot":"Belt"
+        }],
+      "nivel":9,
+      "nivelGema":3,
+      "nota":6.1971734353248,
+      "passivas":[{
+          "caminho":[39581,6839,5710,58528,45363],
+          "nome":"Smash",
+          "tipo":"Notable"
+        }],
+      "pede":{
+        "Dex":9,
+        "Int":9,
+        "Str":10
+      },
+      "pontos":8,
+      "principal":[5710,46325,33556,58528,3936,45363,39581,6839],
+      "rajada":47.666472001641,
+      "res":[-38,-38,-38,0],
+      "suportes":["Fire Attunement","Concentrated Area"],
+      "sustenta":1,
+      "vida":284
+    },{
+      "ascensaoNos":[],
+      "atr":{
+        "Dex":19,
+        "Int":19,
+        "Str":91
+      },
+      "dps":128.28758453525,
+      "ehp":463.03143380471,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Topaz Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Topaz Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Lunar Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Raider Plate",
+          "slot":"Body Armour"
+        },{
+          "base":"Wrapped Greathelm",
+          "slot":"Helmet"
+        },{
+          "base":"Tempered Mitts",
+          "slot":"Gloves"
+        },{
+          "base":"Bronze Greaves",
+          "slot":"Boots"
+        },{
+          "base":"Gothic Quarterstaff",
+          "slot":"Weapon 1"
+        },{
+          "base":"Wide Belt",
+          "slot":"Belt"
+        }],
+      "nivel":16,
+      "nivelGema":5,
+      "nota":8.2171589519136,
+      "passivas":[{
+          "caminho":[19011],
+          "nome":"Melee Damage",
+          "tipo":"Normal"
+        },{
+          "caminho":[64284,27373,16725,54811,57703,54485,25482,61472,36389],
+          "nome":"Rage on Hit",
+          "tipo":"Normal"
+        },{
+          "caminho":[60620],
+          "nome":"Strength",
+          "tipo":"Normal"
+        }],
+      "pede":{
+        "Dex":18,
+        "Int":17,
+        "Str":28
+      },
+      "pontos":19,
+      "principal":[54811,33556,58528,6839,25482,61472,60620,54485,64284,5710,46325,19011,27373,39581,3936,57703,45363,16725,36389],
+      "rajada":128.28758453525,
+      "res":[-30,-30,-30,11],
+      "suportes":["Fire Attunement","Concentrated Area","Charge Inhibitor"],
+      "sustenta":1,
+      "vida":555
+    },{
+      "ascensaoNos":[12000,51690],
+      "atr":{
+        "Dex":42,
+        "Int":22,
+        "Str":107
+      },
+      "desligada":["faltam 6 de Inteligência"],
+      "dps":1084.7505654149,
+      "ehp":895.22627595493,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":6,
+      "itens":[{
+          "base":"Emerald Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Emerald Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Stellar Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Steel Plate",
+          "slot":"Body Armour"
+        },{
+          "base":"Spired Greathelm",
+          "slot":"Helmet"
+        },{
+          "base":"Bolstered Mitts",
+          "slot":"Gloves"
+        },{
+          "base":"Trimmed Greaves",
+          "slot":"Boots"
+        },{
+          "base":"Steelpoint Quarterstaff",
+          "slot":"Weapon 1"
+        },{
+          "base":"Plate Belt",
+          "slot":"Belt"
+        }],
+      "nivel":28,
+      "nivelGema":8,
+      "nota":10.853422424416,
+      "passivas":[{
+          "caminho":[34210,64939,30123,26092,52392],
+          "nome":"Singular Purpose",
+          "tipo":"Notable"
+        },{
+          "caminho":[16845,63114,18073,36027,45090,18505],
+          "nome":"Crushing Verdict",
+          "tipo":"Notable"
+        },{
+          "caminho":[45992,17029],
+          "nome":"Blade Catcher",
+          "tipo":"Notable"
+        },{
+          "caminho":[51702],
+          "nome":"Strength",
+          "tipo":"Normal"
+        },{
+          "caminho":[6923],
+          "nome":"Two Handed Damage",
+          "tipo":"Normal"
+        },{
+          "caminho":[20645],
+          "nome":"Area Damage",
+          "tipo":"Normal"
+        }],
+      "pede":{
+        "Dex":41,
+        "Int":28,
+        "Str":45
+      },
+      "pontos":35,
+      "principal":[45992,33556,36027,58528,6839,25482,64939,51702,46325,19011,3936,57703,45363,36389,16845,54811,18505,34210,52392,61472,17029,60620,6923,18073,20645,5710,63114,27373,16725,45090,30123,39581,64284,26092,54485],
+      "rajada":1084.7505654149,
+      "res":[-15,-15,-15,18],
+      "suportes":["Brutality II","Concentrated Area","Charge Inhibitor"],
+      "sustenta":1,
+      "vida":964
+    },{
+      "ascensaoNos":[51690,12000],
+      "atr":{
+        "Dex":55,
+        "Int":40,
+        "Str":115
+      },
+      "dps":3794.8271810977,
+      "ehp":1320.747553556,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Gold Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Gold Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Corona Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Vaal Cuirass",
+          "slot":"Body Armour"
+        },{
+          "base":"Warrior Greathelm",
+          "slot":"Helmet"
+        },{
+          "base":"Moulded Mitts",
+          "slot":"Gloves"
+        },{
+          "base":"Stone Greaves",
+          "slot":"Boots"
+        },{
+          "base":"Barrier Quarterstaff",
+          "slot":"Weapon 1"
+        },{
+          "base":"Mail Belt",
+          "slot":"Belt"
+        }],
+      "nivel":40,
+      "nivelGema":10,
+      "nota":12.210793447819,
+      "passivas":[{
+          "caminho":[53405,26798,9638,39083],
+          "nome":"Blood Rush",
+          "tipo":"Notable"
+        },{
+          "caminho":[17468,22616,14654,58295,47263,60064,3027,54228,64240],
+          "nome":"Battle Fever",
+          "tipo":"Notable"
+        },{
+          "caminho":[1170,41126,64443],
+          "nome":"Impact Force",
+          "tipo":"Notable"
+        }],
+      "pede":{
+        "Dex":52,
+        "Int":37,
+        "Str":60
+      },
+      "pontos":51,
+      "principal":[58295,45992,17468,33556,36027,58528,6839,25482,64939,14654,51702,6923,19011,47263,3936,57703,45363,64443,36389,16845,22616,64240,41126,54811,60064,3027,18505,34210,54228,26798,53405,52392,9638,39083,61472,1170,60620,18073,20645,5710,54485,27373,26092,45090,30123,64284,63114,39581,16725,17029,46325],
+      "rajada":3794.8271810977,
+      "res":[2,2,2,27],
+      "suportes":["Brutality II","Concentrated Area","Charge Inhibitor","Chaos Attunement"],
+      "sustenta":1,
+      "vida":1265
+    },{
+      "ascensaoNos":[13715,12000,59372,51690],
+      "atr":{
+        "Dex":68,
+        "Int":48,
+        "Str":118
+      },
+      "dps":7925.263091092,
+      "ehp":2110.1541395201,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":0,
+      "itens":[{
+          "base":"Oneiric Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Oneiric Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Corona Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Chieftain Cuirass",
+          "slot":"Body Armour"
+        },{
+          "base":"Mercenary Greathelm",
+          "slot":"Helmet"
+        },{
+          "base":"Plated Mitts",
+          "slot":"Gloves"
+        },{
+          "base":"Plated Greaves",
+          "slot":"Boots"
+        },{
+          "base":"Smooth Quarterstaff",
+          "slot":"Weapon 1"
+        },{
+          "base":"Heavy Belt",
+          "slot":"Belt"
+        }],
+      "nivel":50,
+      "nivelGema":12,
+      "nota":13.482511218008,
+      "passivas":[{
+          "caminho":[18448,6872,33939,62034],
+          "nome":"Prism Guard",
+          "tipo":"Notable"
+        },{
+          "caminho":[6529,32416],
+          "nome":"Sturdy Metal",
+          "tipo":"Notable"
+        },{
+          "caminho":[27726],
+          "nome":"Armour",
+          "tipo":"Normal"
+        },{
+          "caminho":[38345],
+          "nome":"Physical Damage",
+          "tipo":"Normal"
+        },{
+          "caminho":[22975,27439,64870,34090,14655,372],
+          "nome":"Heatproof",
+          "tipo":"Notable"
+        }],
+      "pede":{
+        "Dex":68,
+        "Int":46,
+        "Str":80
+      },
+      "pontos":65,
+      "principal":[45992,64870,33556,36027,25482,3027,14654,372,6923,19011,14655,54228,57703,39083,6529,22616,64240,27726,18505,34210,52392,60620,9638,20645,32416,27373,22975,16725,38345,58295,47263,18448,17468,27439,33939,58528,6839,64939,51702,54485,46325,62034,45363,36389,6872,54811,60064,53405,34090,61472,1170,3936,17029,63114,5710,64284,18073,26798,45090,64443,30123,16845,39581,26092,41126],
+      "rajada":7925.263091092,
+      "res":[13,13,13,33],
+      "suportes":["Brutality II","Concentrated Area","Heavy Swing","Rapid Attacks II","Charge Inhibitor"],
+      "sustenta":1,
+      "vida":1509
+    },{
+      "ascensaoNos":[13715,51690,59372,12000],
+      "atr":{
+        "Dex":70,
+        "Int":55,
+        "Str":125
+      },
+      "desligada":["faltam 2 de Inteligência"],
+      "dps":9894.851418643,
+      "ehp":3473.7327159241,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":2,
+      "itens":[{
+          "base":"Biostatic Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Biostatic Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Corona Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Champion Cuirass",
+          "slot":"Body Armour"
+        },{
+          "base":"Goliath Greathelm",
+          "slot":"Helmet"
+        },{
+          "base":"Ancient Mitts",
+          "slot":"Gloves"
+        },{
+          "base":"Elegant Greaves",
+          "slot":"Boots"
+        },{
+          "base":"Smooth Quarterstaff",
+          "slot":"Weapon 1"
+        },{
+          "base":"Utility Belt",
+          "slot":"Belt"
+        }],
+      "nivel":58,
+      "nivelGema":14,
+      "nota":14.378897131783,
+      "passivas":[{
+          "caminho":[7721],
+          "nome":"Relentless",
+          "tipo":"Notable"
+        },{
+          "caminho":[30457,13293,60274,19236],
+          "nome":"Projectile Bulwark",
+          "tipo":"Notable"
+        },{
+          "caminho":[4442],
+          "nome":"Armour Applies to Lightning Damage Hits",
+          "tipo":"Normal"
+        },{
+          "caminho":[59886],
+          "nome":"Armour Applies to Lightning Damage Hits",
+          "tipo":"Normal"
+        },{
+          "caminho":[4128,54283,26324,27950],
+          "nome":"Polished Iron",
+          "tipo":"Notable"
+        },{
+          "caminho":[21286],
+          "nome":"Armour",
+          "tipo":"Normal"
+        }],
+      "pede":{
+        "Dex":68,
+        "Int":57,
+        "Str":92
+      },
+      "pontos":77,
+      "principal":[45992,64870,60274,33556,36027,25482,14654,372,6923,19011,19236,14655,54228,57703,39083,6529,16845,64240,27726,18505,34210,27950,52392,60620,4442,18073,26798,32416,34090,30123,22975,63114,38345,54283,58295,47263,18448,17468,27439,33939,58528,6839,64939,51702,54485,46325,62034,45363,36389,6872,41126,54811,60064,21286,3936,26324,20645,3027,53405,13293,7721,61472,1170,17029,9638,5710,39581,30457,16725,45090,64443,59886,27373,64284,26092,4128,22616],
+      "rajada":9894.851418643,
+      "res":[25,25,25,39],
+      "suportes":["Brutality II","Concentrated Area","Heavy Swing","Heft","Close Combat II"],
+      "sustenta":1,
+      "vida":1715
+    },{
+      "ascensaoNos":[13715,29323,24807,12000,59372,51690],
+      "atr":{
+        "Dex":85,
+        "Int":50,
+        "Str":125
+      },
+      "desligada":["faltam 12 de Inteligência"],
+      "dps":13175.047610367,
+      "ehp":6148.0208329466,
+      "escudo":0,
+      "espiritoLivre":100,
+      "falta":12,
+      "itens":[{
+          "base":"Biostatic Ring",
+          "slot":"Ring 1"
+        },{
+          "base":"Biostatic Ring",
+          "slot":"Ring 2"
+        },{
+          "base":"Corona Amulet",
+          "slot":"Amulet"
+        },{
+          "base":"Soldier Cuirass",
+          "slot":"Body Armour"
+        },{
+          "base":"Warmonger Greathelm",
+          "slot":"Helmet"
+        },{
+          "base":"Knightly Mitts",
+          "slot":"Gloves"
+        },{
+          "base":"Bulwark Greaves",
+          "slot":"Boots"
+        },{
+          "base":"Guardian Quarterstaff",
+          "slot":"Weapon 1"
+        },{
+          "base":"Fine Belt",
+          "slot":"Belt"
+        }],
+      "nivel":65,
+      "nivelGema":15,
+      "nota":15.554316301971,
+      "passivas":[{
+          "caminho":[8600,43778,14515,61938,62498,7716,11786,29447,18157],
+          "nome":"Tempered Defences",
+          "tipo":"Notable"
+        },{
+          "caminho":[41657,26532],
+          "nome":"Armour",
+          "tipo":"Normal"
+        }],
+      "pede":{
+        "Dex":85,
+        "Int":62,
+        "Str":121
+      },
+      "pontos":88,
+      "principal":[45992,18157,64870,60274,33556,36027,25482,14654,61938,372,6923,19011,19236,14655,54228,57703,39083,6529,16845,64240,43778,7721,18505,34210,26324,52392,60620,4442,18073,20645,32416,34090,13293,22975,8600,21286,38345,54283,58295,47263,18448,17468,27439,33939,58528,6839,64939,51702,54485,7716,46325,62034,41657,26532,14515,62498,11786,45363,29447,36389,6872,41126,54811,60064,22616,27726,53405,3936,64284,27373,61472,1170,30123,63114,17029,9638,5710,16725,30457,27950,45090,64443,59886,26798,39581,26092,4128,3027],
+      "rajada":13175.047610367,
+      "res":[33,33,33,43],
+      "suportes":["Brutality II","Concentrated Area","Heavy Swing","Heft","Rapid Attacks II"],
+      "sustenta":1,
+      "vida":1882
+    }],
+  "spec":{
+    "abre":1,
+    "arma":"quarterstaff",
+    "dps":27.324012282507,
+    "ehp":206.53958734918,
+    "gema":"Killing Palm",
+    "id":"Metadata/Items/Gems/SkillGemKillingPalm",
+    "nota":5.4514795425638,
+    "suportes":[],
+    "sustenta":1,
+    "tags":"Melee, Strike, AoE, Physical",
+    "tipo":"Attack"
+  }
+}

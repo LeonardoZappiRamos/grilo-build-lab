@@ -1,0 +1,111 @@
+{
+  "armadura":6532,
+  "asc":"Master at Arms",
+  "bloqueio":25,
+  "classe":"Duelist",
+  "cobertura":{
+    "com":68872.17225,
+    "dura":0,
+    "fica":1,
+    "parte":1,
+    "porSegundo":0.04,
+    "sem":68872.17225,
+    "vale":0.0012382847413384,
+    "volta":68872.17225
+  },
+  "comum":{
+    "dps":68984.487389286,
+    "porAcerto":0,
+    "velocidade":0,
+    "vida":32956
+  },
+  "conferido":68957.45561,
+  "custo":0,
+  "custoVida":0,
+  "dps":68957.45561,
+  "ehp":21912.501784977,
+  "escudo":271,
+  "estados":[],
+  "evasao":7300,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":240,
+    "custoMana":0,
+    "dano":2132.084,
+    "disparada":"Comet",
+    "fontes":[{
+        "energia":48.09,
+        "nome":"evento",
+        "porUso":0.2
+      }],
+    "guardaSobra":false,
+    "maximo":240,
+    "meioCusto":0,
+    "nome":"Cast on Block",
+    "reembolso":0,
+    "taxa":0.04,
+    "taxaPob":0.04
+  },
+  "habilidade":68872.17225,
+  "invest":"entrada",
+  "mana":515,
+  "manaPorSegundo":20.6,
+  "manaPorUso":0,
+  "movimento":1.133,
+  "rajada":68957.45561,
+  "recargaEscudo":33.9,
+  "regenVida":10,
+  "res":[18,75,53,48],
+  "spec":{
+    "arma":"sceptre",
+    "disparada":"Comet",
+    "encadeada":[],
+    "entrou":"melhor lacaio",
+    "estimado":65861.709043331,
+    "familia":"lacaio",
+    "gatilho":"Cast on Block",
+    "gema":"Skeletal Sniper",
+    "id":"Metadata/Items/Gems/SkillGemSkeletalSniper",
+    "itens":["Enfolding Dawn","Bones of Ullr","Evergrasping Ring"],
+    "linhagem":"Dialla's Desire",
+    "naBusca":65861.709043331,
+    "nome":"Skeletal Sniper + Cast on Block + Comet (sceptre)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Block + Comet",
+        "tipo":"partida"
+      },{
+        "antes":22999,
+        "depois":29835,
+        "peca":"Dialla's Desire",
+        "tipo":"linhagem"
+      },{
+        "antes":29835,
+        "depois":41299,
+        "peca":"Enfolding Dawn",
+        "tipo":"item"
+      },{
+        "antes":41299,
+        "depois":55052,
+        "peca":"Bones of Ullr",
+        "tipo":"item"
+      },{
+        "antes":55052,
+        "depois":65861,
+        "peca":"Evergrasping Ring",
+        "tipo":"item"
+      }],
+    "suportes":["Feeding Frenzy II","Brutality II","Heft"],
+    "sustenta":1,
+    "tipo":"Minion"
+  },
+  "sustenta":1,
+  "velocidade":1,
+  "vida":1991
+}

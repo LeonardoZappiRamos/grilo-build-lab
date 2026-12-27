@@ -1,0 +1,112 @@
+{
+  "armadura":3521,
+  "asc":"Master at Arms",
+  "bloqueio":15,
+  "classe":"Duelist",
+  "cobertura":{
+    "com":625539.17755088,
+    "dura":0,
+    "fica":1,
+    "parte":1,
+    "porSegundo":0.20873333333333,
+    "sem":625539.17755088,
+    "vale":0.0021292010780225,
+    "volta":625539.17755088
+  },
+  "comum":{
+    "area":19,
+    "dps":323974.05583881,
+    "porAcerto":44636.3875,
+    "velocidade":0.6014,
+    "vida":32956
+  },
+  "conferido":626871.07624207,
+  "custo":109,
+  "custoVida":0,
+  "dps":626871.07624207,
+  "ehp":10354.0729753,
+  "escudo":129,
+  "estados":[],
+  "evasao":7777,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":110,
+    "custoMana":0,
+    "dano":6380.8624617696,
+    "disparada":"Arc",
+    "fontes":[{
+        "energia":41.4,
+        "nome":"evento",
+        "porUso":1
+      }],
+    "guardaSobra":false,
+    "maximo":110,
+    "meioCusto":0,
+    "nome":"Thundergod's Wrath",
+    "reembolso":0,
+    "taxa":0.20873333333333,
+    "taxaPob":0.20873333333333
+  },
+  "habilidade":625539.17755088,
+  "invest":"entrada",
+  "mana":695,
+  "manaPorSegundo":27.8,
+  "manaPorUso":0,
+  "movimento":1.242,
+  "rajada":626871.07624207,
+  "rajadaCondicional":626871.07624207,
+  "recargaEscudo":16.1,
+  "regenVida":0,
+  "res":[-2,40,75,48],
+  "spec":{
+    "arma":"mace2",
+    "disparada":"Arc",
+    "encadeada":["Apron of Emiran"],
+    "entrou":"melhor com peças que só rendem juntas",
+    "estimado":330644.67573689,
+    "familia":"ataque",
+    "gatilho":"Thundergod's Wrath",
+    "gema":"Hammer of the Gods",
+    "id":"Metadata/Items/Gems/SkillGemHammerOfTheGods",
+    "itens":["Atsak's Sight","Venopuncture","Apron of Emiran"],
+    "naBusca":330644.67573689,
+    "nome":"Hammer of the Gods + Thundergod's Wrath + Arc (mace2)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Fire Spell on Hit + Firestorm",
+        "tipo":"partida"
+      },{
+        "antes":143464,
+        "depois":201689,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":201689,
+        "depois":265148,
+        "peca":"Venopuncture",
+        "tipo":"item"
+      },{
+        "antes":265148,
+        "depois":331503,
+        "peca":"Apron of Emiran",
+        "tipo":"item"
+      },{
+        "antes":331503,
+        "depois":330644,
+        "peca":"Thundergod's Wrath + Arc",
+        "tipo":"gatilho"
+      }],
+    "suportes":["Brutality II","Concentrated Area","Heavy Swing"],
+    "sustenta":0.99483846979922,
+    "tipo":"Attack"
+  },
+  "sustenta":1,
+  "velocidade":0.6262,
+  "vida":2138
+}

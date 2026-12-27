@@ -1,0 +1,406 @@
+{
+  "ascensaoNos":[18262,27144,50042,1276,30726,45394,34463,34566,49874,42459],
+  "atributos":{
+    "Dex":6,
+    "Int":19,
+    "Str":2
+  },
+  "comuns":{
+    "disparo":1350.7668090243,
+    "dps":176211.46160053,
+    "habilidade":174860.69479151,
+    "porAcerto":153514.6784,
+    "porSegundo":0.16650016650017,
+    "velocidade":4.16,
+    "vidaDoMonstro":32956
+  },
+  "efeitos":[{
+      "espirito":0,
+      "gema":"Enfeeble",
+      "nivelGema":20
+    },{
+      "espirito":30,
+      "gema":"Withering Presence",
+      "nivelGema":20
+    }],
+  "fases":[{
+      "critico":16.8,
+      "danoPorDisparo":5376.152695,
+      "disparo":1047.4474097569,
+      "disparosPorSegundo":0.16650016650017,
+      "dps":96600.035992597,
+      "ehp":9984.3172701308,
+      "energiaPorDisparo":80,
+      "energiaPorSegundo":13.516005121639,
+      "escudo":403,
+      "espirito":110,
+      "espiritoLivre":50,
+      "falta":9,
+      "fase":"árvore",
+      "gelo":0,
+      "habilidade":95552.58858284,
+      "mana":790,
+      "manaCusto":0,
+      "manaPorSegundo":106,
+      "manaRecupera":31.6,
+      "nota":17.69694442187,
+      "queima":100,
+      "rajada":96600.035992597,
+      "res":[33,-7,33,68],
+      "segundos":557,
+      "sustenta":1,
+      "velocidade":4.16,
+      "vida":1896
+    },{
+      "critico":16.8,
+      "danoPorDisparo":5376.152695,
+      "disparo":1085.5266824842,
+      "disparosPorSegundo":0.16650016650017,
+      "dps":109996.05148146,
+      "ehp":13050.155968128,
+      "energiaPorDisparo":80,
+      "energiaPorSegundo":13.516005121639,
+      "escudo":403,
+      "espirito":110,
+      "espiritoLivre":20,
+      "falta":0,
+      "fase":"com efeitos e maldições",
+      "gelo":0,
+      "habilidade":108910.52479897,
+      "mana":790,
+      "manaCusto":0,
+      "manaPorSegundo":106,
+      "manaRecupera":31.6,
+      "nota":18.362358687418,
+      "queima":100,
+      "rajada":109996.05148146,
+      "res":[33,-7,33,68],
+      "segundos":575,
+      "sustenta":1,
+      "velocidade":4.16,
+      "vida":1917
+    }],
+  "final":{
+    "critico":16.8,
+    "danoPorDisparo":5376.152695,
+    "disparo":1085.5266824842,
+    "disparosPorSegundo":0.16650016650017,
+    "dps":109996.05148146,
+    "ehp":13050.155968128,
+    "energiaPorDisparo":80,
+    "energiaPorSegundo":13.516005121639,
+    "escudo":403,
+    "espirito":110,
+    "espiritoLivre":20,
+    "falta":0,
+    "fase":"com efeitos e maldições",
+    "gelo":0,
+    "habilidade":108910.52479897,
+    "mana":790,
+    "manaCusto":0,
+    "manaPorSegundo":106,
+    "manaRecupera":31.6,
+    "nota":18.362358687418,
+    "queima":100,
+    "rajada":109996.05148146,
+    "res":[33,-7,33,68],
+    "segundos":575,
+    "sustenta":1,
+    "velocidade":4.16,
+    "vida":1917
+  },
+  "invest":"entrada",
+  "isolado":{
+    "semGatilho":87088.751015864,
+    "semItem":[{
+        "disparo":734.17744921745,
+        "dps":88956.232644866,
+        "ehp":23221.992357581,
+        "item":"Doedre's Tenure",
+        "porSegundo":0.16650016650017,
+        "slot":"Gloves"
+      },{
+        "disparo":858.56568681319,
+        "dps":84927.139719469,
+        "ehp":26191.181640807,
+        "item":"Atsak's Sight",
+        "porSegundo":0.16650016650017,
+        "slot":"Helmet"
+      },{
+        "disparo":812.71359666389,
+        "dps":92245.505542363,
+        "ehp":43109.017660088,
+        "item":"Loreweave",
+        "porSegundo":0.15972582738482,
+        "slot":"Body Armour"
+      }]
+  },
+  "joiasPostas":[],
+  "nosQueNaoCouberam":[],
+  "ordem":[{
+      "alvo":56910,
+      "caminho":[59779,11311,38057,34061,56910],
+      "ganho":0.025119757067985,
+      "nome":"Untouchable",
+      "tipo":"Notable"
+    },{
+      "alvo":6529,
+      "caminho":[28510,45969,25374,16168,54232,7721,27726,32416,6529],
+      "ganho":0.0070452881464291,
+      "nome":"Armour",
+      "tipo":"Normal"
+    },{
+      "alvo":25753,
+      "caminho":[53589,48670,51299,43461,25990,25753],
+      "ganho":0.014351672584529,
+      "nome":"Blazing Arms",
+      "tipo":"Notable"
+    },{
+      "alvo":1861,
+      "caminho":[11257,24766,31566,13279,61657,17750,658,1861],
+      "ganho":0.024727879843948,
+      "nome":"Knight of Tarcus",
+      "tipo":"Notable"
+    },{
+      "alvo":53853,
+      "caminho":[28693,49280,36170,53853],
+      "ganho":0.040970559614191,
+      "nome":"Backup Plan",
+      "tipo":"Notable"
+    },{
+      "alvo":6626,
+      "caminho":[46475,6626],
+      "ganho":0.043621792479548,
+      "nome":"Armour and Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":24009,
+      "caminho":[32354,34433,24009],
+      "ganho":0.036055685681741,
+      "nome":"Armour and Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":4716,
+      "caminho":[16744,24748,4716],
+      "ganho":0.027157081974011,
+      "nome":"Afterimage",
+      "tipo":"Notable"
+    },{
+      "alvo":64327,
+      "caminho":[18629,64327],
+      "ganho":0.026527941541895,
+      "nome":"Defender's Resolve",
+      "tipo":"Notable"
+    },{
+      "alvo":62310,
+      "caminho":[21755,56608,54282,52746,9796,62310],
+      "ganho":0.026242403511465,
+      "nome":"Incendiary",
+      "tipo":"Notable"
+    },{
+      "alvo":54148,
+      "caminho":[54148],
+      "ganho":0.035778407660111,
+      "nome":"Smoke Inhalation",
+      "tipo":"Notable"
+    },{
+      "alvo":61318,
+      "caminho":[56978,21274,1019,45037,9736,61318],
+      "ganho":0.027278136345961,
+      "nome":"Armour and Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":35689,
+      "caminho":[38814,17118,18923,61976,2200,35689],
+      "ganho":0.01176666283157,
+      "nome":"Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":60085,
+      "caminho":[24922,34201,20952,38463,60085],
+      "ganho":0.0059325866233119,
+      "nome":"Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":32858,
+      "caminho":[30657,24786,24287,34015,59083,32364,32858],
+      "ganho":0.017862091961136,
+      "nome":"Dread Engineer's Concoction",
+      "tipo":"Notable"
+    },{
+      "alvo":51213,
+      "caminho":[36298,40918,1773,51213],
+      "ganho":0.046135576595061,
+      "nome":"Wasting",
+      "tipo":"Notable"
+    },{
+      "alvo":50239,
+      "caminho":[43431,20779,50239],
+      "ganho":0.045602213611338,
+      "nome":"Mutewind Agility",
+      "tipo":"Notable"
+    },{
+      "alvo":9535,
+      "caminho":[32555,9535],
+      "ganho":0.057978961770729,
+      "nome":"Brinerot Ferocity",
+      "tipo":"Notable"
+    },{
+      "alvo":17955,
+      "caminho":[46402,37220,17955],
+      "ganho":0.047081436063362,
+      "nome":"Careful Consideration",
+      "tipo":"Notable"
+    },{
+      "alvo":10998,
+      "caminho":[21438,10998],
+      "ganho":0.058192327793934,
+      "nome":"Strong Chin",
+      "tipo":"Notable"
+    },{
+      "alvo":61309,
+      "caminho":[24963,42169,61309],
+      "ganho":0.044039452479051,
+      "nome":"Redblade Discipline",
+      "tipo":"Notable"
+    },{
+      "alvo":51850,
+      "caminho":[51850],
+      "ganho":0.10304348938418,
+      "nome":"Path of the Renegade",
+      "tipo":"Notable"
+    },{
+      "alvo":39050,
+      "caminho":[7526,21572,6660,39050],
+      "ganho":0.038224705447277,
+      "nome":"Exploit",
+      "tipo":"Notable"
+    },{
+      "alvo":9863,
+      "caminho":[65324,9863],
+      "ganho":0.072048440358069,
+      "nome":"Knight of Izaro",
+      "tipo":"Notable"
+    },{
+      "alvo":24736,
+      "caminho":[3191,24736],
+      "ganho":0.050372558425016,
+      "nome":"Knight of Chitus",
+      "tipo":"Notable"
+    },{
+      "alvo":35623,
+      "caminho":[35623],
+      "ganho":0.063819874952539,
+      "nome":"Armour applies to Elemental Damage and Deflection",
+      "tipo":"Normal"
+    },{
+      "alvo":37244,
+      "caminho":[30143,33445,37244],
+      "ganho":0.035630150679548,
+      "nome":"Shield Expertise",
+      "tipo":"Notable"
+    },{
+      "alvo":45808,
+      "caminho":[45808],
+      "ganho":0.032354202012296,
+      "nome":"Armour applies to Elemental Damage and Deflection",
+      "tipo":"Normal"
+    },{
+      "alvo":10423,
+      "caminho":[28101,43867,10423],
+      "ganho":0.031649330339261,
+      "nome":"Exposed to the Inferno",
+      "tipo":"Notable"
+    },{
+      "alvo":42103,
+      "caminho":[32891,331,42103],
+      "ganho":0.024397729462171,
+      "nome":"Enduring Deflection",
+      "tipo":"Notable"
+    },{
+      "alvo":13942,
+      "caminho":[18186,13942],
+      "ganho":0.022444894798936,
+      "nome":"Armour",
+      "tipo":"Normal"
+    },{
+      "alvo":2843,
+      "caminho":[2843],
+      "ganho":0.024123830067733,
+      "nome":"Tolerant Equipment",
+      "tipo":"Notable"
+    }],
+  "ordemAsc":[{
+      "alvo":18262,
+      "caminho":[34463,50042,18262],
+      "ganho":0.11651197396088,
+      "nome":"Weapon Mastery: Consideration",
+      "tipo":"Notable"
+    },{
+      "alvo":1276,
+      "caminho":[45394,30726,1276],
+      "ganho":0.01258861957183,
+      "nome":"Armour and Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":49874,
+      "caminho":[27144,34566,49874],
+      "ganho":0.069020299969425,
+      "nome":"Karui Artefacts",
+      "tipo":"Normal"
+    },{
+      "alvo":42459,
+      "caminho":[42459],
+      "ganho":0,
+      "nome":"Attack Speed",
+      "tipo":"Normal"
+    }],
+  "principal":[38057,28101,46475,2843,27726,50239,30143,13942,32891,331,21274,4716,45808,24748,16744,64327,45969,18629,43867,62310,54282,56910,30657,21438,9796,6529,61657,56978,1019,54232,20952,7721,7526,61318,34433,18923,6660,40918,6626,45037,39050,51850,17750,46402,9863,32416,24287,34061,56608,1773,32354,28510,42103,51213,37220,25990,9736,42169,37244,13279,11311,59083,24766,32858,10998,20779,24963,33445,61976,24922,60085,3191,24009,61309,49280,34201,658,17118,11257,53589,32555,35623,25374,35689,34015,24736,32364,10423,59779,17955,36170,36298,51299,38814,52746,21755,38463,16168,43461,53853,28693,65324,48670,24786,25753,43431,18186,21572,54148,2200,1861,31566,9535],
+  "segundos":592,
+  "spec":{
+    "arma":"staff",
+    "disparada":"Frost Bomb",
+    "encadeada":[],
+    "entrou":"melhor magia",
+    "estimado":474637.83339014,
+    "familia":"magia",
+    "gatilho":"Elemental Invocation",
+    "gema":"Flameblast",
+    "id":"Metadata/Items/Gems/SkillGemFlameblast",
+    "itens":["Doedre's Tenure","Atsak's Sight","Loreweave"],
+    "linhagem":"Xoph's Pyre",
+    "naBusca":474637.83339014,
+    "nome":"Flameblast + Elemental Invocation + Frost Bomb (staff)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Elemental Invocation + Frost Bomb",
+        "tipo":"partida"
+      },{
+        "antes":210029,
+        "depois":280518,
+        "peca":"Xoph's Pyre",
+        "tipo":"linhagem"
+      },{
+        "antes":280518,
+        "depois":335601,
+        "peca":"Doedre's Tenure",
+        "tipo":"item"
+      },{
+        "antes":335601,
+        "depois":396534,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":396534,
+        "depois":474637,
+        "peca":"Loreweave",
+        "tipo":"item"
+      }],
+    "suportes":["Extraction","Concentrated Area","Elemental Penetration"],
+    "sustenta":1,
+    "tipo":"Spell"
+  },
+  "suportes":["Xoph's Pyre","Concentrated Area","Considered Casting","Extraction","Deliberation"],
+  "suportesDisparo":["Potent Exposure","Chaos Attunement","Elemental Penetration","Boundless Energy I","Cold Attunement"]
+}

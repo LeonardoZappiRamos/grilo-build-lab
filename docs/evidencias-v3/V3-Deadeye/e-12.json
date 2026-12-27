@@ -1,0 +1,248 @@
+{
+  "feitas":[{
+      "arma":"wand",
+      "contas":6237,
+      "entrou":["melhor magia"],
+      "etapas":[{
+          "frente":27,
+          "seguem":8,
+          "testadas":979
+        },{
+          "frente":32,
+          "seguem":8,
+          "testadas":2508
+        },{
+          "frente":31,
+          "seguem":8,
+          "testadas":1494
+        },{
+          "frente":36,
+          "seguem":8,
+          "testadas":647
+        }],
+      "gema":"Bonestorm",
+      "id":"Metadata/Items/Gems/SkillGemBonestorm",
+      "melhores":[{
+          "conferido":224239.43592645,
+          "dependencias":[{
+              "peca":"Scold's Bridle",
+              "semEla":0.78012270441289,
+              "sozinha":1.2867861358029
+            },{
+              "peca":"Doedre's Tenure",
+              "semEla":0.86774826445054,
+              "sozinha":1.2867861358029
+            },{
+              "peca":"Loreweave",
+              "semEla":0.88065192098753,
+              "sozinha":1.1731374682485
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.76858613967943,
+              "sozinha":1.3595284402289
+            }],
+          "disparo":0,
+          "ehp":5088.6060679404,
+          "energia":0,
+          "itens":["Scold's Bridle","Doedre's Tenure","Loreweave"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "antes":93960,
+              "depois":127045,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":127741,
+              "depois":171391,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":171393,
+              "depois":197480,
+              "peca":"Doedre's Tenure",
+              "tipo":"item"
+            },{
+              "antes":197478,
+              "depois":224241,
+              "peca":"Loreweave",
+              "tipo":"item"
+            }],
+          "porque":"maior dano",
+          "rajada":246203.3744685,
+          "sustenta":0.91079812206573,
+          "total":224241.57111215
+        },{
+          "conferido":221734.20183333,
+          "dependencias":[{
+              "peca":"Scold's Bridle",
+              "semEla":0.8244472113692,
+              "sozinha":1.2867861358029
+            },{
+              "peca":"Doedre's Tenure",
+              "semEla":0.8244472113692,
+              "sozinha":1.2867861358029
+            },{
+              "encadeada":true,
+              "peca":"Cloak of Defiance",
+              "semEla":0.8906103286385,
+              "sozinha":1
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.66695143107076,
+              "sozinha":1.3595284402289
+            }],
+          "disparo":0,
+          "ehp":7531.4283710832,
+          "energia":0,
+          "itens":["Scold's Bridle","Doedre's Tenure","Cloak of Defiance"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "antes":93960,
+              "depois":127045,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":127741,
+              "depois":171391,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":171393,
+              "depois":197480,
+              "peca":"Doedre's Tenure",
+              "tipo":"item"
+            },{
+              "antes":197478,
+              "depois":221734,
+              "peca":"Cloak of Defiance",
+              "tipo":"item"
+            }],
+          "porque":"maior dano",
+          "rajada":221734.20183333,
+          "sustenta":1,
+          "total":221734.20183333
+        },{
+          "conferido":218239.82246211,
+          "dependencias":[{
+              "peca":"Scold's Bridle",
+              "semEla":0.78833743164162,
+              "sozinha":1.2867861358029
+            },{
+              "peca":"Nightscale",
+              "semEla":0.85028787305924,
+              "sozinha":1.0709354013082
+            },{
+              "peca":"Loreweave",
+              "semEla":0.8983114147099,
+              "sozinha":1.1731374682485
+            },{
+              "peca":"Spellslinger + Comet",
+              "semEla":0.99418718565379,
+              "sozinha":1.0063686340485
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.69869005554397,
+              "sozinha":1.3595284402289
+            }],
+          "disparada":"Comet",
+          "disparo":1268.1362042333,
+          "ehp":5700.6758450467,
+          "energia":37.84,
+          "gatilho":"Spellslinger",
+          "itens":["Scold's Bridle","Nightscale","Loreweave"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "peca":"Spellslinger + Comet",
+              "tipo":"partida"
+            },{
+              "antes":94558,
+              "depois":121548,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":121678,
+              "depois":162653,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":163368,
+              "depois":196014,
+              "peca":"Nightscale",
+              "tipo":"item"
+            },{
+              "antes":196014,
+              "depois":218203,
+              "peca":"Loreweave",
+              "tipo":"item"
+            }],
+          "porSegundo":0.059722222222222,
+          "porque":"Pareto: sustenta",
+          "rajada":218203.19650436,
+          "sustenta":1,
+          "total":218203.19650436
+        },{
+          "conferido":216934.82183333,
+          "dependencias":[{
+              "peca":"Nightscale",
+              "semEla":0.89697457792681,
+              "sozinha":1.0709354013082
+            },{
+              "peca":"Scold's Bridle",
+              "semEla":0.78824242108872,
+              "sozinha":1.2867861358029
+            },{
+              "peca":"Loreweave",
+              "semEla":0.89977877755959,
+              "sozinha":1.1731374682485
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.6967587565035,
+              "sozinha":1.3595284402289
+            }],
+          "disparo":0,
+          "ehp":5700.6758450467,
+          "energia":0,
+          "itens":["Nightscale","Scold's Bridle","Loreweave"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "antes":93960,
+              "depois":127045,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":127741,
+              "depois":153635,
+              "peca":"Nightscale",
+              "tipo":"item"
+            },{
+              "antes":153635,
+              "depois":195190,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":195193,
+              "depois":216935,
+              "peca":"Loreweave",
+              "tipo":"item"
+            }],
+          "rajada":216935.06030013,
+          "sustenta":1,
+          "total":216935.06030013
+        }],
+      "segundos":264,
+      "sozinha":{
+        "disparo":0,
+        "ehp":9787.8322115357,
+        "energia":0,
+        "rajada":93960.371285172,
+        "sustenta":1,
+        "total":93960.371285172
+      },
+      "suportes":["Extraction","Considered Casting","Brutality II"],
+      "tipo":"Spell"
+    }]
+}

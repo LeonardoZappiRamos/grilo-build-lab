@@ -1,0 +1,575 @@
+{
+  "cortes":[],
+  "triadas":[{
+      "arma":"wand",
+      "contas":331,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Essence Drain",
+          "disparo":557.8599,
+          "energia":5.4767142857143,
+          "porSegundo":0.046428571428571,
+          "total":90351.270559211
+        },
+        "Cast on Critical":{
+          "disparada":"Ember Fusillade",
+          "disparo":11.535611482434,
+          "energia":0,
+          "porSegundo":0,
+          "total":89804.946270693
+        },
+        "Spellslinger":{
+          "disparada":"Essence Drain",
+          "disparo":495.06680273087,
+          "energia":3.2962031381004,
+          "porSegundo":0.041202539226255,
+          "total":90288.477461942
+        }
+      },
+      "gema":"Essence Drain",
+      "id":"Metadata/Items/Gems/SkillGemEssenceDrain",
+      "melhor":110921.27199079,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Cast on Block + Essence Drain",
+          "total":90351.270559211
+        },
+        "item":{
+          "peca":"Doedre's Tenure",
+          "total":110921.27199079
+        },
+        "linhagem":{
+          "peca":"Dialla's Desire",
+          "total":107241.51364367
+        },
+        "ponto":{
+          "peca":"Event Horizon",
+          "total":83418.712338247
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":14101.958856323,
+        "energia":0,
+        "rajada":89793.410659211,
+        "sustenta":1,
+        "total":89793.410659211
+      },
+      "suportes":["Considered Casting","Derange","Hourglass"],
+      "tags":"Projectile, Chaos, Duration, Repeatable",
+      "tipo":"Spell"
+    },{
+      "arma":"sword1d",
+      "contas":326,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Frost Bomb",
+          "disparo":37.808607385714,
+          "energia":5.2281557142857,
+          "porSegundo":0.044321428571429,
+          "total":64850.732955238
+        },
+        "Cast on Critical":{
+          "disparada":"Ember Fusillade",
+          "disparo":88.971019292515,
+          "energia":12.60717129,
+          "porSegundo":0.2023623,
+          "total":63981.593551117
+        },
+        "Cast on Elemental Ailment":{
+          "disparada":"Frost Bomb",
+          "disparo":2.3990322160614,
+          "energia":0.29022769076211,
+          "porSegundo":0.0028122838252142,
+          "total":64797.935109404
+        },
+        "Elemental Invocation":{
+          "disparada":"Frost Bomb",
+          "disparo":3.0227805922373,
+          "energia":0.28347820958159,
+          "porSegundo":0.0035434776197699,
+          "total":64792.468162447
+        },
+        "Fire Spell on Hit":{
+          "disparada":"Ember Fusillade",
+          "disparo":1479.707398939,
+          "energia":91.18494,
+          "porSegundo":1.21905,
+          "total":65762.646404856
+        },
+        "Thundergod's Wrath":{
+          "disparada":"Arc",
+          "disparo":621.398547,
+          "energia":83.87064,
+          "porSegundo":0.609525,
+          "total":65041.220277307
+        }
+      },
+      "gema":"Eviscerate",
+      "id":"Metadata/Items/Gems/SkillGemSwordEviscerate",
+      "melhor":89782.278580199,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Fire Spell on Hit + Ember Fusillade",
+          "total":65762.646404856
+        },
+        "item":{
+          "peca":"Atsak's Sight",
+          "total":89782.278580199
+        },
+        "linhagem":{
+          "peca":"Uul-Netol's Embrace",
+          "total":87793.725565848
+        },
+        "ponto":{
+          "peca":"Immortal Thirst",
+          "total":64786.016069276
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":11577.542964382,
+        "energia":0,
+        "rajada":76760.682546535,
+        "sustenta":0.84052043261397,
+        "total":64518.922101757
+      },
+      "suportes":["Brutality II","Heft","Close Combat II"],
+      "tags":"Sword, Melee, Strike, AoE, Physical, Conditional",
+      "tipo":"Attack"
+    },{
+      "arma":"wand",
+      "contas":331,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Essence Drain",
+          "disparo":632.052147675,
+          "energia":5.4767142857143,
+          "porSegundo":0.046428571428571,
+          "total":104491.97883872
+        },
+        "Cast on Critical":{
+          "disparada":"Essence Drain",
+          "disparo":2258.9365474019,
+          "energia":19.53775824,
+          "porSegundo":0.2074072,
+          "total":106118.86323845
+        },
+        "Spellslinger":{
+          "disparada":"Comet",
+          "disparo":4818.045605058,
+          "energia":76.368,
+          "porSegundo":0.3182,
+          "total":108677.97229611
+        }
+      },
+      "gema":"Chaos Bolt",
+      "id":"Metadata/Items/Gems/SkillGemChaosbolt",
+      "melhor":138950.8151419,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Spellslinger + Comet",
+          "total":108677.97229611
+        },
+        "item":{
+          "peca":"Atsak's Sight",
+          "total":138950.8151419
+        },
+        "linhagem":{
+          "peca":"Esh's Radiance",
+          "total":124631.91202926
+        },
+        "ponto":{
+          "peca":"Event Horizon",
+          "total":96487.516140832
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":13443.682455735,
+        "energia":0,
+        "rajada":103859.92669105,
+        "sustenta":1,
+        "total":103859.92669105
+      },
+      "suportes":["Extraction","Unleash","Deliberation"],
+      "tags":"Projectile, Chaos, Repeatable",
+      "tipo":"Spell"
+    },{
+      "arma":"sword1",
+      "contas":328,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Ember Fusillade",
+          "disparo":188.62753549287,
+          "energia":18.334354285714,
+          "porSegundo":0.23314285714286,
+          "total":32945.590917566
+        },
+        "Cast on Critical":{
+          "disparada":"Ember Fusillade",
+          "disparo":59.451303768159,
+          "energia":5.32054107018,
+          "porSegundo":0.090763239,
+          "total":32816.414685842
+        },
+        "Fire Spell on Hit":{
+          "disparada":"Ember Fusillade",
+          "disparo":1371.356349099,
+          "energia":36.80832078,
+          "porSegundo":0.729022,
+          "total":34128.319731172
+        },
+        "Thundergod's Wrath":{
+          "disparada":"Arc",
+          "disparo":409.01414799,
+          "energia":33.85578168,
+          "porSegundo":0.27338325,
+          "total":33165.977530063
+        }
+      },
+      "gema":"Rain of Steel",
+      "id":"Metadata/Items/Gems/SkillGemRainOfSteel",
+      "melhor":48113.369860458,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Fire Spell on Hit + Ember Fusillade",
+          "total":34128.319731172
+        },
+        "item":{
+          "peca":"Edyrn's Tusks",
+          "total":48113.369860458
+        },
+        "linhagem":{
+          "peca":"Uul-Netol's Embrace",
+          "total":47099.516908021
+        },
+        "ponto":{
+          "peca":"Spiked Shield",
+          "total":31154.199458562
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":24847.627852495,
+        "energia":0,
+        "rajada":32756.963382073,
+        "sustenta":1,
+        "total":32756.963382073
+      },
+      "suportes":["Brutality II","Heft","Close Combat II"],
+      "tags":"Sword, Trigger, Melee, Projectile, AoE, Sustained, Duration, Conditional",
+      "tipo":"Attack"
+    },{
+      "arma":"sword2",
+      "contas":316,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Ember Fusillade",
+          "disparo":38.886046149986,
+          "energia":5.4767142857143,
+          "porSegundo":0.069642857142857,
+          "total":31941.630509382
+        },
+        "Cast on Critical":{
+          "disparada":"Ember Fusillade",
+          "disparo":82.273612470185,
+          "energia":7.66716306048,
+          "porSegundo":0.186821712,
+          "total":31985.018075703
+        },
+        "Fire Spell on Hit":{
+          "disparada":"Ember Fusillade",
+          "disparo":1458.9065557317,
+          "energia":56.60172672,
+          "porSegundo":1.2004608,
+          "total":33361.651018964
+        },
+        "Thundergod's Wrath":{
+          "disparada":"Arc",
+          "disparo":470.70991399385,
+          "energia":52.03997568,
+          "porSegundo":0.46171569230769,
+          "total":32373.454377226
+        }
+      },
+      "gema":"Cyclone",
+      "id":"Metadata/Items/Gems/SkillGemCyclone",
+      "melhor":49792.402454213,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Fire Spell on Hit + Ember Fusillade",
+          "total":33361.651018964
+        },
+        "item":{
+          "peca":"Atsak's Sight",
+          "total":40224.923119735
+        },
+        "linhagem":{
+          "peca":"Uul-Netol's Embrace",
+          "total":49792.402454213
+        },
+        "ponto":{
+          "peca":"Blood Rush",
+          "total":30033.463656614
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":13938.062387586,
+        "energia":0,
+        "rajada":31902.744463232,
+        "sustenta":1,
+        "total":31902.744463232
+      },
+      "suportes":["Chaos Attunement","Brutality II","Deliberation"],
+      "tags":"Sword, Melee, Strike, AoE, Sustained, Duration, Channelling, Wind",
+      "tipo":"Attack"
+    },{
+      "arma":"spear",
+      "contas":338,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Ember Fusillade",
+          "disparo":223.12189430832,
+          "energia":12.89696,
+          "porSegundo":0.164,
+          "total":10551.140120638
+        },
+        "Cast on Critical":{
+          "disparada":"Ember Fusillade",
+          "disparo":57.586711319356,
+          "energia":2.776410756,
+          "porSegundo":0.0524643,
+          "total":10385.604937649
+        },
+        "Fire Spell on Hit":{
+          "disparada":"Ember Fusillade",
+          "disparo":1469.2859462467,
+          "energia":22.50276,
+          "porSegundo":0.4515,
+          "total":11797.304172577
+        },
+        "Thundergod's Wrath":{
+          "disparada":"Arc",
+          "disparo":449.236179,
+          "energia":20.69676,
+          "porSegundo":0.1806,
+          "total":10777.25440533
+        }
+      },
+      "gema":"Twister",
+      "id":"Metadata/Items/Gems/SkillGemTwister",
+      "melhor":17006.920133333,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Fire Spell on Hit + Ember Fusillade",
+          "total":11797.304172577
+        },
+        "item":{
+          "peca":"Edyrn's Tusks",
+          "total":15539.305717127
+        },
+        "linhagem":{
+          "peca":"Uul-Netol's Embrace",
+          "total":17006.920133333
+        },
+        "ponto":{
+          "peca":"Spiked Shield",
+          "total":9778.9152869484
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":27829.280806783,
+        "energia":0,
+        "rajada":10328.01822633,
+        "sustenta":1,
+        "total":10328.01822633
+      },
+      "suportes":["Brutality II","Concentrated Area","Deliberation"],
+      "tags":"Projectile, AoE, Duration, Repeatable, Wind",
+      "tipo":"Attack"
+    },{
+      "arma":"sceptre",
+      "contas":310,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Ember Fusillade",
+          "disparo":82.285722594296,
+          "energia":5.7294857142857,
+          "porSegundo":0.072857142857143,
+          "total":3361.8271305943
+        },
+        "Spellslinger":{
+          "disparada":"Ember Fusillade",
+          "disparo":842.0111908,
+          "energia":36.464,
+          "porSegundo":0.9116,
+          "total":3580.158444884
+        }
+      },
+      "gema":"Tornado",
+      "id":"Metadata/Items/Gems/SkillGemTornado",
+      "melhor":4538.1713628993,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Spellslinger + Ember Fusillade",
+          "total":3580.158444884
+        },
+        "item":{
+          "peca":"Threaded Light",
+          "total":4538.1713628993
+        },
+        "linhagem":{
+          "peca":"Dialla's Desire",
+          "total":3801.261464
+        },
+        "ponto":{
+          "peca":"Wildsurge Incantation",
+          "total":4133.739978368
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":14099.709983582,
+        "energia":0,
+        "rajada":3279.541408,
+        "sustenta":1,
+        "total":3279.541408
+      },
+      "suportes":["Considered Casting","Derange","Pure Brutality"],
+      "tags":"AoE, Physical, Lightning, Cold, Fire, Duration, Wind, Storm",
+      "tipo":"Spell"
+    },{
+      "arma":"crossbow",
+      "contas":327,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Frost Bomb",
+          "disparo":35.218976742857,
+          "energia":4.8700628571429,
+          "porSegundo":0.041285714285714,
+          "total":11503.82722429
+        },
+        "Cast on Critical":{
+          "disparada":"Frost Bomb",
+          "disparo":31.472115096247,
+          "energia":4.0557217912739,
+          "porSegundo":0.046129683704208,
+          "total":11500.080362643
+        },
+        "Cast on Elemental Ailment":{
+          "disparada":"Frost Bomb",
+          "disparo":1.0504091387481,
+          "energia":0.42358444466799,
+          "porSegundo":0.0012313501298488,
+          "total":11469.658656686
+        },
+        "Elemental Invocation":{
+          "disparada":"Frost Bomb",
+          "disparo":4.4117183827422,
+          "energia":0.4137336436292,
+          "porSegundo":0.0051716705453649,
+          "total":11473.01996593
+        }
+      },
+      "gema":"Permafrost Bolts",
+      "id":"Metadata/Items/Gems/SkillGemPermafrostBolts",
+      "melhor":18842.748076336,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Cast on Block + Frost Bomb",
+          "total":11503.82722429
+        },
+        "item":{
+          "peca":"Atsak's Sight",
+          "total":15569.227150281
+        },
+        "linhagem":{
+          "peca":"Uul-Netol's Embrace",
+          "total":18842.748076336
+        },
+        "ponto":{
+          "peca":"Blood Rush",
+          "total":10486.838864398
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":13689.661873344,
+        "energia":0,
+        "rajada":11139.539026971,
+        "sustenta":1,
+        "total":11139.539026971
+      },
+      "suportes":["Chaos Attunement","Cold Attunement","Deliberation"],
+      "tags":"Ammunition, Projectile, AoE, Cold, Merging",
+      "tipo":"Attack"
+    },{
+      "arma":"quarterstaff",
+      "contas":306,
+      "gatilhos":{
+        "Cast on Block":{
+          "disparada":"Ember Fusillade",
+          "disparo":38.886046149986,
+          "energia":5.4767142857143,
+          "porSegundo":0.069642857142857,
+          "total":3214.7461786025
+        },
+        "Cast on Critical":{
+          "disparada":"Ember Fusillade",
+          "disparo":0.18823481351416,
+          "energia":0,
+          "porSegundo":0,
+          "total":3176.6956761102
+        },
+        "Fire Spell on Hit":{
+          "disparada":"Ember Fusillade",
+          "disparo":1552.8277018639,
+          "energia":52.1617635,
+          "porSegundo":1.2847725,
+          "total":4703.363719348
+        },
+        "Thundergod's Wrath":{
+          "disparada":"Arc",
+          "disparo":436.5999561,
+          "energia":47.97340515,
+          "porSegundo":0.4282575,
+          "total":3605.8074195133
+        }
+      },
+      "gema":"Shockwave Totem",
+      "id":"Metadata/Items/Gems/SkillGemShockwaveTotem",
+      "melhor":4703.363719348,
+      "porTipo":{
+        "gatilho":{
+          "peca":"Fire Spell on Hit + Ember Fusillade",
+          "total":4703.363719348
+        },
+        "item":{
+          "peca":"Ming's Heart",
+          "total":4127.4454535194
+        },
+        "linhagem":{
+          "peca":"Dialla's Desire",
+          "total":3319.9753907042
+        },
+        "ponto":{
+          "peca":"Blood Rush",
+          "total":3024.7167486261
+        }
+      },
+      "sozinha":{
+        "disparo":0,
+        "ehp":13661.567491442,
+        "energia":0,
+        "rajada":3230.5488618222,
+        "sustenta":0.98327272727273,
+        "total":3176.5105899517
+      },
+      "suportes":["Heavy Swing","Rage III"],
+      "tags":"Totem, Melee, Slam, AoE, Duration, Nova",
+      "tipo":"Attack"
+    }]
+}

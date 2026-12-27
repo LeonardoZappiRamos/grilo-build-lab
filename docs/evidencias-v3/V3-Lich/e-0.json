@@ -1,0 +1,340 @@
+{
+  "feitas":[{
+      "arma":"sword1d",
+      "contas":5722,
+      "entrou":["forte em rajada, falta mana"],
+      "etapas":[{
+          "frente":16,
+          "seguem":8,
+          "testadas":958
+        },{
+          "frente":35,
+          "seguem":8,
+          "testadas":2433
+        },{
+          "frente":43,
+          "seguem":8,
+          "testadas":1409
+        },{
+          "frente":36,
+          "seguem":8,
+          "testadas":575
+        }],
+      "gema":"Eviscerate",
+      "id":"Metadata/Items/Gems/SkillGemSwordEviscerate",
+      "melhores":[{
+          "conferido":95425.431577931,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.8277550194587,
+              "sozinha":1.2580431598188
+            },{
+              "peca":"Cloak of Defiance",
+              "semEla":0.85942121947316,
+              "sozinha":1.2159575957115
+            },{
+              "peca":"Immortal Thirst",
+              "semEla":0.97544135332191,
+              "sozinha":1.0439460566732
+            },{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "semEla":0.97961577003522,
+              "sozinha":1.0300872463437
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.83240134911704,
+              "sozinha":1.2697588231419
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":2903.3363381574,
+          "ehp":8391.0385746285,
+          "energia":88.3575,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Atsak's Sight","Cloak of Defiance"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[{
+              "dist":18,
+              "id":51871,
+              "nome":"Immortal Thirst"
+            }],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":51249,
+              "depois":64506,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":64506,
+              "depois":78095,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":78095,
+              "depois":93081,
+              "peca":"Cloak of Defiance",
+              "tipo":"item"
+            },{
+              "antes":93081,
+              "depois":95425,
+              "peca":"Immortal Thirst",
+              "tipo":"ponto"
+            }],
+          "porSegundo":1.18125,
+          "porque":"maior dano",
+          "rajada":142430.51335142,
+          "sustenta":0.75109736576869,
+          "total":95425.431577931
+        },{
+          "conferido":95378.869316221,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.83836555090294,
+              "sozinha":1.2580431598188
+            },{
+              "peca":"Cloak of Defiance",
+              "semEla":0.85491563830524,
+              "sozinha":1.2159575957115
+            },{
+              "peca":"Rondel of Fragility",
+              "semEla":0.97591754638126,
+              "sozinha":1.0069604159601
+            },{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "semEla":0.9757466132638,
+              "sozinha":1.0300872463437
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.80849796856004,
+              "sozinha":1.2697588231419
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":3312.416576447,
+          "ehp":5116.2716570657,
+          "energia":95.4261,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Atsak's Sight","Cloak of Defiance","Rondel of Fragility"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":51249,
+              "depois":64506,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":64506,
+              "depois":78095,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":78095,
+              "depois":93081,
+              "peca":"Cloak of Defiance",
+              "tipo":"item"
+            },{
+              "antes":93081,
+              "depois":95378,
+              "peca":"Rondel of Fragility",
+              "tipo":"item"
+            }],
+          "porSegundo":1.27575,
+          "porque":"maior dano",
+          "rajada":136575.42398,
+          "sustenta":0.69836041168132,
+          "total":95378.869316221
+        },{
+          "conferido":94469.571890582,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.83470380939898,
+              "sozinha":1.2580431598188
+            },{
+              "peca":"Cloak of Defiance",
+              "semEla":0.8757042403507,
+              "sozinha":1.2159575957115
+            },{
+              "peca":"The Everlasting Gaze",
+              "semEla":0.98531103991363,
+              "sozinha":1.0199751162853
+            },{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "semEla":0.97461811327231,
+              "sozinha":1.0300872463437
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.80915666025395,
+              "sozinha":1.2697588231419
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":2903.3363381574,
+          "ehp":5749.778782798,
+          "energia":88.3575,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Atsak's Sight","Cloak of Defiance","The Everlasting Gaze"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":51249,
+              "depois":64506,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":64506,
+              "depois":78095,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":78095,
+              "depois":93081,
+              "peca":"Cloak of Defiance",
+              "tipo":"item"
+            },{
+              "antes":93081,
+              "depois":94469,
+              "peca":"The Everlasting Gaze",
+              "tipo":"item"
+            }],
+          "porSegundo":1.18125,
+          "porque":"maior dano",
+          "rajada":114386.15140417,
+          "sustenta":0.82588294763747,
+          "total":94469.571890582
+        },{
+          "conferido":93250.094011244,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.84207491417544,
+              "sozinha":1.2580431598188
+            },{
+              "peca":"Edyrn's Tusks",
+              "semEla":0.87946979190787,
+              "sozinha":1.2359694167841
+            },{
+              "peca":"Immortal Thirst",
+              "semEla":0.95072158459425,
+              "sozinha":1.0439460566732
+            },{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "semEla":0.9825862835784,
+              "sozinha":1.0300872463437
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.86007447541001,
+              "sozinha":1.2697588231419
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":2817.1754087719,
+          "ehp":5784.5907051773,
+          "energia":88.3575,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Atsak's Sight","Edyrn's Tusks"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[{
+              "dist":18,
+              "id":51871,
+              "nome":"Immortal Thirst"
+            }],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":51249,
+              "depois":64358,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":64358,
+              "depois":76524,
+              "peca":"Edyrn's Tusks",
+              "tipo":"item"
+            },{
+              "antes":76524,
+              "depois":88654,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":88654,
+              "depois":93250,
+              "peca":"Immortal Thirst",
+              "tipo":"ponto"
+            }],
+          "porSegundo":1.18125,
+          "rajada":161779.10220689,
+          "sustenta":0.64619263373382,
+          "total":93250.094011244
+        },{
+          "conferido":92037.83256819,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.82878744107949,
+              "sozinha":1.2580431598188
+            },{
+              "peca":"Cloak of Defiance",
+              "semEla":0.83917146938326,
+              "sozinha":1.2159575957115
+            },{
+              "peca":"Thundergod's Wrath + Arc",
+              "semEla":0.99072855665019,
+              "sozinha":1.0130716767328
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.83242490518005,
+              "sozinha":1.2697588231419
+            }],
+          "disparada":"Arc",
+          "disparo":1305.724266,
+          "ehp":8199.6776727386,
+          "energia":81.27,
+          "gatilho":"Thundergod's Wrath",
+          "itens":["Atsak's Sight","Cloak of Defiance"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":51249,
+              "depois":64506,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":64506,
+              "depois":78095,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":78095,
+              "depois":93081,
+              "peca":"Cloak of Defiance",
+              "tipo":"item"
+            },{
+              "antes":93081,
+              "depois":92037,
+              "peca":"Thundergod's Wrath + Arc",
+              "tipo":"gatilho"
+            }],
+          "porSegundo":0.590625,
+          "rajada":140832.90127926,
+          "sustenta":0.6535250764002,
+          "total":92037.83256819
+        }],
+      "segundos":427,
+      "sozinha":{
+        "disparo":0,
+        "ehp":9743.5304958477,
+        "energia":0,
+        "rajada":79235.6225544,
+        "sustenta":0.62790615870589,
+        "total":49752.535390803
+      },
+      "suportes":["Brutality II","Heft","Close Combat II"],
+      "tipo":"Attack"
+    }]
+}

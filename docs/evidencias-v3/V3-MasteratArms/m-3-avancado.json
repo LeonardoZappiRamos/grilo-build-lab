@@ -1,0 +1,620 @@
+{
+  "arvoreRefeita":true,
+  "ascensaoNos":[42459,27144,18262,50042,45394,30726,34463,1276,34566,49874],
+  "atributos":{
+    "Dex":11,
+    "Int":28,
+    "Str":2
+  },
+  "comuns":{
+    "disparo":12.740055,
+    "dps":224224.59168,
+    "habilidade":224211.851625,
+    "porAcerto":0,
+    "porSegundo":0.0086734693877551,
+    "velocidade":0,
+    "vidaDoMonstro":32956
+  },
+  "efeitos":[{
+      "espirito":30,
+      "gema":"Ravenous Swarm",
+      "nivelGema":20
+    },{
+      "espirito":0,
+      "gema":"Enfeeble",
+      "nivelGema":20
+    }],
+  "fases":[{
+      "critico":0,
+      "danoPorDisparo":555.96,
+      "disparo":11.34612244898,
+      "disparosPorSegundo":0.020408163265306,
+      "dps":111660.14442506,
+      "ehp":33068.04166812,
+      "energiaPorDisparo":240,
+      "energiaPorSegundo":5.6171428571429,
+      "escudo":924,
+      "espirito":457,
+      "espiritoLivre":438,
+      "falta":0,
+      "fase":"árvore",
+      "gelo":0,
+      "habilidade":111648.79830261,
+      "mana":555,
+      "manaCusto":0,
+      "manaPorSegundo":0,
+      "manaRecupera":22.2,
+      "nota":19.948306329339,
+      "rajada":111660.14442506,
+      "res":[75,75,75,52],
+      "segundos":226,
+      "sustenta":1,
+      "velocidade":0,
+      "vida":2307
+    },{
+      "critico":0,
+      "danoPorDisparo":878.5695,
+      "disparo":8.2477953061224,
+      "disparosPorSegundo":0.0093877551020408,
+      "dps":141539.52393458,
+      "ehp":137398.12665531,
+      "energiaPorDisparo":240,
+      "energiaPorSegundo":2.5838857142857,
+      "escudo":924,
+      "espirito":457,
+      "espiritoLivre":438,
+      "falta":0,
+      "fase":"itens de topo",
+      "gelo":0,
+      "habilidade":141531.27613928,
+      "mana":555,
+      "manaCusto":0,
+      "manaPorSegundo":0,
+      "manaRecupera":22.2,
+      "nota":21.157764347327,
+      "rajada":141539.52393458,
+      "res":[75,31,75,54],
+      "segundos":275,
+      "sustenta":1,
+      "velocidade":0,
+      "vida":2002
+    },{
+      "critico":0,
+      "danoPorDisparo":734.4267,
+      "disparo":5.8604253,
+      "disparosPorSegundo":0.0079795918367347,
+      "dps":147846.15672946,
+      "ehp":211692.88961637,
+      "energiaPorDisparo":240,
+      "energiaPorSegundo":2.1963028571429,
+      "escudo":2464,
+      "espirito":457,
+      "espiritoLivre":440,
+      "falta":0,
+      "fase":"árvore refeita com os itens",
+      "gelo":0,
+      "habilidade":147840.29630416,
+      "mana":874,
+      "manaCusto":0,
+      "manaPorSegundo":0,
+      "manaRecupera":35,
+      "nota":21.287808067359,
+      "rajada":147846.15672946,
+      "res":[75,75,75,75],
+      "segundos":501,
+      "sustenta":1,
+      "velocidade":0,
+      "vida":2060
+    },{
+      "critico":0,
+      "danoPorDisparo":734.4267,
+      "disparo":5.8604253,
+      "disparosPorSegundo":0.0079795918367347,
+      "dps":224217.7120503,
+      "ehp":277672.26420795,
+      "energiaPorDisparo":240,
+      "energiaPorSegundo":2.1963028571429,
+      "escudo":2464,
+      "espirito":457,
+      "espiritoLivre":412,
+      "falta":0,
+      "fase":"com efeitos e maldições",
+      "gelo":0,
+      "habilidade":224211.851625,
+      "mana":874,
+      "manaCusto":0,
+      "manaPorSegundo":0,
+      "manaRecupera":35,
+      "nota":21.758512005,
+      "rajada":224217.7120503,
+      "res":[75,75,75,75],
+      "segundos":530,
+      "sustenta":1,
+      "velocidade":0,
+      "vida":2060
+    }],
+  "final":{
+    "critico":0,
+    "danoPorDisparo":734.4267,
+    "disparo":5.8604253,
+    "disparosPorSegundo":0.0079795918367347,
+    "dps":224217.7120503,
+    "ehp":277672.26420795,
+    "energiaPorDisparo":240,
+    "energiaPorSegundo":2.1963028571429,
+    "escudo":2464,
+    "espirito":457,
+    "espiritoLivre":412,
+    "falta":0,
+    "fase":"com efeitos e maldições",
+    "gelo":0,
+    "habilidade":224211.851625,
+    "mana":874,
+    "manaCusto":0,
+    "manaPorSegundo":0,
+    "manaRecupera":35,
+    "nota":21.758512005,
+    "rajada":224217.7120503,
+    "res":[75,75,75,75],
+    "segundos":530,
+    "sustenta":1,
+    "velocidade":0,
+    "vida":2060
+  },
+  "invest":"avancado",
+  "isolado":{
+    "semGatilho":224211.851625,
+    "semItem":[{
+        "disparo":5.8604253,
+        "dps":197312.2898553,
+        "ehp":326503.46927058,
+        "item":"Enfolding Dawn",
+        "porSegundo":0.0079795918367347,
+        "slot":"Body Armour"
+      },{
+        "disparo":7.8630977755102,
+        "dps":202494.96122278,
+        "ehp":294895.09803731,
+        "item":"Evergrasping Ring",
+        "porSegundo":0.0079795918367347,
+        "slot":"Ring 1"
+      },{
+        "disparo":5.8604253,
+        "dps":170406.8676603,
+        "ehp":294758.97804776,
+        "item":"Bones of Ullr",
+        "porSegundo":0.0079795918367347,
+        "slot":"Boots"
+      }]
+  },
+  "itens":[{
+      "base":"Hallowed Sceptre",
+      "linhas":["Allies in your Presence deal 119% increased Damage","+4 to Level of all Minion Skills","65% increased Spirit","Allies in your Presence have 16% increased Attack Speed","+33 to Strength","Allies in your Presence have 39% increased Critical Damage Bonus"],
+      "raw":"Rarity: RARE\nGrilo Topo Weapon 1\nHallowed Sceptre\nItem Level: 82\nQuality: 20\nImplicits: 0\nAllies in your Presence deal 119% increased Damage\n+4 to Level of all Minion Skills\n65% increased Spirit\nAllies in your Presence have 16% increased Attack Speed\n+33 to Strength\nAllies in your Presence have 39% increased Critical Damage Bonus",
+      "slot":"Weapon 1",
+      "tipo":"Sceptre"
+    },{
+      "base":"Tasalian Focus",
+      "linhas":["+45% to Fire Resistance","+27% to Chaos Resistance","100% increased Energy Shield","+90 to maximum Energy Shield","+45% to Cold Resistance","42% increased Energy Shield","+39 to maximum Mana"],
+      "raw":"Rarity: RARE\nGrilo Topo Weapon 2\nTasalian Focus\nItem Level: 82\nQuality: 20\nImplicits: 0\n+45% to Fire Resistance\n+27% to Chaos Resistance\n100% increased Energy Shield\n+90 to maximum Energy Shield\n+45% to Cold Resistance\n42% increased Energy Shield\n+39 to maximum Mana",
+      "slot":"Weapon 2",
+      "tipo":"Focus"
+    },{
+      "base":"Corona Amulet",
+      "linhas":["+3 to Level of all Minion Skills","+50 to Spirit","+27% to Chaos Resistance","50% increased maximum Energy Shield","50% increased Evasion Rating","+45% to Lightning Resistance"],
+      "raw":"Rarity: RARE\nGrilo Topo Amulet\nCorona Amulet\nItem Level: 82\nQuality: 20\nImplicits: 0\n+3 to Level of all Minion Skills\n+50 to Spirit\n+27% to Chaos Resistance\n50% increased maximum Energy Shield\n50% increased Evasion Rating\n+45% to Lightning Resistance",
+      "slot":"Amulet",
+      "tipo":"Amulet"
+    },{
+      "base":"Polished Bracers",
+      "linhas":["+27% to Chaos Resistance","+45% to Cold Resistance","+45% to Lightning Resistance","42% increased Evasion Rating","+49 to maximum Life","+159 to maximum Life","+124 to maximum Mana"],
+      "raw":"Rarity: RARE\nGrilo Topo Gloves\nPolished Bracers\nItem Level: 82\nQuality: 20\nImplicits: 0\n+27% to Chaos Resistance\n+45% to Cold Resistance\n+45% to Lightning Resistance\n42% increased Evasion Rating\n+49 to maximum Life\n+159 to maximum Life\n+124 to maximum Mana",
+      "slot":"Gloves",
+      "sub":"Evasion",
+      "tipo":"Gloves"
+    },{
+      "base":"Pearl Ring",
+      "busca":[{
+          "id":"explicit.stat_4258251165",
+          "linha":"Allies in your Presence Gain 20% of Damage as Extra Chaos Damage",
+          "min":20
+        },{
+          "id":"explicit.stat_1050105434",
+          "linha":"+80 to maximum Mana",
+          "min":80
+        }],
+      "linhas":["10% increased Cast Speed","+100 to maximum Mana","Allies in your Presence Gain 25% of Damage as Extra Chaos Damage","Enemies in your Presence Gain 12% of Damage as Extra Chaos Damage"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nEvergrasping Ring\nPearl Ring\nLeague: Dawn of the Hunt\nLevelReq: 32\nImplicits: 1\n{tags:caster,speed}{range:1}(7-10)% increased Cast Speed\n{tags:mana}{range:1}+(60-100) to maximum Mana\n{tags:chaos}{range:1}Allies in your Presence Gain (15-25)% of Damage as Extra Chaos Damage\n{tags:chaos}{range:1}Enemies in your Presence Gain (6-12)% of Damage as Extra Chaos Damage",
+      "slot":"Ring 1",
+      "tipo":"Ring",
+      "unico":"Evergrasping Ring"
+    },{
+      "base":"Biostatic Ring",
+      "linhas":["+13 to all Attributes","+33 to Strength","+16% to all Elemental Resistances","+233 to Evasion Rating","+139 to maximum Life","+179 to maximum Mana"],
+      "raw":"Rarity: RARE\nGrilo Topo Ring 2\nBiostatic Ring\nItem Level: 82\nQuality: 20\nImplicits: 0\n+13 to all Attributes\n+33 to Strength\n+16% to all Elemental Resistances\n+233 to Evasion Rating\n+139 to maximum Life\n+179 to maximum Mana",
+      "slot":"Ring 2",
+      "tipo":"Ring"
+    },{
+      "base":"Utility Belt",
+      "busca":[{
+          "id":"explicit.stat_264262054|4",
+          "linha":"Legacy of Diamond",
+          "versao":true,
+          "vezes":2
+        },{
+          "id":"explicit.stat_264262054|6",
+          "linha":"Legacy of Granite",
+          "versao":true,
+          "vezes":1
+        },{
+          "id":"explicit.stat_264262054|7",
+          "linha":"Legacy of Jade",
+          "versao":true,
+          "vezes":1
+        },{
+          "id":"explicit.stat_3874491706",
+          "linha":"All Mage's Legacies have 38% increased effect per duplicate Mage's Legacy you have",
+          "min":38
+        }],
+      "linhas":["Has 3 Charm Slot","20% of Flask Recovery applied Instantly","All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have","Legacy of Diamond","Legacy of Granite","Legacy of Jade"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nMageblood\nUtility Belt\nCharm Slots: 3\nLeague: Runes of Aldur\nVariant: Legacy of Amethyst\nVariant: Legacy of Basalt\nVariant: Legacy of Bismuth\nVariant: Legacy of Diamond\nVariant: Legacy of Gold\nVariant: Legacy of Granite\nVariant: Legacy of Jade\nVariant: Legacy of Quicksilver\nVariant: Legacy of Ruby\nVariant: Legacy of Sapphire\nVariant: Legacy of Silver\nVariant: Legacy of Stibnite\nVariant: Legacy of Sulphur\nVariant: Legacy of Topaz\nSelected Variant: 7\nHas Alt Variant: true\nSelected Alt Variant: 6\nHas Alt Variant Two: true\nSelected Alt Variant Two: 4\nHas Alt Variant Three: true\nSelected Alt Variant Three: 4\nAllow Duplicate Variants: true\nLevelReq: 55\nImplicits: 2\n{range:1}Has (1-3) Charm Slot\n20% of Flask Recovery applied Instantly\n{range:1}All Mage's Legacies have (25-50)% increased effect per duplicate Mage's Legacy you have\n{variant:1}Legacy of Amethyst\n{variant:2}Legacy of Basalt\n{variant:3}Legacy of Bismuth\n{variant:4}Legacy of Diamond\n{variant:5}Legacy of Gold\n{variant:6}Legacy of Granite\n{variant:7}Legacy of Jade\n{variant:8}Legacy of Quicksilver\n{variant:9}Legacy of Ruby\n{variant:10}Legacy of Sapphire\n{variant:11}Legacy of Silver\n{variant:12}Legacy of Stibnite\n{variant:13}Legacy of Sulphur\n{variant:14}Legacy of Topaz",
+      "slot":"Belt",
+      "tipo":"Belt",
+      "unico":"Mageblood"
+    },{
+      "base":"Lattice Sandals",
+      "busca":[{
+          "id":"explicit.stat_2308632835",
+          "linha":"25% increased Reservation Efficiency of Skills which create Undead Minions",
+          "min":25
+        },{
+          "id":"explicit.stat_3299347043",
+          "linha":"+30 to maximum Life",
+          "min":30
+        }],
+      "linhas":["15% increased Movement Speed","60% increased Energy Shield","+40 to maximum Life","30% increased Reservation Efficiency of Skills which create Undead Minions"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nBones of Ullr\nLattice Sandals\nEnergy Shield: 49\nBase Variant: Regular Base\nBase Variant: Runeforged\nBase Variant: Runemastered\nSelected Base Variant: 1\nVariant: Pre 0.1.1\nVariant: Pre 0.3.0\nVariant: Current\nSelected Variant: 3\n{base:2}Runeforged Lattice Sandals\n{base:3}Runemastered Lattice Sandals\n{base:1}Lattice Sandals\nQuality: 20\nLevelReq: 16\nImplicits: 1\n{tags:speed}{base:3}5% increased Movement Speed\n{variant:3}{range:1}(5-15)% increased Movement Speed\n{range:1}(40-60)% increased Energy Shield\n{variant:1}+25 to maximum Life\n{variant:2,3}{range:1}+(20-40) to maximum Life\n{variant:1}+25 to maximum Mana\n{variant:2}{range:1}+(20-40) to maximum Mana\n{variant:3}{range:1}(20-30)% increased Reservation Efficiency of Skills which create Undead Minions\n{variant:1,2}20% reduced Reservation Efficiency of Skills which create Undead Minions",
+      "slot":"Boots",
+      "sub":"Energy Shield",
+      "tipo":"Boots",
+      "unico":"Bones of Ullr"
+    },{
+      "base":"Gladiatorial Helm",
+      "linhas":["+2 to Level of all Minion Skills","+45% to Fire Resistance","100% increased Armour and Evasion","+102 to Armour","+94 to Evasion Rating","42% increased Armour and Evasion","+49 to maximum Life","+43% of Armour also applies to Elemental Damage"],
+      "raw":"Rarity: RARE\nGrilo Topo Helmet\nGladiatorial Helm\nItem Level: 82\nQuality: 20\nImplicits: 0\n+2 to Level of all Minion Skills\n+45% to Fire Resistance\n100% increased Armour and Evasion\n+102 to Armour\n+94 to Evasion Rating\n42% increased Armour and Evasion\n+49 to maximum Life\n+43% of Armour also applies to Elemental Damage",
+      "slot":"Helmet",
+      "sub":"Armour/Evasion",
+      "tipo":"Helmet"
+    },{
+      "base":"Pilgrim Vestments",
+      "busca":[{
+          "id":"explicit.stat_2901986750",
+          "linha":"+15% to all Elemental Resistances",
+          "min":15
+        }],
+      "linhas":["100% increased Armour and Energy Shield","+100 to Spirit","+20% to all Elemental Resistances","Gain no inherent bonus from Intelligence"],
+      "naoLidas":[],
+      "raw":"Rarity: UNIQUE\nEnfolding Dawn\nPilgrim Vestments\nArmour: 53\nEnergy Shield: 34\nBase Variant: Regular Base\nBase Variant: Runeforged\nBase Variant: Runemastered\nSelected Base Variant: 1\n{base:3}Runemastered Pilgrim Vestments\n{base:1}Pilgrim Vestments\n{base:2}Runeforged Pilgrim Vestments\nQuality: 20\nLevelReq: 0\nImplicits: 0\n{range:1}(50-100)% increased Armour and Energy Shield\n+100 to Spirit\n{range:1}+(10-20)% to all Elemental Resistances\nGain no inherent bonus from Intelligence",
+      "slot":"Body Armour",
+      "sub":"Armour/Energy Shield",
+      "tipo":"Body Armour",
+      "unico":"Enfolding Dawn"
+    }],
+  "joias":{
+    "raras":{
+      "cor":"Sapphire",
+      "ganho":0.31790364602939,
+      "linhas":["41% increased Energy Shield from Equipped Focus","6% of Damage is taken from Mana before Life","15% increased maximum Energy Shield"]
+    },
+    "raw":"Rarity: RARE\nGrilo Topo\nSapphire\nItem Level: 82\nImplicits: 0\n41% increased Energy Shield from Equipped Focus\n6% of Damage is taken from Mana before Life\n15% increased maximum Energy Shield",
+    "unicas":[],
+    "unicasNoJogo":[{
+        "nome":"Against the Darkness",
+        "solta":false
+      },{
+        "nome":"Controlled Metamorphosis",
+        "solta":true
+      },{
+        "nome":"Flesh Crucible",
+        "solta":false
+      },{
+        "nome":"From Nothing",
+        "solta":true
+      },{
+        "nome":"Grand Spectrum",
+        "solta":false
+      },{
+        "nome":"Grand Spectrum",
+        "solta":false
+      },{
+        "nome":"Grand Spectrum",
+        "solta":false
+      },{
+        "nome":"Heart of the Well",
+        "solta":false
+      },{
+        "nome":"Heroic Tragedy",
+        "solta":false
+      },{
+        "nome":"Megalomaniac",
+        "solta":false
+      },{
+        "nome":"Prism of Belief",
+        "solta":false
+      },{
+        "nome":"Split Personality",
+        "solta":false
+      },{
+        "nome":"The Adorned",
+        "solta":false
+      },{
+        "nome":"Undying Hate",
+        "solta":false
+      },{
+        "nome":"Voices",
+        "solta":false
+      }]
+  },
+  "joiasPostas":[{
+      "id":6230,
+      "raw":"Rarity: RARE\nGrilo Joia 6230\nSapphire\nItem Level: 82\nImplicits: 0\n41% increased Energy Shield from Equipped Focus\n6% of Damage is taken from Mana before Life\n15% increased maximum Energy Shield"
+    },{
+      "id":11753,
+      "raw":"Rarity: RARE\nGrilo Joia 11753\nSapphire\nItem Level: 82\nImplicits: 0\n41% increased Energy Shield from Equipped Focus\n6% of Damage is taken from Mana before Life\n15% increased maximum Energy Shield"
+    },{
+      "id":24912,
+      "raw":"Rarity: RARE\nGrilo Joia 24912\nSapphire\nItem Level: 82\nImplicits: 0\n41% increased Energy Shield from Equipped Focus\n6% of Damage is taken from Mana before Life\n15% increased maximum Energy Shield"
+    },{
+      "id":36044,
+      "raw":"Rarity: RARE\nGrilo Joia 36044\nSapphire\nItem Level: 82\nImplicits: 0\n41% increased Energy Shield from Equipped Focus\n6% of Damage is taken from Mana before Life\n15% increased maximum Energy Shield"
+    },{
+      "id":41263,
+      "raw":"Rarity: RARE\nGrilo Joia 41263\nSapphire\nItem Level: 82\nImplicits: 0\n41% increased Energy Shield from Equipped Focus\n6% of Damage is taken from Mana before Life\n15% increased maximum Energy Shield"
+    }],
+  "nosQueNaoCouberam":[],
+  "ordem":[{
+      "alvo":56910,
+      "caminho":[59779,11311,38057,34061,56910],
+      "ganho":0.063561286449708,
+      "nome":"Untouchable",
+      "tipo":"Notable"
+    },{
+      "alvo":11753,
+      "caminho":[28510,10247,28370,7628,41646,14091,23993,52684,11753],
+      "ganho":0.033134478441051,
+      "nome":"Jewel Socket",
+      "tipo":"Socket"
+    },{
+      "alvo":24748,
+      "caminho":[63526,48635,21755,24009,16744,24748],
+      "ganho":0.04079046322032,
+      "nome":"Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":2843,
+      "caminho":[56608,56978,21274,1019,21438,10998,61396,2843],
+      "ganho":0.043157459957167,
+      "nome":"Tolerant Equipment",
+      "tipo":"Notable"
+    },{
+      "alvo":9736,
+      "caminho":[61318,9736],
+      "ganho":0.047976462262124,
+      "nome":"Insulated Treads",
+      "tipo":"Notable"
+    },{
+      "alvo":36044,
+      "caminho":[36044],
+      "ganho":0.075587019403205,
+      "nome":"Jewel Socket",
+      "tipo":"Socket"
+    },{
+      "alvo":53853,
+      "caminho":[36170,53853],
+      "ganho":0.05489195385978,
+      "nome":"Backup Plan",
+      "tipo":"Notable"
+    },{
+      "alvo":50239,
+      "caminho":[24963,32555,43431,20779,50239],
+      "ganho":0.037699881471566,
+      "nome":"Mutewind Agility",
+      "tipo":"Notable"
+    },{
+      "alvo":40632,
+      "caminho":[38814,17118,18923,61976,7526,49993,40632],
+      "ganho":0.0088683655492636,
+      "nome":"Deflection",
+      "tipo":"Normal"
+    },{
+      "alvo":331,
+      "caminho":[24922,34201,20952,38463,22329,32891,331],
+      "ganho":0.0064533912463917,
+      "nome":"Deflection and Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":17955,
+      "caminho":[46402,37220,17955],
+      "ganho":0.07140347476982,
+      "nome":"Careful Consideration",
+      "tipo":"Notable"
+    },{
+      "alvo":41263,
+      "caminho":[42103,62427,41263],
+      "ganho":0.042710179128257,
+      "nome":"Jewel Socket",
+      "tipo":"Socket"
+    },{
+      "alvo":14761,
+      "caminho":[48670,51299,35265,31903,38876,61490,10305,45586,14761],
+      "ganho":0.031374333673216,
+      "nome":"Warlord Leader",
+      "tipo":"Notable"
+    },{
+      "alvo":24912,
+      "caminho":[44707,51735,6689,45599,24912],
+      "ganho":0.0080581233231201,
+      "nome":"Jewel Socket",
+      "tipo":"Socket"
+    },{
+      "alvo":21762,
+      "caminho":[37258,28304,21762],
+      "ganho":0.0032545916188502,
+      "nome":"Dexterity",
+      "tipo":"Normal"
+    },{
+      "alvo":45215,
+      "caminho":[45215],
+      "ganho":0.030390973200959,
+      "nome":"Attack Damage with Ally",
+      "tipo":"Normal"
+    },{
+      "alvo":27108,
+      "caminho":[62640,38501,24880,27108],
+      "ganho":0.01260684121756,
+      "nome":"Mass Hysteria",
+      "tipo":"Notable"
+    },{
+      "alvo":28693,
+      "caminho":[49280,28693],
+      "ganho":0.0060725658431444,
+      "nome":"Armour and Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":17854,
+      "caminho":[43044,63566,42658,27500,35901,62464,17854],
+      "ganho":0.0011707305407635,
+      "nome":"Escape Velocity",
+      "tipo":"Notable"
+    },{
+      "alvo":2745,
+      "caminho":[55275,12890,42118,49485,49107,54562,2745],
+      "ganho":0.0058310244258542,
+      "nome":"The Noble Wolf",
+      "tipo":"Notable"
+    },{
+      "alvo":24269,
+      "caminho":[24269],
+      "ganho":0.0042716988560887,
+      "nome":"Evasion and Companion Movement Speed",
+      "tipo":"Normal"
+    },{
+      "alvo":6230,
+      "caminho":[6230],
+      "ganho":0.0093647818869798,
+      "nome":"Jewel Socket",
+      "tipo":"Socket"
+    },{
+      "alvo":9535,
+      "caminho":[9535],
+      "ganho":0.0059394150932874,
+      "nome":"Brinerot Ferocity",
+      "tipo":"Notable"
+    },{
+      "alvo":62237,
+      "caminho":[49657,58109,59281,1221,62237],
+      "ganho":0.004680765492477,
+      "nome":"Saqawal's Talon",
+      "tipo":"Notable"
+    },{
+      "alvo":35743,
+      "caminho":[35743],
+      "ganho":0.0056538964915163,
+      "nome":"Saqawal's Hide",
+      "tipo":"Notable"
+    },{
+      "alvo":32354,
+      "caminho":[34433,32354],
+      "ganho":0.0075103410049984,
+      "nome":"Defiance",
+      "tipo":"Notable"
+    },{
+      "alvo":20831,
+      "caminho":[63888,28050,21280,56325,48585,20831],
+      "ganho":0.001555768802979,
+      "nome":"Catlike Agility",
+      "tipo":"Notable"
+    }],
+  "ordemAsc":[{
+      "alvo":18262,
+      "caminho":[34463,50042,18262],
+      "ganho":0.16189937460888,
+      "nome":"Weapon Mastery: Consideration",
+      "tipo":"Notable"
+    },{
+      "alvo":45394,
+      "caminho":[45394],
+      "ganho":0.13919244465541,
+      "nome":"Armour and Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":1276,
+      "caminho":[30726,1276],
+      "ganho":0.071826773517579,
+      "nome":"Armour and Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":49874,
+      "caminho":[27144,34566,49874],
+      "ganho":0.054610990173626,
+      "nome":"Karui Artefacts",
+      "tipo":"Normal"
+    },{
+      "alvo":42459,
+      "caminho":[42459],
+      "ganho":0,
+      "nome":"Attack Speed",
+      "tipo":"Normal"
+    }],
+  "principal":[38057,2843,35265,49657,50239,16744,63526,28050,21280,21274,27108,7628,24748,56325,23993,48585,20831,21762,62640,38501,56910,24880,21438,51299,58109,49107,56978,1019,1221,59281,38814,62464,34433,18923,32891,54562,12890,61318,62237,20952,49485,41263,43431,10305,2745,38463,35901,56608,27500,32354,28370,42103,34061,37220,331,9736,48635,28304,61396,11311,28693,14091,24922,10998,20779,24269,46402,51735,35743,42658,24912,10247,24009,17854,6230,49280,34201,45586,17118,17955,59779,63566,6689,61976,63888,31903,38876,32555,61490,36170,11753,24963,36044,40632,62427,14761,43044,41646,53853,28510,44707,48670,52684,45215,37258,45599,22329,7526,42118,21755,49993,9535,55275],
+  "segundos":537,
+  "spec":{
+    "arma":"sceptre",
+    "disparada":"Comet",
+    "encadeada":[],
+    "entrou":"melhor lacaio",
+    "estimado":65861.709043331,
+    "familia":"lacaio",
+    "gatilho":"Cast on Block",
+    "gema":"Skeletal Sniper",
+    "id":"Metadata/Items/Gems/SkillGemSkeletalSniper",
+    "itens":["Enfolding Dawn","Bones of Ullr","Evergrasping Ring"],
+    "linhagem":"Dialla's Desire",
+    "naBusca":65861.709043331,
+    "nome":"Skeletal Sniper + Cast on Block + Comet (sceptre)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Block + Comet",
+        "tipo":"partida"
+      },{
+        "antes":22999,
+        "depois":29835,
+        "peca":"Dialla's Desire",
+        "tipo":"linhagem"
+      },{
+        "antes":29835,
+        "depois":41299,
+        "peca":"Enfolding Dawn",
+        "tipo":"item"
+      },{
+        "antes":41299,
+        "depois":55052,
+        "peca":"Bones of Ullr",
+        "tipo":"item"
+      },{
+        "antes":55052,
+        "depois":65861,
+        "peca":"Evergrasping Ring",
+        "tipo":"item"
+      }],
+    "suportes":["Feeding Frenzy II","Brutality II","Heft"],
+    "sustenta":1,
+    "tipo":"Minion"
+  },
+  "suportes":["Dialla's Desire","Feeding Frenzy II","Brutality II","Heft","Chaos Mastery"],
+  "suportesDisparo":[]
+}

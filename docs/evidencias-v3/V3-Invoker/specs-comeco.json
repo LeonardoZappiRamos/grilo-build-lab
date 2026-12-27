@@ -1,0 +1,185 @@
+[
+ {
+  "abre": 1,
+  "arma": "spear",
+  "dps": 51.941234535126,
+  "ehp": 301.87495870835,
+  "gema": "Explosive Spear",
+  "id": "Metadata/Items/Gems/SkillGemExplosiveSpear",
+  "nota": 6.8347754190774,
+  "suportes": [],
+  "sustenta": 1,
+  "tags": "Projectile, AoE, Fire, Duration, Detonator, Repeatable",
+  "tipo": "Attack"
+ },
+ {
+  "abre": 1,
+  "arma": "wand",
+  "dps": 59.78,
+  "ehp": 234.38540165506,
+  "gema": "Chaos Bolt",
+  "id": "Metadata/Items/Gems/SkillGemChaosbolt",
+  "nota": 6.4675216647699,
+  "suportes": [],
+  "sustenta": 1,
+  "tags": "Projectile, Chaos, Repeatable",
+  "tipo": "Spell"
+ },
+ {
+  "abre": 1,
+  "arma": "sceptre",
+  "dps": 40.763586731071,
+  "ehp": 234.38540165506,
+  "gema": "Skeletal Sniper",
+  "id": "Metadata/Items/Gems/SkillGemSkeletalSniper",
+  "nota": 6.0922857063214,
+  "suportes": [],
+  "sustenta": 1,
+  "tags": "Persistent, Physical, Fire, Chaos, Undead",
+  "tipo": "Minion"
+ },
+ {
+  "abre": 6,
+  "arma": "wand",
+  "dps": 55.19645838118,
+  "ehp": 234.38540165506,
+  "gema": "Essence Drain",
+  "id": "Metadata/Items/Gems/SkillGemEssenceDrain",
+  "nota": 6.3891146140668,
+  "suportes": [],
+  "sustenta": 1,
+  "tags": "Projectile, Chaos, Duration, Repeatable",
+  "tipo": "Spell"
+ },
+ {
+  "abre": 6,
+  "arma": "spear",
+  "dps": 28.364235806652,
+  "ehp": 301.87495870835,
+  "gema": "Cull The Weak",
+  "id": "Metadata/Items/Gems/SkillGemCullTheWeak",
+  "nota": 6.2453703677193,
+  "suportes": [],
+  "sustenta": 1,
+  "tags": "Melee, Strike, AoE",
+  "tipo": "Attack"
+ },
+ {
+  "nome": "Hammer of the Gods + Fire Spell on Hit + Ember Fusillade (mace2)",
+  "gema": "Hammer of the Gods",
+  "id": "Metadata/Items/Gems/SkillGemHammerOfTheGods",
+  "arma": "mace2",
+  "tipo": "Attack",
+  "familia": "ataque",
+  "suportes": [
+   "Brutality II",
+   "Concentrated Area",
+   "Heavy Swing"
+  ],
+  "itens": [
+   "Atsak's Sight",
+   "Venopuncture",
+   "Apron of Emiran",
+   "Rondel of Fragility"
+  ],
+  "nos": [],
+  "nomesDosNos": [],
+  "gatilho": "Fire Spell on Hit",
+  "disparada": "Ember Fusillade",
+  "estimado": 386948.98815129,
+  "naBusca": 386948.98815129,
+  "sustenta": 0.96323005167394,
+  "encadeada": [
+   "Apron of Emiran"
+  ],
+  "passos": [
+   {
+    "peca": "Fire Spell on Hit + Ember Fusillade",
+    "tipo": "partida"
+   },
+   {
+    "antes": 146774,
+    "depois": 205578,
+    "peca": "Atsak's Sight",
+    "tipo": "item"
+   },
+   {
+    "antes": 205578,
+    "depois": 270039,
+    "peca": "Venopuncture",
+    "tipo": "item"
+   },
+   {
+    "antes": 270039,
+    "depois": 337502,
+    "peca": "Apron of Emiran",
+    "tipo": "item"
+   },
+   {
+    "antes": 337502,
+    "depois": 386948,
+    "peca": "Rondel of Fragility",
+    "tipo": "item"
+   }
+  ],
+  "entrou": "melhor ataque"
+ },
+ {
+  "nome": "Flameblast + Cast on Elemental Ailment + Frost Bomb (staff)",
+  "gema": "Flameblast",
+  "id": "Metadata/Items/Gems/SkillGemFlameblast",
+  "arma": "staff",
+  "tipo": "Spell",
+  "familia": "magia",
+  "suportes": [
+   "Extraction",
+   "Concentrated Area",
+   "Elemental Penetration"
+  ],
+  "itens": [
+   "Doedre's Tenure",
+   "Atsak's Sight",
+   "Loreweave"
+  ],
+  "nos": [],
+  "nomesDosNos": [],
+  "linhagem": "Xoph's Pyre",
+  "gatilho": "Cast on Elemental Ailment",
+  "disparada": "Frost Bomb",
+  "estimado": 696836.41336731,
+  "naBusca": 696836.41336731,
+  "sustenta": 1,
+  "encadeada": [],
+  "passos": [
+   {
+    "peca": "Cast on Elemental Ailment + Frost Bomb",
+    "tipo": "partida"
+   },
+   {
+    "antes": 333572,
+    "depois": 423954,
+    "peca": "Xoph's Pyre",
+    "tipo": "linhagem"
+   },
+   {
+    "antes": 423954,
+    "depois": 502289,
+    "peca": "Doedre's Tenure",
+    "tipo": "item"
+   },
+   {
+    "antes": 502289,
+    "depois": 591195,
+    "peca": "Atsak's Sight",
+    "tipo": "item"
+   },
+   {
+    "antes": 591195,
+    "depois": 696836,
+    "peca": "Loreweave",
+    "tipo": "item"
+   }
+  ],
+  "entrou": "melhor magia"
+ }
+]

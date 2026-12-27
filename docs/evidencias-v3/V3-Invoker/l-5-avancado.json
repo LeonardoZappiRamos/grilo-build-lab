@@ -1,0 +1,119 @@
+{
+  "armadura":2922,
+  "asc":"Invoker",
+  "bloqueio":0,
+  "canaliza":1.4880952380952,
+  "classe":"Monk",
+  "cobertura":{
+    "com":3654502.7729709,
+    "dura":12,
+    "fica":1,
+    "parte":1,
+    "porSegundo":0.16650016650017,
+    "sem":3016587.120426,
+    "vale":0.21312549593335,
+    "volta":3654502.7729709
+  },
+  "comum":{
+    "dps":6304431.8480559,
+    "porAcerto":3312922.7077326,
+    "velocidade":6.72,
+    "vida":32956
+  },
+  "conferido":3659498.7464929,
+  "custo":32.886904761905,
+  "custoVida":3.125,
+  "dps":3659498.7464929,
+  "dpsEfeitoFixo":3659498.7464929,
+  "ehp":111043.17399505,
+  "escudo":3550,
+  "estados":[],
+  "estagios":10,
+  "evasao":12483,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":80,
+    "custoMana":232,
+    "dano":30005.816973122,
+    "disparada":"Frost Bomb",
+    "fontes":[{
+        "energia":33.6,
+        "nome":"Shock",
+        "porUso":0.31703512712714
+      },{
+        "energia":33.6,
+        "nome":"Ignite",
+        "porUso":0.95238095238095
+      }],
+    "guardaSobra":true,
+    "maximo":80,
+    "meioCusto":0,
+    "nome":"Elemental Invocation",
+    "recarga":6.006,
+    "reembolso":0,
+    "taxa":0.16650016650017,
+    "taxaPob":0.16650016650017
+  },
+  "habilidade":3654502.7729709,
+  "invest":"avancado",
+  "mana":804,
+  "manaPorSegundo":18.5,
+  "manaPorUso":0,
+  "movimento":0.998,
+  "rajada":3659498.7464929,
+  "recargaEscudo":443.8,
+  "regenVida":0,
+  "res":[82,82,82,27],
+  "spec":{
+    "arma":"staff",
+    "disparada":"Frost Bomb",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":597596.49011402,
+    "familia":"magia",
+    "gatilho":"Elemental Invocation",
+    "gema":"Flameblast",
+    "id":"Metadata/Items/Gems/SkillGemFlameblast",
+    "itens":["Loreweave","Scold's Bridle"],
+    "linhagem":"Xoph's Pyre",
+    "naBusca":597596.49011402,
+    "nome":"Flameblast + Elemental Invocation + Frost Bomb (staff)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Elemental Ailment + Frost Bomb",
+        "tipo":"partida"
+      },{
+        "antes":333572,
+        "depois":423954,
+        "peca":"Xoph's Pyre",
+        "tipo":"linhagem"
+      },{
+        "antes":423954,
+        "depois":485440,
+        "peca":"Loreweave",
+        "tipo":"item"
+      },{
+        "antes":485440,
+        "depois":597596,
+        "peca":"Scold's Bridle",
+        "tipo":"item"
+      },{
+        "antes":597596,
+        "depois":597596,
+        "peca":"Elemental Invocation + Frost Bomb",
+        "tipo":"gatilho"
+      }],
+    "suportes":["Extraction","Concentrated Area","Elemental Penetration"],
+    "sustenta":1,
+    "tipo":"Spell"
+  },
+  "sustenta":1,
+  "velocidade":0.47890535917902,
+  "vida":1581
+}

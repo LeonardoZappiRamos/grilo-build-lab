@@ -1,0 +1,123 @@
+{
+  "armadura":1987,
+  "asc":"Deadeye",
+  "bloqueio":0,
+  "canaliza":1.3966480446927,
+  "classe":"Ranger",
+  "cobertura":{
+    "com":2343089.0339919,
+    "dura":12,
+    "fica":1,
+    "parte":1,
+    "porSegundo":0.16650016650017,
+    "sem":2030530.4050392,
+    "vale":0.1558515866595,
+    "volta":2343089.0339919
+  },
+  "comum":{
+    "dps":3860100.8382226,
+    "porAcerto":2164650.73362,
+    "velocidade":7.16,
+    "vida":32956
+  },
+  "conferido":2346991.790425,
+  "custo":25.698324022346,
+  "custoVida":0,
+  "dps":2346991.790425,
+  "dpsEfeitoFixo":2346991.790425,
+  "ehp":197473.7529238,
+  "escudo":798,
+  "estados":[],
+  "estagios":10,
+  "evasao":1524,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":80,
+    "custoMana":192,
+    "dano":23439.955136807,
+    "disparada":"Frost Bomb",
+    "fontes":[{
+        "energia":33.597191687481,
+        "nome":"Shock",
+        "porUso":0.19804123511633
+      },{
+        "energia":33.597191687481,
+        "nome":"Ignite",
+        "porUso":1
+      },{
+        "energia":335.97191687481,
+        "nome":"Freeze",
+        "porUso":0.0047846889952153
+      }],
+    "guardaSobra":true,
+    "maximo":80,
+    "meioCusto":0,
+    "nome":"Elemental Invocation",
+    "recarga":6.006,
+    "reembolso":0,
+    "taxa":0.16650016650017,
+    "taxaPob":0.16650016650017
+  },
+  "habilidade":2343089.0339919,
+  "invest":"avancado",
+  "mana":907,
+  "manaPorSegundo":36.3,
+  "manaPorUso":0,
+  "movimento":0.998,
+  "rajada":2346991.790425,
+  "recargaEscudo":99.8,
+  "regenVida":0,
+  "res":[82,80,80,27],
+  "spec":{
+    "arma":"staff",
+    "disparada":"Frost Bomb",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":400785.04791834,
+    "familia":"magia",
+    "gatilho":"Elemental Invocation",
+    "gema":"Flameblast",
+    "id":"Metadata/Items/Gems/SkillGemFlameblast",
+    "itens":["Scold's Bridle","Loreweave"],
+    "linhagem":"Xoph's Pyre",
+    "naBusca":400785.04791834,
+    "nome":"Flameblast + Elemental Invocation + Frost Bomb (staff)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Elemental Ailment + Frost Bomb",
+        "tipo":"partida"
+      },{
+        "antes":208103,
+        "depois":276979,
+        "peca":"Xoph's Pyre",
+        "tipo":"linhagem"
+      },{
+        "antes":276979,
+        "depois":342139,
+        "peca":"Scold's Bridle",
+        "tipo":"item"
+      },{
+        "antes":342139,
+        "depois":400785,
+        "peca":"Loreweave",
+        "tipo":"item"
+      },{
+        "antes":400785,
+        "depois":400785,
+        "peca":"Elemental Invocation + Frost Bomb",
+        "tipo":"gatilho"
+      }],
+    "suportes":["Extraction","Concentrated Area","Elemental Penetration"],
+    "sustenta":1,
+    "tipo":"Spell"
+  },
+  "sustenta":1,
+  "velocidade":0.50083939563514,
+  "vida":1871
+}

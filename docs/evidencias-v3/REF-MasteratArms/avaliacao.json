@@ -1,0 +1,131 @@
+{
+ "pasta": "REF-MasteratArms",
+ "candidatas": [
+  {
+   "arquivo": "m-2-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Rain of Arrows (bow, peças do guia)",
+   "invest": "avancado",
+   "familia": "ataque",
+   "gema": "Rain of Arrows",
+   "arma": "bow",
+   "itens": [
+    "Blood Price",
+    "Lightning Coil",
+    "Ryslatha's Coil",
+    "Elysium",
+    "Cradle of Blood"
+   ],
+   "linhagem": "Vorana's Siege",
+   "entrou": "guia real, peças do guia",
+   "motor": 249307.23585403,
+   "rajadaMotor": 249307.23585403,
+   "rajada": 166471.1777871454,
+   "sustentado": {
+    "10": 224736.0900126462,
+    "30": 241383.20779136094,
+    "60": 245544.98723603957
+   },
+   "acumulado": {
+    "3": 499413.5333614362,
+    "10": 2247360.900126462,
+    "30": 7241496.233740828,
+    "60": 14732699.234162373
+   },
+   "chefe": 241383.20779136094,
+   "disparosPorSegundo": 0,
+   "limpeza": {
+    "dps": 212843.29716361,
+    "golpesPorMonstro": 2,
+    "monstrosPorSegundo": 0.4992,
+    "area": 41,
+    "projeteis": 43
+   },
+   "sobrevivencia": {
+    "ehp": 132428.23972911,
+    "vida": 2128,
+    "escudo": 0,
+    "res": [
+     75,
+     75,
+     75,
+     0
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 0
+   },
+   "mobilidade": {
+    "velocidade": 0.989,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [],
+   "simulacaoContraMotor": -0.031784188034191696,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-1-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Rain of Arrows (bow)",
+   "invest": "avancado",
+   "familia": "ataque",
+   "gema": "Rain of Arrows",
+   "arma": "bow",
+   "itens": [],
+   "entrou": "guia real, peças livres",
+   "motor": 320464.3280154,
+   "rajadaMotor": 320464.3280154,
+   "rajada": 222544.6722329162,
+   "sustentado": {
+    "10": 200290.20500962547,
+    "30": 122399.56972810425,
+    "60": 111272.33611645826
+   },
+   "acumulado": {
+    "3": 667634.0166987486,
+    "10": 2002902.0500962546,
+    "30": 3671987.0918431277,
+    "60": 6676340.1669874955
+   },
+   "chefe": 122399.56972810425,
+   "disparosPorSegundo": 0,
+   "limpeza": {
+    "dps": 315403.03315249,
+    "golpesPorMonstro": 1,
+    "monstrosPorSegundo": 0.96,
+    "area": 25,
+    "projeteis": 43
+   },
+   "sobrevivencia": {
+    "ehp": 123977.08936945,
+    "vida": 2275,
+    "escudo": 0,
+    "res": [
+     75,
+     75,
+     75,
+     0
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 0
+   },
+   "mobilidade": {
+    "velocidade": 0.979,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "fica sem mana: ataca 35% de um minuto"
+   ],
+   "simulacaoContraMotor": -0.6180555555555552,
+   "naFrente": true
+  }
+ ],
+ "melhores": {
+  "rajada": "Rain of Arrows (bow) [avancado]",
+  "umMinuto": "Rain of Arrows (bow, peças do guia) [avancado]",
+  "limpeza": "Rain of Arrows (bow) [avancado]",
+  "sobrevivencia": "Rain of Arrows (bow, peças do guia) [avancado]",
+  "equilibrio": "Rain of Arrows (bow, peças do guia) [avancado]"
+ }
+}

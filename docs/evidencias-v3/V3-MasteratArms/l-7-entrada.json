@@ -1,0 +1,118 @@
+{
+  "armadura":3798,
+  "asc":"Master at Arms",
+  "bloqueio":21,
+  "canaliza":1.9063180827887,
+  "classe":"Duelist",
+  "cobertura":{
+    "com":194466.45537387,
+    "dura":12,
+    "fica":0.99964935743959,
+    "parte":0.85608,
+    "porSegundo":0.07134,
+    "sem":193992.66287924,
+    "vale":0.0035133355340338,
+    "volta":194466.45537387
+  },
+  "comum":{
+    "area":20,
+    "dps":149382.14422445,
+    "encadeia":0,
+    "perfura":0,
+    "porAcerto":86152.152375,
+    "projeteis":1,
+    "velocidade":0.6732,
+    "vida":32956
+  },
+  "conferido":193523.28238749,
+  "custo":183.46519894508,
+  "custoVida":0,
+  "dps":194606.03597925,
+  "dpsEfeitoFixo":194674.22419507,
+  "ehp":9903.0041796612,
+  "escudo":81,
+  "estados":[],
+  "evasao":6567,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":80,
+    "custoMana":0,
+    "dano":2912.3748417,
+    "disparada":"Frost Bomb",
+    "fontes":[{
+        "energia":48.09,
+        "nome":"evento",
+        "porUso":0.20450636394909
+      }],
+    "guardaSobra":false,
+    "maximo":80,
+    "meioCusto":0,
+    "nome":"Cast on Block",
+    "recarga":6.006,
+    "reembolso":0,
+    "taxa":0.07134,
+    "taxaPob":0.07134
+  },
+  "habilidade":194398.26715804,
+  "invest":"entrada",
+  "mana":748,
+  "manaPorSegundo":38.9,
+  "manaPorUso":0,
+  "movimento":1.226,
+  "rajada":194606.03597925,
+  "recargaEscudo":10.1,
+  "regenVida":0,
+  "res":[-10,30,72,40],
+  "spec":{
+    "arma":"bow",
+    "disparada":"Frost Bomb",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":344222.48934361,
+    "familia":"ataque",
+    "gatilho":"Cast on Block",
+    "gema":"Snipe",
+    "id":"Metadata/Items/Gems/SkillGemSnipe",
+    "itens":["Edyrn's Tusks","Atsak's Sight","Icefang Orbit"],
+    "linhagem":"Uul-Netol's Embrace",
+    "naBusca":338932.15792546,
+    "nome":"Snipe + Cast on Block + Frost Bomb (bow)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Block + Frost Bomb",
+        "tipo":"partida"
+      },{
+        "antes":109293,
+        "depois":171853,
+        "peca":"Edyrn's Tusks",
+        "tipo":"item"
+      },{
+        "antes":178725,
+        "depois":226428,
+        "peca":"Uul-Netol's Embrace",
+        "tipo":"linhagem"
+      },{
+        "antes":224973,
+        "depois":300804,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":310294,
+        "depois":338932,
+        "peca":"Icefang Orbit",
+        "tipo":"item"
+      }],
+    "suportes":["Window of Opportunity II","Concentrated Area","Brutality II"],
+    "sustenta":0.97127371273713,
+    "tipo":"Attack"
+  },
+  "sustenta":1,
+  "velocidade":0.69768,
+  "vida":1938
+}

@@ -1,0 +1,390 @@
+{
+  "ascensaoNos":[7998,8867,64789,12488,7246,2857,49759,39204],
+  "atributos":{
+    "Dex":0,
+    "Int":20,
+    "Str":22
+  },
+  "comuns":{
+    "dps":135115.66425,
+    "habilidade":135115.66425,
+    "porAcerto":0,
+    "velocidade":0,
+    "vidaDoMonstro":32956
+  },
+  "efeitos":[{
+      "espirito":30,
+      "gema":"Ravenous Swarm",
+      "nivelGema":20
+    },{
+      "espirito":0,
+      "gema":"Enfeeble",
+      "nivelGema":20
+    }],
+  "fases":[{
+      "critico":0,
+      "disparo":0,
+      "dps":95829.927974953,
+      "ehp":11585.211465423,
+      "escudo":5989,
+      "espirito":350,
+      "espiritoLivre":332,
+      "falta":0,
+      "fase":"árvore",
+      "gelo":0,
+      "habilidade":95829.927974953,
+      "mana":466,
+      "manaCusto":0,
+      "manaPorSegundo":0,
+      "manaRecupera":33.1,
+      "nota":17.986357001175,
+      "rajada":95829.927974953,
+      "res":[30,75,45,40],
+      "segundos":85,
+      "sustenta":1,
+      "velocidade":0,
+      "vida":1853
+    },{
+      "critico":0,
+      "disparo":0,
+      "dps":135115.66425,
+      "ehp":13354.14353711,
+      "escudo":5983,
+      "espirito":350,
+      "espiritoLivre":305,
+      "falta":0,
+      "fase":"com efeitos e maldições",
+      "gelo":0,
+      "habilidade":135115.66425,
+      "mana":466,
+      "manaCusto":0,
+      "manaPorSegundo":0,
+      "manaRecupera":33.1,
+      "nota":18.614095573681,
+      "rajada":135115.66425,
+      "res":[30,75,45,40],
+      "segundos":103,
+      "sustenta":1,
+      "velocidade":0,
+      "vida":1843
+    }],
+  "final":{
+    "critico":0,
+    "disparo":0,
+    "dps":135115.66425,
+    "ehp":13354.14353711,
+    "escudo":5983,
+    "espirito":350,
+    "espiritoLivre":305,
+    "falta":0,
+    "fase":"com efeitos e maldições",
+    "gelo":0,
+    "habilidade":135115.66425,
+    "mana":466,
+    "manaCusto":0,
+    "manaPorSegundo":0,
+    "manaRecupera":33.1,
+    "nota":18.614095573681,
+    "rajada":135115.66425,
+    "res":[30,75,45,40],
+    "segundos":103,
+    "sustenta":1,
+    "velocidade":0,
+    "vida":1843
+  },
+  "invest":"entrada",
+  "isolado":{
+    "semItem":[{
+        "dps":119219.70375,
+        "ehp":19635.341737481,
+        "item":"Enfolding Dawn",
+        "slot":"Body Armour"
+      },{
+        "dps":111271.7235,
+        "ehp":22870.321318154,
+        "item":"Bones of Ullr",
+        "slot":"Boots"
+      },{
+        "dps":122512.49325,
+        "ehp":21802.938938171,
+        "item":"Evergrasping Ring",
+        "slot":"Ring 1"
+      }]
+  },
+  "joiasPostas":[],
+  "nosQueNaoCouberam":[],
+  "ordem":[{
+      "alvo":14666,
+      "caminho":[44871,56216,9485,60685,2254,14666],
+      "ganho":0.049509472592942,
+      "liga":"escudo",
+      "nome":"Stun and Ailment Threshold from Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":9642,
+      "caminho":[9642],
+      "ganho":0.049509472592942,
+      "liga":"escudo",
+      "nome":"Dampening Shield",
+      "tipo":"Notable"
+    },{
+      "alvo":3215,
+      "caminho":[517,39037,11672,48030,62436,3215],
+      "ganho":0.049509472592942,
+      "liga":"escudo",
+      "nome":"Melding",
+      "tipo":"Notable"
+    },{
+      "alvo":116,
+      "caminho":[41372,6715,116],
+      "ganho":0.049509472592942,
+      "liga":"escudo",
+      "nome":"Insightfulness",
+      "tipo":"Notable"
+    },{
+      "alvo":1823,
+      "caminho":[57710,8616,46819,14543,49512,15885,11679,7424,1823],
+      "ganho":0.017854778650547,
+      "nome":"Illuminated Crown",
+      "tipo":"Notable"
+    },{
+      "alvo":1433,
+      "caminho":[34840,1433],
+      "ganho":0.028998869909563,
+      "nome":"Intelligence",
+      "tipo":"Normal"
+    },{
+      "alvo":38856,
+      "caminho":[44733,30979,46358,50423,38856],
+      "ganho":0.016530636353825,
+      "nome":"Intelligence",
+      "tipo":"Normal"
+    },{
+      "alvo":1546,
+      "caminho":[21081,25745,31890,38827,1546],
+      "ganho":0.049473283051332,
+      "nome":"Spiral into Depression",
+      "tipo":"Notable"
+    },{
+      "alvo":27491,
+      "caminho":[36994,27491],
+      "ganho":0.078329963430247,
+      "nome":"Heavy Buffer",
+      "tipo":"Notable"
+    },{
+      "alvo":30720,
+      "caminho":[22783,17501,54036,30720],
+      "ganho":0.051984973748968,
+      "nome":"Entropic Incarnation",
+      "tipo":"Notable"
+    },{
+      "alvo":34553,
+      "caminho":[59376,34058,36286,14033,34553],
+      "ganho":0.0379981590459,
+      "nome":"Emboldening Lead",
+      "tipo":"Notable"
+    },{
+      "alvo":16498,
+      "caminho":[16498],
+      "ganho":0.025031401094271,
+      "liga":"escudo",
+      "nome":"Indomitable Will",
+      "tipo":"Keystone"
+    },{
+      "alvo":44299,
+      "caminho":[5314,29009,59362,45885,54521,13537,49455,44299],
+      "ganho":0.025031401094271,
+      "liga":"escudo",
+      "nome":"Enhanced Barrier",
+      "tipo":"Notable"
+    },{
+      "alvo":62230,
+      "caminho":[62677,46554,50816,37974,62230],
+      "ganho":0.025031401094271,
+      "liga":"escudo",
+      "nome":"Patient Barrier",
+      "tipo":"Notable"
+    },{
+      "alvo":61842,
+      "caminho":[47168,50104,37594,8983,22331,40200,61842],
+      "ganho":0.018761304577234,
+      "nome":"Minion Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":54964,
+      "caminho":[44495,23382,59093,4140,4725,49593,34493,54964],
+      "ganho":0.012299712193641,
+      "nome":"Sentinels",
+      "tipo":"Normal"
+    },{
+      "alvo":47931,
+      "caminho":[33722,47931],
+      "ganho":0.015612847380506,
+      "nome":"Strength",
+      "tipo":"Normal"
+    },{
+      "alvo":40105,
+      "caminho":[39131,11741,30494,39710,51821,20115,30258,40105],
+      "ganho":0.0052919010909219,
+      "nome":"Attack Speed and Minion Attack Speed",
+      "tipo":"Normal"
+    },{
+      "alvo":33240,
+      "caminho":[33240],
+      "ganho":0.12516087789101,
+      "nome":"Lord of Horrors",
+      "tipo":"Notable"
+    },{
+      "alvo":48565,
+      "caminho":[65328,48565],
+      "ganho":0.037926637857955,
+      "nome":"Bringer of Order",
+      "tipo":"Notable"
+    },{
+      "alvo":4061,
+      "caminho":[4061],
+      "ganho":0.037315606466613,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":6006,
+      "caminho":[6006],
+      "ganho":0.036344006799776,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":15408,
+      "caminho":[15408],
+      "ganho":0.035978342967216,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":19355,
+      "caminho":[19355],
+      "ganho":0.035342543055293,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":29432,
+      "caminho":[29432],
+      "ganho":0.034455559851846,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":34006,
+      "caminho":[34006],
+      "ganho":0.03414068246942,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":38105,
+      "caminho":[38105],
+      "ganho":0.035035431647241,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":1928,
+      "caminho":[95,8737,56284,1928],
+      "ganho":0.033836126114554,
+      "nome":"Minion Attack and Cast Speed",
+      "tipo":"Normal"
+    },{
+      "alvo":50062,
+      "caminho":[6416,506,64357,50062],
+      "ganho":0.032936600035805,
+      "nome":"Barrier of Venarius",
+      "tipo":"Notable"
+    },{
+      "alvo":33612,
+      "caminho":[33612],
+      "ganho":0.031150230705805,
+      "nome":"Minion Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":11366,
+      "caminho":[23091,39515,23450,558,11366],
+      "ganho":0.025671064176746,
+      "nome":"Volcanic Skin",
+      "tipo":"Notable"
+    },{
+      "alvo":9065,
+      "caminho":[9065],
+      "ganho":0.025633184694819,
+      "nome":"Minion Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":41130,
+      "caminho":[41130],
+      "ganho":0.024741633139758,
+      "nome":"Spell and Minion Damage",
+      "tipo":"Normal"
+    }],
+  "ordemAsc":[{
+      "alvo":39204,
+      "caminho":[64789,8867,7246,39204],
+      "ganho":0.091065732370145,
+      "nome":"Force of Will",
+      "tipo":"Notable"
+    },{
+      "alvo":2857,
+      "caminho":[49759,2857],
+      "ganho":0,
+      "nome":"Strike Twice",
+      "tipo":"Notable"
+    },{
+      "alvo":7998,
+      "caminho":[7998],
+      "ganho":0,
+      "nome":"Shock Chance",
+      "tipo":"Normal"
+    },{
+      "alvo":12488,
+      "caminho":[12488],
+      "ganho":0,
+      "nome":"Remnant Range",
+      "tipo":"Normal"
+    }],
+  "principal":[11672,22331,6715,6006,49593,8737,33240,34006,1823,62677,1546,13537,41130,95,9065,23091,34553,39515,50062,54521,54036,65328,15885,34493,51821,14543,11366,49512,33612,37594,6416,506,11741,64357,1928,46819,23450,38105,2254,14033,56216,25745,4061,36994,56284,558,11679,30720,34058,4725,22783,4140,8983,39037,21081,7424,47168,20115,47931,50816,44299,17501,30979,23382,59362,36286,9485,15408,9642,61842,44733,50104,39710,517,41372,54964,46358,37974,5314,34840,33722,62230,46554,16498,27491,29009,44871,30258,48565,8616,57710,59376,116,45885,14666,1433,60685,40200,19355,49455,3215,31890,40105,59093,29432,38856,50423,44495,62436,39131,48030,38827,30494],
+  "segundos":106,
+  "spec":{
+    "arma":"sceptre",
+    "encadeada":[],
+    "entrou":"melhor lacaio",
+    "estimado":57583.145054343,
+    "familia":"lacaio",
+    "gema":"Skeletal Sniper",
+    "id":"Metadata/Items/Gems/SkillGemSkeletalSniper",
+    "itens":["Bones of Ullr","Enfolding Dawn","Evergrasping Ring"],
+    "linhagem":"Dialla's Desire",
+    "naBusca":57583.145054343,
+    "nome":"Skeletal Sniper (sceptre)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "antes":21043,
+        "depois":26782,
+        "peca":"Bones of Ullr",
+        "tipo":"item"
+      },{
+        "antes":26782,
+        "depois":36667,
+        "peca":"Dialla's Desire",
+        "tipo":"linhagem"
+      },{
+        "antes":36667,
+        "depois":48125,
+        "peca":"Enfolding Dawn",
+        "tipo":"item"
+      },{
+        "antes":48125,
+        "depois":57583,
+        "peca":"Evergrasping Ring",
+        "tipo":"item"
+      }],
+    "suportes":["Feeding Frenzy II","Brutality II","Heft"],
+    "sustenta":1,
+    "tipo":"Minion"
+  },
+  "suportes":["Dialla's Desire","Feeding Frenzy II","Brutality II","Heft","Heavy Projectiles II"],
+  "suportesDisparo":[]
+}

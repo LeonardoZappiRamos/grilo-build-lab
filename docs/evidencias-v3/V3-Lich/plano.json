@@ -1,0 +1,7427 @@
+{
+ "classe": "Witch",
+ "asc": "Lich",
+ "comeco": [
+  {
+   "nivel": 4,
+   "gema": "Chaos Bolt",
+   "arma": "wand",
+   "reembolsar": 0,
+   "nivelGema": 2,
+   "suportes": [
+    "Controlled Destruction",
+    "Unleash"
+   ],
+   "passivas": [
+    {
+     "caminho": [
+      4739
+     ],
+     "nome": "Spell and Minion Damage",
+     "tipo": "Normal"
+    },
+    {
+     "caminho": [
+      18845
+     ],
+     "nome": "Spell and Minion Damage",
+     "tipo": "Normal"
+    },
+    {
+     "caminho": [
+      44871
+     ],
+     "nome": "Energy Shield",
+     "tipo": "Normal"
+    }
+   ],
+   "principal": [
+    18845,
+    4739,
+    44871
+   ],
+   "dps": 35.5264,
+   "ehp": 157.63546798029,
+   "sustenta": 1,
+   "res": [
+    -44,
+    -44,
+    -44,
+    0
+   ]
+  },
+  {
+   "nivel": 9,
+   "gema": "Essence Drain",
+   "arma": "wand",
+   "trocouHabilidade": true,
+   "reembolsar": 1,
+   "nivelGema": 3,
+   "suportes": [
+    "Hourglass",
+    "Swift Affliction I"
+   ],
+   "principal": [
+    18845,
+    4739,
+    51184,
+    41965,
+    45522,
+    22314,
+    64046,
+    1755
+   ],
+   "dps": 104.79860983971,
+   "ehp": 251.56941900375,
+   "sustenta": 1,
+   "res": [
+    -38,
+    -38,
+    -38,
+    0
+   ]
+  },
+  {
+   "nivel": 16,
+   "gema": "Essence Drain",
+   "arma": "wand",
+   "reembolsar": 0,
+   "nivelGema": 5,
+   "suportes": [
+    "Considered Casting",
+    "Hourglass",
+    "Swift Affliction I"
+   ],
+   "passivas": [
+    {
+     "caminho": [
+      47555,
+      53697,
+      3041,
+      858,
+      58387,
+      52454,
+      46604,
+      2138
+     ],
+     "nome": "Spiral into Insanity",
+     "tipo": "Notable"
+    },
+    {
+     "caminho": [
+      44871,
+      30346,
+      34006
+     ],
+     "nome": "Energy Shield",
+     "tipo": "Normal"
+    }
+   ],
+   "principal": [
+    46604,
+    44871,
+    52454,
+    3041,
+    51184,
+    41965,
+    47555,
+    58387,
+    53697,
+    18845,
+    2138,
+    858,
+    30346,
+    45522,
+    34006,
+    4739,
+    22314,
+    64046,
+    1755
+   ],
+   "dps": 339.97173978278,
+   "ehp": 507.64409054442,
+   "sustenta": 1,
+   "res": [
+    -30,
+    -30,
+    -30,
+    11
+   ]
+  },
+  {
+   "nivel": 28,
+   "gema": "Essence Drain",
+   "arma": "wand",
+   "reembolsar": 0,
+   "nivelGema": 8,
+   "suportes": [
+    "Considered Casting",
+    "Hourglass",
+    "Swift Affliction I"
+   ],
+   "passivas": [
+    {
+     "caminho": [
+      15408,
+      2254
+     ],
+     "nome": "Pure Energy",
+     "tipo": "Notable"
+    },
+    {
+     "caminho": [
+      60685,
+      42736,
+      4203,
+      30555,
+      53960,
+      49220,
+      21336,
+      62984,
+      15975
+     ],
+     "nome": "Evasion and Energy Shield",
+     "tipo": "Normal"
+    },
+    {
+     "caminho": [
+      48198,
+      29361,
+      17366
+     ],
+     "nome": "Evasion and Energy Shield",
+     "tipo": "Normal"
+    },
+    {
+     "caminho": [
+      14666,
+      9642
+     ],
+     "nome": "Dampening Shield",
+     "tipo": "Notable"
+    }
+   ],
+   "principal": [
+    46604,
+    2254,
+    53960,
+    15408,
+    21336,
+    3041,
+    47555,
+    34006,
+    9642,
+    2138,
+    45522,
+    49220,
+    64046,
+    1755,
+    44871,
+    52454,
+    51184,
+    58387,
+    14666,
+    15975,
+    53697,
+    18845,
+    4203,
+    48198,
+    858,
+    29361,
+    41965,
+    60685,
+    42736,
+    30346,
+    62984,
+    17366,
+    4739,
+    22314,
+    30555
+   ],
+   "dps": 655.34405859522,
+   "ehp": 1569.3483639093,
+   "sustenta": 1,
+   "res": [
+    -15,
+    -15,
+    -15,
+    18
+   ]
+  },
+  {
+   "nivel": 40,
+   "gema": "Skeletal Sniper",
+   "arma": "sceptre",
+   "trocouHabilidade": true,
+   "reembolsar": 22,
+   "nivelGema": 10,
+   "suportes": [
+    "Feeding Frenzy I",
+    "Chaos Attunement",
+    "Brutality II",
+    "Heavy Projectiles II"
+   ],
+   "principal": [
+    11672,
+    2254,
+    6715,
+    8569,
+    58329,
+    15408,
+    56935,
+    41372,
+    34006,
+    21081,
+    3242,
+    22821,
+    9642,
+    4739,
+    25745,
+    47177,
+    34553,
+    62841,
+    59376,
+    56045,
+    1755,
+    46358,
+    517,
+    31950,
+    50423,
+    44871,
+    39037,
+    14033,
+    12761,
+    51184,
+    116,
+    3823,
+    60230,
+    61196,
+    1546,
+    41965,
+    10192,
+    36286,
+    3215,
+    31890,
+    14666,
+    34058,
+    48030,
+    38856,
+    30346,
+    12249,
+    62436,
+    18845,
+    22314,
+    38827,
+    17367
+   ],
+   "dps": 2675.6703772209,
+   "ehp": 3091.6427217093,
+   "sustenta": 1,
+   "res": [
+    2,
+    2,
+    2,
+    27
+   ]
+  },
+  {
+   "nivel": 50,
+   "gema": "Skeletal Sniper",
+   "arma": "sceptre",
+   "reembolsar": 0,
+   "nivelGema": 12,
+   "suportes": [
+    "Feeding Frenzy II",
+    "Brutality II",
+    "Heavy Projectiles II",
+    "Chaos Attunement",
+    "Rapid Attacks II"
+   ],
+   "passivas": [
+    {
+     "caminho": [
+      30979,
+      44733,
+      29432,
+      4061,
+      27491
+     ],
+     "nome": "Heavy Buffer",
+     "tipo": "Notable"
+    },
+    {
+     "caminho": [
+      36994,
+      7424,
+      11679,
+      15885,
+      22783,
+      17501,
+      54036,
+      15809
+     ],
+     "nome": "Minion Critical Damage",
+     "tipo": "Normal"
+    },
+    {
+     "caminho": [
+      30720
+     ],
+     "nome": "Entropic Incarnation",
+     "tipo": "Notable"
+    }
+   ],
+   "principal": [
+    11672,
+    6715,
+    14033,
+    58329,
+    56935,
+    34006,
+    21081,
+    1546,
+    4739,
+    25745,
+    47177,
+    34553,
+    54036,
+    56045,
+    1755,
+    517,
+    12761,
+    51184,
+    3823,
+    60230,
+    61196,
+    11679,
+    30346,
+    30720,
+    22314,
+    17367,
+    2254,
+    8569,
+    15408,
+    4061,
+    17501,
+    30979,
+    15809,
+    3242,
+    22821,
+    9642,
+    44733,
+    62841,
+    31950,
+    44871,
+    36994,
+    7424,
+    15885,
+    22783,
+    59376,
+    116,
+    41372,
+    14666,
+    29432,
+    39037,
+    41965,
+    18845,
+    10192,
+    3215,
+    31890,
+    46358,
+    34058,
+    36286,
+    38856,
+    50423,
+    12249,
+    62436,
+    27491,
+    48030,
+    38827
+   ],
+   "dps": 6051.1737100278,
+   "ehp": 5372.4259410257,
+   "sustenta": 1,
+   "res": [
+    13,
+    13,
+    13,
+    33
+   ]
+  },
+  {
+   "nivel": 58,
+   "gema": "Hammer of the Gods",
+   "arma": "mace2",
+   "trocouHabilidade": true,
+   "reembolsar": 48,
+   "nivelGema": 14,
+   "suportes": [
+    "Concentrated Area",
+    "Brutality II",
+    "Deliberation",
+    "Heavy Swing",
+    "Close Combat II"
+   ],
+   "principal": [
+    11672,
+    14082,
+    6715,
+    4059,
+    4552,
+    10131,
+    50755,
+    34006,
+    61905,
+    53150,
+    47177,
+    10382,
+    37974,
+    30562,
+    8246,
+    517,
+    6490,
+    14262,
+    41645,
+    12778,
+    722,
+    30346,
+    15775,
+    25851,
+    45012,
+    39037,
+    3640,
+    15408,
+    41017,
+    40166,
+    24165,
+    41372,
+    52695,
+    3463,
+    9642,
+    1826,
+    8569,
+    46034,
+    57230,
+    51741,
+    57821,
+    19426,
+    30808,
+    17215,
+    14267,
+    15443,
+    64462,
+    41029,
+    42379,
+    4810,
+    44871,
+    8908,
+    48030,
+    17668,
+    50574,
+    2254,
+    116,
+    62436,
+    16705,
+    20820,
+    60685,
+    3251,
+    19355,
+    25557,
+    3215,
+    48736,
+    15671,
+    29306,
+    62230,
+    60138,
+    48805,
+    4328,
+    8831,
+    44628,
+    13711,
+    31765,
+    64996
+   ],
+   "dps": 40886.681993862,
+   "ehp": 5735.9428511191,
+   "sustenta": 1,
+   "res": [
+    25,
+    25,
+    25,
+    39
+   ]
+  },
+  {
+   "nivel": 65,
+   "gema": "Hammer of the Gods",
+   "arma": "mace2",
+   "reembolsar": 0,
+   "nivelGema": 15,
+   "suportes": [
+    "Concentrated Area",
+    "Brutality II",
+    "Deliberation",
+    "Heavy Swing",
+    "Close Combat II"
+   ],
+   "passivas": [
+    {
+     "caminho": [
+      15343,
+      60239,
+      49356
+     ],
+     "nome": "First Principle of the Hollow",
+     "tipo": "Notable"
+    },
+    {
+     "caminho": [
+      26034,
+      42805,
+      56838,
+      62624
+     ],
+     "nome": "Evasion and Energy Shield",
+     "tipo": "Normal"
+    },
+    {
+     "caminho": [
+      17724,
+      17101,
+      25362
+     ],
+     "nome": "Chakra of Impact",
+     "tipo": "Notable"
+    },
+    {
+     "caminho": [
+      18314
+     ],
+     "nome": "Evasion and Energy Shield",
+     "tipo": "Normal"
+    }
+   ],
+   "principal": [
+    11672,
+    14082,
+    6715,
+    4059,
+    57821,
+    56838,
+    15343,
+    10131,
+    19426,
+    34006,
+    61905,
+    17101,
+    26034,
+    53150,
+    47177,
+    30808,
+    37974,
+    30562,
+    8246,
+    517,
+    6490,
+    14262,
+    41645,
+    12778,
+    722,
+    30346,
+    15775,
+    25851,
+    18314,
+    45012,
+    39037,
+    3640,
+    8569,
+    17724,
+    15408,
+    25362,
+    42805,
+    41017,
+    62624,
+    40166,
+    52695,
+    14267,
+    60239,
+    49356,
+    3463,
+    9642,
+    1826,
+    2254,
+    46034,
+    51741,
+    64996,
+    50755,
+    13711,
+    17215,
+    44628,
+    8831,
+    64462,
+    15443,
+    42379,
+    48805,
+    60138,
+    44871,
+    8908,
+    62230,
+    17668,
+    50574,
+    29306,
+    116,
+    4552,
+    16705,
+    20820,
+    60685,
+    3251,
+    19355,
+    41372,
+    3215,
+    25557,
+    15671,
+    41029,
+    24165,
+    48736,
+    57230,
+    4328,
+    62436,
+    10382,
+    48030,
+    31765,
+    4810
+   ],
+   "dps": 62307.889429181,
+   "ehp": 8713.4540660881,
+   "sustenta": 1,
+   "res": [
+    33,
+    38,
+    38,
+    43
+   ]
+  }
+ ],
+ "comecosTestados": [
+  {
+   "gema": "Bloodied Blade",
+   "arma": "sword1",
+   "abre": 1,
+   "dps": {
+    "4": 10,
+    "9": 21,
+    "16": 60,
+    "28": 195,
+    "40": 589,
+    "50": 1604,
+    "58": 3757,
+    "65": 6258
+   }
+  },
+  {
+   "gema": "Chaos Bolt",
+   "arma": "wand",
+   "abre": 1,
+   "dps": {
+    "4": 36,
+    "9": 91,
+    "16": 186,
+    "28": 491,
+    "40": 1407,
+    "50": 3148,
+    "58": 5380,
+    "65": 9846
+   }
+  },
+  {
+   "gema": "Skeletal Sniper",
+   "arma": "sceptre",
+   "abre": 1,
+   "dps": {
+    "4": 25,
+    "9": 49,
+    "16": 186,
+    "28": 589,
+    "40": 2676,
+    "50": 6051,
+    "58": 11770,
+    "65": 19723
+   }
+  },
+  {
+   "gema": "Essence Drain",
+   "arma": "wand",
+   "abre": 6,
+   "dps": {
+    "9": 105,
+    "16": 340,
+    "28": 655,
+    "40": 1527,
+    "50": 2883,
+    "58": 4497,
+    "65": 7355
+   }
+  },
+  {
+   "gema": "Shard of Winter",
+   "arma": "wand",
+   "abre": 1,
+   "dps": {
+    "4": 23,
+    "9": 43,
+    "16": 118,
+    "28": 425,
+    "40": 1009,
+    "50": 2508,
+    "58": 3329,
+    "65": 5746
+   }
+  },
+  {
+   "gema": "Hammer of the Gods",
+   "arma": "mace2",
+   "abre": 52,
+   "dps": {
+    "58": 40887,
+    "65": 62308
+   }
+  },
+  {
+   "gema": "Flameblast",
+   "arma": "staff",
+   "abre": 52,
+   "dps": {
+    "58": 27730,
+    "65": 55732
+   }
+  }
+ ],
+ "migracoes": [
+  {
+   "arquivo": "g-1-entrada--5-avancado.json",
+   "antes": {
+    "atr": {
+     "Dex": 71,
+     "Int": 161,
+     "Str": 181
+    },
+    "dps": 234709.48255792,
+    "ehp": 13436.10090677,
+    "escudo": 4835,
+    "espiritoLivre": 10,
+    "falta": 0,
+    "nota": 19.178546324718,
+    "pede": {
+     "Dex": 23,
+     "Int": 157,
+     "Str": 163
+    },
+    "rajada": 234709.48255792,
+    "res": [
+     8,
+     43,
+     73,
+     40
+    ],
+    "sustenta": 1,
+    "vida": 1897
+   },
+   "arvore": {
+    "ascensaoReembolsar": 2,
+    "pegar": 111,
+    "reembolsar": 111
+   },
+   "ascensao": "Lich",
+   "classe": "Witch",
+   "compras": 2,
+   "de": "Hammer of the Gods + Fire Spell on Hit + Firestorm (mace2)",
+   "deInvest": "entrada",
+   "depois": [
+    {
+     "base": "Knight Armour",
+     "dano": 7.6716787409409,
+     "defesa": 94.531093414519,
+     "foto": {
+      "atr": {
+       "Dex": 87,
+       "Int": 198,
+       "Str": 42
+      },
+      "dps": 9990374.2988062,
+      "ehp": 141650.90505157,
+      "escudo": 1693,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 25.42065229543,
+      "pede": {
+       "Dex": 86,
+       "Int": 157,
+       "Str": 41
+      },
+      "rajada": 9990374.2988062,
+      "res": [
+       75,
+       75,
+       75,
+       27
+      ],
+      "sustenta": 1,
+      "vida": 1533
+     },
+     "nome": "Perfidy",
+     "slot": "Body Armour",
+     "unico": true
+    },
+    {
+     "base": "Stitched Gloves",
+     "dano": 7.9688157336289,
+     "defesa": -9.4526471398063,
+     "foto": {
+      "atr": {
+       "Dex": 87,
+       "Int": 213,
+       "Str": 42
+      },
+      "dps": 10786488.817778,
+      "ehp": 128261.1448267,
+      "escudo": 1413,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 25.477465097057,
+      "pede": {
+       "Dex": 86,
+       "Int": 157,
+       "Str": 41
+      },
+      "rajada": 10786488.817778,
+      "res": [
+       75,
+       75,
+       75,
+       27
+      ],
+      "sustenta": 1,
+      "vida": 1446
+     },
+     "nome": "Doedre's Tenure",
+     "slot": "Gloves",
+     "unico": true
+    },
+    {
+     "base": "Veiled Mask",
+     "dano": 0,
+     "defesa": 0,
+     "foto": {
+      "atr": {
+       "Dex": 87,
+       "Int": 213,
+       "Str": 42
+      },
+      "dps": 10786488.817778,
+      "ehp": 128261.1448267,
+      "escudo": 1413,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 25.477465097057,
+      "pede": {
+       "Dex": 86,
+       "Int": 157,
+       "Str": 41
+      },
+      "rajada": 10786488.817778,
+      "res": [
+       75,
+       75,
+       75,
+       27
+      ],
+      "sustenta": 1,
+      "vida": 1446
+     },
+     "nome": "Atsak's Sight",
+     "slot": "Helmet",
+     "unico": true
+    }
+   ],
+   "fim": {
+    "atr": {
+     "Dex": 87,
+     "Int": 213,
+     "Str": 42
+    },
+    "dps": 10786488.817778,
+    "ehp": 128261.1448267,
+    "escudo": 1413,
+    "espiritoLivre": 10,
+    "falta": 0,
+    "nota": 25.477465097057,
+    "pede": {
+     "Dex": 86,
+     "Int": 157,
+     "Str": 41
+    },
+    "rajada": 10786488.817778,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "sustenta": 1,
+    "vida": 1446
+   },
+   "guardar": [
+    {
+     "base": "Ravenous Staff",
+     "nome": "Ravenous Staff",
+     "porque": [
+      "faltam 4 de Destreza",
+      "faltam 59 de Inteligência"
+     ],
+     "slot": "Weapon 1"
+    },
+    {
+     "base": "Abyssal Signet",
+     "nome": "Grip of Kulemak",
+     "porque": [
+      "a defesa ficaria 72% abaixo da atual"
+     ],
+     "slot": "Ring 1",
+     "unico": true
+    }
+   ],
+   "hojeMelhorado": {
+    "atr": {
+     "Dex": 47,
+     "Int": 160,
+     "Str": 167
+    },
+    "dps": 271360.15562449,
+    "ehp": 36540.306687586,
+    "escudo": 6853,
+    "espiritoLivre": 10,
+    "falta": 0,
+    "nota": 20.916164762027,
+    "pede": {
+     "Dex": 23,
+     "Int": 157,
+     "Str": 163
+    },
+    "rajada": 271360.15562449,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "sustenta": 1,
+    "vida": 1686
+   },
+   "noDiaDaTroca": {
+    "atr": {
+     "Dex": 87,
+     "Int": 158,
+     "Str": 102
+    },
+    "dps": 9278553.4837282,
+    "ehp": 72816.588117218,
+    "escudo": 1816,
+    "espiritoLivre": 10,
+    "falta": 0,
+    "nota": 24.999786565808,
+    "pede": {
+     "Dex": 86,
+     "Int": 157,
+     "Str": 5
+    },
+    "rajada": 9278553.4837282,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "sustenta": 1,
+    "vida": 1662
+   },
+   "novaCompleta": {
+    "atr": {
+     "Dex": 87,
+     "Int": 213,
+     "Str": 42
+    },
+    "dps": 10786488.817778,
+    "ehp": 128261.1448267,
+    "escudo": 1413,
+    "espiritoLivre": 10,
+    "falta": 0,
+    "nota": 25.477465097057,
+    "pede": {
+     "Dex": 86,
+     "Int": 157,
+     "Str": 41
+    },
+    "rajada": 10786488.817778,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "sustenta": 1,
+    "vida": 1446
+   },
+   "para": "Flameblast + Elemental Invocation + Frost Bomb (staff)",
+   "paraInvest": "avancado",
+   "pendente": [],
+   "trocaSegura": true,
+   "usarJa": [
+    {
+     "base": "Utility Belt",
+     "dano": 9.2025592489486,
+     "defesa": 92.485223982342,
+     "foto": {
+      "atr": {
+       "Dex": 71,
+       "Int": 161,
+       "Str": 181
+      },
+      "dps": 256308.76175322,
+      "ehp": 25862.508924889,
+      "escudo": 4769,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 20.576250084934,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 163
+      },
+      "rajada": 256308.76175322,
+      "res": [
+       75,
+       75,
+       75,
+       15
+      ],
+      "sustenta": 1,
+      "vida": 1796
+     },
+     "nome": "Mageblood",
+     "slot": "Belt",
+     "unico": true
+    },
+    {
+     "base": "Abyssal Signet",
+     "dano": 1.4322074572121,
+     "defesa": 0.018521382194003,
+     "foto": {
+      "atr": {
+       "Dex": 71,
+       "Int": 161,
+       "Str": 181
+      },
+      "dps": 259979.63495253,
+      "ehp": 25867.299019012,
+      "escudo": 4813,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 20.59084089998,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 163
+      },
+      "rajada": 259979.63495253,
+      "res": [
+       75,
+       75,
+       75,
+       0
+      ],
+      "sustenta": 1,
+      "vida": 1866
+     },
+     "nome": "Abyssal Signet",
+     "slot": "Ring 2"
+    },
+    {
+     "base": "Sekhema Sandals",
+     "dano": 0,
+     "defesa": 34.437316164808,
+     "foto": {
+      "atr": {
+       "Dex": 71,
+       "Int": 159,
+       "Str": 216
+      },
+      "dps": 259979.63495253,
+      "ehp": 34775.302565486,
+      "escudo": 6521,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 20.833715604705,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 163
+      },
+      "rajada": 259979.63495253,
+      "res": [
+       75,
+       75,
+       75,
+       27
+      ],
+      "sustenta": 1,
+      "vida": 1856
+     },
+     "nome": "Sekhema Sandals",
+     "slot": "Boots"
+    },
+    {
+     "base": "Corona Amulet",
+     "dano": 4.3774662096261,
+     "defesa": 5.0754529562367,
+     "foto": {
+      "atr": {
+       "Dex": 47,
+       "Int": 160,
+       "Str": 167
+      },
+      "dps": 271360.15562449,
+      "ehp": 36540.306687586,
+      "escudo": 6853,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 20.916164762027,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 163
+      },
+      "rajada": 271360.15562449,
+      "res": [
+       75,
+       75,
+       75,
+       27
+      ],
+      "sustenta": 1,
+      "vida": 1686
+     },
+     "nome": "Corona Amulet",
+     "slot": "Amulet"
+    }
+   ]
+  },
+  {
+   "arquivo": "g-2-entrada--2-avancado.json",
+   "antes": {
+    "atr": {
+     "Dex": 51,
+     "Int": 159,
+     "Str": 136
+    },
+    "dps": 206176.37062638,
+    "ehp": 13136.565613442,
+    "escudo": 4855,
+    "espiritoLivre": 0,
+    "falta": 0,
+    "nota": 19.00384059383,
+    "pede": {
+     "Dex": 23,
+     "Int": 157,
+     "Str": 45
+    },
+    "rajada": 206176.37062638,
+    "res": [
+     30,
+     -10,
+     30,
+     60
+    ],
+    "sustenta": 1,
+    "vida": 1796
+   },
+   "arvore": {
+    "ascensaoReembolsar": 2,
+    "pegar": 76,
+    "reembolsar": 76
+   },
+   "ascensao": "Lich",
+   "classe": "Witch",
+   "compras": 0,
+   "de": "Flameblast + Cast on Elemental Ailment + Frost Bomb (staff)",
+   "deInvest": "entrada",
+   "depois": [
+    {
+     "base": "Ravenous Staff",
+     "dano": 225.22953920882,
+     "defesa": 0,
+     "foto": {
+      "atr": {
+       "Dex": 37,
+       "Int": 270,
+       "Str": 47
+      },
+      "dps": 6517150.9952759,
+      "ehp": 159774.4390199,
+      "escudo": 2290,
+      "espiritoLivre": 0,
+      "falta": 0,
+      "nota": 25.017547095767,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 45
+      },
+      "rajada": 6517150.9952759,
+      "res": [
+       78,
+       78,
+       78,
+       54
+      ],
+      "sustenta": 1,
+      "vida": 1307
+     },
+     "nome": "Ravenous Staff",
+     "slot": "Weapon 1"
+    },
+    {
+     "base": "Veiled Mask",
+     "dano": 0,
+     "defesa": 0,
+     "foto": {
+      "atr": {
+       "Dex": 37,
+       "Int": 270,
+       "Str": 47
+      },
+      "dps": 6517150.9952759,
+      "ehp": 159774.4390199,
+      "escudo": 2290,
+      "espiritoLivre": 0,
+      "falta": 0,
+      "nota": 25.017547095767,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 45
+      },
+      "rajada": 6517150.9952759,
+      "res": [
+       78,
+       78,
+       78,
+       54
+      ],
+      "sustenta": 1,
+      "vida": 1307
+     },
+     "nome": "Atsak's Sight",
+     "slot": "Helmet",
+     "unico": true
+    },
+    {
+     "base": "Ornate Ringmail",
+     "dano": 0,
+     "defesa": 0,
+     "foto": {
+      "atr": {
+       "Dex": 37,
+       "Int": 270,
+       "Str": 47
+      },
+      "dps": 6517150.9952759,
+      "ehp": 159774.4390199,
+      "escudo": 2290,
+      "espiritoLivre": 0,
+      "falta": 0,
+      "nota": 25.017547095767,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 45
+      },
+      "rajada": 6517150.9952759,
+      "res": [
+       78,
+       78,
+       78,
+       54
+      ],
+      "sustenta": 1,
+      "vida": 1307
+     },
+     "nome": "Loreweave",
+     "slot": "Body Armour",
+     "unico": true
+    },
+    {
+     "base": "Stitched Gloves",
+     "dano": 0,
+     "defesa": 0,
+     "foto": {
+      "atr": {
+       "Dex": 37,
+       "Int": 270,
+       "Str": 47
+      },
+      "dps": 6517150.9952759,
+      "ehp": 159774.4390199,
+      "escudo": 2290,
+      "espiritoLivre": 0,
+      "falta": 0,
+      "nota": 25.017547095767,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 45
+      },
+      "rajada": 6517150.9952759,
+      "res": [
+       78,
+       78,
+       78,
+       54
+      ],
+      "sustenta": 1,
+      "vida": 1307
+     },
+     "nome": "Doedre's Tenure",
+     "slot": "Gloves",
+     "unico": true
+    }
+   ],
+   "fim": {
+    "atr": {
+     "Dex": 37,
+     "Int": 270,
+     "Str": 47
+    },
+    "dps": 6517150.9952759,
+    "ehp": 159774.4390199,
+    "escudo": 2290,
+    "espiritoLivre": 0,
+    "falta": 0,
+    "nota": 25.017547095767,
+    "pede": {
+     "Dex": 23,
+     "Int": 157,
+     "Str": 45
+    },
+    "rajada": 6517150.9952759,
+    "res": [
+     78,
+     78,
+     78,
+     54
+    ],
+    "sustenta": 1,
+    "vida": 1307
+   },
+   "guardar": [],
+   "hojeMelhorado": {
+    "atr": {
+     "Dex": 27,
+     "Int": 160,
+     "Str": 87
+    },
+    "dps": 519317.26969137,
+    "ehp": 64041.129313154,
+    "escudo": 6538,
+    "espiritoLivre": 0,
+    "falta": 0,
+    "nota": 22.014109343631,
+    "pede": {
+     "Dex": 23,
+     "Int": 157,
+     "Str": 45
+    },
+    "rajada": 519317.26969137,
+    "res": [
+     82,
+     82,
+     82,
+     54
+    ],
+    "sustenta": 1,
+    "vida": 1303
+   },
+   "noDiaDaTroca": {
+    "atr": {
+     "Dex": 37,
+     "Int": 270,
+     "Str": 47
+    },
+    "dps": 2003861.9527396,
+    "ehp": 159774.4390199,
+    "escudo": 2290,
+    "espiritoLivre": 0,
+    "falta": 0,
+    "nota": 23.838186419827,
+    "pede": {
+     "Dex": 23,
+     "Int": 157,
+     "Str": 45
+    },
+    "rajada": 2003861.9527396,
+    "res": [
+     78,
+     78,
+     78,
+     54
+    ],
+    "sustenta": 1,
+    "vida": 1307
+   },
+   "novaCompleta": {
+    "atr": {
+     "Dex": 37,
+     "Int": 270,
+     "Str": 47
+    },
+    "dps": 6517150.9952759,
+    "ehp": 159774.4390199,
+    "escudo": 2290,
+    "espiritoLivre": 0,
+    "falta": 0,
+    "nota": 25.017547095767,
+    "pede": {
+     "Dex": 23,
+     "Int": 157,
+     "Str": 45
+    },
+    "rajada": 6517150.9952759,
+    "res": [
+     78,
+     78,
+     78,
+     54
+    ],
+    "sustenta": 1,
+    "vida": 1307
+   },
+   "para": "Flameblast + Cast on Elemental Ailment + Frost Bomb (staff)",
+   "paraInvest": "avancado",
+   "pendente": [],
+   "trocaSegura": true,
+   "usarJa": [
+    {
+     "base": "Utility Belt",
+     "dano": 22.228310158031,
+     "defesa": 115.38660224026,
+     "foto": {
+      "atr": {
+       "Dex": 51,
+       "Int": 159,
+       "Str": 136
+      },
+      "dps": 252005.89376179,
+      "ehp": 28294.402325855,
+      "escudo": 4798,
+      "espiritoLivre": 0,
+      "falta": 0,
+      "nota": 20.637575409076,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 45
+      },
+      "rajada": 252005.89376179,
+      "res": [
+       82,
+       57,
+       82,
+       35
+      ],
+      "sustenta": 1,
+      "vida": 1695
+     },
+     "nome": "Mageblood",
+     "slot": "Belt",
+     "unico": true
+    },
+    {
+     "base": "Biostatic Ring",
+     "dano": 8.050829945501,
+     "defesa": 24.909672690437,
+     "foto": {
+      "atr": {
+       "Dex": 51,
+       "Int": 159,
+       "Str": 136
+      },
+      "dps": 272294.45972119,
+      "ehp": 35342.445334941,
+      "escudo": 4760,
+      "espiritoLivre": 0,
+      "falta": 0,
+      "nota": 20.892937590477,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 45
+      },
+      "rajada": 272294.45972119,
+      "res": [
+       82,
+       82,
+       82,
+       47
+      ],
+      "sustenta": 1,
+      "vida": 1624
+     },
+     "nome": "Biostatic Ring",
+     "slot": "Ring 2"
+    },
+    {
+     "base": "Corona Amulet",
+     "dano": 90.718999653215,
+     "defesa": 1.104213642325,
+     "foto": {
+      "atr": {
+       "Dex": 27,
+       "Int": 160,
+       "Str": 87
+      },
+      "dps": 519317.26969137,
+      "ehp": 35732.70143786,
+      "escudo": 5021,
+      "espiritoLivre": 0,
+      "falta": 0,
+      "nota": 21.547351842859,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 45
+      },
+      "rajada": 519317.26969137,
+      "res": [
+       82,
+       82,
+       78,
+       47
+      ],
+      "sustenta": 1,
+      "vida": 1455
+     },
+     "nome": "Corona Amulet",
+     "slot": "Amulet"
+    },
+    {
+     "base": "Sekhema Sandals",
+     "dano": 0,
+     "defesa": 36.408895685948,
+     "foto": {
+      "atr": {
+       "Dex": 27,
+       "Int": 160,
+       "Str": 87
+      },
+      "dps": 519317.26969137,
+      "ehp": 48742.583430142,
+      "escudo": 6579,
+      "espiritoLivre": 0,
+      "falta": 0,
+      "nota": 21.795735287249,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 45
+      },
+      "rajada": 519317.26969137,
+      "res": [
+       82,
+       82,
+       82,
+       74
+      ],
+      "sustenta": 1,
+      "vida": 1374
+     },
+     "nome": "Sekhema Sandals",
+     "slot": "Boots"
+    },
+    {
+     "base": "Abyssal Signet",
+     "dano": 0,
+     "defesa": 31.386407544315,
+     "foto": {
+      "atr": {
+       "Dex": 27,
+       "Int": 160,
+       "Str": 87
+      },
+      "dps": 519317.26969137,
+      "ehp": 64041.129313154,
+      "escudo": 6538,
+      "espiritoLivre": 0,
+      "falta": 0,
+      "nota": 22.014109343631,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 45
+      },
+      "rajada": 519317.26969137,
+      "res": [
+       82,
+       82,
+       82,
+       54
+      ],
+      "sustenta": 1,
+      "vida": 1303
+     },
+     "nome": "Grip of Kulemak",
+     "slot": "Ring 1",
+     "unico": true
+    }
+   ]
+  },
+  {
+   "arquivo": "g-5-entrada--5-avancado.json",
+   "antes": {
+    "atr": {
+     "Dex": 86,
+     "Int": 163,
+     "Str": 101
+    },
+    "dps": 209137.918564,
+    "ehp": 13648.746396502,
+    "escudo": 6178,
+    "espiritoLivre": 10,
+    "falta": 0,
+    "nota": 19.094596337781,
+    "pede": {
+     "Dex": 86,
+     "Int": 157,
+     "Str": 5
+    },
+    "rajada": 209137.918564,
+    "res": [
+     30,
+     -10,
+     30,
+     60
+    ],
+    "sustenta": 1,
+    "vida": 1928
+   },
+   "arvore": {
+    "ascensaoReembolsar": 2,
+    "pegar": 93,
+    "reembolsar": 93
+   },
+   "ascensao": "Lich",
+   "classe": "Witch",
+   "compras": 0,
+   "de": "Flameblast + Elemental Invocation + Frost Bomb (staff)",
+   "deInvest": "entrada",
+   "depois": [
+    {
+     "base": "Ravenous Staff",
+     "dano": 235.42110961244,
+     "defesa": 0,
+     "foto": {
+      "atr": {
+       "Dex": 87,
+       "Int": 213,
+       "Str": 42
+      },
+      "dps": 10786488.817778,
+      "ehp": 128261.1448267,
+      "escudo": 1413,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 25.477465097057,
+      "pede": {
+       "Dex": 86,
+       "Int": 157,
+       "Str": 41
+      },
+      "rajada": 10786488.817778,
+      "res": [
+       75,
+       75,
+       75,
+       27
+      ],
+      "sustenta": 1,
+      "vida": 1446
+     },
+     "nome": "Ravenous Staff",
+     "slot": "Weapon 1"
+    },
+    {
+     "base": "Stitched Gloves",
+     "dano": 0,
+     "defesa": 0,
+     "foto": {
+      "atr": {
+       "Dex": 87,
+       "Int": 213,
+       "Str": 42
+      },
+      "dps": 10786488.817778,
+      "ehp": 128261.1448267,
+      "escudo": 1413,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 25.477465097057,
+      "pede": {
+       "Dex": 86,
+       "Int": 157,
+       "Str": 41
+      },
+      "rajada": 10786488.817778,
+      "res": [
+       75,
+       75,
+       75,
+       27
+      ],
+      "sustenta": 1,
+      "vida": 1446
+     },
+     "nome": "Doedre's Tenure",
+     "slot": "Gloves",
+     "unico": true
+    }
+   ],
+   "fim": {
+    "atr": {
+     "Dex": 87,
+     "Int": 213,
+     "Str": 42
+    },
+    "dps": 10786488.817778,
+    "ehp": 128261.1448267,
+    "escudo": 1413,
+    "espiritoLivre": 10,
+    "falta": 0,
+    "nota": 25.477465097057,
+    "pede": {
+     "Dex": 86,
+     "Int": 157,
+     "Str": 41
+    },
+    "rajada": 10786488.817778,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "sustenta": 1,
+    "vida": 1446
+   },
+   "guardar": [],
+   "hojeMelhorado": {
+    "atr": {
+     "Dex": 87,
+     "Int": 162,
+     "Str": 62
+    },
+    "dps": 567134.00509895,
+    "ehp": 74759.947520286,
+    "escudo": 4159,
+    "espiritoLivre": 10,
+    "falta": 0,
+    "nota": 22.225993407119,
+    "pede": {
+     "Dex": 86,
+     "Int": 157,
+     "Str": 41
+    },
+    "rajada": 567134.00509895,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "sustenta": 1,
+    "vida": 1454
+   },
+   "noDiaDaTroca": {
+    "atr": {
+     "Dex": 87,
+     "Int": 213,
+     "Str": 42
+    },
+    "dps": 3215805.0011346,
+    "ehp": 128261.1448267,
+    "escudo": 1413,
+    "espiritoLivre": 10,
+    "falta": 0,
+    "nota": 24.267248715274,
+    "pede": {
+     "Dex": 86,
+     "Int": 157,
+     "Str": 41
+    },
+    "rajada": 3215805.0011346,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "sustenta": 1,
+    "vida": 1446
+   },
+   "novaCompleta": {
+    "atr": {
+     "Dex": 87,
+     "Int": 213,
+     "Str": 42
+    },
+    "dps": 10786488.817778,
+    "ehp": 128261.1448267,
+    "escudo": 1413,
+    "espiritoLivre": 10,
+    "falta": 0,
+    "nota": 25.477465097057,
+    "pede": {
+     "Dex": 86,
+     "Int": 157,
+     "Str": 41
+    },
+    "rajada": 10786488.817778,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "sustenta": 1,
+    "vida": 1446
+   },
+   "para": "Flameblast + Elemental Invocation + Frost Bomb (staff)",
+   "paraInvest": "avancado",
+   "pendente": [],
+   "trocaSegura": true,
+   "usarJa": [
+    {
+     "base": "Utility Belt",
+     "dano": 23.404116029781,
+     "defesa": 103.70514277975,
+     "foto": {
+      "atr": {
+       "Dex": 86,
+       "Int": 163,
+       "Str": 101
+      },
+      "dps": 258084.79968699,
+      "ehp": 27803.198334642,
+      "escudo": 6148,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 20.647401211552,
+      "pede": {
+       "Dex": 86,
+       "Int": 157,
+       "Str": 5
+      },
+      "rajada": 258084.79968699,
+      "res": [
+       75,
+       57,
+       75,
+       35
+      ],
+      "sustenta": 1,
+      "vida": 1822
+     },
+     "nome": "Mageblood",
+     "slot": "Belt",
+     "unico": true
+    },
+    {
+     "base": "Knight Armour",
+     "dano": 7.4838198914066,
+     "defesa": 11.038691109436,
+     "foto": {
+      "atr": {
+       "Dex": 86,
+       "Int": 163,
+       "Str": 101
+      },
+      "dps": 277399.40126266,
+      "ehp": 30872.307517347,
+      "escudo": 2477,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 20.803335037515,
+      "pede": {
+       "Dex": 86,
+       "Int": 157,
+       "Str": 41
+      },
+      "rajada": 277399.40126266,
+      "res": [
+       75,
+       57,
+       75,
+       35
+      ],
+      "sustenta": 1,
+      "vida": 1696
+     },
+     "nome": "Perfidy",
+     "slot": "Body Armour",
+     "unico": true
+    },
+    {
+     "base": "Abyssal Signet",
+     "dano": 7.6508652378861,
+     "defesa": 7.8973092152664,
+     "foto": {
+      "atr": {
+       "Dex": 86,
+       "Int": 163,
+       "Str": 101
+      },
+      "dps": 298622.85562397,
+      "ehp": 33310.389103879,
+      "escudo": 2501,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 20.937863758571,
+      "pede": {
+       "Dex": 86,
+       "Int": 157,
+       "Str": 41
+      },
+      "rajada": 298622.85562397,
+      "res": [
+       75,
+       75,
+       75,
+       20
+      ],
+      "sustenta": 1,
+      "vida": 1768
+     },
+     "nome": "Abyssal Signet",
+     "slot": "Ring 2"
+    },
+    {
+     "base": "Abyssal Signet",
+     "dano": 0,
+     "defesa": 56.719360058644,
+     "foto": {
+      "atr": {
+       "Dex": 86,
+       "Int": 163,
+       "Str": 101
+      },
+      "dps": 298622.85562397,
+      "ehp": 52203.828636644,
+      "escudo": 2477,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 21.297284270238,
+      "pede": {
+       "Dex": 86,
+       "Int": 157,
+       "Str": 41
+      },
+      "rajada": 298622.85562397,
+      "res": [
+       75,
+       75,
+       75,
+       0
+      ],
+      "sustenta": 1,
+      "vida": 1695
+     },
+     "nome": "Grip of Kulemak",
+     "slot": "Ring 1",
+     "unico": true
+    },
+    {
+     "base": "Sekhema Sandals",
+     "dano": 0,
+     "defesa": 39.853824756563,
+     "foto": {
+      "atr": {
+       "Dex": 86,
+       "Int": 161,
+       "Str": 136
+      },
+      "dps": 298622.85562397,
+      "ehp": 73009.051017708,
+      "escudo": 3909,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 21.565621969131,
+      "pede": {
+       "Dex": 86,
+       "Int": 157,
+       "Str": 41
+      },
+      "rajada": 298622.85562397,
+      "res": [
+       75,
+       75,
+       75,
+       27
+      ],
+      "sustenta": 1,
+      "vida": 1684
+     },
+     "nome": "Sekhema Sandals",
+     "slot": "Boots"
+    },
+    {
+     "base": "Corona Amulet",
+     "dano": 89.91647639091,
+     "defesa": 2.3981910162797,
+     "foto": {
+      "atr": {
+       "Dex": 87,
+       "Int": 162,
+       "Str": 62
+      },
+      "dps": 567134.00509895,
+      "ehp": 74759.947520286,
+      "escudo": 4159,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 22.225993407119,
+      "pede": {
+       "Dex": 86,
+       "Int": 157,
+       "Str": 41
+      },
+      "rajada": 567134.00509895,
+      "res": [
+       75,
+       75,
+       75,
+       27
+      ],
+      "sustenta": 1,
+      "vida": 1454
+     },
+     "nome": "Corona Amulet",
+     "slot": "Amulet"
+    }
+   ]
+  },
+  {
+   "arquivo": "g-7-avancado--5-avancado.json",
+   "antes": {
+    "atr": {
+     "Dex": 104,
+     "Int": 160,
+     "Str": 230
+    },
+    "dps": 2098310.2684417,
+    "ehp": 41433.161658771,
+    "escudo": 2819,
+    "espiritoLivre": 70,
+    "falta": 0,
+    "nota": 23.111759560618,
+    "pede": {
+     "Dex": 101,
+     "Int": 157,
+     "Str": 163
+    },
+    "rajada": 2098310.2684417,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "sustenta": 1,
+    "vida": 2123
+   },
+   "arvore": {
+    "ascensaoReembolsar": 2,
+    "pegar": 106,
+    "reembolsar": 106
+   },
+   "ascensao": "Lich",
+   "classe": "Witch",
+   "compras": 3,
+   "de": "Hammer of the Gods + Thundergod's Wrath + Arc (mace2)",
+   "deInvest": "avancado",
+   "depois": [
+    {
+     "base": "Corona Amulet",
+     "dano": 96.357524552962,
+     "defesa": -21.463285307019,
+     "foto": {
+      "atr": {
+       "Dex": 102,
+       "Int": 160,
+       "Str": 65
+      },
+      "dps": 8829595.2488397,
+      "ehp": 79518.480670914,
+      "escudo": 1265,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 25.02062569501,
+      "pede": {
+       "Dex": 101,
+       "Int": 157,
+       "Str": 21
+      },
+      "rajada": 8829595.2488397,
+      "res": [
+       75,
+       75,
+       75,
+       27
+      ],
+      "sustenta": 1,
+      "vida": 1668
+     },
+     "nome": "Corona Amulet",
+     "slot": "Amulet"
+    },
+    {
+     "base": "Knight Armour",
+     "dano": 7.6618686168901,
+     "defesa": 85.114972083113,
+     "foto": {
+      "atr": {
+       "Dex": 102,
+       "Int": 180,
+       "Str": 45
+      },
+      "dps": 9506107.236209,
+      "ehp": 147200.61329488,
+      "escudo": 1265,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 25.378650851665,
+      "pede": {
+       "Dex": 101,
+       "Int": 157,
+       "Str": 41
+      },
+      "rajada": 9506107.236209,
+      "res": [
+       75,
+       75,
+       75,
+       27
+      ],
+      "sustenta": 1,
+      "vida": 1624
+     },
+     "nome": "Perfidy",
+     "slot": "Body Armour",
+     "unico": true
+    },
+    {
+     "base": "Stitched Gloves",
+     "dano": 8.8963168325209,
+     "defesa": -12.637796113193,
+     "foto": {
+      "atr": {
+       "Dex": 87,
+       "Int": 210,
+       "Str": 45
+      },
+      "dps": 10351800.654381,
+      "ehp": 128597.6999093,
+      "escudo": 1413,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 25.43685537556,
+      "pede": {
+       "Dex": 86,
+       "Int": 157,
+       "Str": 41
+      },
+      "rajada": 10351800.654381,
+      "res": [
+       75,
+       75,
+       75,
+       27
+      ],
+      "sustenta": 1,
+      "vida": 1453
+     },
+     "nome": "Doedre's Tenure",
+     "slot": "Gloves",
+     "unico": true
+    },
+    {
+     "base": "Abyssal Signet",
+     "dano": 3.4956243782189,
+     "defesa": -0.26171158802589,
+     "foto": {
+      "atr": {
+       "Dex": 87,
+       "Int": 180,
+       "Str": 42
+      },
+      "dps": 10713660.721641,
+      "ehp": 128261.1448267,
+      "escudo": 1413,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 25.470690412279,
+      "pede": {
+       "Dex": 86,
+       "Int": 157,
+       "Str": 41
+      },
+      "rajada": 10713660.721641,
+      "res": [
+       75,
+       75,
+       75,
+       27
+      ],
+      "sustenta": 1,
+      "vida": 1446
+     },
+     "nome": "Abyssal Signet",
+     "slot": "Ring 2"
+    },
+    {
+     "base": "Sekhema Sandals",
+     "dano": 0.67976854998106,
+     "defesa": 0,
+     "foto": {
+      "atr": {
+       "Dex": 87,
+       "Int": 213,
+       "Str": 42
+      },
+      "dps": 10786488.817778,
+      "ehp": 128261.1448267,
+      "escudo": 1413,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 25.477465097057,
+      "pede": {
+       "Dex": 86,
+       "Int": 157,
+       "Str": 41
+      },
+      "rajada": 10786488.817778,
+      "res": [
+       75,
+       75,
+       75,
+       27
+      ],
+      "sustenta": 1,
+      "vida": 1446
+     },
+     "nome": "Sekhema Sandals",
+     "slot": "Boots"
+    },
+    {
+     "base": "Veiled Mask",
+     "dano": 0,
+     "defesa": 0,
+     "foto": {
+      "atr": {
+       "Dex": 87,
+       "Int": 213,
+       "Str": 42
+      },
+      "dps": 10786488.817778,
+      "ehp": 128261.1448267,
+      "escudo": 1413,
+      "espiritoLivre": 10,
+      "falta": 0,
+      "nota": 25.477465097057,
+      "pede": {
+       "Dex": 86,
+       "Int": 157,
+       "Str": 41
+      },
+      "rajada": 10786488.817778,
+      "res": [
+       75,
+       75,
+       75,
+       27
+      ],
+      "sustenta": 1,
+      "vida": 1446
+     },
+     "nome": "Atsak's Sight",
+     "slot": "Helmet",
+     "unico": true
+    }
+   ],
+   "fim": {
+    "atr": {
+     "Dex": 87,
+     "Int": 213,
+     "Str": 42
+    },
+    "dps": 10786488.817778,
+    "ehp": 128261.1448267,
+    "escudo": 1413,
+    "espiritoLivre": 10,
+    "falta": 0,
+    "nota": 25.477465097057,
+    "pede": {
+     "Dex": 86,
+     "Int": 157,
+     "Str": 41
+    },
+    "rajada": 10786488.817778,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "sustenta": 1,
+    "vida": 1446
+   },
+   "guardar": [
+    {
+     "base": "Ravenous Staff",
+     "nome": "Ravenous Staff",
+     "porque": [
+      "o dano ficaria 85% abaixo do atual"
+     ],
+     "slot": "Weapon 1"
+    },
+    {
+     "base": "Utility Belt",
+     "nome": "Mageblood",
+     "porque": [
+      "resistência a fogo cai para 29%"
+     ],
+     "slot": "Belt",
+     "unico": true
+    },
+    {
+     "base": "Abyssal Signet",
+     "nome": "Grip of Kulemak",
+     "porque": [
+      "a defesa ficaria 67% abaixo da atual"
+     ],
+     "slot": "Ring 1",
+     "unico": true
+    }
+   ],
+   "hojeMelhorado": {
+    "atr": {
+     "Dex": 104,
+     "Int": 160,
+     "Str": 230
+    },
+    "dps": 2098310.2684417,
+    "ehp": 41433.161658771,
+    "escudo": 2819,
+    "espiritoLivre": 70,
+    "falta": 0,
+    "nota": 23.111759560618,
+    "pede": {
+     "Dex": 101,
+     "Int": 157,
+     "Str": 163
+    },
+    "rajada": 2098310.2684417,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "sustenta": 1,
+    "vida": 2123
+   },
+   "noDiaDaTroca": {
+    "atr": {
+     "Dex": 101,
+     "Int": 157,
+     "Str": 174
+    },
+    "dps": 4496693.0953839,
+    "ehp": 101250.07263389,
+    "escudo": 1492,
+    "espiritoLivre": 10,
+    "falta": 0,
+    "nota": 24.539139902348,
+    "pede": {
+     "Dex": 101,
+     "Int": 157,
+     "Str": 21
+    },
+    "rajada": 4496693.0953839,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "sustenta": 1,
+    "vida": 1903
+   },
+   "novaCompleta": {
+    "atr": {
+     "Dex": 87,
+     "Int": 213,
+     "Str": 42
+    },
+    "dps": 10786488.817778,
+    "ehp": 128261.1448267,
+    "escudo": 1413,
+    "espiritoLivre": 10,
+    "falta": 0,
+    "nota": 25.477465097057,
+    "pede": {
+     "Dex": 86,
+     "Int": 157,
+     "Str": 41
+    },
+    "rajada": 10786488.817778,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "sustenta": 1,
+    "vida": 1446
+   },
+   "para": "Flameblast + Elemental Invocation + Frost Bomb (staff)",
+   "paraInvest": "avancado",
+   "pendente": [],
+   "trocaSegura": true,
+   "usarJa": []
+  },
+  {
+   "arquivo": "g-7-entrada--7-avancado.json",
+   "antes": {
+    "atr": {
+     "Dex": 51,
+     "Int": 157,
+     "Str": 176
+    },
+    "dps": 215179.8070871,
+    "ehp": 13825.937811039,
+    "escudo": 3751,
+    "espiritoLivre": 70,
+    "falta": 0,
+    "nota": 19.148872913703,
+    "pede": {
+     "Dex": 23,
+     "Int": 157,
+     "Str": 163
+    },
+    "rajada": 215179.8070871,
+    "res": [
+     43,
+     43,
+     73,
+     60
+    ],
+    "sustenta": 1,
+    "vida": 1958
+   },
+   "arvore": {
+    "ascensaoReembolsar": 0,
+    "pegar": 54,
+    "reembolsar": 54
+   },
+   "ascensao": "Lich",
+   "classe": "Witch",
+   "compras": 0,
+   "de": "Hammer of the Gods + Thundergod's Wrath + Arc (mace2)",
+   "deInvest": "entrada",
+   "depois": [],
+   "fim": {
+    "atr": {
+     "Dex": 104,
+     "Int": 160,
+     "Str": 230
+    },
+    "dps": 2098310.2684417,
+    "ehp": 41433.161658771,
+    "escudo": 2819,
+    "espiritoLivre": 70,
+    "falta": 0,
+    "nota": 23.111759560618,
+    "pede": {
+     "Dex": 101,
+     "Int": 157,
+     "Str": 163
+    },
+    "rajada": 2098310.2684417,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "sustenta": 1,
+    "vida": 2123
+   },
+   "guardar": [],
+   "hojeMelhorado": {
+    "atr": {
+     "Dex": 104,
+     "Int": 158,
+     "Str": 260
+    },
+    "dps": 267904.9885338,
+    "ehp": 56440.345431494,
+    "escudo": 5172,
+    "espiritoLivre": 70,
+    "falta": 0,
+    "nota": 21.251157204055,
+    "pede": {
+     "Dex": 101,
+     "Int": 157,
+     "Str": 163
+    },
+    "rajada": 267904.9885338,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "sustenta": 1,
+    "vida": 2094
+   },
+   "novaCompleta": {
+    "atr": {
+     "Dex": 104,
+     "Int": 160,
+     "Str": 230
+    },
+    "dps": 2098310.2684417,
+    "ehp": 41433.161658771,
+    "escudo": 2819,
+    "espiritoLivre": 70,
+    "falta": 0,
+    "nota": 23.111759560618,
+    "pede": {
+     "Dex": 101,
+     "Int": 157,
+     "Str": 163
+    },
+    "rajada": 2098310.2684417,
+    "res": [
+     75,
+     75,
+     75,
+     27
+    ],
+    "sustenta": 1,
+    "vida": 2123
+   },
+   "para": "Hammer of the Gods + Thundergod's Wrath + Arc (mace2)",
+   "paraInvest": "avancado",
+   "pendente": [
+    "nem completa a build nova supera a atual com segurança: dano muda +683% e defesa muda -27%. Só troque se aceitar essa perda"
+   ],
+   "trocaSegura": false,
+   "usarJa": [
+    {
+     "base": "Utility Belt",
+     "dano": 11.626455647176,
+     "defesa": 90.485272231979,
+     "foto": {
+      "atr": {
+       "Dex": 51,
+       "Int": 157,
+       "Str": 176
+      },
+      "dps": 240197.59191976,
+      "ehp": 26336.375277981,
+      "escudo": 3696,
+      "espiritoLivre": 70,
+      "falta": 0,
+      "nota": 20.532216784552,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 163
+      },
+      "rajada": 240197.59191976,
+      "res": [
+       43,
+       43,
+       73,
+       35
+      ],
+      "sustenta": 1,
+      "vida": 1857
+     },
+     "nome": "Mageblood",
+     "slot": "Belt",
+     "unico": true
+    },
+    {
+     "base": "Sekhema Sandals",
+     "dano": 0,
+     "defesa": 33.509026167792,
+     "foto": {
+      "atr": {
+       "Dex": 51,
+       "Int": 157,
+       "Str": 176
+      },
+      "dps": 240197.59191976,
+      "ehp": 35161.438161528,
+      "escudo": 5077,
+      "espiritoLivre": 70,
+      "falta": 0,
+      "nota": 20.763408281814,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 163
+      },
+      "rajada": 240197.59191976,
+      "res": [
+       48,
+       43,
+       75,
+       62
+      ],
+      "sustenta": 1,
+      "vida": 1776
+     },
+     "nome": "Sekhema Sandals",
+     "slot": "Boots"
+    },
+    {
+     "base": "Biostatic Ring",
+     "dano": 0,
+     "defesa": 21.262736838784,
+     "foto": {
+      "atr": {
+       "Dex": 51,
+       "Int": 157,
+       "Str": 209
+      },
+      "dps": 240197.59191976,
+      "ehp": 42637.722226546,
+      "escudo": 5150,
+      "espiritoLivre": 70,
+      "falta": 0,
+      "nota": 20.917635799972,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 163
+      },
+      "rajada": 240197.59191976,
+      "res": [
+       64,
+       69,
+       75,
+       47
+      ],
+      "sustenta": 1,
+      "vida": 1912
+     },
+     "nome": "Biostatic Ring",
+     "slot": "Ring 2"
+    },
+    {
+     "base": "Corona Amulet",
+     "dano": 0,
+     "defesa": 34.814317491247,
+     "foto": {
+      "atr": {
+       "Dex": 51,
+       "Int": 160,
+       "Str": 239
+      },
+      "dps": 240197.59191976,
+      "ehp": 57481.754213531,
+      "escudo": 6151,
+      "espiritoLivre": 70,
+      "falta": 0,
+      "nota": 21.156613530557,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 163
+      },
+      "rajada": 240197.59191976,
+      "res": [
+       75,
+       75,
+       75,
+       47
+      ],
+      "sustenta": 1,
+      "vida": 1902
+     },
+     "nome": "Corona Amulet",
+     "slot": "Amulet"
+    },
+    {
+     "base": "Biostatic Ring",
+     "dano": 0.01499761936965,
+     "defesa": 1.0195537460567,
+     "foto": {
+      "atr": {
+       "Dex": 64,
+       "Int": 158,
+       "Str": 300
+      },
+      "dps": 240233.61584033,
+      "ehp": 58067.811591914,
+      "escudo": 6269,
+      "espiritoLivre": 70,
+      "falta": 0,
+      "nota": 21.164878485268,
+      "pede": {
+       "Dex": 23,
+       "Int": 157,
+       "Str": 163
+      },
+      "rajada": 240233.61584033,
+      "res": [
+       75,
+       75,
+       75,
+       27
+      ],
+      "sustenta": 1,
+      "vida": 2095
+     },
+     "nome": "Biostatic Ring",
+     "slot": "Ring 1"
+    },
+    {
+     "base": "Polished Bracers",
+     "dano": 11.518526496251,
+     "defesa": -2.8026993196457,
+     "foto": {
+      "atr": {
+       "Dex": 104,
+       "Int": 158,
+       "Str": 260
+      },
+      "dps": 267904.9885338,
+      "ehp": 56440.345431494,
+      "escudo": 5172,
+      "espiritoLivre": 70,
+      "falta": 0,
+      "nota": 21.251157204055,
+      "pede": {
+       "Dex": 101,
+       "Int": 157,
+       "Str": 163
+      },
+      "rajada": 267904.9885338,
+      "res": [
+       75,
+       75,
+       75,
+       27
+      ],
+      "sustenta": 1,
+      "vida": 2094
+     },
+     "nome": "Polished Bracers",
+     "slot": "Gloves"
+    }
+   ]
+  }
+ ],
+ "segundaArma": [
+  {
+   "arquivo": "s-2-avancado.json",
+   "ganho": 0.053663558630722,
+   "primeira": {
+    "arma": "staff",
+    "gema": "Flameblast",
+    "limpa": 7305611.2648165
+   },
+   "segunda": {
+    "arma": "wand",
+    "ehp": 47072.801252915,
+    "espiritoLivre": 100,
+    "falta": 0,
+    "gema": "Comet",
+    "limpa": 392045.09844274,
+    "porAcerto": 227469.86982,
+    "suportes": [
+     "Efficiency II",
+     "Cold Mastery",
+     "Swift Affliction II",
+     "Withering Touch",
+     "Supercritical"
+    ],
+    "velocidade": 0.56666666666667
+   },
+   "testadas": [
+    {
+     "arma": "wand",
+     "ehp": 47072.801252915,
+     "espiritoLivre": 100,
+     "falta": 0,
+     "gema": "Comet",
+     "limpa": 392045.09844274,
+     "porAcerto": 227469.86982,
+     "suportes": [
+      "Efficiency II",
+      "Cold Mastery",
+      "Swift Affliction II",
+      "Withering Touch",
+      "Supercritical"
+     ],
+     "velocidade": 0.56666666666667
+    },
+    {
+     "arma": "wand",
+     "ehp": 47072.801252915,
+     "espiritoLivre": 100,
+     "falta": 0,
+     "gema": "Bonestorm",
+     "limpa": 207675.0329116,
+     "porAcerto": 18319.511072486,
+     "suportes": [
+      "Escalating Poison",
+      "Heavy Projectiles II",
+      "Brutality II",
+      "Swift Affliction II",
+      "Withering Touch"
+     ],
+     "velocidade": 14.4
+    },
+    {
+     "arma": "sceptre",
+     "ehp": 47072.801252915,
+     "espiritoLivre": 250,
+     "falta": 0,
+     "gema": "Comet",
+     "limpa": 184558.61309947,
+     "porAcerto": 117986.3458795,
+     "suportes": [
+      "Swift Affliction II",
+      "Withering Touch",
+      "Efficiency I",
+      "Chaos Attunement",
+      "Cold Mastery"
+     ],
+     "velocidade": 0.50833333333333
+    },
+    {
+     "arma": "mace2",
+     "ehp": 42344.334005697,
+     "espiritoLivre": 100,
+     "falta": 116,
+     "gema": "Supercharged Slam",
+     "limpa": 119631.91893972,
+     "porAcerto": 12914.054845951,
+     "suportes": [
+      "Escalating Poison",
+      "Swift Affliction II",
+      "Deadly Poison II",
+      "Withering Touch",
+      "Supercritical"
+     ],
+     "velocidade": 1.3392
+    },
+    {
+     "arma": "mace1d",
+     "ehp": 42344.334005697,
+     "espiritoLivre": 100,
+     "falta": 116,
+     "gema": "Hammer of the Gods",
+     "limpa": 109829.11726696,
+     "porAcerto": 34563.734742424,
+     "suportes": [
+      "Close Combat II",
+      "Brutality II",
+      "Heavy Swing",
+      "Swift Affliction II",
+      "Withering Touch"
+     ],
+     "velocidade": 0.66919494584838
+    }
+   ],
+   "vale": false
+  },
+  {
+   "arquivo": "s-5-avancado.json",
+   "ganho": 0.074192542765819,
+   "primeira": {
+    "arma": "staff",
+    "gema": "Flameblast",
+    "limpa": 12053588.979085
+   },
+   "segunda": {
+    "arma": "wand",
+    "ehp": 41220.351874854,
+    "espiritoLivre": 70,
+    "falta": 0,
+    "gema": "Comet",
+    "limpa": 894286.41581238,
+    "porAcerto": 194912.1299235,
+    "suportes": [
+     "Swift Affliction II",
+     "Chaos Attunement",
+     "Efficiency I",
+     "Cold Mastery",
+     "Deadly Poison II"
+    ],
+    "velocidade": 0.5625
+   },
+   "testadas": [
+    {
+     "arma": "wand",
+     "ehp": 41220.351874854,
+     "espiritoLivre": 70,
+     "falta": 0,
+     "gema": "Comet",
+     "limpa": 894286.41581238,
+     "porAcerto": 194912.1299235,
+     "suportes": [
+      "Swift Affliction II",
+      "Chaos Attunement",
+      "Efficiency I",
+      "Cold Mastery",
+      "Deadly Poison II"
+     ],
+     "velocidade": 0.5625
+    },
+    {
+     "arma": "mace2",
+     "ehp": 34657.465889842,
+     "espiritoLivre": 70,
+     "falta": 121,
+     "gema": "Supercharged Slam",
+     "limpa": 372447.58629274,
+     "porAcerto": 21028.653504975,
+     "suportes": [
+      "Escalating Poison",
+      "Deadly Poison II",
+      "Swift Affliction II",
+      "Chaos Attunement",
+      "Close Combat II"
+     ],
+     "velocidade": 1.3392
+    },
+    {
+     "arma": "wand",
+     "ehp": 41220.351874854,
+     "espiritoLivre": 70,
+     "falta": 0,
+     "gema": "Bonestorm",
+     "limpa": 361873.67793258,
+     "porAcerto": 22026.900189299,
+     "suportes": [
+      "Escalating Poison",
+      "Chaos Attunement",
+      "Swift Affliction II",
+      "Heavy Projectiles II",
+      "Brutality II"
+     ],
+     "velocidade": 12.56
+    },
+    {
+     "arma": "sceptre",
+     "ehp": 41220.351874854,
+     "espiritoLivre": 220,
+     "falta": 0,
+     "gema": "Comet",
+     "limpa": 339452.75931821,
+     "porAcerto": 86402.8853809,
+     "suportes": [
+      "Chaos Attunement",
+      "Cold Mastery",
+      "Swift Affliction II",
+      "Deadly Poison II",
+      "Electrocute"
+     ],
+     "velocidade": 0.50416666666667
+    },
+    {
+     "arma": "mace1d",
+     "ehp": 34657.465889842,
+     "espiritoLivre": 70,
+     "falta": 121,
+     "gema": "Hammer of the Gods",
+     "limpa": 298248.87858061,
+     "porAcerto": 25048.228119457,
+     "suportes": [
+      "Chaos Attunement",
+      "Deadly Poison II",
+      "Close Combat II",
+      "Rapid Attacks II",
+      "Swift Affliction II"
+     ],
+     "velocidade": 0.88306137184116
+    }
+   ],
+   "vale": false
+  }
+ ],
+ "joiaSolta": [
+  {
+   "arquivo": "j-2-avancado.json",
+   "dps": 6517150.9952759,
+   "nota": 25.017547095767,
+   "testes": [
+    {
+     "anel": 9,
+     "encaixe": 29123,
+     "ganhoEstimado": 0.052917641417434,
+     "pontos": [
+      "Stormbreaker"
+     ],
+     "troca": 1
+    },
+    {
+     "anel": 10,
+     "encaixe": 29123,
+     "ganhoEstimado": 0.052917641417434,
+     "pontos": [
+      "Stormbreaker"
+     ],
+     "troca": 1
+    },
+    {
+     "anel": 16,
+     "encaixe": 29123,
+     "ganhoEstimado": 0.052917641417434,
+     "pontos": [
+      "Stormbreaker"
+     ],
+     "troca": 1
+    },
+    {
+     "anel": 4,
+     "encaixe": 29123,
+     "ganhoEstimado": 0.052917641417434,
+     "pontos": [
+      "Stormbreaker"
+     ],
+     "troca": 1
+    },
+    {
+     "anel": 15,
+     "encaixe": 29123,
+     "ganhoEstimado": 0.052917641417434,
+     "pontos": [
+      "Stormbreaker"
+     ],
+     "troca": 1
+    }
+   ]
+  },
+  {
+   "arquivo": "j-5-avancado.json",
+   "dps": 10786488.817778,
+   "nota": 25.477465097057,
+   "testes": [
+    {
+     "anel": 16,
+     "encaixe": 28544,
+     "ganhoEstimado": 0.053368913548741,
+     "pontos": [
+      "Lingering Horror",
+      "Zone of Control"
+     ],
+     "troca": 2
+    },
+    {
+     "anel": 10,
+     "encaixe": 28544,
+     "ganhoEstimado": 0.037762173596228,
+     "pontos": [
+      "Lingering Horror"
+     ],
+     "troca": 1
+    },
+    {
+     "anel": 15,
+     "encaixe": 28544,
+     "ganhoEstimado": 0.037762173596228,
+     "pontos": [
+      "Lingering Horror"
+     ],
+     "troca": 1
+    },
+    {
+     "anel": 16,
+     "encaixe": 33989,
+     "ganhoEstimado": 0.036313142678981,
+     "pontos": [
+      "Escape Velocity",
+      "Freedom of Movement"
+     ],
+     "troca": 2
+    },
+    {
+     "anel": 16,
+     "encaixe": 60735,
+     "ganhoEstimado": 0.027325526190449,
+     "pontos": [
+      "Fast Acting Toxins",
+      "Reinvigoration"
+     ],
+     "troca": 2
+    }
+   ]
+  }
+ ],
+ "orcamentos": [
+  {
+   "arquivo": "o-1-entrada.json",
+   "barradas": [],
+   "base": {
+    "atr": {
+     "Dex": 71,
+     "Int": 161,
+     "Str": 181
+    },
+    "dps": 234709.48255792,
+    "ehp": 13436.10090677,
+    "escudo": 4835,
+    "espiritoLivre": 10,
+    "falta": 0,
+    "nota": 19.178546324718,
+    "pede": {
+     "Dex": 23,
+     "Int": 157,
+     "Str": 163
+    },
+    "rajada": 234709.48255792,
+    "res": [
+     8,
+     43,
+     73,
+     40
+    ],
+    "sustenta": 1,
+    "vida": 1897
+   },
+   "compras": [
+    {
+     "atributos": {
+      "Dex": -20,
+      "Int": 0,
+      "Str": 0
+     },
+     "base": "Knight Armour",
+     "dano": -16.699568908615,
+     "defesa": 92.242652974198,
+     "espirito": 0,
+     "linhas": [
+      "450% increased Armour and Evasion",
+      "30% chance to Avoid Physical Damage from Hits",
+      "30% chance to Avoid Fire Damage from Hits",
+      "30% chance to Avoid Cold Damage from Hits",
+      "30% chance to Avoid Lightning Damage from Hits",
+      "30% chance to Avoid Chaos Damage from Hits",
+      "Enemies in your Presence are Intimidated"
+     ],
+     "nome": "Perfidy",
+     "orcamento": 1,
+     "preco": 0.027,
+     "res": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "sai": "Apron of Emiran",
+     "slot": "Body Armour",
+     "moeda": "Divine",
+     "vendedor": null,
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNMQ7DIBAEvxJtzQvoUqdJH7kg-Jwg2UDujgKh-7uFpXSr2dHuwK8Rd_gB0aBNZipVU8nwEIqNw3snmEMOB8HjSbyltcNBe53gkdPnq7c7H6Ux3LUj8K_xF0Je4bClXYlnsdhiDlJY51nlFC9LIsxO1gEwQpAAAAA="
+    },
+    {
+     "atributos": {
+      "Dex": -10,
+      "Int": 0,
+      "Str": 10
+     },
+     "base": "Gold Circlet",
+     "dano": -8.5209982798575,
+     "defesa": 51.494648941383,
+     "espirito": 0,
+     "junto": "Berek's Pass",
+     "linhas": [
+      "+100 to maximum Mana",
+      "20% increased Rarity of Items found",
+      "Gain 15% of maximum Life as Extra maximum Energy Shield",
+      "10% of Damage taken bypasses Energy Shield"
+     ],
+     "nome": "Atziri's Disdain",
+     "orcamento": 1,
+     "preco": 0.003,
+     "res": [
+      36,
+      1,
+      0,
+      -15
+     ],
+     "sai": "Atsak's Sight",
+     "slot": "Helmet",
+     "moeda": "Divine",
+     "vendedor": null,
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjXNsQoDIRAE0F85pknjF9iFBPIR4QrjbWDBqNldi4v474cH6QbeMNPxbSQ7fIdasKYzlWpcMjyUYpPwSoThkMOH4HG1HwtfdLmzboEzHGyvUx4lbcuNJSYyuHNP4Z_97yFvcHhzMpIJ61iHgxaxeVqF49nSiDEOIQVJUZgAAAA="
+    },
+    {
+     "atributos": {
+      "Dex": -10,
+      "Int": 0,
+      "Str": 10
+     },
+     "base": "Two-Stone Ring",
+     "dano": -8.5209982798575,
+     "defesa": 51.494648941383,
+     "espirito": 0,
+     "junto": "Atziri's Disdain",
+     "linhas": [
+      "+16% to Fire and Cold Resistances",
+      "+20 to Strength and Intelligence",
+      "+20% to Fire and Cold Resistances",
+      "Regenerate 2% of maximum Life per second while Ignited",
+      "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+      "as being boosted by Chilled Ground"
+     ],
+     "nome": "Berek's Pass",
+     "orcamento": 1,
+     "preco": 0.072,
+     "res": [
+      36,
+      1,
+      0,
+      -15
+     ],
+     "sai": "Biostatic Ring",
+     "slot": "Ring 2",
+     "moeda": "Divine",
+     "vendedor": null,
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNQQoCMRAEv7L0xUv8QI6-QNSb7CHGUYJrJs5MkCXk75IFb0110d3wqSQrfINasKojcbHEGR5KsUq4LYTukMOb4HEgoddOp2NQhYOtZdDLl_dn40zTKeUn3Lam8Nf2N0K-w-GRFiMZxdzn7qAsNi6LpLhZGtH7D94zEr6WAAAA"
+    },
+    {
+     "atributos": {
+      "Dex": 0,
+      "Int": 0,
+      "Str": 50
+     },
+     "base": "Rawhide Belt",
+     "dano": 0,
+     "defesa": 5.2989227542639,
+     "espirito": 0,
+     "linhas": [
+      "Has 3 Charm Slot",
+      "40% increased Life Recovery from Flasks",
+      "+50 to Strength",
+      "+45% to Cold Resistance",
+      "50% increased Flask Charges used",
+      "100% increased Flask Charges gained"
+     ],
+     "nome": "Meginord's Girdle",
+     "orcamento": 1,
+     "preco": 0.003,
+     "res": [
+      0,
+      31,
+      0,
+      -25
+     ],
+     "sai": "Fine Belt",
+     "slot": "Belt",
+     "moeda": "Divine",
+     "vendedor": null,
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjXNsQoCMRAE0F85prHJF6S0sbKxlStisqeBmMTdDXKE_LvkwG7gDTMdn0a8w3aIOm0yU6kaS4aFkG_sHokwDLJ7Eyyu9Iy5cDjJcokcEsFA9zrp5r6vGGg5U1KYY1Bg7_3vLgcYbDEp8YR1rMNACut8rRz90RKPMX5eKBfRmQAAAA=="
+    },
+    {
+     "atributos": {
+      "Dex": 0,
+      "Int": 0,
+      "Str": -50
+     },
+     "base": "Utility Belt",
+     "dano": 3.655469310096,
+     "defesa": 37.772328096615,
+     "espirito": 0,
+     "linhas": [
+      "Has 3 Charm Slot",
+      "20% of Flask Recovery applied Instantly",
+      "All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have",
+      "Legacy of Amethyst",
+      "Legacy of Basalt",
+      "Legacy of Bismuth",
+      "Legacy of Diamond"
+     ],
+     "nome": "Mageblood",
+     "orcamento": "ilimitado",
+     "preco": 454,
+     "res": [
+      31,
+      0,
+      2,
+      45
+     ],
+     "sai": "Meginord's Girdle",
+     "slot": "Belt",
+     "moeda": "Divine",
+     "vendedor": null,
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNsQoDIRBEfyVM7RdYXp8yVbjCM5sgGNfbXQsR_z14kG6Y95gZOBtJhx9QC9Z0Ja6WuMBDKTYJRyZMhxK-BI97-NCRmV9wsF5X9bCUk_XbRtngriGFf44_D2XJ75SNZIF97tNBWWy9VUnxsjRizh8k0owgkQAAAA=="
+    },
+    {
+     "atributos": {
+      "Dex": 1,
+      "Int": 1,
+      "Str": -14
+     },
+     "base": "Gold Amulet",
+     "dano": 0,
+     "defesa": 6.7447895721831,
+     "espirito": 0,
+     "linhas": [
+      "20% increased Rarity of Items found",
+      "+20 to all Attributes",
+      "+23% to Chaos Resistance",
+      "30% increased Mana Regeneration Rate",
+      "Gain an additional Charge when you gain a Charge"
+     ],
+     "nome": "Serpent's Egg",
+     "orcamento": "ilimitado",
+     "preco": 0.01,
+     "res": [
+      0,
+      0,
+      0,
+      23
+     ],
+     "sai": "Corona Amulet",
+     "slot": "Amulet",
+     "moeda": "Divine",
+     "vendedor": null,
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNMQrDMBAEv2K2SaMXqEsR8oCUxoUiX4xAluS7U2GE_m5kSLfsDLsNRyU-YRtEnVYZKRcNOcFCyFd230joBsntBIsPcaGkD5le2wYDPcuo3zmu03OvkRTm3hLYuf2xSysMfiEq8QBLX7qBZNZxWDj42xKP3i8PJcLxlAAAAA=="
+    }
+   ],
+   "consideradas": 127,
+   "mercadoEm": 1798346243249,
+   "orcamentos": [
+    {
+     "caminho": "continuar",
+     "compras": [
+      {
+       "atributos": {
+        "Dex": -20,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Knight Armour",
+       "dano": -16.699568908615,
+       "defesa": 92.242652974198,
+       "espirito": 0,
+       "linhas": [
+        "450% increased Armour and Evasion",
+        "30% chance to Avoid Physical Damage from Hits",
+        "30% chance to Avoid Fire Damage from Hits",
+        "30% chance to Avoid Cold Damage from Hits",
+        "30% chance to Avoid Lightning Damage from Hits",
+        "30% chance to Avoid Chaos Damage from Hits",
+        "Enemies in your Presence are Intimidated"
+       ],
+       "nome": "Perfidy",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "sai": "Apron of Emiran",
+       "slot": "Body Armour"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Gold Circlet",
+       "dano": -8.5209982798575,
+       "defesa": 51.494648941383,
+       "espirito": 0,
+       "junto": "Berek's Pass",
+       "linhas": [
+        "+100 to maximum Mana",
+        "20% increased Rarity of Items found",
+        "Gain 15% of maximum Life as Extra maximum Energy Shield",
+        "10% of Damage taken bypasses Energy Shield"
+       ],
+       "nome": "Atziri's Disdain",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        36,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Atsak's Sight",
+       "slot": "Helmet"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Two-Stone Ring",
+       "dano": -8.5209982798575,
+       "defesa": 51.494648941383,
+       "espirito": 0,
+       "junto": "Atziri's Disdain",
+       "linhas": [
+        "+16% to Fire and Cold Resistances",
+        "+20 to Strength and Intelligence",
+        "+20% to Fire and Cold Resistances",
+        "Regenerate 2% of maximum Life per second while Ignited",
+        "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+        "as being boosted by Chilled Ground"
+       ],
+       "nome": "Berek's Pass",
+       "orcamento": 1,
+       "preco": 0.072,
+       "res": [
+        36,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 2"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 50
+       },
+       "base": "Rawhide Belt",
+       "dano": 0,
+       "defesa": 5.2989227542639,
+       "espirito": 0,
+       "linhas": [
+        "Has 3 Charm Slot",
+        "40% increased Life Recovery from Flasks",
+        "+50 to Strength",
+        "+45% to Cold Resistance",
+        "50% increased Flask Charges used",
+        "100% increased Flask Charges gained"
+       ],
+       "nome": "Meginord's Girdle",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        0,
+        31,
+        0,
+        -25
+       ],
+       "sai": "Fine Belt",
+       "slot": "Belt"
+      }
+     ],
+     "dps": 178854.2652874,
+     "ehp": 41204.460218799,
+     "espiritoLivre": 10,
+     "falta": 0,
+     "gasto": 0.105,
+     "limite": 1,
+     "pecas": [
+      {
+       "nome": "Meginord's Girdle",
+       "preco": 0.003,
+       "slot": "Belt"
+      },
+      {
+       "nome": "Perfidy",
+       "preco": 0.027,
+       "slot": "Body Armour"
+      },
+      {
+       "nome": "Atziri's Disdain",
+       "preco": 0.003,
+       "slot": "Helmet"
+      },
+      {
+       "nome": "Berek's Pass",
+       "preco": 0.072,
+       "slot": "Ring 2"
+      }
+     ],
+     "res": [
+      44,
+      75,
+      73,
+      0
+     ]
+    },
+    {
+     "caminho": "continuar",
+     "compras": [
+      {
+       "atributos": {
+        "Dex": -20,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Knight Armour",
+       "dano": -16.699568908615,
+       "defesa": 92.242652974198,
+       "espirito": 0,
+       "linhas": [
+        "450% increased Armour and Evasion",
+        "30% chance to Avoid Physical Damage from Hits",
+        "30% chance to Avoid Fire Damage from Hits",
+        "30% chance to Avoid Cold Damage from Hits",
+        "30% chance to Avoid Lightning Damage from Hits",
+        "30% chance to Avoid Chaos Damage from Hits",
+        "Enemies in your Presence are Intimidated"
+       ],
+       "nome": "Perfidy",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "sai": "Apron of Emiran",
+       "slot": "Body Armour"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Gold Circlet",
+       "dano": -8.5209982798575,
+       "defesa": 51.494648941383,
+       "espirito": 0,
+       "junto": "Berek's Pass",
+       "linhas": [
+        "+100 to maximum Mana",
+        "20% increased Rarity of Items found",
+        "Gain 15% of maximum Life as Extra maximum Energy Shield",
+        "10% of Damage taken bypasses Energy Shield"
+       ],
+       "nome": "Atziri's Disdain",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        36,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Atsak's Sight",
+       "slot": "Helmet"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Two-Stone Ring",
+       "dano": -8.5209982798575,
+       "defesa": 51.494648941383,
+       "espirito": 0,
+       "junto": "Atziri's Disdain",
+       "linhas": [
+        "+16% to Fire and Cold Resistances",
+        "+20 to Strength and Intelligence",
+        "+20% to Fire and Cold Resistances",
+        "Regenerate 2% of maximum Life per second while Ignited",
+        "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+        "as being boosted by Chilled Ground"
+       ],
+       "nome": "Berek's Pass",
+       "orcamento": 1,
+       "preco": 0.072,
+       "res": [
+        36,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 2"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 50
+       },
+       "base": "Rawhide Belt",
+       "dano": 0,
+       "defesa": 5.2989227542639,
+       "espirito": 0,
+       "linhas": [
+        "Has 3 Charm Slot",
+        "40% increased Life Recovery from Flasks",
+        "+50 to Strength",
+        "+45% to Cold Resistance",
+        "50% increased Flask Charges used",
+        "100% increased Flask Charges gained"
+       ],
+       "nome": "Meginord's Girdle",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        0,
+        31,
+        0,
+        -25
+       ],
+       "sai": "Fine Belt",
+       "slot": "Belt"
+      }
+     ],
+     "dps": 178854.2652874,
+     "ehp": 41204.460218799,
+     "espiritoLivre": 10,
+     "falta": 0,
+     "gasto": 0.105,
+     "limite": 5,
+     "pecas": [
+      {
+       "nome": "Meginord's Girdle",
+       "preco": 0.003,
+       "slot": "Belt"
+      },
+      {
+       "nome": "Perfidy",
+       "preco": 0.027,
+       "slot": "Body Armour"
+      },
+      {
+       "nome": "Atziri's Disdain",
+       "preco": 0.003,
+       "slot": "Helmet"
+      },
+      {
+       "nome": "Berek's Pass",
+       "preco": 0.072,
+       "slot": "Ring 2"
+      }
+     ],
+     "res": [
+      44,
+      75,
+      73,
+      0
+     ]
+    },
+    {
+     "caminho": "continuar",
+     "compras": [
+      {
+       "atributos": {
+        "Dex": -20,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Knight Armour",
+       "dano": -16.699568908615,
+       "defesa": 92.242652974198,
+       "espirito": 0,
+       "linhas": [
+        "450% increased Armour and Evasion",
+        "30% chance to Avoid Physical Damage from Hits",
+        "30% chance to Avoid Fire Damage from Hits",
+        "30% chance to Avoid Cold Damage from Hits",
+        "30% chance to Avoid Lightning Damage from Hits",
+        "30% chance to Avoid Chaos Damage from Hits",
+        "Enemies in your Presence are Intimidated"
+       ],
+       "nome": "Perfidy",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "sai": "Apron of Emiran",
+       "slot": "Body Armour"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Gold Circlet",
+       "dano": -8.5209982798575,
+       "defesa": 51.494648941383,
+       "espirito": 0,
+       "junto": "Berek's Pass",
+       "linhas": [
+        "+100 to maximum Mana",
+        "20% increased Rarity of Items found",
+        "Gain 15% of maximum Life as Extra maximum Energy Shield",
+        "10% of Damage taken bypasses Energy Shield"
+       ],
+       "nome": "Atziri's Disdain",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        36,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Atsak's Sight",
+       "slot": "Helmet"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Two-Stone Ring",
+       "dano": -8.5209982798575,
+       "defesa": 51.494648941383,
+       "espirito": 0,
+       "junto": "Atziri's Disdain",
+       "linhas": [
+        "+16% to Fire and Cold Resistances",
+        "+20 to Strength and Intelligence",
+        "+20% to Fire and Cold Resistances",
+        "Regenerate 2% of maximum Life per second while Ignited",
+        "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+        "as being boosted by Chilled Ground"
+       ],
+       "nome": "Berek's Pass",
+       "orcamento": 1,
+       "preco": 0.072,
+       "res": [
+        36,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 2"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 50
+       },
+       "base": "Rawhide Belt",
+       "dano": 0,
+       "defesa": 5.2989227542639,
+       "espirito": 0,
+       "linhas": [
+        "Has 3 Charm Slot",
+        "40% increased Life Recovery from Flasks",
+        "+50 to Strength",
+        "+45% to Cold Resistance",
+        "50% increased Flask Charges used",
+        "100% increased Flask Charges gained"
+       ],
+       "nome": "Meginord's Girdle",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        0,
+        31,
+        0,
+        -25
+       ],
+       "sai": "Fine Belt",
+       "slot": "Belt"
+      }
+     ],
+     "dps": 178854.2652874,
+     "ehp": 41204.460218799,
+     "espiritoLivre": 10,
+     "falta": 0,
+     "gasto": 0.105,
+     "limite": 10,
+     "pecas": [
+      {
+       "nome": "Meginord's Girdle",
+       "preco": 0.003,
+       "slot": "Belt"
+      },
+      {
+       "nome": "Perfidy",
+       "preco": 0.027,
+       "slot": "Body Armour"
+      },
+      {
+       "nome": "Atziri's Disdain",
+       "preco": 0.003,
+       "slot": "Helmet"
+      },
+      {
+       "nome": "Berek's Pass",
+       "preco": 0.072,
+       "slot": "Ring 2"
+      }
+     ],
+     "res": [
+      44,
+      75,
+      73,
+      0
+     ]
+    },
+    {
+     "caminho": "igual",
+     "compras": [
+      {
+       "atributos": {
+        "Dex": -20,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Knight Armour",
+       "dano": -16.699568908615,
+       "defesa": 92.242652974198,
+       "espirito": 0,
+       "linhas": [
+        "450% increased Armour and Evasion",
+        "30% chance to Avoid Physical Damage from Hits",
+        "30% chance to Avoid Fire Damage from Hits",
+        "30% chance to Avoid Cold Damage from Hits",
+        "30% chance to Avoid Lightning Damage from Hits",
+        "30% chance to Avoid Chaos Damage from Hits",
+        "Enemies in your Presence are Intimidated"
+       ],
+       "nome": "Perfidy",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "sai": "Apron of Emiran",
+       "slot": "Body Armour"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Gold Circlet",
+       "dano": -8.5209982798575,
+       "defesa": 51.494648941383,
+       "espirito": 0,
+       "junto": "Berek's Pass",
+       "linhas": [
+        "+100 to maximum Mana",
+        "20% increased Rarity of Items found",
+        "Gain 15% of maximum Life as Extra maximum Energy Shield",
+        "10% of Damage taken bypasses Energy Shield"
+       ],
+       "nome": "Atziri's Disdain",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        36,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Atsak's Sight",
+       "slot": "Helmet"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Two-Stone Ring",
+       "dano": -8.5209982798575,
+       "defesa": 51.494648941383,
+       "espirito": 0,
+       "junto": "Atziri's Disdain",
+       "linhas": [
+        "+16% to Fire and Cold Resistances",
+        "+20 to Strength and Intelligence",
+        "+20% to Fire and Cold Resistances",
+        "Regenerate 2% of maximum Life per second while Ignited",
+        "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+        "as being boosted by Chilled Ground"
+       ],
+       "nome": "Berek's Pass",
+       "orcamento": 1,
+       "preco": 0.072,
+       "res": [
+        36,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 2"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 50
+       },
+       "base": "Rawhide Belt",
+       "dano": 0,
+       "defesa": 5.2989227542639,
+       "espirito": 0,
+       "linhas": [
+        "Has 3 Charm Slot",
+        "40% increased Life Recovery from Flasks",
+        "+50 to Strength",
+        "+45% to Cold Resistance",
+        "50% increased Flask Charges used",
+        "100% increased Flask Charges gained"
+       ],
+       "nome": "Meginord's Girdle",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        0,
+        31,
+        0,
+        -25
+       ],
+       "sai": "Fine Belt",
+       "slot": "Belt"
+      }
+     ],
+     "dps": 178854.2652874,
+     "ehp": 41204.460218799,
+     "espiritoLivre": 10,
+     "falta": 0,
+     "gasto": 0.105,
+     "limite": 25,
+     "pecas": [
+      {
+       "nome": "Meginord's Girdle",
+       "preco": 0.003,
+       "slot": "Belt"
+      },
+      {
+       "nome": "Perfidy",
+       "preco": 0.027,
+       "slot": "Body Armour"
+      },
+      {
+       "nome": "Atziri's Disdain",
+       "preco": 0.003,
+       "slot": "Helmet"
+      },
+      {
+       "nome": "Berek's Pass",
+       "preco": 0.072,
+       "slot": "Ring 2"
+      }
+     ],
+     "res": [
+      44,
+      75,
+      73,
+      0
+     ]
+    },
+    {
+     "caminho": "continuar",
+     "compras": [
+      {
+       "atributos": {
+        "Dex": -20,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Knight Armour",
+       "dano": -16.699568908615,
+       "defesa": 92.242652974198,
+       "espirito": 0,
+       "linhas": [
+        "450% increased Armour and Evasion",
+        "30% chance to Avoid Physical Damage from Hits",
+        "30% chance to Avoid Fire Damage from Hits",
+        "30% chance to Avoid Cold Damage from Hits",
+        "30% chance to Avoid Lightning Damage from Hits",
+        "30% chance to Avoid Chaos Damage from Hits",
+        "Enemies in your Presence are Intimidated"
+       ],
+       "nome": "Perfidy",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "sai": "Apron of Emiran",
+       "slot": "Body Armour"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Gold Circlet",
+       "dano": -8.5209982798575,
+       "defesa": 51.494648941383,
+       "espirito": 0,
+       "junto": "Berek's Pass",
+       "linhas": [
+        "+100 to maximum Mana",
+        "20% increased Rarity of Items found",
+        "Gain 15% of maximum Life as Extra maximum Energy Shield",
+        "10% of Damage taken bypasses Energy Shield"
+       ],
+       "nome": "Atziri's Disdain",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        36,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Atsak's Sight",
+       "slot": "Helmet"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Two-Stone Ring",
+       "dano": -8.5209982798575,
+       "defesa": 51.494648941383,
+       "espirito": 0,
+       "junto": "Atziri's Disdain",
+       "linhas": [
+        "+16% to Fire and Cold Resistances",
+        "+20 to Strength and Intelligence",
+        "+20% to Fire and Cold Resistances",
+        "Regenerate 2% of maximum Life per second while Ignited",
+        "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+        "as being boosted by Chilled Ground"
+       ],
+       "nome": "Berek's Pass",
+       "orcamento": 1,
+       "preco": 0.072,
+       "res": [
+        36,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 2"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 50
+       },
+       "base": "Rawhide Belt",
+       "dano": 0,
+       "defesa": 5.2989227542639,
+       "espirito": 0,
+       "linhas": [
+        "Has 3 Charm Slot",
+        "40% increased Life Recovery from Flasks",
+        "+50 to Strength",
+        "+45% to Cold Resistance",
+        "50% increased Flask Charges used",
+        "100% increased Flask Charges gained"
+       ],
+       "nome": "Meginord's Girdle",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        0,
+        31,
+        0,
+        -25
+       ],
+       "sai": "Fine Belt",
+       "slot": "Belt"
+      }
+     ],
+     "dps": 178854.2652874,
+     "ehp": 41204.460218799,
+     "espiritoLivre": 10,
+     "falta": 0,
+     "gasto": 0.105,
+     "limite": 50,
+     "pecas": [
+      {
+       "nome": "Meginord's Girdle",
+       "preco": 0.003,
+       "slot": "Belt"
+      },
+      {
+       "nome": "Perfidy",
+       "preco": 0.027,
+       "slot": "Body Armour"
+      },
+      {
+       "nome": "Atziri's Disdain",
+       "preco": 0.003,
+       "slot": "Helmet"
+      },
+      {
+       "nome": "Berek's Pass",
+       "preco": 0.072,
+       "slot": "Ring 2"
+      }
+     ],
+     "res": [
+      44,
+      75,
+      73,
+      0
+     ]
+    },
+    {
+     "caminho": "igual",
+     "compras": [
+      {
+       "atributos": {
+        "Dex": -20,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Knight Armour",
+       "dano": -16.699568908615,
+       "defesa": 92.242652974198,
+       "espirito": 0,
+       "linhas": [
+        "450% increased Armour and Evasion",
+        "30% chance to Avoid Physical Damage from Hits",
+        "30% chance to Avoid Fire Damage from Hits",
+        "30% chance to Avoid Cold Damage from Hits",
+        "30% chance to Avoid Lightning Damage from Hits",
+        "30% chance to Avoid Chaos Damage from Hits",
+        "Enemies in your Presence are Intimidated"
+       ],
+       "nome": "Perfidy",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "sai": "Apron of Emiran",
+       "slot": "Body Armour"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Gold Circlet",
+       "dano": -8.5209982798575,
+       "defesa": 51.494648941383,
+       "espirito": 0,
+       "junto": "Berek's Pass",
+       "linhas": [
+        "+100 to maximum Mana",
+        "20% increased Rarity of Items found",
+        "Gain 15% of maximum Life as Extra maximum Energy Shield",
+        "10% of Damage taken bypasses Energy Shield"
+       ],
+       "nome": "Atziri's Disdain",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        36,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Atsak's Sight",
+       "slot": "Helmet"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Two-Stone Ring",
+       "dano": -8.5209982798575,
+       "defesa": 51.494648941383,
+       "espirito": 0,
+       "junto": "Atziri's Disdain",
+       "linhas": [
+        "+16% to Fire and Cold Resistances",
+        "+20 to Strength and Intelligence",
+        "+20% to Fire and Cold Resistances",
+        "Regenerate 2% of maximum Life per second while Ignited",
+        "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+        "as being boosted by Chilled Ground"
+       ],
+       "nome": "Berek's Pass",
+       "orcamento": 1,
+       "preco": 0.072,
+       "res": [
+        36,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 2"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 50
+       },
+       "base": "Rawhide Belt",
+       "dano": 0,
+       "defesa": 5.2989227542639,
+       "espirito": 0,
+       "linhas": [
+        "Has 3 Charm Slot",
+        "40% increased Life Recovery from Flasks",
+        "+50 to Strength",
+        "+45% to Cold Resistance",
+        "50% increased Flask Charges used",
+        "100% increased Flask Charges gained"
+       ],
+       "nome": "Meginord's Girdle",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        0,
+        31,
+        0,
+        -25
+       ],
+       "sai": "Fine Belt",
+       "slot": "Belt"
+      }
+     ],
+     "dps": 178854.2652874,
+     "ehp": 41204.460218799,
+     "espiritoLivre": 10,
+     "falta": 0,
+     "gasto": 0.105,
+     "limite": 100,
+     "pecas": [
+      {
+       "nome": "Meginord's Girdle",
+       "preco": 0.003,
+       "slot": "Belt"
+      },
+      {
+       "nome": "Perfidy",
+       "preco": 0.027,
+       "slot": "Body Armour"
+      },
+      {
+       "nome": "Atziri's Disdain",
+       "preco": 0.003,
+       "slot": "Helmet"
+      },
+      {
+       "nome": "Berek's Pass",
+       "preco": 0.072,
+       "slot": "Ring 2"
+      }
+     ],
+     "res": [
+      44,
+      75,
+      73,
+      0
+     ]
+    },
+    {
+     "caminho": "continuar",
+     "compras": [
+      {
+       "atributos": {
+        "Dex": -20,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Knight Armour",
+       "dano": -16.699568908615,
+       "defesa": 92.242652974198,
+       "espirito": 0,
+       "linhas": [
+        "450% increased Armour and Evasion",
+        "30% chance to Avoid Physical Damage from Hits",
+        "30% chance to Avoid Fire Damage from Hits",
+        "30% chance to Avoid Cold Damage from Hits",
+        "30% chance to Avoid Lightning Damage from Hits",
+        "30% chance to Avoid Chaos Damage from Hits",
+        "Enemies in your Presence are Intimidated"
+       ],
+       "nome": "Perfidy",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "sai": "Apron of Emiran",
+       "slot": "Body Armour"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Gold Circlet",
+       "dano": -8.5209982798575,
+       "defesa": 51.494648941383,
+       "espirito": 0,
+       "junto": "Berek's Pass",
+       "linhas": [
+        "+100 to maximum Mana",
+        "20% increased Rarity of Items found",
+        "Gain 15% of maximum Life as Extra maximum Energy Shield",
+        "10% of Damage taken bypasses Energy Shield"
+       ],
+       "nome": "Atziri's Disdain",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        36,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Atsak's Sight",
+       "slot": "Helmet"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Two-Stone Ring",
+       "dano": -8.5209982798575,
+       "defesa": 51.494648941383,
+       "espirito": 0,
+       "junto": "Atziri's Disdain",
+       "linhas": [
+        "+16% to Fire and Cold Resistances",
+        "+20 to Strength and Intelligence",
+        "+20% to Fire and Cold Resistances",
+        "Regenerate 2% of maximum Life per second while Ignited",
+        "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+        "as being boosted by Chilled Ground"
+       ],
+       "nome": "Berek's Pass",
+       "orcamento": 1,
+       "preco": 0.072,
+       "res": [
+        36,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 2"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 50
+       },
+       "base": "Rawhide Belt",
+       "dano": 0,
+       "defesa": 5.2989227542639,
+       "espirito": 0,
+       "linhas": [
+        "Has 3 Charm Slot",
+        "40% increased Life Recovery from Flasks",
+        "+50 to Strength",
+        "+45% to Cold Resistance",
+        "50% increased Flask Charges used",
+        "100% increased Flask Charges gained"
+       ],
+       "nome": "Meginord's Girdle",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        0,
+        31,
+        0,
+        -25
+       ],
+       "sai": "Fine Belt",
+       "slot": "Belt"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": -50
+       },
+       "base": "Utility Belt",
+       "dano": 3.655469310096,
+       "defesa": 37.772328096615,
+       "espirito": 0,
+       "linhas": [
+        "Has 3 Charm Slot",
+        "20% of Flask Recovery applied Instantly",
+        "All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have",
+        "Legacy of Amethyst",
+        "Legacy of Basalt",
+        "Legacy of Bismuth",
+        "Legacy of Diamond"
+       ],
+       "nome": "Mageblood",
+       "orcamento": "ilimitado",
+       "preco": 454,
+       "res": [
+        31,
+        0,
+        2,
+        45
+       ],
+       "sai": "Meginord's Girdle",
+       "slot": "Belt"
+      },
+      {
+       "atributos": {
+        "Dex": 1,
+        "Int": 1,
+        "Str": -14
+       },
+       "base": "Gold Amulet",
+       "dano": 0,
+       "defesa": 6.7447895721831,
+       "espirito": 0,
+       "linhas": [
+        "20% increased Rarity of Items found",
+        "+20 to all Attributes",
+        "+23% to Chaos Resistance",
+        "30% increased Mana Regeneration Rate",
+        "Gain an additional Charge when you gain a Charge"
+       ],
+       "nome": "Serpent's Egg",
+       "orcamento": "ilimitado",
+       "preco": 0.01,
+       "res": [
+        0,
+        0,
+        0,
+        23
+       ],
+       "sai": "Corona Amulet",
+       "slot": "Amulet"
+      }
+     ],
+     "dps": 185392.22806478,
+     "ehp": 60597.249477797,
+     "espiritoLivre": 10,
+     "falta": 0,
+     "gasto": 454.112,
+     "limite": "ilimitado",
+     "pecas": [
+      {
+       "nome": "Serpent's Egg",
+       "preco": 0.01,
+       "slot": "Amulet"
+      },
+      {
+       "nome": "Mageblood",
+       "preco": 454,
+       "slot": "Belt"
+      },
+      {
+       "nome": "Perfidy",
+       "preco": 0.027,
+       "slot": "Body Armour"
+      },
+      {
+       "nome": "Atziri's Disdain",
+       "preco": 0.003,
+       "slot": "Helmet"
+      },
+      {
+       "nome": "Berek's Pass",
+       "preco": 0.072,
+       "slot": "Ring 2"
+      }
+     ],
+     "res": [
+      75,
+      75,
+      75,
+      68
+     ]
+    }
+   ],
+   "semPreco": [
+    "Forbidden Gaze",
+    "Horns of Bynden",
+    "The Deepest Tower",
+    "Kingsguard",
+    "The Dancing Mirage",
+    "The Road Warrior",
+    "Aerisvane's Wings",
+    "Blessed Bonds",
+    "Infernoclasp"
+   ],
+   "unidade": "Divine",
+   "opcoes": [
+    {
+     "slot": "Helmet",
+     "economica": {
+      "atributos": {
+       "Dex": -20,
+       "Int": 0,
+       "Str": 40
+      },
+      "base": "Tenebrous Crown",
+      "dano": -7.0127831087566,
+      "defesa": 12.271428676561,
+      "desliga": [],
+      "espirito": 0,
+      "linhas": [
+       "200% increased Armour and Energy Shield",
+       "+30 to Strength and Intelligence",
+       "Physical damage from Hits Contributes to Chill Magnitude and Freeze Buildup",
+       "Enemies in your Presence are Blinded",
+       "The Bodach haunts your Presence"
+      ],
+      "nome": "Vestige of Darkness",
+      "nota": 0.15878410631509,
+      "preco": 0.003,
+      "res": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "sai": "Atsak's Sight",
+      "slot": "Helmet",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNQQrCMBBFr1L-OifIVo8gbqSLNE5LsGbizAQpIXeXFNx9eI_3Gz6V5IBvUAtWdSwuljjDQylWCctO6A45vAked1JLG028Ttcgr0yqcLCjDHijTItw1eki_M1wZ1XhH-2vhPyEw5p2Ixlg7nN3UBYb10VSPC2N6P0H3Tjf5p4AAAA=",
+      "porque": "maior ganho gastando pouco"
+     },
+     "intermediaria": null,
+     "melhor": {
+      "atributos": {
+       "Dex": -20,
+       "Int": 0,
+       "Str": 40
+      },
+      "base": "Tenebrous Crown",
+      "dano": -7.0127831087566,
+      "defesa": 12.271428676561,
+      "desliga": [],
+      "espirito": 0,
+      "linhas": [
+       "200% increased Armour and Energy Shield",
+       "+30 to Strength and Intelligence",
+       "Physical damage from Hits Contributes to Chill Magnitude and Freeze Buildup",
+       "Enemies in your Presence are Blinded",
+       "The Bodach haunts your Presence"
+      ],
+      "nome": "Vestige of Darkness",
+      "nota": 0.15878410631509,
+      "preco": 0.003,
+      "res": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "sai": "Atsak's Sight",
+      "slot": "Helmet",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNQQrCMBBFr1L-OifIVo8gbqSLNE5LsGbizAQpIXeXFNx9eI_3Gz6V5IBvUAtWdSwuljjDQylWCctO6A45vAked1JLG028Ttcgr0yqcLCjDHijTItw1eki_M1wZ1XhH-2vhPyEw5p2Ixlg7nN3UBYb10VSPC2N6P0H3Tjf5p4AAAA=",
+      "porque": "maior ganho sem olhar o preço"
+     }
+    },
+    {
+     "slot": "Body Armour",
+     "economica": {
+      "atributos": {
+       "Dex": -20,
+       "Int": 0,
+       "Str": 0
+      },
+      "base": "Knight Armour",
+      "dano": -16.699568908615,
+      "defesa": 92.242652974198,
+      "desliga": [],
+      "espirito": 0,
+      "linhas": [
+       "450% increased Armour and Evasion",
+       "30% chance to Avoid Physical Damage from Hits",
+       "30% chance to Avoid Fire Damage from Hits",
+       "30% chance to Avoid Cold Damage from Hits",
+       "30% chance to Avoid Lightning Damage from Hits",
+       "30% chance to Avoid Chaos Damage from Hits",
+       "Enemies in your Presence are Intimidated"
+      ],
+      "nome": "Perfidy",
+      "nota": 1.1244322361786,
+      "preco": 0.027,
+      "res": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "sai": "Apron of Emiran",
+      "slot": "Body Armour",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNMQ7DIBAEvxJtzQvoUqdJH7kg-Jwg2UDujgKh-7uFpXSr2dHuwK8Rd_gB0aBNZipVU8nwEIqNw3snmEMOB8HjSbyltcNBe53gkdPnq7c7H6Ux3LUj8K_xF0Je4bClXYlnsdhiDlJY51nlFC9LIsxO1gEwQpAAAAA=",
+      "porque": "maior ganho gastando pouco"
+     },
+     "intermediaria": null,
+     "melhor": {
+      "atributos": {
+       "Dex": -20,
+       "Int": 0,
+       "Str": 0
+      },
+      "base": "Knight Armour",
+      "dano": -16.699568908615,
+      "defesa": 92.242652974198,
+      "desliga": [],
+      "espirito": 0,
+      "linhas": [
+       "450% increased Armour and Evasion",
+       "30% chance to Avoid Physical Damage from Hits",
+       "30% chance to Avoid Fire Damage from Hits",
+       "30% chance to Avoid Cold Damage from Hits",
+       "30% chance to Avoid Lightning Damage from Hits",
+       "30% chance to Avoid Chaos Damage from Hits",
+       "Enemies in your Presence are Intimidated"
+      ],
+      "nome": "Perfidy",
+      "nota": 1.1244322361786,
+      "preco": 0.027,
+      "res": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "sai": "Apron of Emiran",
+      "slot": "Body Armour",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNMQ7DIBAEvxJtzQvoUqdJH7kg-Jwg2UDujgKh-7uFpXSr2dHuwK8Rd_gB0aBNZipVU8nwEIqNw3snmEMOB8HjSbyltcNBe53gkdPnq7c7H6Ux3LUj8K_xF0Je4bClXYlnsdhiDlJY51nlFC9LIsxO1gEwQpAAAAA=",
+      "porque": "maior ganho sem olhar o preço"
+     }
+    },
+    {
+     "slot": "Belt",
+     "economica": {
+      "atributos": {
+       "Dex": 0,
+       "Int": 0,
+       "Str": 50
+      },
+      "base": "Rawhide Belt",
+      "dano": 0,
+      "defesa": 3.9951881730034,
+      "desliga": [],
+      "espirito": 0,
+      "linhas": [
+       "Has 3 Charm Slot",
+       "40% increased Life Recovery from Flasks",
+       "+50 to Strength",
+       "+45% to Cold Resistance",
+       "50% increased Flask Charges used",
+       "100% increased Flask Charges gained"
+      ],
+      "nome": "Meginord's Girdle",
+      "nota": 0.078346601805549,
+      "preco": 0.003,
+      "res": [
+       0,
+       32,
+       0,
+       -25
+      ],
+      "sai": "Fine Belt",
+      "slot": "Belt",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjXNsQoCMRAE0F85prHJF6S0sbKxlStisqeBmMTdDXKE_LvkwG7gDTMdn0a8w3aIOm0yU6kaS4aFkG_sHokwDLJ7Eyyu9Iy5cDjJcokcEsFA9zrp5r6vGGg5U1KYY1Bg7_3vLgcYbDEp8YR1rMNACut8rRz90RKPMX5eKBfRmQAAAA==",
+      "porque": "maior ganho gastando pouco"
+     },
+     "intermediaria": null,
+     "melhor": {
+      "atributos": {
+       "Dex": 0,
+       "Int": 0,
+       "Str": 0
+      },
+      "base": "Utility Belt",
+      "dano": 6.1864745451425,
+      "defesa": 34.940277187138,
+      "desliga": [],
+      "espirito": 0,
+      "linhas": [
+       "Has 3 Charm Slot",
+       "20% of Flask Recovery applied Instantly",
+       "All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have",
+       "Legacy of Amethyst",
+       "Legacy of Basalt",
+       "Legacy of Bismuth",
+       "Legacy of Diamond"
+      ],
+      "nome": "Mageblood",
+      "nota": 0.65933509881623,
+      "preco": 454,
+      "res": [
+       45,
+       32,
+       2,
+       20
+      ],
+      "sai": "Fine Belt",
+      "slot": "Belt",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNsQoDIRBEfyVM7RdYXp8yVbjCM5sgGNfbXQsR_z14kG6Y95gZOBtJhx9QC9Z0Ja6WuMBDKTYJRyZMhxK-BI97-NCRmV9wsF5X9bCUk_XbRtngriGFf44_D2XJ75SNZIF97tNBWWy9VUnxsjRizh8k0owgkQAAAA==",
+      "porque": "maior ganho sem olhar o preço"
+     }
+    },
+    {
+     "slot": "Ring 2",
+     "economica": {
+      "atributos": {
+       "Dex": 0,
+       "Int": 0,
+       "Str": 0
+      },
+      "base": "Gold Ring",
+      "dano": 0,
+      "defesa": 11.491711335797,
+      "desliga": [],
+      "espirito": 20,
+      "linhas": [
+       "15% increased Rarity of Items found",
+       "+80 to maximum Life",
+       "+20 to Spirit",
+       "25% reduced Rarity of Items found",
+       "+40% to Fire Resistance",
+       "+40% to Cold Resistance",
+       "+40% to Lightning Resistance"
+      ],
+      "nome": "Ventor's Gamble",
+      "nota": 0.21755399210126,
+      "preco": 0.027,
+      "res": [
+       40,
+       5,
+       2,
+       -15
+      ],
+      "sai": "Biostatic Ring",
+      "slot": "Ring 2",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjXNMQrDMBAEwK-YbdLoBfqA-xRpggtFvgSBLCl3p8II_T2cId3CLLsD3058wg-IBu1iqTZNtcBDKHYOr0yYDiUcBI8HFa18k2UNh4mDns1grXlf7ql84K4tgX-OP4ayw-GdshIbbHObDlJZ7bBxildLIub8ATuL1IaUAAAA",
+      "porque": "maior ganho gastando pouco"
+     },
+     "intermediaria": null,
+     "melhor": {
+      "atributos": {
+       "Dex": 0,
+       "Int": 0,
+       "Str": 0
+      },
+      "base": "Gold Ring",
+      "dano": 0,
+      "defesa": 11.491711335797,
+      "desliga": [],
+      "espirito": 20,
+      "linhas": [
+       "15% increased Rarity of Items found",
+       "+80 to maximum Life",
+       "+20 to Spirit",
+       "25% reduced Rarity of Items found",
+       "+40% to Fire Resistance",
+       "+40% to Cold Resistance",
+       "+40% to Lightning Resistance"
+      ],
+      "nome": "Ventor's Gamble",
+      "nota": 0.21755399210126,
+      "preco": 0.027,
+      "res": [
+       40,
+       5,
+       2,
+       -15
+      ],
+      "sai": "Biostatic Ring",
+      "slot": "Ring 2",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjXNMQrDMBAEwK-YbdLoBfqA-xRpggtFvgSBLCl3p8II_T2cId3CLLsD3058wg-IBu1iqTZNtcBDKHYOr0yYDiUcBI8HFa18k2UNh4mDns1grXlf7ql84K4tgX-OP4ayw-GdshIbbHObDlJZ7bBxildLIub8ATuL1IaUAAAA",
+      "porque": "maior ganho sem olhar o preço"
+     }
+    }
+   ]
+  },
+  {
+   "arquivo": "o-7-entrada.json",
+   "barradas": [
+    {
+     "daria": 24.134718168717,
+     "impede": [
+      "resistência a frio cai para 44%",
+      "resistência a raio cai para 73%"
+     ],
+     "nome": "Snakebite",
+     "orcamento": 50,
+     "preco": 0.011,
+     "slot": "Gloves"
+    }
+   ],
+   "base": {
+    "atr": {
+     "Dex": 51,
+     "Int": 157,
+     "Str": 176
+    },
+    "dps": 215179.8070871,
+    "ehp": 13825.937811039,
+    "escudo": 3751,
+    "espiritoLivre": 70,
+    "falta": 0,
+    "nota": 19.148872913703,
+    "pede": {
+     "Dex": 23,
+     "Int": 157,
+     "Str": 163
+    },
+    "rajada": 215179.8070871,
+    "res": [
+     43,
+     43,
+     73,
+     60
+    ],
+    "sustenta": 1,
+    "vida": 1958
+   },
+   "compras": [
+    {
+     "atributos": {
+      "Dex": 0,
+      "Int": 0,
+      "Str": 0
+     },
+     "base": "Knight Armour",
+     "dano": -25.500403924593,
+     "defesa": 86.634801027839,
+     "espirito": 0,
+     "linhas": [
+      "450% increased Armour and Evasion",
+      "30% chance to Avoid Physical Damage from Hits",
+      "30% chance to Avoid Fire Damage from Hits",
+      "30% chance to Avoid Cold Damage from Hits",
+      "30% chance to Avoid Lightning Damage from Hits",
+      "30% chance to Avoid Chaos Damage from Hits",
+      "Enemies in your Presence are Intimidated"
+     ],
+     "nome": "Perfidy",
+     "orcamento": 1,
+     "preco": 0.027,
+     "res": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "sai": "Edyrn's Tusks",
+     "slot": "Body Armour",
+     "moeda": "Divine",
+     "vendedor": null,
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNMQ7DIBAEvxJtzQvoUqdJH7kg-Jwg2UDujgKh-7uFpXSr2dHuwK8Rd_gB0aBNZipVU8nwEIqNw3snmEMOB8HjSbyltcNBe53gkdPnq7c7H6Ux3LUj8K_xF0Je4bClXYlnsdhiDlJY51nlFC9LIsxO1gEwQpAAAAA="
+    },
+    {
+     "atributos": {
+      "Dex": -10,
+      "Int": 0,
+      "Str": 10
+     },
+     "base": "Gold Circlet",
+     "dano": -11.291031094796,
+     "defesa": 51.514272405214,
+     "espirito": 0,
+     "junto": "Berek's Pass",
+     "linhas": [
+      "+100 to maximum Mana",
+      "20% increased Rarity of Items found",
+      "Gain 15% of maximum Life as Extra maximum Energy Shield",
+      "10% of Damage taken bypasses Energy Shield"
+     ],
+     "nome": "Atziri's Disdain",
+     "orcamento": 1,
+     "preco": 0.003,
+     "res": [
+      32,
+      1,
+      0,
+      -15
+     ],
+     "sai": "Atsak's Sight",
+     "slot": "Helmet",
+     "moeda": "Divine",
+     "vendedor": null,
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjXNsQoDIRAE0F85pknjF9iFBPIR4QrjbWDBqNldi4v474cH6QbeMNPxbSQ7fIdasKYzlWpcMjyUYpPwSoThkMOH4HG1HwtfdLmzboEzHGyvUx4lbcuNJSYyuHNP4Z_97yFvcHhzMpIJ61iHgxaxeVqF49nSiDEOIQVJUZgAAAA="
+    },
+    {
+     "atributos": {
+      "Dex": -10,
+      "Int": 0,
+      "Str": 10
+     },
+     "base": "Two-Stone Ring",
+     "dano": -11.291031094796,
+     "defesa": 51.514272405214,
+     "espirito": 0,
+     "junto": "Atziri's Disdain",
+     "linhas": [
+      "+16% to Fire and Cold Resistances",
+      "+20 to Strength and Intelligence",
+      "+20% to Fire and Cold Resistances",
+      "Regenerate 2% of maximum Life per second while Ignited",
+      "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+      "as being boosted by Chilled Ground"
+     ],
+     "nome": "Berek's Pass",
+     "orcamento": 1,
+     "preco": 0.072,
+     "res": [
+      32,
+      1,
+      0,
+      -15
+     ],
+     "sai": "Biostatic Ring",
+     "slot": "Ring 2",
+     "moeda": "Divine",
+     "vendedor": null,
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNQQoCMRAEv7L0xUv8QI6-QNSb7CHGUYJrJs5MkCXk75IFb0110d3wqSQrfINasKojcbHEGR5KsUq4LYTukMOb4HEgoddOp2NQhYOtZdDLl_dn40zTKeUn3Lam8Nf2N0K-w-GRFiMZxdzn7qAsNi6LpLhZGtH7D94zEr6WAAAA"
+    },
+    {
+     "atributos": {
+      "Dex": 0,
+      "Int": 0,
+      "Str": 0
+     },
+     "base": "Gold Ring",
+     "dano": 0,
+     "defesa": 6.142334436677,
+     "espirito": 20,
+     "linhas": [
+      "15% increased Rarity of Items found",
+      "+80 to maximum Life",
+      "+20 to Spirit",
+      "25% reduced Rarity of Items found",
+      "+40% to Fire Resistance",
+      "+40% to Cold Resistance",
+      "+40% to Lightning Resistance"
+     ],
+     "nome": "Ventor's Gamble",
+     "orcamento": 1,
+     "preco": 0.027,
+     "res": [
+      0,
+      31,
+      2,
+      -20
+     ],
+     "sai": "Biostatic Ring",
+     "slot": "Ring 1",
+     "moeda": "Divine",
+     "vendedor": null,
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjXNMQrDMBAEwK-YbdLoBfqA-xRpggtFvgSBLCl3p8II_T2cId3CLLsD3058wg-IBu1iqTZNtcBDKHYOr0yYDiUcBI8HFa18k2UNh4mDns1grXlf7ql84K4tgX-OP4ayw-GdshIbbHObDlJZ7bBxildLIub8ATuL1IaUAAAA"
+    },
+    {
+     "atributos": {
+      "Dex": 1,
+      "Int": 1,
+      "Str": -14
+     },
+     "base": "Gold Amulet",
+     "dano": 0,
+     "defesa": 6.1763341111641,
+     "espirito": 0,
+     "linhas": [
+      "20% increased Rarity of Items found",
+      "+20 to all Attributes",
+      "+23% to Chaos Resistance",
+      "30% increased Mana Regeneration Rate",
+      "Gain an additional Charge when you gain a Charge"
+     ],
+     "nome": "Serpent's Egg",
+     "orcamento": 1,
+     "preco": 0.01,
+     "res": [
+      0,
+      0,
+      0,
+      23
+     ],
+     "sai": "Corona Amulet",
+     "slot": "Amulet",
+     "moeda": "Divine",
+     "vendedor": null,
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNMQrDMBAEv2K2SaMXqEsR8oCUxoUiX4xAluS7U2GE_m5kSLfsDLsNRyU-YRtEnVYZKRcNOcFCyFd230joBsntBIsPcaGkD5le2wYDPcuo3zmu03OvkRTm3hLYuf2xSysMfiEq8QBLX7qBZNZxWDj42xKP3i8PJcLxlAAAAA=="
+    },
+    {
+     "atributos": {
+      "Dex": 0,
+      "Int": 0,
+      "Str": 0
+     },
+     "base": "Ornate Belt",
+     "dano": 9.8115071796205,
+     "defesa": -9.7144396046807,
+     "espirito": 0,
+     "linhas": [
+      "Has 3 Charm Slot",
+      "15% reduced Charm Charges used",
+      "+100 to maximum Life",
+      "50% increased Flask Life Recovery rate",
+      "40% more maximum Physical Attack Damage",
+      "30% less minimum Physical Attack Damage"
+     ],
+     "nome": "Ryslatha's Coil",
+     "orcamento": 1,
+     "preco": 0.027,
+     "res": [
+      0,
+      0,
+      0,
+      -25
+     ],
+     "sai": "Fine Belt",
+     "slot": "Belt",
+     "moeda": "Divine",
+     "vendedor": null,
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjXNMQpCMRAE0Kt8prHJCVLqAQRb-cUaVwzEJO5uihByd8kHu4E3zAx8G0uHH1Aja7pSqRZLhodyaEKPxJgOmT4Mj1vXRPamk26XEhMcrNcFV8lkvJ05GdyxpvD38WfKTzi8YjKWBfvcp4MWsXVZJYajpQFz_gC2gayRlgAAAA=="
+    },
+    {
+     "atributos": {
+      "Dex": 0,
+      "Int": 0,
+      "Str": 0
+     },
+     "base": "Utility Belt",
+     "dano": -5.6649766082615,
+     "defesa": 28.478741336781,
+     "espirito": 0,
+     "linhas": [
+      "Has 3 Charm Slot",
+      "20% of Flask Recovery applied Instantly",
+      "All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have",
+      "Legacy of Amethyst",
+      "Legacy of Basalt",
+      "Legacy of Bismuth",
+      "Legacy of Diamond"
+     ],
+     "nome": "Mageblood",
+     "orcamento": "ilimitado",
+     "preco": 454,
+     "res": [
+      0,
+      0,
+      0,
+      45
+     ],
+     "sai": "Ryslatha's Coil",
+     "slot": "Belt",
+     "moeda": "Divine",
+     "vendedor": null,
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNsQoDIRBEfyVM7RdYXp8yVbjCM5sgGNfbXQsR_z14kG6Y95gZOBtJhx9QC9Z0Ja6WuMBDKTYJRyZMhxK-BI97-NCRmV9wsF5X9bCUk_XbRtngriGFf44_D2XJ75SNZIF97tNBWWy9VUnxsjRizh8k0owgkQAAAA=="
+    },
+    {
+     "atributos": {
+      "Dex": 72,
+      "Int": 2,
+      "Str": 147
+     },
+     "base": "Unset Ring",
+     "dano": 11.540084870903,
+     "defesa": 9.3472070906426,
+     "espirito": 0,
+     "junto": "Astramentis",
+     "linhas": [
+      "Grants 1 additional Skill Slot",
+      "25% increased Rarity of Items found",
+      "+23% to Chaos Resistance",
+      "Lose 5% of maximum Life per second",
+      "Attacks have added Physical damage equal to 3% of maximum Life"
+     ],
+     "nome": "Bursting Decay",
+     "orcamento": "ilimitado",
+     "preco": 8,
+     "res": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "sai": "Berek's Pass",
+     "slot": "Ring 2",
+     "moeda": "Divine",
+     "vendedor": null,
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNMQrDMBAEv2K21gtUhrwgkCq4UJSLEdgn5e5UCKG_GxnSLTvDbsevkjT4DrVgVWfKxVJmeCjFKuG9E4YDh4Pgcauilnhb7hRDg4O1MvsnK9nySLzBXVsK_-p_GvgDh2_ajWSCdazDQbPYPCyS4mVpxBgnrCbmx5QAAAA="
+    },
+    {
+     "atributos": {
+      "Dex": 72,
+      "Int": 2,
+      "Str": 147
+     },
+     "base": "Stellar Amulet",
+     "dano": 11.540084870903,
+     "defesa": 9.3472070906426,
+     "espirito": 0,
+     "junto": "Bursting Decay",
+     "linhas": [
+      "+7 to all Attributes",
+      "+100 to all Attributes",
+      "-4 Physical Damage taken from Attack Hits"
+     ],
+     "nome": "Astramentis",
+     "orcamento": "ilimitado",
+     "preco": 0.999,
+     "res": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "sai": "Serpent's Egg",
+     "slot": "Amulet",
+     "moeda": "Divine",
+     "vendedor": null,
+     "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNOwrDMBBErxKm1gnU-Qwug4uNvAGBftldFUbo7kEGd8Obx8zAr7Nc8ANqZF1Xqs1iLfBQDl3okxjToVBmeGxqQpmLRYWDXW3B3TglkteWe2KDu8cU_j0eg8oJh29MxrKKYx7TQavYemwSw21pwJx_HCoLdpUAAAA="
+    }
+   ],
+   "consideradas": 127,
+   "mercadoEm": 1798346243249,
+   "orcamentos": [
+    {
+     "caminho": "continuar",
+     "compras": [
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Knight Armour",
+       "dano": -25.500403924593,
+       "defesa": 86.634801027839,
+       "espirito": 0,
+       "linhas": [
+        "450% increased Armour and Evasion",
+        "30% chance to Avoid Physical Damage from Hits",
+        "30% chance to Avoid Fire Damage from Hits",
+        "30% chance to Avoid Cold Damage from Hits",
+        "30% chance to Avoid Lightning Damage from Hits",
+        "30% chance to Avoid Chaos Damage from Hits",
+        "Enemies in your Presence are Intimidated"
+       ],
+       "nome": "Perfidy",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "sai": "Edyrn's Tusks",
+       "slot": "Body Armour"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Gold Circlet",
+       "dano": -11.291031094796,
+       "defesa": 51.514272405214,
+       "espirito": 0,
+       "junto": "Berek's Pass",
+       "linhas": [
+        "+100 to maximum Mana",
+        "20% increased Rarity of Items found",
+        "Gain 15% of maximum Life as Extra maximum Energy Shield",
+        "10% of Damage taken bypasses Energy Shield"
+       ],
+       "nome": "Atziri's Disdain",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        32,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Atsak's Sight",
+       "slot": "Helmet"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Two-Stone Ring",
+       "dano": -11.291031094796,
+       "defesa": 51.514272405214,
+       "espirito": 0,
+       "junto": "Atziri's Disdain",
+       "linhas": [
+        "+16% to Fire and Cold Resistances",
+        "+20 to Strength and Intelligence",
+        "+20% to Fire and Cold Resistances",
+        "Regenerate 2% of maximum Life per second while Ignited",
+        "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+        "as being boosted by Chilled Ground"
+       ],
+       "nome": "Berek's Pass",
+       "orcamento": 1,
+       "preco": 0.072,
+       "res": [
+        32,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 2"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Gold Ring",
+       "dano": 0,
+       "defesa": 6.142334436677,
+       "espirito": 20,
+       "linhas": [
+        "15% increased Rarity of Items found",
+        "+80 to maximum Life",
+        "+20 to Spirit",
+        "25% reduced Rarity of Items found",
+        "+40% to Fire Resistance",
+        "+40% to Cold Resistance",
+        "+40% to Lightning Resistance"
+       ],
+       "nome": "Ventor's Gamble",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        31,
+        2,
+        -20
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 1"
+      },
+      {
+       "atributos": {
+        "Dex": 1,
+        "Int": 1,
+        "Str": -14
+       },
+       "base": "Gold Amulet",
+       "dano": 0,
+       "defesa": 6.1763341111641,
+       "espirito": 0,
+       "linhas": [
+        "20% increased Rarity of Items found",
+        "+20 to all Attributes",
+        "+23% to Chaos Resistance",
+        "30% increased Mana Regeneration Rate",
+        "Gain an additional Charge when you gain a Charge"
+       ],
+       "nome": "Serpent's Egg",
+       "orcamento": 1,
+       "preco": 0.01,
+       "res": [
+        0,
+        0,
+        0,
+        23
+       ],
+       "sai": "Corona Amulet",
+       "slot": "Amulet"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Ornate Belt",
+       "dano": 9.8115071796205,
+       "defesa": -9.7144396046807,
+       "espirito": 0,
+       "linhas": [
+        "Has 3 Charm Slot",
+        "15% reduced Charm Charges used",
+        "+100 to maximum Life",
+        "50% increased Flask Life Recovery rate",
+        "40% more maximum Physical Attack Damage",
+        "30% less minimum Physical Attack Damage"
+       ],
+       "nome": "Ryslatha's Coil",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        -25
+       ],
+       "sai": "Fine Belt",
+       "slot": "Belt"
+      }
+     ],
+     "dps": 156160.36505477,
+     "ehp": 39780.975764696,
+     "espiritoLivre": 90,
+     "falta": 0,
+     "gasto": 0.166,
+     "limite": 1,
+     "pecas": [
+      {
+       "nome": "Serpent's Egg",
+       "preco": 0.01,
+       "slot": "Amulet"
+      },
+      {
+       "nome": "Ryslatha's Coil",
+       "preco": 0.027,
+       "slot": "Belt"
+      },
+      {
+       "nome": "Perfidy",
+       "preco": 0.027,
+       "slot": "Body Armour"
+      },
+      {
+       "nome": "Atziri's Disdain",
+       "preco": 0.003,
+       "slot": "Helmet"
+      },
+      {
+       "nome": "Ventor's Gamble",
+       "preco": 0.027,
+       "slot": "Ring 1"
+      },
+      {
+       "nome": "Berek's Pass",
+       "preco": 0.072,
+       "slot": "Ring 2"
+      }
+     ],
+     "res": [
+      75,
+      75,
+      75,
+      23
+     ]
+    },
+    {
+     "caminho": "continuar",
+     "compras": [
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Knight Armour",
+       "dano": -25.500403924593,
+       "defesa": 86.634801027839,
+       "espirito": 0,
+       "linhas": [
+        "450% increased Armour and Evasion",
+        "30% chance to Avoid Physical Damage from Hits",
+        "30% chance to Avoid Fire Damage from Hits",
+        "30% chance to Avoid Cold Damage from Hits",
+        "30% chance to Avoid Lightning Damage from Hits",
+        "30% chance to Avoid Chaos Damage from Hits",
+        "Enemies in your Presence are Intimidated"
+       ],
+       "nome": "Perfidy",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "sai": "Edyrn's Tusks",
+       "slot": "Body Armour"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Gold Circlet",
+       "dano": -11.291031094796,
+       "defesa": 51.514272405214,
+       "espirito": 0,
+       "junto": "Berek's Pass",
+       "linhas": [
+        "+100 to maximum Mana",
+        "20% increased Rarity of Items found",
+        "Gain 15% of maximum Life as Extra maximum Energy Shield",
+        "10% of Damage taken bypasses Energy Shield"
+       ],
+       "nome": "Atziri's Disdain",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        32,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Atsak's Sight",
+       "slot": "Helmet"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Two-Stone Ring",
+       "dano": -11.291031094796,
+       "defesa": 51.514272405214,
+       "espirito": 0,
+       "junto": "Atziri's Disdain",
+       "linhas": [
+        "+16% to Fire and Cold Resistances",
+        "+20 to Strength and Intelligence",
+        "+20% to Fire and Cold Resistances",
+        "Regenerate 2% of maximum Life per second while Ignited",
+        "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+        "as being boosted by Chilled Ground"
+       ],
+       "nome": "Berek's Pass",
+       "orcamento": 1,
+       "preco": 0.072,
+       "res": [
+        32,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 2"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Gold Ring",
+       "dano": 0,
+       "defesa": 6.142334436677,
+       "espirito": 20,
+       "linhas": [
+        "15% increased Rarity of Items found",
+        "+80 to maximum Life",
+        "+20 to Spirit",
+        "25% reduced Rarity of Items found",
+        "+40% to Fire Resistance",
+        "+40% to Cold Resistance",
+        "+40% to Lightning Resistance"
+       ],
+       "nome": "Ventor's Gamble",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        31,
+        2,
+        -20
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 1"
+      },
+      {
+       "atributos": {
+        "Dex": 1,
+        "Int": 1,
+        "Str": -14
+       },
+       "base": "Gold Amulet",
+       "dano": 0,
+       "defesa": 6.1763341111641,
+       "espirito": 0,
+       "linhas": [
+        "20% increased Rarity of Items found",
+        "+20 to all Attributes",
+        "+23% to Chaos Resistance",
+        "30% increased Mana Regeneration Rate",
+        "Gain an additional Charge when you gain a Charge"
+       ],
+       "nome": "Serpent's Egg",
+       "orcamento": 1,
+       "preco": 0.01,
+       "res": [
+        0,
+        0,
+        0,
+        23
+       ],
+       "sai": "Corona Amulet",
+       "slot": "Amulet"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Ornate Belt",
+       "dano": 9.8115071796205,
+       "defesa": -9.7144396046807,
+       "espirito": 0,
+       "linhas": [
+        "Has 3 Charm Slot",
+        "15% reduced Charm Charges used",
+        "+100 to maximum Life",
+        "50% increased Flask Life Recovery rate",
+        "40% more maximum Physical Attack Damage",
+        "30% less minimum Physical Attack Damage"
+       ],
+       "nome": "Ryslatha's Coil",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        -25
+       ],
+       "sai": "Fine Belt",
+       "slot": "Belt"
+      }
+     ],
+     "dps": 156160.36505477,
+     "ehp": 39780.975764696,
+     "espiritoLivre": 90,
+     "falta": 0,
+     "gasto": 0.166,
+     "limite": 5,
+     "pecas": [
+      {
+       "nome": "Serpent's Egg",
+       "preco": 0.01,
+       "slot": "Amulet"
+      },
+      {
+       "nome": "Ryslatha's Coil",
+       "preco": 0.027,
+       "slot": "Belt"
+      },
+      {
+       "nome": "Perfidy",
+       "preco": 0.027,
+       "slot": "Body Armour"
+      },
+      {
+       "nome": "Atziri's Disdain",
+       "preco": 0.003,
+       "slot": "Helmet"
+      },
+      {
+       "nome": "Ventor's Gamble",
+       "preco": 0.027,
+       "slot": "Ring 1"
+      },
+      {
+       "nome": "Berek's Pass",
+       "preco": 0.072,
+       "slot": "Ring 2"
+      }
+     ],
+     "res": [
+      75,
+      75,
+      75,
+      23
+     ]
+    },
+    {
+     "caminho": "continuar",
+     "compras": [
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Knight Armour",
+       "dano": -25.500403924593,
+       "defesa": 86.634801027839,
+       "espirito": 0,
+       "linhas": [
+        "450% increased Armour and Evasion",
+        "30% chance to Avoid Physical Damage from Hits",
+        "30% chance to Avoid Fire Damage from Hits",
+        "30% chance to Avoid Cold Damage from Hits",
+        "30% chance to Avoid Lightning Damage from Hits",
+        "30% chance to Avoid Chaos Damage from Hits",
+        "Enemies in your Presence are Intimidated"
+       ],
+       "nome": "Perfidy",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "sai": "Edyrn's Tusks",
+       "slot": "Body Armour"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Gold Circlet",
+       "dano": -11.291031094796,
+       "defesa": 51.514272405214,
+       "espirito": 0,
+       "junto": "Berek's Pass",
+       "linhas": [
+        "+100 to maximum Mana",
+        "20% increased Rarity of Items found",
+        "Gain 15% of maximum Life as Extra maximum Energy Shield",
+        "10% of Damage taken bypasses Energy Shield"
+       ],
+       "nome": "Atziri's Disdain",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        32,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Atsak's Sight",
+       "slot": "Helmet"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Two-Stone Ring",
+       "dano": -11.291031094796,
+       "defesa": 51.514272405214,
+       "espirito": 0,
+       "junto": "Atziri's Disdain",
+       "linhas": [
+        "+16% to Fire and Cold Resistances",
+        "+20 to Strength and Intelligence",
+        "+20% to Fire and Cold Resistances",
+        "Regenerate 2% of maximum Life per second while Ignited",
+        "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+        "as being boosted by Chilled Ground"
+       ],
+       "nome": "Berek's Pass",
+       "orcamento": 1,
+       "preco": 0.072,
+       "res": [
+        32,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 2"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Gold Ring",
+       "dano": 0,
+       "defesa": 6.142334436677,
+       "espirito": 20,
+       "linhas": [
+        "15% increased Rarity of Items found",
+        "+80 to maximum Life",
+        "+20 to Spirit",
+        "25% reduced Rarity of Items found",
+        "+40% to Fire Resistance",
+        "+40% to Cold Resistance",
+        "+40% to Lightning Resistance"
+       ],
+       "nome": "Ventor's Gamble",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        31,
+        2,
+        -20
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 1"
+      },
+      {
+       "atributos": {
+        "Dex": 1,
+        "Int": 1,
+        "Str": -14
+       },
+       "base": "Gold Amulet",
+       "dano": 0,
+       "defesa": 6.1763341111641,
+       "espirito": 0,
+       "linhas": [
+        "20% increased Rarity of Items found",
+        "+20 to all Attributes",
+        "+23% to Chaos Resistance",
+        "30% increased Mana Regeneration Rate",
+        "Gain an additional Charge when you gain a Charge"
+       ],
+       "nome": "Serpent's Egg",
+       "orcamento": 1,
+       "preco": 0.01,
+       "res": [
+        0,
+        0,
+        0,
+        23
+       ],
+       "sai": "Corona Amulet",
+       "slot": "Amulet"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Ornate Belt",
+       "dano": 9.8115071796205,
+       "defesa": -9.7144396046807,
+       "espirito": 0,
+       "linhas": [
+        "Has 3 Charm Slot",
+        "15% reduced Charm Charges used",
+        "+100 to maximum Life",
+        "50% increased Flask Life Recovery rate",
+        "40% more maximum Physical Attack Damage",
+        "30% less minimum Physical Attack Damage"
+       ],
+       "nome": "Ryslatha's Coil",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        -25
+       ],
+       "sai": "Fine Belt",
+       "slot": "Belt"
+      }
+     ],
+     "dps": 156160.36505477,
+     "ehp": 39780.975764696,
+     "espiritoLivre": 90,
+     "falta": 0,
+     "gasto": 0.166,
+     "limite": 10,
+     "pecas": [
+      {
+       "nome": "Serpent's Egg",
+       "preco": 0.01,
+       "slot": "Amulet"
+      },
+      {
+       "nome": "Ryslatha's Coil",
+       "preco": 0.027,
+       "slot": "Belt"
+      },
+      {
+       "nome": "Perfidy",
+       "preco": 0.027,
+       "slot": "Body Armour"
+      },
+      {
+       "nome": "Atziri's Disdain",
+       "preco": 0.003,
+       "slot": "Helmet"
+      },
+      {
+       "nome": "Ventor's Gamble",
+       "preco": 0.027,
+       "slot": "Ring 1"
+      },
+      {
+       "nome": "Berek's Pass",
+       "preco": 0.072,
+       "slot": "Ring 2"
+      }
+     ],
+     "res": [
+      75,
+      75,
+      75,
+      23
+     ]
+    },
+    {
+     "caminho": "igual",
+     "compras": [
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Knight Armour",
+       "dano": -25.500403924593,
+       "defesa": 86.634801027839,
+       "espirito": 0,
+       "linhas": [
+        "450% increased Armour and Evasion",
+        "30% chance to Avoid Physical Damage from Hits",
+        "30% chance to Avoid Fire Damage from Hits",
+        "30% chance to Avoid Cold Damage from Hits",
+        "30% chance to Avoid Lightning Damage from Hits",
+        "30% chance to Avoid Chaos Damage from Hits",
+        "Enemies in your Presence are Intimidated"
+       ],
+       "nome": "Perfidy",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "sai": "Edyrn's Tusks",
+       "slot": "Body Armour"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Gold Circlet",
+       "dano": -11.291031094796,
+       "defesa": 51.514272405214,
+       "espirito": 0,
+       "junto": "Berek's Pass",
+       "linhas": [
+        "+100 to maximum Mana",
+        "20% increased Rarity of Items found",
+        "Gain 15% of maximum Life as Extra maximum Energy Shield",
+        "10% of Damage taken bypasses Energy Shield"
+       ],
+       "nome": "Atziri's Disdain",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        32,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Atsak's Sight",
+       "slot": "Helmet"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Two-Stone Ring",
+       "dano": -11.291031094796,
+       "defesa": 51.514272405214,
+       "espirito": 0,
+       "junto": "Atziri's Disdain",
+       "linhas": [
+        "+16% to Fire and Cold Resistances",
+        "+20 to Strength and Intelligence",
+        "+20% to Fire and Cold Resistances",
+        "Regenerate 2% of maximum Life per second while Ignited",
+        "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+        "as being boosted by Chilled Ground"
+       ],
+       "nome": "Berek's Pass",
+       "orcamento": 1,
+       "preco": 0.072,
+       "res": [
+        32,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 2"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Gold Ring",
+       "dano": 0,
+       "defesa": 6.142334436677,
+       "espirito": 20,
+       "linhas": [
+        "15% increased Rarity of Items found",
+        "+80 to maximum Life",
+        "+20 to Spirit",
+        "25% reduced Rarity of Items found",
+        "+40% to Fire Resistance",
+        "+40% to Cold Resistance",
+        "+40% to Lightning Resistance"
+       ],
+       "nome": "Ventor's Gamble",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        31,
+        2,
+        -20
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 1"
+      },
+      {
+       "atributos": {
+        "Dex": 1,
+        "Int": 1,
+        "Str": -14
+       },
+       "base": "Gold Amulet",
+       "dano": 0,
+       "defesa": 6.1763341111641,
+       "espirito": 0,
+       "linhas": [
+        "20% increased Rarity of Items found",
+        "+20 to all Attributes",
+        "+23% to Chaos Resistance",
+        "30% increased Mana Regeneration Rate",
+        "Gain an additional Charge when you gain a Charge"
+       ],
+       "nome": "Serpent's Egg",
+       "orcamento": 1,
+       "preco": 0.01,
+       "res": [
+        0,
+        0,
+        0,
+        23
+       ],
+       "sai": "Corona Amulet",
+       "slot": "Amulet"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Ornate Belt",
+       "dano": 9.8115071796205,
+       "defesa": -9.7144396046807,
+       "espirito": 0,
+       "linhas": [
+        "Has 3 Charm Slot",
+        "15% reduced Charm Charges used",
+        "+100 to maximum Life",
+        "50% increased Flask Life Recovery rate",
+        "40% more maximum Physical Attack Damage",
+        "30% less minimum Physical Attack Damage"
+       ],
+       "nome": "Ryslatha's Coil",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        -25
+       ],
+       "sai": "Fine Belt",
+       "slot": "Belt"
+      }
+     ],
+     "dps": 156160.36505477,
+     "ehp": 39780.975764696,
+     "espiritoLivre": 90,
+     "falta": 0,
+     "gasto": 0.166,
+     "limite": 25,
+     "pecas": [
+      {
+       "nome": "Serpent's Egg",
+       "preco": 0.01,
+       "slot": "Amulet"
+      },
+      {
+       "nome": "Ryslatha's Coil",
+       "preco": 0.027,
+       "slot": "Belt"
+      },
+      {
+       "nome": "Perfidy",
+       "preco": 0.027,
+       "slot": "Body Armour"
+      },
+      {
+       "nome": "Atziri's Disdain",
+       "preco": 0.003,
+       "slot": "Helmet"
+      },
+      {
+       "nome": "Ventor's Gamble",
+       "preco": 0.027,
+       "slot": "Ring 1"
+      },
+      {
+       "nome": "Berek's Pass",
+       "preco": 0.072,
+       "slot": "Ring 2"
+      }
+     ],
+     "res": [
+      75,
+      75,
+      75,
+      23
+     ]
+    },
+    {
+     "caminho": "continuar",
+     "compras": [
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Knight Armour",
+       "dano": -25.500403924593,
+       "defesa": 86.634801027839,
+       "espirito": 0,
+       "linhas": [
+        "450% increased Armour and Evasion",
+        "30% chance to Avoid Physical Damage from Hits",
+        "30% chance to Avoid Fire Damage from Hits",
+        "30% chance to Avoid Cold Damage from Hits",
+        "30% chance to Avoid Lightning Damage from Hits",
+        "30% chance to Avoid Chaos Damage from Hits",
+        "Enemies in your Presence are Intimidated"
+       ],
+       "nome": "Perfidy",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "sai": "Edyrn's Tusks",
+       "slot": "Body Armour"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Gold Circlet",
+       "dano": -11.291031094796,
+       "defesa": 51.514272405214,
+       "espirito": 0,
+       "junto": "Berek's Pass",
+       "linhas": [
+        "+100 to maximum Mana",
+        "20% increased Rarity of Items found",
+        "Gain 15% of maximum Life as Extra maximum Energy Shield",
+        "10% of Damage taken bypasses Energy Shield"
+       ],
+       "nome": "Atziri's Disdain",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        32,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Atsak's Sight",
+       "slot": "Helmet"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Two-Stone Ring",
+       "dano": -11.291031094796,
+       "defesa": 51.514272405214,
+       "espirito": 0,
+       "junto": "Atziri's Disdain",
+       "linhas": [
+        "+16% to Fire and Cold Resistances",
+        "+20 to Strength and Intelligence",
+        "+20% to Fire and Cold Resistances",
+        "Regenerate 2% of maximum Life per second while Ignited",
+        "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+        "as being boosted by Chilled Ground"
+       ],
+       "nome": "Berek's Pass",
+       "orcamento": 1,
+       "preco": 0.072,
+       "res": [
+        32,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 2"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Gold Ring",
+       "dano": 0,
+       "defesa": 6.142334436677,
+       "espirito": 20,
+       "linhas": [
+        "15% increased Rarity of Items found",
+        "+80 to maximum Life",
+        "+20 to Spirit",
+        "25% reduced Rarity of Items found",
+        "+40% to Fire Resistance",
+        "+40% to Cold Resistance",
+        "+40% to Lightning Resistance"
+       ],
+       "nome": "Ventor's Gamble",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        31,
+        2,
+        -20
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 1"
+      },
+      {
+       "atributos": {
+        "Dex": 1,
+        "Int": 1,
+        "Str": -14
+       },
+       "base": "Gold Amulet",
+       "dano": 0,
+       "defesa": 6.1763341111641,
+       "espirito": 0,
+       "linhas": [
+        "20% increased Rarity of Items found",
+        "+20 to all Attributes",
+        "+23% to Chaos Resistance",
+        "30% increased Mana Regeneration Rate",
+        "Gain an additional Charge when you gain a Charge"
+       ],
+       "nome": "Serpent's Egg",
+       "orcamento": 1,
+       "preco": 0.01,
+       "res": [
+        0,
+        0,
+        0,
+        23
+       ],
+       "sai": "Corona Amulet",
+       "slot": "Amulet"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Ornate Belt",
+       "dano": 9.8115071796205,
+       "defesa": -9.7144396046807,
+       "espirito": 0,
+       "linhas": [
+        "Has 3 Charm Slot",
+        "15% reduced Charm Charges used",
+        "+100 to maximum Life",
+        "50% increased Flask Life Recovery rate",
+        "40% more maximum Physical Attack Damage",
+        "30% less minimum Physical Attack Damage"
+       ],
+       "nome": "Ryslatha's Coil",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        -25
+       ],
+       "sai": "Fine Belt",
+       "slot": "Belt"
+      }
+     ],
+     "dps": 156160.36505477,
+     "ehp": 39780.975764696,
+     "espiritoLivre": 90,
+     "falta": 0,
+     "gasto": 0.166,
+     "limite": 50,
+     "pecas": [
+      {
+       "nome": "Serpent's Egg",
+       "preco": 0.01,
+       "slot": "Amulet"
+      },
+      {
+       "nome": "Ryslatha's Coil",
+       "preco": 0.027,
+       "slot": "Belt"
+      },
+      {
+       "nome": "Perfidy",
+       "preco": 0.027,
+       "slot": "Body Armour"
+      },
+      {
+       "nome": "Atziri's Disdain",
+       "preco": 0.003,
+       "slot": "Helmet"
+      },
+      {
+       "nome": "Ventor's Gamble",
+       "preco": 0.027,
+       "slot": "Ring 1"
+      },
+      {
+       "nome": "Berek's Pass",
+       "preco": 0.072,
+       "slot": "Ring 2"
+      }
+     ],
+     "res": [
+      75,
+      75,
+      75,
+      23
+     ]
+    },
+    {
+     "caminho": "igual",
+     "compras": [
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Knight Armour",
+       "dano": -25.500403924593,
+       "defesa": 86.634801027839,
+       "espirito": 0,
+       "linhas": [
+        "450% increased Armour and Evasion",
+        "30% chance to Avoid Physical Damage from Hits",
+        "30% chance to Avoid Fire Damage from Hits",
+        "30% chance to Avoid Cold Damage from Hits",
+        "30% chance to Avoid Lightning Damage from Hits",
+        "30% chance to Avoid Chaos Damage from Hits",
+        "Enemies in your Presence are Intimidated"
+       ],
+       "nome": "Perfidy",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "sai": "Edyrn's Tusks",
+       "slot": "Body Armour"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Gold Circlet",
+       "dano": -11.291031094796,
+       "defesa": 51.514272405214,
+       "espirito": 0,
+       "junto": "Berek's Pass",
+       "linhas": [
+        "+100 to maximum Mana",
+        "20% increased Rarity of Items found",
+        "Gain 15% of maximum Life as Extra maximum Energy Shield",
+        "10% of Damage taken bypasses Energy Shield"
+       ],
+       "nome": "Atziri's Disdain",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        32,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Atsak's Sight",
+       "slot": "Helmet"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Two-Stone Ring",
+       "dano": -11.291031094796,
+       "defesa": 51.514272405214,
+       "espirito": 0,
+       "junto": "Atziri's Disdain",
+       "linhas": [
+        "+16% to Fire and Cold Resistances",
+        "+20 to Strength and Intelligence",
+        "+20% to Fire and Cold Resistances",
+        "Regenerate 2% of maximum Life per second while Ignited",
+        "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+        "as being boosted by Chilled Ground"
+       ],
+       "nome": "Berek's Pass",
+       "orcamento": 1,
+       "preco": 0.072,
+       "res": [
+        32,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 2"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Gold Ring",
+       "dano": 0,
+       "defesa": 6.142334436677,
+       "espirito": 20,
+       "linhas": [
+        "15% increased Rarity of Items found",
+        "+80 to maximum Life",
+        "+20 to Spirit",
+        "25% reduced Rarity of Items found",
+        "+40% to Fire Resistance",
+        "+40% to Cold Resistance",
+        "+40% to Lightning Resistance"
+       ],
+       "nome": "Ventor's Gamble",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        31,
+        2,
+        -20
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 1"
+      },
+      {
+       "atributos": {
+        "Dex": 1,
+        "Int": 1,
+        "Str": -14
+       },
+       "base": "Gold Amulet",
+       "dano": 0,
+       "defesa": 6.1763341111641,
+       "espirito": 0,
+       "linhas": [
+        "20% increased Rarity of Items found",
+        "+20 to all Attributes",
+        "+23% to Chaos Resistance",
+        "30% increased Mana Regeneration Rate",
+        "Gain an additional Charge when you gain a Charge"
+       ],
+       "nome": "Serpent's Egg",
+       "orcamento": 1,
+       "preco": 0.01,
+       "res": [
+        0,
+        0,
+        0,
+        23
+       ],
+       "sai": "Corona Amulet",
+       "slot": "Amulet"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Ornate Belt",
+       "dano": 9.8115071796205,
+       "defesa": -9.7144396046807,
+       "espirito": 0,
+       "linhas": [
+        "Has 3 Charm Slot",
+        "15% reduced Charm Charges used",
+        "+100 to maximum Life",
+        "50% increased Flask Life Recovery rate",
+        "40% more maximum Physical Attack Damage",
+        "30% less minimum Physical Attack Damage"
+       ],
+       "nome": "Ryslatha's Coil",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        -25
+       ],
+       "sai": "Fine Belt",
+       "slot": "Belt"
+      }
+     ],
+     "dps": 156160.36505477,
+     "ehp": 39780.975764696,
+     "espiritoLivre": 90,
+     "falta": 0,
+     "gasto": 0.166,
+     "limite": 100,
+     "pecas": [
+      {
+       "nome": "Serpent's Egg",
+       "preco": 0.01,
+       "slot": "Amulet"
+      },
+      {
+       "nome": "Ryslatha's Coil",
+       "preco": 0.027,
+       "slot": "Belt"
+      },
+      {
+       "nome": "Perfidy",
+       "preco": 0.027,
+       "slot": "Body Armour"
+      },
+      {
+       "nome": "Atziri's Disdain",
+       "preco": 0.003,
+       "slot": "Helmet"
+      },
+      {
+       "nome": "Ventor's Gamble",
+       "preco": 0.027,
+       "slot": "Ring 1"
+      },
+      {
+       "nome": "Berek's Pass",
+       "preco": 0.072,
+       "slot": "Ring 2"
+      }
+     ],
+     "res": [
+      75,
+      75,
+      75,
+      23
+     ]
+    },
+    {
+     "caminho": "continuar",
+     "compras": [
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Knight Armour",
+       "dano": -25.500403924593,
+       "defesa": 86.634801027839,
+       "espirito": 0,
+       "linhas": [
+        "450% increased Armour and Evasion",
+        "30% chance to Avoid Physical Damage from Hits",
+        "30% chance to Avoid Fire Damage from Hits",
+        "30% chance to Avoid Cold Damage from Hits",
+        "30% chance to Avoid Lightning Damage from Hits",
+        "30% chance to Avoid Chaos Damage from Hits",
+        "Enemies in your Presence are Intimidated"
+       ],
+       "nome": "Perfidy",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "sai": "Edyrn's Tusks",
+       "slot": "Body Armour"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Gold Circlet",
+       "dano": -11.291031094796,
+       "defesa": 51.514272405214,
+       "espirito": 0,
+       "junto": "Berek's Pass",
+       "linhas": [
+        "+100 to maximum Mana",
+        "20% increased Rarity of Items found",
+        "Gain 15% of maximum Life as Extra maximum Energy Shield",
+        "10% of Damage taken bypasses Energy Shield"
+       ],
+       "nome": "Atziri's Disdain",
+       "orcamento": 1,
+       "preco": 0.003,
+       "res": [
+        32,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Atsak's Sight",
+       "slot": "Helmet"
+      },
+      {
+       "atributos": {
+        "Dex": -10,
+        "Int": 0,
+        "Str": 10
+       },
+       "base": "Two-Stone Ring",
+       "dano": -11.291031094796,
+       "defesa": 51.514272405214,
+       "espirito": 0,
+       "junto": "Atziri's Disdain",
+       "linhas": [
+        "+16% to Fire and Cold Resistances",
+        "+20 to Strength and Intelligence",
+        "+20% to Fire and Cold Resistances",
+        "Regenerate 2% of maximum Life per second while Ignited",
+        "Wind Skills which can be boosted by Elemental Ground Surfaces count",
+        "as being boosted by Chilled Ground"
+       ],
+       "nome": "Berek's Pass",
+       "orcamento": 1,
+       "preco": 0.072,
+       "res": [
+        32,
+        1,
+        0,
+        -15
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 2"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Gold Ring",
+       "dano": 0,
+       "defesa": 6.142334436677,
+       "espirito": 20,
+       "linhas": [
+        "15% increased Rarity of Items found",
+        "+80 to maximum Life",
+        "+20 to Spirit",
+        "25% reduced Rarity of Items found",
+        "+40% to Fire Resistance",
+        "+40% to Cold Resistance",
+        "+40% to Lightning Resistance"
+       ],
+       "nome": "Ventor's Gamble",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        31,
+        2,
+        -20
+       ],
+       "sai": "Biostatic Ring",
+       "slot": "Ring 1"
+      },
+      {
+       "atributos": {
+        "Dex": 1,
+        "Int": 1,
+        "Str": -14
+       },
+       "base": "Gold Amulet",
+       "dano": 0,
+       "defesa": 6.1763341111641,
+       "espirito": 0,
+       "linhas": [
+        "20% increased Rarity of Items found",
+        "+20 to all Attributes",
+        "+23% to Chaos Resistance",
+        "30% increased Mana Regeneration Rate",
+        "Gain an additional Charge when you gain a Charge"
+       ],
+       "nome": "Serpent's Egg",
+       "orcamento": 1,
+       "preco": 0.01,
+       "res": [
+        0,
+        0,
+        0,
+        23
+       ],
+       "sai": "Corona Amulet",
+       "slot": "Amulet"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Ornate Belt",
+       "dano": 9.8115071796205,
+       "defesa": -9.7144396046807,
+       "espirito": 0,
+       "linhas": [
+        "Has 3 Charm Slot",
+        "15% reduced Charm Charges used",
+        "+100 to maximum Life",
+        "50% increased Flask Life Recovery rate",
+        "40% more maximum Physical Attack Damage",
+        "30% less minimum Physical Attack Damage"
+       ],
+       "nome": "Ryslatha's Coil",
+       "orcamento": 1,
+       "preco": 0.027,
+       "res": [
+        0,
+        0,
+        0,
+        -25
+       ],
+       "sai": "Fine Belt",
+       "slot": "Belt"
+      },
+      {
+       "atributos": {
+        "Dex": 0,
+        "Int": 0,
+        "Str": 0
+       },
+       "base": "Utility Belt",
+       "dano": -5.6649766082615,
+       "defesa": 28.478741336781,
+       "espirito": 0,
+       "linhas": [
+        "Has 3 Charm Slot",
+        "20% of Flask Recovery applied Instantly",
+        "All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have",
+        "Legacy of Amethyst",
+        "Legacy of Basalt",
+        "Legacy of Bismuth",
+        "Legacy of Diamond"
+       ],
+       "nome": "Mageblood",
+       "orcamento": "ilimitado",
+       "preco": 454,
+       "res": [
+        0,
+        0,
+        0,
+        45
+       ],
+       "sai": "Ryslatha's Coil",
+       "slot": "Belt"
+      },
+      {
+       "atributos": {
+        "Dex": 72,
+        "Int": 2,
+        "Str": 147
+       },
+       "base": "Unset Ring",
+       "dano": 11.540084870903,
+       "defesa": 9.3472070906426,
+       "espirito": 0,
+       "junto": "Astramentis",
+       "linhas": [
+        "Grants 1 additional Skill Slot",
+        "25% increased Rarity of Items found",
+        "+23% to Chaos Resistance",
+        "Lose 5% of maximum Life per second",
+        "Attacks have added Physical damage equal to 3% of maximum Life"
+       ],
+       "nome": "Bursting Decay",
+       "orcamento": "ilimitado",
+       "preco": 8,
+       "res": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "sai": "Berek's Pass",
+       "slot": "Ring 2"
+      },
+      {
+       "atributos": {
+        "Dex": 72,
+        "Int": 2,
+        "Str": 147
+       },
+       "base": "Stellar Amulet",
+       "dano": 11.540084870903,
+       "defesa": 9.3472070906426,
+       "espirito": 0,
+       "junto": "Bursting Decay",
+       "linhas": [
+        "+7 to all Attributes",
+        "+100 to all Attributes",
+        "-4 Physical Damage taken from Attack Hits"
+       ],
+       "nome": "Astramentis",
+       "orcamento": "ilimitado",
+       "preco": 0.999,
+       "res": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "sai": "Serpent's Egg",
+       "slot": "Amulet"
+      }
+     ],
+     "dps": 164314.0679403,
+     "ehp": 55887.463560488,
+     "espiritoLivre": 90,
+     "falta": 0,
+     "gasto": 463.056,
+     "limite": "ilimitado",
+     "pecas": [
+      {
+       "nome": "Astramentis",
+       "preco": 0.999,
+       "slot": "Amulet"
+      },
+      {
+       "nome": "Mageblood",
+       "preco": 454,
+       "slot": "Belt"
+      },
+      {
+       "nome": "Perfidy",
+       "preco": 0.027,
+       "slot": "Body Armour"
+      },
+      {
+       "nome": "Atziri's Disdain",
+       "preco": 0.003,
+       "slot": "Helmet"
+      },
+      {
+       "nome": "Ventor's Gamble",
+       "preco": 0.027,
+       "slot": "Ring 1"
+      },
+      {
+       "nome": "Bursting Decay",
+       "preco": 8,
+       "slot": "Ring 2"
+      }
+     ],
+     "res": [
+      75,
+      75,
+      75,
+      68
+     ]
+    }
+   ],
+   "semPreco": [
+    "Forbidden Gaze",
+    "Horns of Bynden",
+    "The Deepest Tower",
+    "Kingsguard",
+    "The Dancing Mirage",
+    "The Road Warrior",
+    "Aerisvane's Wings",
+    "Blessed Bonds",
+    "Infernoclasp"
+   ],
+   "unidade": "Divine",
+   "opcoes": [
+    {
+     "slot": "Weapon 1",
+     "economica": {
+      "atributos": {
+       "Dex": 0,
+       "Int": 0,
+       "Str": 0
+      },
+      "base": "Giant Maul",
+      "dano": -5.3606812521178,
+      "defesa": 7.5393651901434,
+      "desliga": [],
+      "espirito": 0,
+      "linhas": [
+       "350% increased Physical Damage",
+       "10% reduced Attack Speed",
+       "+10% to all Elemental Resistances",
+       "50% increased Mana Regeneration Rate",
+       "Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds"
+      ],
+      "nome": "The Hammer of Faith",
+      "nota": 0.090272606946282,
+      "preco": 0.239,
+      "res": [
+       10,
+       10,
+       2,
+       0
+      ],
+      "sai": "Massive Greathammer",
+      "slot": "Weapon 1",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjXNOwrDMBAE0KuIqXUCHSBJky5dcLFR1ligX7Srwhjd3ciQbuANMwd-ndsOd0CUtMtMpWooGQ7Cvjf6RMawyJQYDq-NzYNS4mbKam4UdIOF7nXiPVBW86QeYa9BgXsff6X8hcUaonKbsIxlWEhpOl9rC_5qiccYJyqdN-KZAAAA",
+      "porque": "maior ganho gastando pouco"
+     },
+     "intermediaria": null,
+     "melhor": {
+      "atributos": {
+       "Dex": 0,
+       "Int": 0,
+       "Str": 0
+      },
+      "base": "Giant Maul",
+      "dano": -5.3606812521178,
+      "defesa": 7.5393651901434,
+      "desliga": [],
+      "espirito": 0,
+      "linhas": [
+       "350% increased Physical Damage",
+       "10% reduced Attack Speed",
+       "+10% to all Elemental Resistances",
+       "50% increased Mana Regeneration Rate",
+       "Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds"
+      ],
+      "nome": "The Hammer of Faith",
+      "nota": 0.090272606946282,
+      "preco": 0.239,
+      "res": [
+       10,
+       10,
+       2,
+       0
+      ],
+      "sai": "Massive Greathammer",
+      "slot": "Weapon 1",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjXNOwrDMBAE0KuIqXUCHSBJky5dcLFR1ligX7Srwhjd3ciQbuANMwd-ndsOd0CUtMtMpWooGQ7Cvjf6RMawyJQYDq-NzYNS4mbKam4UdIOF7nXiPVBW86QeYa9BgXsff6X8hcUaonKbsIxlWEhpOl9rC_5qiccYJyqdN-KZAAAA",
+      "porque": "maior ganho sem olhar o preço"
+     }
+    },
+    {
+     "slot": "Helmet",
+     "economica": {
+      "atributos": {
+       "Dex": -20,
+       "Int": 0,
+       "Str": 40
+      },
+      "base": "Tenebrous Crown",
+      "dano": -8.9212577996178,
+      "defesa": 11.555435347607,
+      "desliga": [],
+      "espirito": 0,
+      "linhas": [
+       "200% increased Armour and Energy Shield",
+       "+30 to Strength and Intelligence",
+       "Physical damage from Hits Contributes to Chill Magnitude and Freeze Buildup",
+       "Enemies in your Presence are Blinded",
+       "The Bodach haunts your Presence"
+      ],
+      "nome": "Vestige of Darkness",
+      "nota": 0.12525162597984,
+      "preco": 0.003,
+      "res": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "sai": "Atsak's Sight",
+      "slot": "Helmet",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNQQrCMBBFr1L-OifIVo8gbqSLNE5LsGbizAQpIXeXFNx9eI_3Gz6V5IBvUAtWdSwuljjDQylWCctO6A45vAked1JLG028Ttcgr0yqcLCjDHijTItw1eki_M1wZ1XhH-2vhPyEw5p2Ixlg7nN3UBYb10VSPC2N6P0H3Tjf5p4AAAA=",
+      "porque": "maior ganho gastando pouco"
+     },
+     "intermediaria": null,
+     "melhor": {
+      "atributos": {
+       "Dex": -20,
+       "Int": 0,
+       "Str": 40
+      },
+      "base": "Tenebrous Crown",
+      "dano": -8.9212577996178,
+      "defesa": 11.555435347607,
+      "desliga": [],
+      "espirito": 0,
+      "linhas": [
+       "200% increased Armour and Energy Shield",
+       "+30 to Strength and Intelligence",
+       "Physical damage from Hits Contributes to Chill Magnitude and Freeze Buildup",
+       "Enemies in your Presence are Blinded",
+       "The Bodach haunts your Presence"
+      ],
+      "nome": "Vestige of Darkness",
+      "nota": 0.12525162597984,
+      "preco": 0.003,
+      "res": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "sai": "Atsak's Sight",
+      "slot": "Helmet",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNQQrCMBBFr1L-OifIVo8gbqSLNE5LsGbizAQpIXeXFNx9eI_3Gz6V5IBvUAtWdSwuljjDQylWCctO6A45vAked1JLG028Ttcgr0yqcLCjDHijTItw1eki_M1wZ1XhH-2vhPyEw5p2Ixlg7nN3UBYb10VSPC2N6P0H3Tjf5p4AAAA=",
+      "porque": "maior ganho sem olhar o preço"
+     }
+    },
+    {
+     "slot": "Body Armour",
+     "economica": {
+      "atributos": {
+       "Dex": 0,
+       "Int": 0,
+       "Str": 0
+      },
+      "base": "Knight Armour",
+      "dano": -25.500403924593,
+      "defesa": 86.634801027839,
+      "desliga": [],
+      "espirito": 0,
+      "linhas": [
+       "450% increased Armour and Evasion",
+       "30% chance to Avoid Physical Damage from Hits",
+       "30% chance to Avoid Fire Damage from Hits",
+       "30% chance to Avoid Cold Damage from Hits",
+       "30% chance to Avoid Lightning Damage from Hits",
+       "30% chance to Avoid Chaos Damage from Hits",
+       "Enemies in your Presence are Intimidated"
+      ],
+      "nome": "Perfidy",
+      "nota": 0.95356542188576,
+      "preco": 0.027,
+      "res": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "sai": "Edyrn's Tusks",
+      "slot": "Body Armour",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNMQ7DIBAEvxJtzQvoUqdJH7kg-Jwg2UDujgKh-7uFpXSr2dHuwK8Rd_gB0aBNZipVU8nwEIqNw3snmEMOB8HjSbyltcNBe53gkdPnq7c7H6Ux3LUj8K_xF0Je4bClXYlnsdhiDlJY51nlFC9LIsxO1gEwQpAAAAA=",
+      "porque": "maior ganho gastando pouco"
+     },
+     "intermediaria": null,
+     "melhor": {
+      "atributos": {
+       "Dex": 0,
+       "Int": 0,
+       "Str": 0
+      },
+      "base": "Knight Armour",
+      "dano": -25.500403924593,
+      "defesa": 86.634801027839,
+      "desliga": [],
+      "espirito": 0,
+      "linhas": [
+       "450% increased Armour and Evasion",
+       "30% chance to Avoid Physical Damage from Hits",
+       "30% chance to Avoid Fire Damage from Hits",
+       "30% chance to Avoid Cold Damage from Hits",
+       "30% chance to Avoid Lightning Damage from Hits",
+       "30% chance to Avoid Chaos Damage from Hits",
+       "Enemies in your Presence are Intimidated"
+      ],
+      "nome": "Perfidy",
+      "nota": 0.95356542188576,
+      "preco": 0.027,
+      "res": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "sai": "Edyrn's Tusks",
+      "slot": "Body Armour",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNMQ7DIBAEvxJtzQvoUqdJH7kg-Jwg2UDujgKh-7uFpXSr2dHuwK8Rd_gB0aBNZipVU8nwEIqNw3snmEMOB8HjSbyltcNBe53gkdPnq7c7H6Ux3LUj8K_xF0Je4bClXYlnsdhiDlJY51nlFC9LIsxO1gEwQpAAAAA=",
+      "porque": "maior ganho sem olhar o preço"
+     }
+    },
+    {
+     "slot": "Belt",
+     "economica": {
+      "atributos": {
+       "Dex": 0,
+       "Int": 0,
+       "Str": 50
+      },
+      "base": "Rawhide Belt",
+      "dano": 0,
+      "defesa": 6.1704355461385,
+      "desliga": [],
+      "espirito": 0,
+      "linhas": [
+       "Has 3 Charm Slot",
+       "40% increased Life Recovery from Flasks",
+       "+50 to Strength",
+       "+45% to Cold Resistance",
+       "50% increased Flask Charges used",
+       "100% increased Flask Charges gained"
+      ],
+      "nome": "Meginord's Girdle",
+      "nota": 0.11974763613641,
+      "preco": 0.003,
+      "res": [
+       0,
+       32,
+       0,
+       -25
+      ],
+      "sai": "Fine Belt",
+      "slot": "Belt",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjXNsQoCMRAE0F85prHJF6S0sbKxlStisqeBmMTdDXKE_LvkwG7gDTMdn0a8w3aIOm0yU6kaS4aFkG_sHokwDLJ7Eyyu9Iy5cDjJcokcEsFA9zrp5r6vGGg5U1KYY1Bg7_3vLgcYbDEp8YR1rMNACut8rRz90RKPMX5eKBfRmQAAAA==",
+      "porque": "maior ganho gastando pouco"
+     },
+     "intermediaria": null,
+     "melhor": {
+      "atributos": {
+       "Dex": 0,
+       "Int": 0,
+       "Str": 0
+      },
+      "base": "Utility Belt",
+      "dano": 7.8133110942455,
+      "defesa": 38.795002386987,
+      "desliga": [],
+      "espirito": 0,
+      "linhas": [
+       "Has 3 Charm Slot",
+       "20% of Flask Recovery applied Instantly",
+       "All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have",
+       "Legacy of Amethyst",
+       "Legacy of Basalt",
+       "Legacy of Bismuth",
+       "Legacy of Diamond"
+      ],
+      "nome": "Mageblood",
+      "nota": 0.73087014652475,
+      "preco": 454,
+      "res": [
+       32,
+       32,
+       2,
+       15
+      ],
+      "sai": "Fine Belt",
+      "slot": "Belt",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjWNsQoDIRBEfyVM7RdYXp8yVbjCM5sgGNfbXQsR_z14kG6Y95gZOBtJhx9QC9Z0Ja6WuMBDKTYJRyZMhxK-BI97-NCRmV9wsF5X9bCUk_XbRtngriGFf44_D2XJ75SNZIF97tNBWWy9VUnxsjRizh8k0owgkQAAAA==",
+      "porque": "maior ganho sem olhar o preço"
+     }
+    },
+    {
+     "slot": "Ring 1",
+     "economica": {
+      "atributos": {
+       "Dex": 0,
+       "Int": 0,
+       "Str": 0
+      },
+      "base": "Gold Ring",
+      "dano": 0,
+      "defesa": 9.5938811535113,
+      "desliga": [],
+      "espirito": 20,
+      "linhas": [
+       "15% increased Rarity of Items found",
+       "+80 to maximum Life",
+       "+20 to Spirit",
+       "25% reduced Rarity of Items found",
+       "+40% to Fire Resistance",
+       "+40% to Cold Resistance",
+       "+40% to Lightning Resistance"
+      ],
+      "nome": "Ventor's Gamble",
+      "nota": 0.18321765122282,
+      "preco": 0.027,
+      "res": [
+       5,
+       32,
+       2,
+       -20
+      ],
+      "sai": "Biostatic Ring",
+      "slot": "Ring 1",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjXNMQrDMBAEwK-YbdLoBfqA-xRpggtFvgSBLCl3p8II_T2cId3CLLsD3058wg-IBu1iqTZNtcBDKHYOr0yYDiUcBI8HFa18k2UNh4mDns1grXlf7ql84K4tgX-OP4ayw-GdshIbbHObDlJZ7bBxildLIub8ATuL1IaUAAAA",
+      "porque": "maior ganho gastando pouco"
+     },
+     "intermediaria": null,
+     "melhor": {
+      "atributos": {
+       "Dex": 0,
+       "Int": 0,
+       "Str": 0
+      },
+      "base": "Gold Ring",
+      "dano": 0,
+      "defesa": 9.5938811535113,
+      "desliga": [],
+      "espirito": 20,
+      "linhas": [
+       "15% increased Rarity of Items found",
+       "+80 to maximum Life",
+       "+20 to Spirit",
+       "25% reduced Rarity of Items found",
+       "+40% to Fire Resistance",
+       "+40% to Cold Resistance",
+       "+40% to Lightning Resistance"
+      ],
+      "nome": "Ventor's Gamble",
+      "nota": 0.18321765122282,
+      "preco": 0.027,
+      "res": [
+       5,
+       32,
+       2,
+       -20
+      ],
+      "sai": "Biostatic Ring",
+      "slot": "Ring 1",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjXNMQrDMBAEwK-YbdLoBfqA-xRpggtFvgSBLCl3p8II_T2cId3CLLsD3058wg-IBu1iqTZNtcBDKHYOr0yYDiUcBI8HFa18k2UNh4mDns1grXlf7ql84K4tgX-OP4ayw-GdshIbbHObDlJZ7bBxildLIub8ATuL1IaUAAAA",
+      "porque": "maior ganho sem olhar o preço"
+     }
+    },
+    {
+     "slot": "Ring 2",
+     "economica": {
+      "atributos": {
+       "Dex": 0,
+       "Int": 0,
+       "Str": 0
+      },
+      "base": "Gold Ring",
+      "dano": 0,
+      "defesa": 10.56421079319,
+      "desliga": [],
+      "espirito": 20,
+      "linhas": [
+       "15% increased Rarity of Items found",
+       "+80 to maximum Life",
+       "+20 to Spirit",
+       "25% reduced Rarity of Items found",
+       "+40% to Fire Resistance",
+       "+40% to Cold Resistance",
+       "+40% to Lightning Resistance"
+      ],
+      "nome": "Ventor's Gamble",
+      "nota": 0.20084699044931,
+      "preco": 0.027,
+      "res": [
+       32,
+       5,
+       2,
+       -15
+      ],
+      "sai": "Biostatic Ring",
+      "slot": "Ring 2",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjXNMQrDMBAEwK-YbdLoBfqA-xRpggtFvgSBLCl3p8II_T2cId3CLLsD3058wg-IBu1iqTZNtcBDKHYOr0yYDiUcBI8HFa18k2UNh4mDns1grXlf7ql84K4tgX-OP4ayw-GdshIbbHObDlJZ7bBxildLIub8ATuL1IaUAAAA",
+      "porque": "maior ganho gastando pouco"
+     },
+     "intermediaria": null,
+     "melhor": {
+      "atributos": {
+       "Dex": 0,
+       "Int": 0,
+       "Str": 0
+      },
+      "base": "Gold Ring",
+      "dano": 0,
+      "defesa": 10.56421079319,
+      "desliga": [],
+      "espirito": 20,
+      "linhas": [
+       "15% increased Rarity of Items found",
+       "+80 to maximum Life",
+       "+20 to Spirit",
+       "25% reduced Rarity of Items found",
+       "+40% to Fire Resistance",
+       "+40% to Cold Resistance",
+       "+40% to Lightning Resistance"
+      ],
+      "nome": "Ventor's Gamble",
+      "nota": 0.20084699044931,
+      "preco": 0.027,
+      "res": [
+       32,
+       5,
+       2,
+       -15
+      ],
+      "sai": "Biostatic Ring",
+      "slot": "Ring 2",
+      "moeda": "Divine",
+      "vendedor": null,
+      "link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors+of+Wraeclast/H4sIAAAAAAAACjXNMQrDMBAEwK-YbdLoBfqA-xRpggtFvgSBLCl3p8II_T2cId3CLLsD3058wg-IBu1iqTZNtcBDKHYOr0yYDiUcBI8HFa18k2UNh4mDns1grXlf7ql84K4tgX-OP4ayw-GdshIbbHObDlJZ7bBxildLIub8ATuL1IaUAAAA",
+      "porque": "maior ganho sem olhar o preço"
+     }
+    }
+   ]
+  }
+ ]
+}

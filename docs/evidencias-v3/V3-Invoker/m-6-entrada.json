@@ -1,0 +1,429 @@
+{
+  "ascensaoNos":[7621,23415,17268,23587,63713,44357,25434,57181],
+  "atributos":{
+    "Dex":3,
+    "Int":17,
+    "Str":16
+  },
+  "comuns":{
+    "disparo":432.10258654508,
+    "dps":67321.356047121,
+    "habilidade":66889.253460576,
+    "porAcerto":160490.03605089,
+    "porSegundo":0.11503095972931,
+    "velocidade":0.43273835437527,
+    "vidaDoMonstro":32956
+  },
+  "efeitos":[{
+      "espirito":0,
+      "gema":"Enfeeble",
+      "nivelGema":20
+    }],
+  "fases":[{
+      "choque":23.218720109953,
+      "critico":7,
+      "danoPorDisparo":2465.70953,
+      "disparo":263.7854541619,
+      "disparosPorSegundo":0.10003486667566,
+      "dps":50628.687453532,
+      "ehp":12360.716812949,
+      "energiaPorDisparo":80,
+      "energiaPorSegundo":7.8596306337254,
+      "escudo":4461,
+      "espirito":100,
+      "espiritoLivre":0,
+      "falta":2,
+      "fase":"árvore",
+      "gelo":0.12831107901117,
+      "habilidade":50364.90199937,
+      "mana":703,
+      "manaCusto":0,
+      "manaPorSegundo":0,
+      "manaRecupera":16.2,
+      "nota":17.477893377751,
+      "queima":41.775966818435,
+      "rajada":50628.687453532,
+      "res":[28,43,78,53],
+      "segundos":1163,
+      "sustenta":1,
+      "velocidade":0.43273835437527,
+      "vida":1337
+    },{
+      "choque":23.218720109953,
+      "critico":7,
+      "danoPorDisparo":2465.70953,
+      "disparo":263.7854541619,
+      "disparosPorSegundo":0.10003486667566,
+      "dps":50628.687453532,
+      "ehp":14719.672808616,
+      "energiaPorDisparo":80,
+      "energiaPorSegundo":7.8596306337254,
+      "escudo":4461,
+      "espirito":100,
+      "espiritoLivre":0,
+      "falta":0,
+      "fase":"com efeitos e maldições",
+      "gelo":0.12831107901117,
+      "habilidade":50364.90199937,
+      "mana":713,
+      "manaCusto":0,
+      "manaPorSegundo":0,
+      "manaRecupera":16.4,
+      "nota":17.827205887302,
+      "queima":41.775966818435,
+      "rajada":50628.687453532,
+      "res":[28,43,78,53],
+      "segundos":1193,
+      "sustenta":1,
+      "velocidade":0.43273835437527,
+      "vida":1344
+    }],
+  "final":{
+    "choque":23.218720109953,
+    "critico":7,
+    "danoPorDisparo":2465.70953,
+    "disparo":263.7854541619,
+    "disparosPorSegundo":0.10003486667566,
+    "dps":50628.687453532,
+    "ehp":14719.672808616,
+    "energiaPorDisparo":80,
+    "energiaPorSegundo":7.8596306337254,
+    "escudo":4461,
+    "espirito":100,
+    "espiritoLivre":0,
+    "falta":0,
+    "fase":"com efeitos e maldições",
+    "gelo":0.12831107901117,
+    "habilidade":50364.90199937,
+    "mana":713,
+    "manaCusto":0,
+    "manaPorSegundo":0,
+    "manaRecupera":16.4,
+    "nota":17.827205887302,
+    "queima":41.775966818435,
+    "rajada":50628.687453532,
+    "res":[28,43,78,53],
+    "segundos":1193,
+    "sustenta":1,
+    "velocidade":0.43273835437527,
+    "vida":1344
+  },
+  "invest":"entrada",
+  "isolado":{
+    "semGatilho":45250.231373712,
+    "semItem":[{
+        "disparo":134.39990882151,
+        "dps":37838.894805939,
+        "ehp":41306.5531478,
+        "item":"Loreweave",
+        "porSegundo":0.057570290265063,
+        "slot":"Body Armour"
+      },{
+        "disparo":199.1525066933,
+        "dps":46594.019192784,
+        "ehp":26664.124386575,
+        "item":"Atsak's Sight",
+        "porSegundo":0.087046975071902,
+        "slot":"Helmet"
+      },{
+        "disparo":198.93137990226,
+        "dps":51471.939155204,
+        "ehp":26097.564401117,
+        "item":"Ming's Heart",
+        "porSegundo":0.092386278624011,
+        "slot":"Ring 1"
+      }]
+  },
+  "joiasPostas":[],
+  "nosQueNaoCouberam":[],
+  "ordem":[{
+      "alvo":10364,
+      "caminho":[10364],
+      "ganho":0.086504773612653,
+      "nome":"Attack Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":42857,
+      "caminho":[42857],
+      "ganho":0.079652276052649,
+      "nome":"Attack Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":62984,
+      "caminho":[7576,33866,49220,21336,62984],
+      "ganho":0.096573439639043,
+      "nome":"Mindful Awareness",
+      "tipo":"Notable"
+    },{
+      "alvo":12249,
+      "caminho":[53960,8975,61196,56045,62841,17367,12761,12249],
+      "ganho":0.041552809349914,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":3215,
+      "caminho":[58329,31950,8569,47177,11672,48030,62436,3215],
+      "ganho":0.041406832942837,
+      "nome":"Melding",
+      "tipo":"Notable"
+    },{
+      "alvo":36931,
+      "caminho":[38676,27910,53938,36931],
+      "ganho":0.079736222837612,
+      "nome":"Concussive Attack",
+      "tipo":"Notable"
+    },{
+      "alvo":15975,
+      "caminho":[15975],
+      "ganho":0.074889943864495,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":17366,
+      "caminho":[48198,29361,17366],
+      "ganho":0.042557604757347,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":53941,
+      "caminho":[53941],
+      "ganho":0.048248104439413,
+      "nome":"Shimmering",
+      "tipo":"Notable"
+    },{
+      "alvo":34006,
+      "caminho":[39037,1826,60685,2254,15408,34006],
+      "ganho":0.035552291212082,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":4061,
+      "caminho":[57710,4456,34058,59376,46358,30979,44733,29432,4061],
+      "ganho":0.010877264854501,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":5088,
+      "caminho":[1433,43893,55101,58016,49537,5088],
+      "ganho":0.04297905286714,
+      "nome":"Elemental",
+      "tipo":"Normal"
+    },{
+      "alvo":5728,
+      "caminho":[59093,4140,33722,47931,32474,55888,49256,14439,5728],
+      "ganho":0.026716107056131,
+      "nome":"Ancient Aegis",
+      "tipo":"Notable"
+    },{
+      "alvo":45918,
+      "caminho":[31238,45918],
+      "ganho":0.16377414440064,
+      "nome":"Mind Over Matter",
+      "tipo":"Keystone"
+    },{
+      "alvo":27491,
+      "caminho":[27491],
+      "ganho":0.097973687809924,
+      "nome":"Heavy Buffer",
+      "tipo":"Notable"
+    },{
+      "alvo":48565,
+      "caminho":[4725,49593,34493,65328,48565],
+      "ganho":0.04714843789596,
+      "nome":"Bringer of Order",
+      "tipo":"Notable"
+    },{
+      "alvo":14328,
+      "caminho":[10452,1878,14328],
+      "ganho":0.03649465056324,
+      "nome":"Energy Shield and Armour applies to Elemental Damage Hits",
+      "tipo":"Normal"
+    },{
+      "alvo":38535,
+      "caminho":[16596,38535],
+      "ganho":0.03465358786851,
+      "nome":"Stormcharged",
+      "tipo":"Notable"
+    },{
+      "alvo":54964,
+      "caminho":[54964],
+      "ganho":0.03440443483538,
+      "nome":"Sentinels",
+      "tipo":"Normal"
+    },{
+      "alvo":36994,
+      "caminho":[36994],
+      "ganho":0.032751982483145,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":7424,
+      "caminho":[7424],
+      "ganho":0.032224266571021,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":44299,
+      "caminho":[48552,44495,50104,47168,6006,38105,44299],
+      "ganho":0.029963105894844,
+      "nome":"Enhanced Barrier",
+      "tipo":"Notable"
+    },{
+      "alvo":54521,
+      "caminho":[54521],
+      "ganho":0.022233865802698,
+      "nome":"Strength",
+      "tipo":"Normal"
+    },{
+      "alvo":14342,
+      "caminho":[14342],
+      "ganho":0.033277346873451,
+      "nome":"Armour and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":13537,
+      "caminho":[13537],
+      "ganho":0.032095293595649,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":49455,
+      "caminho":[49455],
+      "ganho":0.031932732307684,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":21164,
+      "caminho":[29611,30554,18245,21164],
+      "ganho":0.031444130887442,
+      "nome":"Fleshcrafting",
+      "tipo":"Notable"
+    },{
+      "alvo":20874,
+      "caminho":[41768,28982,20874],
+      "ganho":0.0057923011099735,
+      "nome":"Strength",
+      "tipo":"Normal"
+    },{
+      "alvo":53123,
+      "caminho":[53123],
+      "ganho":0.057616771523282,
+      "nome":"Shaman",
+      "tipo":"Normal"
+    },{
+      "alvo":61338,
+      "caminho":[4776,14363,61338],
+      "ganho":0.033522906373454,
+      "nome":"Breath of Lightning",
+      "tipo":"Notable"
+    },{
+      "alvo":35404,
+      "caminho":[8421,35404],
+      "ganho":0.033013935153116,
+      "nome":"Cold Resistance",
+      "tipo":"Normal"
+    },{
+      "alvo":5862,
+      "caminho":[5862],
+      "ganho":0.033849849168881,
+      "nome":"Lightning Resistance",
+      "tipo":"Normal"
+    },{
+      "alvo":9642,
+      "caminho":[517,9642],
+      "ganho":0.031584724286981,
+      "nome":"Dampening Shield",
+      "tipo":"Notable"
+    },{
+      "alvo":11366,
+      "caminho":[45885,23091,39515,23450,558,11366],
+      "ganho":0.030610956773215,
+      "nome":"Volcanic Skin",
+      "tipo":"Notable"
+    },{
+      "alvo":34818,
+      "caminho":[54982,34818],
+      "ganho":0.036914462641631,
+      "nome":"Fire Resistance",
+      "tipo":"Normal"
+    }],
+  "ordemAsc":[{
+      "alvo":23415,
+      "caminho":[23415],
+      "ganho":0.057274175650214,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":7621,
+      "caminho":[17268,7621],
+      "ganho":0.033654069297249,
+      "nome":"I am the Thunder...",
+      "tipo":"Notable"
+    },{
+      "alvo":23587,
+      "caminho":[25434,23587],
+      "ganho":0.03177001370792,
+      "nome":"I am the Blizzard...",
+      "tipo":"Notable"
+    },{
+      "alvo":63713,
+      "caminho":[44357,63713],
+      "ganho":0.019204844030735,
+      "nome":"Sunder my Enemies...",
+      "tipo":"Notable"
+    },{
+      "alvo":57181,
+      "caminho":[57181],
+      "ganho":0.019085740968769,
+      "nome":"Critical Damage",
+      "tipo":"Normal"
+    }],
+  "principal":[8975,29432,53960,6006,21336,49593,27910,10364,34006,54982,34818,44733,38676,4456,23091,27491,61196,47177,49537,42857,54521,32474,65328,558,53941,53123,11366,1826,517,49256,4725,55101,58329,8421,12761,55888,11672,56045,46358,23450,12249,48552,14328,17367,34058,13537,8569,16596,38535,50104,62984,17366,36931,4140,1878,39037,20874,47168,15408,4061,48198,43893,30979,7576,7424,61338,60685,1433,29611,9642,33722,54964,34493,53938,21164,14342,36994,31238,49220,58016,29361,14439,41768,38105,4776,5728,31950,35404,18245,2254,48565,62841,57710,59376,10452,45885,5088,45918,15975,44299,49455,3215,33866,59093,28982,47931,39515,44495,62436,30554,48030,5862,14363],
+  "segundos":1216,
+  "spec":{
+    "arma":"crossbow",
+    "disparada":"Frost Bomb",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":385941.85868217,
+    "familia":"ataque",
+    "gatilho":"Cast on Elemental Ailment",
+    "gema":"Plasma Blast",
+    "id":"Metadata/Items/Gems/SkillGemPlasmaBlast",
+    "itens":["Atsak's Sight","Ming's Heart","Loreweave"],
+    "linhagem":"Xoph's Pyre",
+    "naBusca":383638.88373984,
+    "nome":"Plasma Blast + Cast on Elemental Ailment + Frost Bomb (crossbow)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Elemental Ailment + Frost Bomb",
+        "tipo":"partida"
+      },{
+        "antes":230467,
+        "depois":263234,
+        "peca":"Xoph's Pyre",
+        "tipo":"linhagem"
+      },{
+        "antes":266693,
+        "depois":297423,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":301456,
+        "depois":330697,
+        "peca":"Ming's Heart",
+        "tipo":"item"
+      },{
+        "antes":335365,
+        "depois":383638,
+        "peca":"Loreweave",
+        "tipo":"item"
+      }],
+    "suportes":["Elemental Penetration","Chaos Attunement","Deliberation"],
+    "sustenta":1,
+    "tipo":"Attack"
+  },
+  "suportes":["Xoph's Pyre","Deliberation","Close Combat II","Rapid Attacks II","Heavy Projectiles II"],
+  "suportesDisparo":["Potent Exposure","Concentrated Area","Elemental Focus","Energy Retention","Cold Mastery"]
+}

@@ -1,0 +1,371 @@
+{
+  "ascensaoNos":[39723,61461,5817,46854,12033,42416,30,3987],
+  "atributos":{
+    "Dex":8,
+    "Int":22,
+    "Str":7
+  },
+  "comuns":{
+    "dps":64820.868,
+    "habilidade":64820.868,
+    "porAcerto":0,
+    "velocidade":0,
+    "vidaDoMonstro":32956
+  },
+  "efeitos":[{
+      "espirito":30,
+      "gema":"Ravenous Swarm",
+      "nivelGema":20
+    },{
+      "espirito":0,
+      "gema":"Enfeeble",
+      "nivelGema":20
+    }],
+  "fases":[{
+      "critico":0,
+      "disparo":0,
+      "dps":42254.848173299,
+      "ehp":10102.620185657,
+      "escudo":271,
+      "espirito":350,
+      "espiritoLivre":331,
+      "falta":0,
+      "fase":"árvore",
+      "gelo":0,
+      "habilidade":42254.848173299,
+      "mana":515,
+      "manaCusto":0,
+      "manaPorSegundo":0,
+      "manaRecupera":20.6,
+      "nota":16.893655231578,
+      "rajada":42254.848173299,
+      "res":[23,75,74,40],
+      "segundos":126,
+      "sustenta":1,
+      "velocidade":0,
+      "vida":1789
+    },{
+      "critico":0,
+      "disparo":0,
+      "dps":64820.868,
+      "ehp":12274.514461506,
+      "escudo":271,
+      "espirito":350,
+      "espiritoLivre":302,
+      "falta":0,
+      "fase":"com efeitos e maldições",
+      "gelo":0,
+      "habilidade":64820.868,
+      "mana":515,
+      "manaCusto":0,
+      "manaPorSegundo":0,
+      "manaRecupera":20.6,
+      "nota":17.711002080801,
+      "rajada":64820.868,
+      "res":[23,75,74,40],
+      "segundos":145,
+      "sustenta":1,
+      "velocidade":0,
+      "vida":1852
+    }],
+  "final":{
+    "critico":0,
+    "disparo":0,
+    "dps":64820.868,
+    "ehp":12274.514461506,
+    "escudo":271,
+    "espirito":350,
+    "espiritoLivre":302,
+    "falta":0,
+    "fase":"com efeitos e maldições",
+    "gelo":0,
+    "habilidade":64820.868,
+    "mana":515,
+    "manaCusto":0,
+    "manaPorSegundo":0,
+    "manaRecupera":20.6,
+    "nota":17.711002080801,
+    "rajada":64820.868,
+    "res":[23,75,74,40],
+    "segundos":145,
+    "sustenta":1,
+    "velocidade":0,
+    "vida":1852
+  },
+  "invest":"entrada",
+  "isolado":{
+    "semItem":[{
+        "dps":56718.2595,
+        "ehp":16743.58863572,
+        "item":"Enfolding Dawn",
+        "slot":"Body Armour"
+      },{
+        "dps":58537.164,
+        "ehp":20618.308654903,
+        "item":"Evergrasping Ring",
+        "slot":"Ring 1"
+      },{
+        "dps":48615.651,
+        "ehp":18387.910277071,
+        "item":"Bones of Ullr",
+        "slot":"Boots"
+      }]
+  },
+  "joiasPostas":[],
+  "nosQueNaoCouberam":[],
+  "ordem":[{
+      "alvo":50437,
+      "caminho":[13828,49691,31409,50437],
+      "ganho":0.023826854014299,
+      "nome":"Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":17854,
+      "caminho":[35987,48401,61312,21280,28050,63888,35901,62464,17854],
+      "ganho":0.016870034190824,
+      "nome":"Escape Velocity",
+      "tipo":"Notable"
+    },{
+      "alvo":12890,
+      "caminho":[55275,12890],
+      "ganho":0.017740540271423,
+      "nome":"Intelligence",
+      "tipo":"Normal"
+    },{
+      "alvo":6530,
+      "caminho":[27500,11825,6530],
+      "ganho":0.0090465367023208,
+      "nome":"Evasion and Companion Movement Speed",
+      "tipo":"Normal"
+    },{
+      "alvo":9089,
+      "caminho":[54984,37951,3994,9089],
+      "ganho":0.014940021107406,
+      "nome":"Evasion Rating",
+      "tipo":"Normal"
+    },{
+      "alvo":20831,
+      "caminho":[29843,20831],
+      "ganho":0.046477724460875,
+      "nome":"Catlike Agility",
+      "tipo":"Notable"
+    },{
+      "alvo":17955,
+      "caminho":[30047,18882,26786,42250,16484,18923,46402,37220,17955],
+      "ganho":0.029051759300108,
+      "nome":"Careful Consideration",
+      "tipo":"Notable"
+    },{
+      "alvo":9535,
+      "caminho":[17118,38814,43431,32555,9535],
+      "ganho":0.022175384354675,
+      "nome":"Brinerot Ferocity",
+      "tipo":"Notable"
+    },{
+      "alvo":24748,
+      "caminho":[24963,21274,56978,56608,21755,24009,16744,24748],
+      "ganho":0.015877987164094,
+      "nome":"Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":51299,
+      "caminho":[34433,32354,6626,46475,51299],
+      "ganho":0.014491940802793,
+      "nome":"Intelligence",
+      "tipo":"Normal"
+    },{
+      "alvo":14761,
+      "caminho":[35265,31903,38876,61490,10305,45586,14761],
+      "ganho":0.048719746956251,
+      "nome":"Warlord Leader",
+      "tipo":"Notable"
+    },{
+      "alvo":62518,
+      "caminho":[8600,43778,14515,61938,62498,41363,62518],
+      "ganho":0.012128812357954,
+      "nome":"Fire Resistance",
+      "tipo":"Normal"
+    },{
+      "alvo":7716,
+      "caminho":[7716],
+      "ganho":0.00073681575735529,
+      "nome":"Armour",
+      "tipo":"Normal"
+    },{
+      "alvo":22975,
+      "caminho":[27439,22975],
+      "ganho":0.0036248445713702,
+      "nome":"Intelligence",
+      "tipo":"Normal"
+    },{
+      "alvo":9736,
+      "caminho":[1019,45037,9736],
+      "ganho":0.047192258771849,
+      "nome":"Insulated Treads",
+      "tipo":"Notable"
+    },{
+      "alvo":61309,
+      "caminho":[42169,61309],
+      "ganho":0.041721948297323,
+      "nome":"Redblade Discipline",
+      "tipo":"Notable"
+    },{
+      "alvo":20779,
+      "caminho":[20779],
+      "ganho":0.036034828884686,
+      "nome":"Deflection",
+      "tipo":"Normal"
+    },{
+      "alvo":45215,
+      "caminho":[45215],
+      "ganho":0.035946571231339,
+      "nome":"Attack Damage with Ally",
+      "tipo":"Normal"
+    },{
+      "alvo":25482,
+      "caminho":[51702,25482],
+      "ganho":0.034994114756898,
+      "nome":"Beef",
+      "tipo":"Notable"
+    },{
+      "alvo":34908,
+      "caminho":[34908],
+      "ganho":0.027458805305239,
+      "nome":"Staunch Deflection",
+      "tipo":"Notable"
+    },{
+      "alvo":10998,
+      "caminho":[21438,10998],
+      "ganho":0.028098680542752,
+      "nome":"Strong Chin",
+      "tipo":"Notable"
+    },{
+      "alvo":61396,
+      "caminho":[61396],
+      "ganho":0.038391932635944,
+      "nome":"Armour and Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":41020,
+      "caminho":[41020],
+      "ganho":0.037557760838055,
+      "nome":"Deflection",
+      "tipo":"Normal"
+    },{
+      "alvo":52180,
+      "caminho":[34015,48116,2582,53272,2560,20044,30736,52180],
+      "ganho":0.022939322222288,
+      "nome":"Trained Deflection",
+      "tipo":"Notable"
+    },{
+      "alvo":53185,
+      "caminho":[27705,64990,60891,53185],
+      "ganho":0.028800163384362,
+      "nome":"The Winter Owl",
+      "tipo":"Notable"
+    },{
+      "alvo":2843,
+      "caminho":[2843],
+      "ganho":0.039900951214523,
+      "nome":"Tolerant Equipment",
+      "tipo":"Notable"
+    },{
+      "alvo":51707,
+      "caminho":[48773,44776,14539,38728,51707],
+      "ganho":0.033852072428338,
+      "nome":"Enhanced Reflexes",
+      "tipo":"Notable"
+    },{
+      "alvo":52257,
+      "caminho":[20649,65290,57069,52257],
+      "ganho":0.029014625475568,
+      "nome":"Conductive Embrace",
+      "tipo":"Notable"
+    },{
+      "alvo":3209,
+      "caminho":[65091,3209],
+      "ganho":0.033989484696015,
+      "nome":"Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":22811,
+      "caminho":[24287,15625,23253,22811],
+      "ganho":0.027179399890614,
+      "nome":"The Wild Cat",
+      "tipo":"Notable"
+    },{
+      "alvo":2745,
+      "caminho":[6230,2745],
+      "ganho":0.028578510880362,
+      "nome":"The Noble Wolf",
+      "tipo":"Notable"
+    },{
+      "alvo":3170,
+      "caminho":[3170],
+      "ganho":0.026774652889397,
+      "nome":"Deflection",
+      "tipo":"Normal"
+    }],
+  "ordemAsc":[{
+      "alvo":30,
+      "caminho":[3987,30],
+      "ganho":0,
+      "nome":"Gathering Winds",
+      "tipo":"Notable"
+    },{
+      "alvo":5817,
+      "caminho":[39723,5817],
+      "ganho":0,
+      "nome":"Mirage Deadeye",
+      "tipo":"Notable"
+    },{
+      "alvo":12033,
+      "caminho":[61461,42416,46854,12033],
+      "ganho":0,
+      "nome":"Endless Munitions",
+      "tipo":"Notable"
+    }],
+  "principal":[55275,14539,46475,18882,2843,15625,31409,16744,35901,30047,21274,41020,24748,62518,61938,9089,3170,50437,13828,61312,21438,6230,23253,38876,42250,48401,1019,56608,43778,38814,21280,62464,34433,18923,48116,20044,22811,12890,37951,6530,65091,3209,43431,10305,20649,24287,28050,27500,32354,22975,57069,37220,61396,9736,42169,60891,11825,49691,2560,52180,10998,20779,54984,53272,30736,6626,53185,34908,65290,51702,17854,61309,45586,29843,25482,17118,17955,2582,45215,45037,52257,24009,34015,31903,44776,32555,51299,63888,35987,7716,8600,24963,14515,62498,26786,14761,35265,27705,3994,2745,27439,64990,20831,16484,46402,51707,38728,41363,56978,21755,61490,9535,48773],
+  "segundos":150,
+  "spec":{
+    "arma":"sceptre",
+    "encadeada":[],
+    "entrou":"melhor lacaio",
+    "estimado":57583.145054343,
+    "familia":"lacaio",
+    "gema":"Skeletal Sniper",
+    "id":"Metadata/Items/Gems/SkillGemSkeletalSniper",
+    "itens":["Bones of Ullr","Enfolding Dawn","Evergrasping Ring"],
+    "linhagem":"Dialla's Desire",
+    "naBusca":57583.145054343,
+    "nome":"Skeletal Sniper (sceptre)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "antes":21043,
+        "depois":26782,
+        "peca":"Bones of Ullr",
+        "tipo":"item"
+      },{
+        "antes":26782,
+        "depois":36667,
+        "peca":"Dialla's Desire",
+        "tipo":"linhagem"
+      },{
+        "antes":36667,
+        "depois":48125,
+        "peca":"Enfolding Dawn",
+        "tipo":"item"
+      },{
+        "antes":48125,
+        "depois":57583,
+        "peca":"Evergrasping Ring",
+        "tipo":"item"
+      }],
+    "suportes":["Feeding Frenzy II","Brutality II","Heft"],
+    "sustenta":1,
+    "tipo":"Minion"
+  },
+  "suportes":["Dialla's Desire","Feeding Frenzy II","Brutality II","Heft","Heavy Projectiles II"],
+  "suportesDisparo":[]
+}

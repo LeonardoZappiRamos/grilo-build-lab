@@ -1,0 +1,279 @@
+{
+  "feitas":[{
+      "arma":"wand",
+      "contas":6051,
+      "entrou":["melhor magia","melhor com Spellslinger"],
+      "etapas":[{
+          "frente":15,
+          "seguem":8,
+          "testadas":973
+        },{
+          "frente":25,
+          "seguem":8,
+          "testadas":2428
+        },{
+          "frente":22,
+          "seguem":8,
+          "testadas":1442
+        },{
+          "frente":26,
+          "seguem":8,
+          "testadas":593
+        }],
+      "gema":"Bone Blast",
+      "id":"Metadata/Items/Gems/SkillGemBoneBlast",
+      "melhores":[{
+          "conferido":290212.90459291,
+          "dependencias":[{
+              "peca":"Atsak's Sight",
+              "semEla":0.852768271217,
+              "sozinha":1.1669129334536
+            },{
+              "peca":"Doedre's Tenure",
+              "semEla":0.86308020515087,
+              "sozinha":1.1697070765164
+            },{
+              "peca":"Loreweave",
+              "semEla":0.89636602013054,
+              "sozinha":1.1637784697937
+            },{
+              "peca":"Cast on Critical + Essence Drain",
+              "semEla":0.98477621244965,
+              "sozinha":1.0146053875075
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.74084252058156,
+              "sozinha":1.4433894601176
+            }],
+          "disparada":"Essence Drain",
+          "disparo":4418.1396038936,
+          "ehp":4919.3258150323,
+          "energia":41.461899733333,
+          "gatilho":"Cast on Critical",
+          "itens":["Atsak's Sight","Doedre's Tenure","Loreweave"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "peca":"Cast on Critical + Essence Drain",
+              "tipo":"partida"
+            },{
+              "antes":134119,
+              "depois":192730,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":192730,
+              "depois":223808,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":223808,
+              "depois":260136,
+              "peca":"Doedre's Tenure",
+              "tipo":"item"
+            },{
+              "antes":260136,
+              "depois":290212,
+              "peca":"Loreweave",
+              "tipo":"item"
+            }],
+          "porSegundo":0.44014755555556,
+          "porque":"maior dano",
+          "rajada":290212.90459291,
+          "sustenta":1,
+          "total":290212.90459291
+        },{
+          "conferido":288144.23648185,
+          "dependencias":[{
+              "peca":"Scold's Bridle",
+              "semEla":0.87988367814858,
+              "sozinha":1.2151190385748
+            },{
+              "peca":"Loreweave",
+              "semEla":0.89776261010439,
+              "sozinha":1.1637784697937
+            },{
+              "peca":"Doedre's Tenure",
+              "semEla":0.91581099045477,
+              "sozinha":1.1697070765164
+            },{
+              "encadeada":true,
+              "peca":"Spellslinger + Essence Drain",
+              "semEla":0.96644627437548,
+              "sozinha":0.99681384276646
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.74388747459404,
+              "sozinha":1.4433894601176
+            }],
+          "disparada":"Essence Drain",
+          "disparo":9668.3126511975,
+          "ehp":5166.5816818868,
+          "energia":74.694,
+          "gatilho":"Spellslinger",
+          "itens":["Scold's Bridle","Loreweave","Doedre's Tenure"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "peca":"Spellslinger + Essence Drain",
+              "tipo":"partida"
+            },{
+              "antes":131767,
+              "depois":167681,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":167681,
+              "depois":236329,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":236329,
+              "depois":263628,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":263885,
+              "depois":288144,
+              "peca":"Doedre's Tenure",
+              "tipo":"item"
+            }],
+          "porSegundo":0.933675,
+          "porque":"maior dano",
+          "rajada":288144.23648185,
+          "sustenta":1,
+          "total":288144.23648185
+        },{
+          "conferido":286536.65259296,
+          "dependencias":[{
+              "peca":"Scold's Bridle",
+              "semEla":0.78973988181297,
+              "sozinha":1.2151190385748
+            },{
+              "peca":"Loreweave",
+              "semEla":0.89434284728543,
+              "sozinha":1.1637784697937
+            },{
+              "peca":"Plaguefinger",
+              "semEla":0.92094905213099,
+              "sozinha":1.0942468092903
+            },{
+              "encadeada":true,
+              "peca":"Spellslinger + Essence Drain",
+              "semEla":0.9681847981827,
+              "sozinha":0.99681384276646
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.74435995177349,
+              "sozinha":1.4433894601176
+            }],
+          "disparada":"Essence Drain",
+          "disparo":9116.2214302998,
+          "ehp":5074.9603354998,
+          "energia":83.544,
+          "gatilho":"Spellslinger",
+          "itens":["Scold's Bridle","Loreweave","Plaguefinger"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "peca":"Spellslinger + Essence Drain",
+              "tipo":"partida"
+            },{
+              "antes":131767,
+              "depois":167681,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":167681,
+              "depois":236329,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":236329,
+              "depois":263628,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":263885,
+              "depois":286536,
+              "peca":"Plaguefinger",
+              "tipo":"item"
+            }],
+          "porSegundo":1.0443,
+          "porque":"maior dano",
+          "rajada":286536.65259296,
+          "sustenta":1,
+          "total":286536.65259296
+        },{
+          "conferido":281445.09724055,
+          "dependencias":[{
+              "peca":"Loreweave",
+              "semEla":0.90095251234908,
+              "sozinha":1.1637784697937
+            },{
+              "peca":"Scold's Bridle",
+              "semEla":0.87933440433335,
+              "sozinha":1.2151190385748
+            },{
+              "peca":"Doedre's Tenure",
+              "semEla":0.91516587138996,
+              "sozinha":1.1697070765164
+            },{
+              "peca":"Cast on Critical + Essence Drain",
+              "semEla":0.98945025712293,
+              "sozinha":1.0146053875075
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.73779131770249,
+              "sozinha":1.4433894601176
+            }],
+          "disparada":"Essence Drain",
+          "disparo":2969.1734098985,
+          "ehp":5166.5816818868,
+          "energia":33.7630384,
+          "gatilho":"Cast on Critical",
+          "itens":["Loreweave","Scold's Bridle","Doedre's Tenure"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "peca":"Cast on Critical + Essence Drain",
+              "tipo":"partida"
+            },{
+              "antes":134119,
+              "depois":156261,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":156261,
+              "depois":215107,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":215107,
+              "depois":257568,
+              "peca":"Scold's Bridle",
+              "tipo":"item"
+            },{
+              "antes":257568,
+              "depois":281445,
+              "peca":"Doedre's Tenure",
+              "tipo":"item"
+            }],
+          "porSegundo":0.35841866666667,
+          "rajada":281445.09724055,
+          "sustenta":1,
+          "total":281445.09724055
+        }],
+      "segundos":269,
+      "sozinha":{
+        "disparo":0,
+        "ehp":10164.979281564,
+        "energia":0,
+        "rajada":132188.9700071,
+        "sustenta":1,
+        "total":132188.9700071
+      },
+      "suportes":["Extraction","Concentrated Area","Brutality II"],
+      "tipo":"Spell"
+    }]
+}

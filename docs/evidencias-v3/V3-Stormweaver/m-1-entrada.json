@@ -1,0 +1,390 @@
+{
+  "ascensaoNos":[7998,7246,8867,39640,2857,49759,39204,64789],
+  "atributos":{
+    "Dex":0,
+    "Int":19,
+    "Str":26
+  },
+  "comuns":{
+    "disparo":5091.416415129,
+    "dps":647348.22807871,
+    "habilidade":642256.81166358,
+    "porAcerto":355119.75625,
+    "porSegundo":0.146692,
+    "velocidade":0.5828,
+    "vidaDoMonstro":32956
+  },
+  "efeitos":[{
+      "espirito":0,
+      "gema":"Enfeeble",
+      "nivelGema":19
+    },{
+      "espirito":30,
+      "gema":"Withering Presence",
+      "nivelGema":19
+    },{
+      "espirito":30,
+      "gema":"Ravenous Swarm",
+      "nivelGema":19
+    }],
+  "fases":[{
+      "choque":100,
+      "critico":7.75,
+      "danoPorDisparo":2313.4395,
+      "disparo":4401.1414244927,
+      "disparosPorSegundo":0.186992,
+      "dps":558106.38320118,
+      "ehp":6197.4393334231,
+      "energiaPorDisparo":140,
+      "energiaPorSegundo":26.55660384,
+      "escudo":3165,
+      "espirito":100,
+      "espiritoLivre":100,
+      "falta":11,
+      "fase":"árvore",
+      "gelo":0,
+      "habilidade":553705.24177669,
+      "mana":682,
+      "manaCusto":131,
+      "manaPorSegundo":76.3468,
+      "manaRecupera":24.2,
+      "nota":18.497196510581,
+      "rajada":558106.38320118,
+      "res":[-12,23,28,40],
+      "segundos":778,
+      "sustenta":1,
+      "velocidade":0.5828,
+      "vida":1796
+    },{
+      "choque":100,
+      "critico":7.75,
+      "danoPorDisparo":2313.4395,
+      "disparo":4572.8378701992,
+      "disparosPorSegundo":0.186992,
+      "dps":671512.85268356,
+      "ehp":7342.8756637859,
+      "energiaPorDisparo":140,
+      "energiaPorSegundo":26.55660384,
+      "escudo":3170,
+      "espirito":100,
+      "espiritoLivre":40,
+      "falta":9,
+      "fase":"com efeitos e maldições",
+      "gelo":0,
+      "habilidade":666940.01481336,
+      "mana":652,
+      "manaCusto":131,
+      "manaPorSegundo":76.3468,
+      "manaRecupera":23.2,
+      "nota":19.021348334894,
+      "rajada":671512.85268356,
+      "res":[-12,23,28,40],
+      "segundos":799,
+      "sustenta":1,
+      "velocidade":0.5828,
+      "vida":1826
+    }],
+  "final":{
+    "choque":100,
+    "critico":7.75,
+    "danoPorDisparo":2313.4395,
+    "disparo":4572.8378701992,
+    "disparosPorSegundo":0.186992,
+    "dps":671512.85268356,
+    "ehp":7342.8756637859,
+    "energiaPorDisparo":140,
+    "energiaPorSegundo":26.55660384,
+    "escudo":3170,
+    "espirito":100,
+    "espiritoLivre":40,
+    "falta":9,
+    "fase":"com efeitos e maldições",
+    "gelo":0,
+    "habilidade":666940.01481336,
+    "mana":652,
+    "manaCusto":131,
+    "manaPorSegundo":76.3468,
+    "manaRecupera":23.2,
+    "nota":19.021348334894,
+    "rajada":671512.85268356,
+    "res":[-12,23,28,40],
+    "segundos":799,
+    "sustenta":1,
+    "velocidade":0.5828,
+    "vida":1826
+  },
+  "invest":"entrada",
+  "isolado":{
+    "semGatilho":666940.01481336,
+    "semItem":[{
+        "disparo":4572.8378701992,
+        "dps":261499.61543357,
+        "ehp":10997.488400053,
+        "item":"Venopuncture",
+        "porSegundo":0.186992,
+        "slot":"Ring 1"
+      },{
+        "disparo":4235.1391942288,
+        "dps":612764.03986154,
+        "ehp":11992.176246108,
+        "item":"Atsak's Sight",
+        "porSegundo":0.15290971428571,
+        "slot":"Helmet"
+      },{
+        "disparo":4572.8378701992,
+        "dps":463532.24447992,
+        "ehp":13585.087606434,
+        "item":"Apron of Emiran",
+        "porSegundo":0.17839466666667,
+        "slot":"Body Armour"
+      },{
+        "disparo":3814.1402574151,
+        "dps":590040.10163305,
+        "ehp":13354.209121024,
+        "item":"Rondel of Fragility",
+        "porSegundo":0.13175,
+        "slot":"Amulet"
+      }]
+  },
+  "joiasPostas":[],
+  "nosQueNaoCouberam":[],
+  "ordem":[{
+      "alvo":14666,
+      "caminho":[44871,56216,9485,60685,2254,14666],
+      "ganho":0.04049072925127,
+      "liga":"escudo",
+      "nome":"Stun and Ailment Threshold from Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":9642,
+      "caminho":[9642],
+      "ganho":0.04049072925127,
+      "liga":"escudo",
+      "nome":"Dampening Shield",
+      "tipo":"Notable"
+    },{
+      "alvo":3215,
+      "caminho":[517,39037,11672,48030,62436,3215],
+      "ganho":0.04049072925127,
+      "liga":"escudo",
+      "nome":"Melding",
+      "tipo":"Notable"
+    },{
+      "alvo":116,
+      "caminho":[41372,6715,116],
+      "ganho":0.04049072925127,
+      "liga":"escudo",
+      "nome":"Insightfulness",
+      "tipo":"Notable"
+    },{
+      "alvo":4061,
+      "caminho":[57710,4456,34058,59376,46358,30979,44733,29432,4061],
+      "ganho":0.010446190113588,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":1546,
+      "caminho":[50423,38856,21081,25745,31890,38827,1546],
+      "ganho":0.030438037958037,
+      "nome":"Spiral into Depression",
+      "tipo":"Notable"
+    },{
+      "alvo":7424,
+      "caminho":[27491,36994,7424],
+      "ganho":0.063065405144261,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":32194,
+      "caminho":[49357,32194],
+      "ganho":0.046442325733185,
+      "nome":"Strength",
+      "tipo":"Normal"
+    },{
+      "alvo":41126,
+      "caminho":[55933,22558,51052,22616,14654,58295,1170,41126],
+      "ganho":0.018168926078953,
+      "nome":"Area Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":5642,
+      "caminho":[53785,23307,59945,64807,57405,5642],
+      "ganho":0.024889296176776,
+      "nome":"Behemoth",
+      "tipo":"Notable"
+    },{
+      "alvo":52298,
+      "caminho":[4527,52298],
+      "ganho":0.029541342949466,
+      "nome":"Strength",
+      "tipo":"Normal"
+    },{
+      "alvo":13856,
+      "caminho":[16845,63114,18073,49952,13856],
+      "ganho":0.029918426151107,
+      "nome":"Ailment Effect",
+      "tipo":"Normal"
+    },{
+      "alvo":18496,
+      "caminho":[18496],
+      "ganho":0.13558161393989,
+      "nome":"Lasting Trauma",
+      "tipo":"Notable"
+    },{
+      "alvo":64443,
+      "caminho":[64443],
+      "ganho":0.1240705231193,
+      "nome":"Impact Force",
+      "tipo":"Notable"
+    },{
+      "alvo":18505,
+      "caminho":[36027,45090,18505],
+      "ganho":0.065595254105236,
+      "nome":"Crushing Verdict",
+      "tipo":"Notable"
+    },{
+      "alvo":15408,
+      "caminho":[15408],
+      "ganho":0.034604858720211,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":34006,
+      "caminho":[34006],
+      "ganho":0.033583814832252,
+      "nome":"Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":64240,
+      "caminho":[47263,60064,3027,54228,64240],
+      "ganho":0.03190971815062,
+      "nome":"Battle Fever",
+      "tipo":"Notable"
+    },{
+      "alvo":56959,
+      "caminho":[38345,56959],
+      "ganho":0.034668282779981,
+      "nome":"Groundbreaking",
+      "tipo":"Notable"
+    },{
+      "alvo":12276,
+      "caminho":[21387,53719,59777,13937,14693,13980,12276],
+      "ganho":0.03031197939582,
+      "nome":"Mace Aftershock Chance",
+      "tipo":"Normal"
+    },{
+      "alvo":976,
+      "caminho":[27082,3446,62498,51561,21762,32314,34291,976],
+      "ganho":0.0098829876512672,
+      "nome":"Physical Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":29997,
+      "caminho":[28304,37258,58815,29997],
+      "ganho":0.0082730285935135,
+      "nome":"Two Handed Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":4547,
+      "caminho":[41363,62518,41414,4547],
+      "ganho":0.029783215036525,
+      "nome":"Unnatural Resilience",
+      "tipo":"Notable"
+    },{
+      "alvo":40539,
+      "caminho":[40539],
+      "ganho":0.026030521495926,
+      "nome":"Aftershock Chance",
+      "tipo":"Normal"
+    },{
+      "alvo":50444,
+      "caminho":[50444],
+      "ganho":0.031607441506633,
+      "nome":"Aftershock Chance",
+      "tipo":"Normal"
+    },{
+      "alvo":48581,
+      "caminho":[15969,41129,24338,48581],
+      "ganho":0.044038119772988,
+      "nome":"Exploit the Elements",
+      "tipo":"Notable"
+    },{
+      "alvo":46024,
+      "caminho":[23930,46024],
+      "ganho":0.031440033432899,
+      "nome":"Sigil of Lightning",
+      "tipo":"Notable"
+    },{
+      "alvo":44299,
+      "caminho":[1433,31238,48552,44495,50104,47168,6006,38105,44299],
+      "ganho":0.028653137375071,
+      "nome":"Enhanced Barrier",
+      "tipo":"Notable"
+    },{
+      "alvo":45918,
+      "caminho":[45918],
+      "ganho":0.087878510544559,
+      "nome":"Mind Over Matter",
+      "tipo":"Keystone"
+    }],
+  "ordemAsc":[{
+      "alvo":39640,
+      "caminho":[49759,2857,7998,39640],
+      "ganho":0.051311277848002,
+      "nome":"Shaper of Storms",
+      "tipo":"Notable"
+    },{
+      "alvo":39204,
+      "caminho":[64789,8867,7246,39204],
+      "ganho":0.048953124817934,
+      "nome":"Force of Will",
+      "tipo":"Notable"
+    }],
+  "principal":[11672,29432,6006,48581,37258,34291,34006,21081,45918,1546,1433,4456,23930,27491,21762,31238,48552,44495,54228,3446,50104,47168,22616,41414,64240,517,38105,44299,46024,18505,15969,41129,22558,38827,62518,51052,49357,976,27082,36994,50423,28304,38856,59945,60685,32194,4547,34058,6715,56959,25745,63114,38345,58295,2254,5642,29997,58815,15408,14693,4061,9485,55933,57405,7424,64807,21387,47263,12276,9642,30979,44733,41372,32314,39037,18073,14654,46358,53719,13980,13856,60064,59777,41126,4527,50444,44871,49952,53785,16845,57710,62498,116,3027,14666,52298,1170,23307,40539,18496,3215,31890,56216,51561,59376,45090,64443,41363,62436,24338,48030,13937,36027],
+  "segundos":830,
+  "spec":{
+    "arma":"mace2",
+    "disparada":"Firestorm",
+    "encadeada":["Apron of Emiran"],
+    "entrou":"melhor ataque",
+    "estimado":411324.76836853,
+    "familia":"ataque",
+    "gatilho":"Fire Spell on Hit",
+    "gema":"Hammer of the Gods",
+    "id":"Metadata/Items/Gems/SkillGemHammerOfTheGods",
+    "itens":["Venopuncture","Apron of Emiran","Atsak's Sight","Rondel of Fragility"],
+    "naBusca":411324.76836853,
+    "nome":"Hammer of the Gods + Fire Spell on Hit + Firestorm (mace2)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Fire Spell on Hit + Firestorm",
+        "tipo":"partida"
+      },{
+        "antes":147926,
+        "depois":214202,
+        "peca":"Venopuncture",
+        "tipo":"item"
+      },{
+        "antes":214202,
+        "depois":282619,
+        "peca":"Apron of Emiran",
+        "tipo":"item"
+      },{
+        "antes":282619,
+        "depois":346896,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":346896,
+        "depois":411324,
+        "peca":"Rondel of Fragility",
+        "tipo":"item"
+      }],
+    "suportes":["Brutality II","Concentrated Area","Heavy Swing"],
+    "sustenta":1,
+    "tipo":"Attack"
+  },
+  "suportes":["Brutality II","Concentrated Area","Heavy Swing","Deliberation","Heft"],
+  "suportesDisparo":["Elemental Penetration","Chaos Attunement","Fire Attunement","Fire Mastery","Ignite III"]
+}

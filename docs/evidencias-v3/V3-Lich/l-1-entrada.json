@@ -1,0 +1,113 @@
+{
+  "armadura":0,
+  "asc":"Lich",
+  "bloqueio":0,
+  "classe":"Witch",
+  "cobertura":{
+    "com":229704.35958012,
+    "dura":6.006,
+    "fica":1,
+    "parte":0.9588579,
+    "porSegundo":0.15965,
+    "sem":229704.35958012,
+    "vale":0.021789412212089,
+    "volta":229704.35958012
+  },
+  "comum":{
+    "area":19,
+    "dps":235097.61287538,
+    "porAcerto":173624.6133125,
+    "velocidade":0.6386,
+    "vida":32956
+  },
+  "conferido":234709.48255792,
+  "custo":114,
+  "custoVida":0,
+  "dps":234709.48255792,
+  "ehp":13436.10090677,
+  "escudo":4835,
+  "estados":[],
+  "evasao":403,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":140,
+    "custoMana":0,
+    "dano":31350.598044505,
+    "disparada":"Firestorm",
+    "fontes":[{
+        "energia":38,
+        "nome":"evento",
+        "porUso":1
+      }],
+    "guardaSobra":false,
+    "maximo":140,
+    "meioCusto":0,
+    "nome":"Fire Spell on Hit",
+    "reembolso":0,
+    "taxa":0.15965,
+    "taxaPob":0.15965
+  },
+  "habilidade":229704.35958012,
+  "invest":"entrada",
+  "mana":698,
+  "manaPorSegundo":35.8,
+  "manaPorUso":0,
+  "movimento":1.213,
+  "rajada":234709.48255792,
+  "rajadaCondicional":234709.48255792,
+  "recargaEscudo":604.4,
+  "regenVida":0,
+  "res":[8,43,73,40],
+  "spec":{
+    "arma":"mace2",
+    "disparada":"Firestorm",
+    "encadeada":["Apron of Emiran"],
+    "entrou":"melhor ataque",
+    "estimado":413907.1175455,
+    "familia":"ataque",
+    "gatilho":"Fire Spell on Hit",
+    "gema":"Hammer of the Gods",
+    "id":"Metadata/Items/Gems/SkillGemHammerOfTheGods",
+    "itens":["Atsak's Sight","Venopuncture","Apron of Emiran"],
+    "linhagem":"Uul-Netol's Embrace",
+    "naBusca":413907.1175455,
+    "nome":"Hammer of the Gods + Fire Spell on Hit + Firestorm (mace2)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Fire Spell on Hit + Firestorm",
+        "tipo":"partida"
+      },{
+        "antes":155887,
+        "depois":217665,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":217665,
+        "depois":277327,
+        "peca":"Venopuncture",
+        "tipo":"item"
+      },{
+        "antes":277327,
+        "depois":351108,
+        "peca":"Uul-Netol's Embrace",
+        "tipo":"linhagem"
+      },{
+        "antes":351108,
+        "depois":413907,
+        "peca":"Apron of Emiran",
+        "tipo":"item"
+      }],
+    "suportes":["Brutality II","Concentrated Area","Heavy Swing"],
+    "sustenta":1,
+    "tipo":"Attack"
+  },
+  "sustenta":1,
+  "velocidade":0.6386,
+  "vida":1897
+}

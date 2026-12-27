@@ -1,0 +1,282 @@
+{
+  "feitas":[{
+      "arma":"dagger",
+      "contas":6095,
+      "entrou":["fraca sozinha, cresce com uma peça"],
+      "etapas":[{
+          "frente":11,
+          "seguem":8,
+          "testadas":970
+        },{
+          "frente":26,
+          "seguem":8,
+          "testadas":2472
+        },{
+          "frente":23,
+          "seguem":8,
+          "testadas":1569
+        },{
+          "frente":20,
+          "seguem":8,
+          "testadas":745
+        }],
+      "gema":"Shroud",
+      "id":"Metadata/Items/Gems/SkillGemShroud",
+      "melhores":[{
+          "conferido":17563.086114441,
+          "dependencias":[{
+              "peca":"Loreweave",
+              "semEla":0.86320637895105,
+              "sozinha":1.1990022816234
+            },{
+              "peca":"Atsak's Sight",
+              "semEla":0.75958005338822,
+              "sozinha":1.8110239158788
+            },{
+              "peca":"Ming's Heart",
+              "semEla":0.81254175425162,
+              "sozinha":1.1449048340405
+            },{
+              "encadeada":true,
+              "peca":"Original Sin",
+              "semEla":0.86707461566343,
+              "sozinha":0.94540239523474
+            },{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "semEla":0.20584336528599,
+              "sozinha":4.6375422243966
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":13947.841363837,
+          "ehp":3049.2617853684,
+          "energia":164.224125,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Loreweave","Atsak's Sight","Ming's Heart","Original Sin"],
+          "nos":[],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":7445,
+              "depois":9298,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":9298,
+              "depois":11748,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":11748,
+              "depois":15228,
+              "peca":"Ming's Heart",
+              "tipo":"item"
+            },{
+              "antes":15228,
+              "depois":17563,
+              "peca":"Original Sin",
+              "tipo":"item"
+            }],
+          "porSegundo":3.0875,
+          "porque":"maior dano",
+          "rajada":17563.086114441,
+          "sustenta":1,
+          "total":17563.086114441
+        },{
+          "conferido":17214.790116645,
+          "dependencias":[{
+              "peca":"Loreweave",
+              "semEla":0.8576436611325,
+              "sozinha":1.1990022816234
+            },{
+              "peca":"Atsak's Sight",
+              "semEla":0.7679461590661,
+              "sozinha":1.8110239158788
+            },{
+              "peca":"Ming's Heart",
+              "semEla":0.79648835568659,
+              "sozinha":1.1449048340405
+            },{
+              "encadeada":true,
+              "peca":"Blackflame Covenant",
+              "semEla":0.88461758983737,
+              "sozinha":0.898
+            },{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "semEla":0.20533081146218,
+              "sozinha":4.6375422243966
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":15233.923488689,
+          "ehp":3819.3370184848,
+          "energia":164.224125,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Loreweave","Atsak's Sight","Ming's Heart"],
+          "nos":[{
+              "dist":17,
+              "id":42680,
+              "nome":"Blackflame Covenant"
+            }],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":7445,
+              "depois":9298,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":9298,
+              "depois":11748,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":11748,
+              "depois":15228,
+              "peca":"Ming's Heart",
+              "tipo":"item"
+            },{
+              "antes":15228,
+              "depois":17214,
+              "peca":"Blackflame Covenant",
+              "tipo":"ponto"
+            }],
+          "porSegundo":3.0875,
+          "porque":"maior dano",
+          "rajada":19170.144896041,
+          "sustenta":1,
+          "total":17214.790116645
+        },{
+          "conferido":16894.935643465,
+          "dependencias":[{
+              "peca":"Loreweave",
+              "semEla":0.84033145161703,
+              "sozinha":1.1990022816234
+            },{
+              "peca":"Atsak's Sight",
+              "semEla":0.7619478129312,
+              "sozinha":1.8110239158788
+            },{
+              "peca":"Ming's Heart",
+              "semEla":0.78316247516242,
+              "sozinha":1.1449048340405
+            },{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "semEla":0.33161717963935,
+              "sozinha":4.6375422243966
+            },{
+              "peca":"Atziri's Impatience",
+              "semEla":0.90136514656881,
+              "sozinha":1.4233576642336
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":11292.284735191,
+          "ehp":3819.3370184848,
+          "energia":164.224125,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Loreweave","Atsak's Sight","Ming's Heart"],
+          "linhagem":"Atziri's Impatience",
+          "nos":[],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":7445,
+              "depois":9298,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":9298,
+              "depois":11748,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":11748,
+              "depois":15228,
+              "peca":"Ming's Heart",
+              "tipo":"item"
+            },{
+              "antes":15228,
+              "depois":16894,
+              "peca":"Atziri's Impatience",
+              "tipo":"linhagem"
+            }],
+          "porSegundo":3.0875,
+          "porque":"maior dano",
+          "rajada":16894.935643465,
+          "sustenta":1,
+          "total":16894.935643465
+        },{
+          "conferido":16579.963236996,
+          "dependencias":[{
+              "peca":"Loreweave",
+              "semEla":0.83928547986099,
+              "sozinha":1.1990022816234
+            },{
+              "peca":"Atsak's Sight",
+              "semEla":0.79675656318255,
+              "sozinha":1.8110239158788
+            },{
+              "peca":"Ming's Heart",
+              "semEla":0.77041212676528,
+              "sozinha":1.1449048340405
+            },{
+              "encadeada":true,
+              "peca":"Rondel of Fragility",
+              "semEla":0.91848853491799,
+              "sozinha":0.9917004053136
+            },{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "semEla":0.2363261417902,
+              "sozinha":4.6375422243966
+            }],
+          "disparada":"Ember Fusillade",
+          "disparo":12661.684494173,
+          "ehp":2252.843773824,
+          "energia":177.362055,
+          "gatilho":"Fire Spell on Hit",
+          "itens":["Loreweave","Atsak's Sight","Ming's Heart","Rondel of Fragility"],
+          "nos":[],
+          "passos":[{
+              "peca":"Fire Spell on Hit + Ember Fusillade",
+              "tipo":"partida"
+            },{
+              "antes":7445,
+              "depois":9298,
+              "peca":"Loreweave",
+              "tipo":"item"
+            },{
+              "antes":9298,
+              "depois":11748,
+              "peca":"Atsak's Sight",
+              "tipo":"item"
+            },{
+              "antes":11748,
+              "depois":15228,
+              "peca":"Ming's Heart",
+              "tipo":"item"
+            },{
+              "antes":15228,
+              "depois":16579,
+              "peca":"Rondel of Fragility",
+              "tipo":"item"
+            }],
+          "porSegundo":3.3345,
+          "porque":"Pareto: sustenta",
+          "rajada":16579.963236996,
+          "sustenta":1,
+          "total":16579.963236996
+        }],
+      "segundos":406,
+      "sozinha":{
+        "disparo":0,
+        "ehp":10804.215482786,
+        "energia":0,
+        "rajada":1605.4429427381,
+        "sustenta":1,
+        "total":1605.4429427381
+      },
+      "suportes":["Chaos Attunement","Cooldown Recovery II","Brutality II"],
+      "tipo":"Attack"
+    }]
+}

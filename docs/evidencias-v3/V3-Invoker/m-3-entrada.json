@@ -1,0 +1,373 @@
+{
+  "ascensaoNos":[27686,13065,23415,12876,23587,25434,7621,17268],
+  "atributos":{
+    "Dex":1,
+    "Int":20,
+    "Str":9
+  },
+  "comuns":{
+    "dps":50360.71425,
+    "habilidade":50360.71425,
+    "porAcerto":0,
+    "velocidade":0,
+    "vidaDoMonstro":32956
+  },
+  "efeitos":[{
+      "espirito":30,
+      "gema":"Ravenous Swarm",
+      "nivelGema":20
+    },{
+      "espirito":0,
+      "gema":"Enfeeble",
+      "nivelGema":20
+    }],
+  "fases":[{
+      "critico":0,
+      "disparo":0,
+      "dps":34590.73620171,
+      "ehp":21167.617812371,
+      "escudo":3219,
+      "espirito":250,
+      "espiritoLivre":231,
+      "falta":0,
+      "fase":"árvore",
+      "gelo":0,
+      "habilidade":34590.73620171,
+      "mana":825,
+      "manaCusto":0,
+      "manaPorSegundo":0,
+      "manaRecupera":55.8,
+      "nota":18.17284136914,
+      "rajada":34590.73620171,
+      "res":[-5,70,46,66],
+      "segundos":105,
+      "sustenta":1,
+      "velocidade":0,
+      "vida":1835
+    },{
+      "critico":0,
+      "disparo":0,
+      "dps":50360.71425,
+      "ehp":25578.473612337,
+      "escudo":3219,
+      "espirito":250,
+      "espiritoLivre":202,
+      "falta":0,
+      "fase":"com efeitos e maldições",
+      "gelo":0,
+      "habilidade":50360.71425,
+      "mana":783,
+      "manaCusto":0,
+      "manaPorSegundo":0,
+      "manaRecupera":52.9,
+      "nota":18.927008427208,
+      "rajada":50360.71425,
+      "res":[-5,70,46,66],
+      "segundos":126,
+      "sustenta":1,
+      "velocidade":0,
+      "vida":1930
+    }],
+  "final":{
+    "critico":0,
+    "disparo":0,
+    "dps":50360.71425,
+    "ehp":25578.473612337,
+    "escudo":3219,
+    "espirito":250,
+    "espiritoLivre":202,
+    "falta":0,
+    "fase":"com efeitos e maldições",
+    "gelo":0,
+    "habilidade":50360.71425,
+    "mana":783,
+    "manaCusto":0,
+    "manaPorSegundo":0,
+    "manaRecupera":52.9,
+    "nota":18.927008427208,
+    "rajada":50360.71425,
+    "res":[-5,70,46,66],
+    "segundos":126,
+    "sustenta":1,
+    "velocidade":0,
+    "vida":1930
+  },
+  "invest":"entrada",
+  "isolado":{
+    "semItem":[{
+        "dps":45101.26775,
+        "ehp":40955.090060683,
+        "item":"Carrion Call",
+        "slot":"Weapon 2"
+      },{
+        "dps":45944.45625,
+        "ehp":40718.238635195,
+        "item":"Evergrasping Ring",
+        "slot":"Ring 1"
+      },{
+        "dps":36625.974,
+        "ehp":39279.969924293,
+        "item":"Bones of Ullr",
+        "slot":"Boots"
+      }]
+  },
+  "joiasPostas":[],
+  "nosQueNaoCouberam":[],
+  "ordem":[{
+      "alvo":29361,
+      "caminho":[52980,18970,17366,29361],
+      "ganho":0.054332183230138,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":12249,
+      "caminho":[48198,13411,5702,24647,56045,62841,17367,12761,12249],
+      "ganho":0.041429407844233,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":3215,
+      "caminho":[61196,58329,31950,8569,47177,11672,48030,62436,3215],
+      "ganho":0.034189074142604,
+      "nome":"Melding",
+      "tipo":"Notable"
+    },{
+      "alvo":116,
+      "caminho":[41372,6715,116],
+      "ganho":0.049586481701411,
+      "nome":"Insightfulness",
+      "tipo":"Notable"
+    },{
+      "alvo":28544,
+      "caminho":[40783,15358,10320,14548,3443,55180,28544],
+      "ganho":0.015089923757786,
+      "nome":"Jewel Socket",
+      "tipo":"Socket"
+    },{
+      "alvo":62984,
+      "caminho":[15975,62984],
+      "ganho":0.10728769406525,
+      "nome":"Mindful Awareness",
+      "tipo":"Notable"
+    },{
+      "alvo":21336,
+      "caminho":[21336],
+      "ganho":0.098749436469868,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":63545,
+      "caminho":[63545],
+      "ganho":0.049678681217657,
+      "nome":"Minion Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":49088,
+      "caminho":[47155,17394,49088],
+      "ganho":0.053635042804033,
+      "nome":"Armed Force",
+      "tipo":"Notable"
+    },{
+      "alvo":34324,
+      "caminho":[11604,17088,16387,51741,57821,26034,42805,56838,34324],
+      "ganho":0.037747031238265,
+      "nome":"Spectral Ward",
+      "tipo":"Notable"
+    },{
+      "alvo":49356,
+      "caminho":[31765,722,15775,15343,60239,49356],
+      "ganho":0.040127816436492,
+      "nome":"First Principle of the Hollow",
+      "tipo":"Notable"
+    },{
+      "alvo":3209,
+      "caminho":[30808,14267,15671,48773,44776,1841,9405,59720,3209],
+      "ganho":0.026524117064703,
+      "nome":"Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":15625,
+      "caminho":[27705,2582,48116,34015,24287,15625],
+      "ganho":0.014271001570051,
+      "nome":"Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":29285,
+      "caminho":[24786,30657,16602,29285],
+      "ganho":0.0071428562289277,
+      "nome":"Movement Speed",
+      "tipo":"Normal"
+    },{
+      "alvo":18864,
+      "caminho":[20649,65290,57069,52257,6230,2745,18864],
+      "ganho":0.011794208177685,
+      "nome":"Ailment Magnitude",
+      "tipo":"Normal"
+    },{
+      "alvo":58593,
+      "caminho":[18314,58593],
+      "ganho":0.05589872523459,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":51707,
+      "caminho":[65091,51707],
+      "ganho":0.055853184946407,
+      "nome":"Enhanced Reflexes",
+      "tipo":"Notable"
+    },{
+      "alvo":59657,
+      "caminho":[26556,59657],
+      "ganho":0.042936073566722,
+      "nome":"First Teachings of the Keeper",
+      "tipo":"Notable"
+    },{
+      "alvo":53941,
+      "caminho":[53941],
+      "ganho":0.044928821052597,
+      "nome":"Shimmering",
+      "tipo":"Notable"
+    },{
+      "alvo":14539,
+      "caminho":[14539],
+      "ganho":0.036408046174569,
+      "liga":"evasao",
+      "nome":"Deflection and Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":42103,
+      "caminho":[32891,331,42103],
+      "ganho":0.036408046174569,
+      "liga":"evasao",
+      "nome":"Enduring Deflection",
+      "tipo":"Notable"
+    },{
+      "alvo":53185,
+      "caminho":[64990,60891,53185],
+      "ganho":0.041729943540564,
+      "nome":"The Winter Owl",
+      "tipo":"Notable"
+    },{
+      "alvo":3630,
+      "caminho":[62624,3630],
+      "ganho":0.042542306169272,
+      "nome":"Evasion and Energy Shield Delay",
+      "tipo":"Normal"
+    },{
+      "alvo":52180,
+      "caminho":[53272,2560,20044,30736,52180],
+      "ganho":0.03844099178728,
+      "nome":"Trained Deflection",
+      "tipo":"Notable"
+    },{
+      "alvo":3170,
+      "caminho":[65161,3170],
+      "ganho":0.04855026043888,
+      "nome":"Deflection",
+      "tipo":"Normal"
+    },{
+      "alvo":22811,
+      "caminho":[22811],
+      "ganho":0.057301475265689,
+      "nome":"The Wild Cat",
+      "tipo":"Notable"
+    },{
+      "alvo":58526,
+      "caminho":[22329,58526],
+      "ganho":0.044310366309816,
+      "nome":"Deflection",
+      "tipo":"Normal"
+    },{
+      "alvo":52245,
+      "caminho":[41886,9663,19359,52245],
+      "ganho":0.032982542267209,
+      "nome":"Distant Dreamer",
+      "tipo":"Notable"
+    },{
+      "alvo":38668,
+      "caminho":[5188,38668],
+      "ganho":0.028976661719685,
+      "nome":"Evasion",
+      "tipo":"Normal"
+    },{
+      "alvo":38728,
+      "caminho":[38728],
+      "ganho":0.029551364693404,
+      "nome":"Deflection and Evasion",
+      "tipo":"Normal"
+    }],
+  "ordemAsc":[{
+      "alvo":23415,
+      "caminho":[23415],
+      "ganho":0.13557627863542,
+      "nome":"Evasion and Energy Shield",
+      "tipo":"Normal"
+    },{
+      "alvo":7621,
+      "caminho":[17268,7621],
+      "ganho":0,
+      "nome":"I am the Thunder...",
+      "tipo":"Notable"
+    },{
+      "alvo":12876,
+      "caminho":[27686,12876],
+      "ganho":0,
+      "nome":"Faith is a Choice",
+      "tipo":"Notable"
+    },{
+      "alvo":13065,
+      "caminho":[13065],
+      "ganho":0,
+      "nome":"Triggered Spell Damage",
+      "tipo":"Normal"
+    },{
+      "alvo":23587,
+      "caminho":[25434,23587],
+      "ganho":0,
+      "nome":"I am the Blizzard...",
+      "tipo":"Notable"
+    }],
+  "principal":[11672,48773,6715,2582,58329,21336,57821,56838,15343,65161,34324,32891,38728,5188,38668,26034,65091,47177,1841,19359,30808,51707,13411,56045,53941,53272,24647,12249,53185,55180,12761,61196,22811,48116,20044,17394,59720,52180,3215,14539,42805,9663,722,63545,24287,3170,15975,29285,49088,15775,3443,18864,18970,52980,10320,49356,47155,8569,52245,60891,2560,48198,14548,41886,2745,16602,65290,27705,29361,6230,30657,17367,40783,51741,62984,62841,3209,52257,17088,17366,34015,20649,14267,15625,31950,24786,62624,11604,57069,15358,41372,44776,116,18314,26556,42103,59657,331,16387,9405,64990,5702,15671,58526,28544,58593,22329,30736,62436,3630,48030,31765,60239],
+  "segundos":130,
+  "spec":{
+    "arma":"sceptre",
+    "encadeada":[],
+    "entrou":"melhor lacaio",
+    "estimado":28578.200935345,
+    "familia":"lacaio",
+    "gema":"Skeletal Sniper",
+    "id":"Metadata/Items/Gems/SkillGemSkeletalSniper",
+    "itens":["Bones of Ullr","Carrion Call","Evergrasping Ring"],
+    "linhagem":"Dialla's Desire",
+    "naBusca":28578.200935345,
+    "nome":"Skeletal Sniper (sceptre)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "antes":11478,
+        "depois":16041,
+        "peca":"Dialla's Desire",
+        "tipo":"linhagem"
+      },{
+        "antes":16041,
+        "depois":20625,
+        "peca":"Bones of Ullr",
+        "tipo":"item"
+      },{
+        "antes":20625,
+        "depois":23970,
+        "peca":"Carrion Call",
+        "tipo":"item"
+      },{
+        "antes":23970,
+        "depois":28578,
+        "peca":"Evergrasping Ring",
+        "tipo":"item"
+      }],
+    "suportes":["Feeding Frenzy II","Brutality II","Heft"],
+    "sustenta":1,
+    "tipo":"Minion"
+  },
+  "suportes":["Dialla's Desire","Feeding Frenzy II","Brutality II","Heft","Heavy Projectiles II"],
+  "suportesDisparo":[]
+}

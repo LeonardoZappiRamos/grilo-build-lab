@@ -1,0 +1,238 @@
+{
+  "feitas":[{
+      "arma":"sceptre",
+      "contas":4033,
+      "entrou":["melhor lacaio"],
+      "etapas":[{
+          "frente":4,
+          "seguem":5,
+          "testadas":315
+        },{
+          "frente":5,
+          "seguem":6,
+          "testadas":1427
+        },{
+          "frente":8,
+          "seguem":6,
+          "testadas":1053
+        },{
+          "frente":6,
+          "seguem":6,
+          "testadas":678
+        }],
+      "gema":"Skeletal Brute",
+      "id":"Metadata/Items/Gems/SkillGemSkeletalBrute",
+      "melhores":[{
+          "conferido":26160.879338406,
+          "dependencias":[{
+              "peca":"Bones of Ullr",
+              "semEla":0.6,
+              "sozinha":1.6666666666667
+            },{
+              "peca":"Carrion Call",
+              "semEla":0.87083764256808,
+              "sozinha":1.1530690711102
+            },{
+              "peca":"Evergrasping Ring",
+              "semEla":0.88751237878331,
+              "sozinha":1.1611322745352
+            },{
+              "peca":"Uul-Netol's Embrace",
+              "semEla":0.82003195374457,
+              "sozinha":1.2578314343761
+            }],
+          "disparo":0,
+          "ehp":5142.163277975,
+          "energia":0,
+          "itens":["Bones of Ullr","Carrion Call","Evergrasping Ring"],
+          "linhagem":"Uul-Netol's Embrace",
+          "nos":[],
+          "passos":[{
+              "antes":9632,
+              "depois":16054,
+              "peca":"Bones of Ullr",
+              "tipo":"item"
+            },{
+              "antes":16054,
+              "depois":20193,
+              "peca":"Uul-Netol's Embrace",
+              "tipo":"linhagem"
+            },{
+              "antes":20193,
+              "depois":23218,
+              "peca":"Carrion Call",
+              "tipo":"item"
+            },{
+              "antes":23218,
+              "depois":26160,
+              "peca":"Evergrasping Ring",
+              "tipo":"item"
+            }],
+          "porque":"maior dano",
+          "rajada":26160.879338406,
+          "sustenta":1,
+          "total":26160.879338406
+        },{
+          "conferido":21007.526251521,
+          "dependencias":[{
+              "peca":"Bones of Ullr",
+              "semEla":0.5,
+              "sozinha":1.6666666666667
+            },{
+              "peca":"Evergrasping Ring",
+              "semEla":0.71886752713698,
+              "sozinha":1.1611322745352
+            },{
+              "encadeada":true,
+              "peca":"Cospri's Will",
+              "semEla":0.83333333333333,
+              "sozinha":1
+            },{
+              "peca":"Dialla's Desire",
+              "semEla":0.59156636608937,
+              "sozinha":1.5050669268969
+            }],
+          "disparo":0,
+          "ehp":10518.177028525,
+          "energia":0,
+          "itens":["Bones of Ullr","Evergrasping Ring","Cospri's Will"],
+          "linhagem":"Dialla's Desire",
+          "nos":[],
+          "passos":[{
+              "antes":9632,
+              "depois":16054,
+              "peca":"Bones of Ullr",
+              "tipo":"item"
+            },{
+              "antes":16054,
+              "depois":18641,
+              "peca":"Evergrasping Ring",
+              "tipo":"item"
+            },{
+              "antes":18641,
+              "depois":21007,
+              "peca":"Dialla's Desire",
+              "tipo":"linhagem"
+            },{
+              "antes":21007,
+              "depois":25209,
+              "peca":"Cospri's Will",
+              "tipo":"item"
+            }],
+          "porque":"maior dano",
+          "rajada":25209.031501825,
+          "sustenta":1,
+          "total":25209.031501825
+        },{
+          "conferido":25209.031501825,
+          "dependencias":[{
+              "peca":"Bones of Ullr",
+              "semEla":0.66666666666667,
+              "sozinha":1.6666666666667
+            },{
+              "peca":"Evergrasping Ring",
+              "semEla":0.86264103256437,
+              "sozinha":1.1611322745352
+            },{
+              "peca":"Morior Invictus",
+              "semEla":0.83333333333333,
+              "sozinha":1.3333333333333
+            },{
+              "peca":"Dialla's Desire",
+              "semEla":0.73945795761171,
+              "sozinha":1.5050669268969
+            }],
+          "disparo":0,
+          "ehp":9863.9025654016,
+          "energia":0,
+          "itens":["Bones of Ullr","Evergrasping Ring","Morior Invictus"],
+          "linhagem":"Dialla's Desire",
+          "nos":[],
+          "passos":[{
+              "antes":9632,
+              "depois":16054,
+              "peca":"Bones of Ullr",
+              "tipo":"item"
+            },{
+              "antes":16054,
+              "depois":18641,
+              "peca":"Evergrasping Ring",
+              "tipo":"item"
+            },{
+              "antes":18641,
+              "depois":21007,
+              "peca":"Dialla's Desire",
+              "tipo":"linhagem"
+            },{
+              "antes":21007,
+              "depois":25209,
+              "peca":"Morior Invictus",
+              "tipo":"item"
+            }],
+          "porque":"maior dano",
+          "rajada":25209.031501825,
+          "sustenta":1,
+          "total":25209.031501825
+        },{
+          "conferido":24150.699200402,
+          "dependencias":[{
+              "peca":"Bones of Ullr",
+              "semEla":0.8,
+              "sozinha":1.6666666666667
+            },{
+              "peca":"Evergrasping Ring",
+              "semEla":0.86413536217844,
+              "sozinha":1.1611322745352
+            },{
+              "peca":"Carrion Call",
+              "semEla":0.86985167912533,
+              "sozinha":1.1530690711102
+            },{
+              "peca":"Dialla's Desire",
+              "semEla":0.88828720102614,
+              "sozinha":1.5050669268969
+            }],
+          "disparo":0,
+          "ehp":5142.163277975,
+          "energia":0,
+          "itens":["Bones of Ullr","Evergrasping Ring","Carrion Call"],
+          "linhagem":"Dialla's Desire",
+          "nos":[],
+          "passos":[{
+              "antes":9632,
+              "depois":16054,
+              "peca":"Bones of Ullr",
+              "tipo":"item"
+            },{
+              "antes":16054,
+              "depois":18641,
+              "peca":"Evergrasping Ring",
+              "tipo":"item"
+            },{
+              "antes":18641,
+              "depois":21007,
+              "peca":"Dialla's Desire",
+              "tipo":"linhagem"
+            },{
+              "antes":21007,
+              "depois":24150,
+              "peca":"Carrion Call",
+              "tipo":"item"
+            }],
+          "rajada":24150.699200402,
+          "sustenta":1,
+          "total":24150.699200402
+        }],
+      "segundos":130,
+      "sozinha":{
+        "disparo":0,
+        "ehp":15839.379813989,
+        "energia":0,
+        "rajada":9632.5040771966,
+        "sustenta":1,
+        "total":9632.5040771966
+      },
+      "suportes":["Feeding Frenzy II","Brutality II","Heavy Swing"],
+      "tipo":"Minion"
+    }]
+}

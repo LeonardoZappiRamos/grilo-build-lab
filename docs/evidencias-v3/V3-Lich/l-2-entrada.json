@@ -1,0 +1,119 @@
+{
+  "armadura":2391,
+  "asc":"Lich",
+  "bloqueio":0,
+  "canaliza":1.5723270440252,
+  "classe":"Witch",
+  "cobertura":{
+    "com":203958.189953,
+    "dura":12,
+    "fica":1,
+    "parte":1,
+    "porSegundo":0.20199060960781,
+    "sem":168281.81687831,
+    "vale":0.22518507614806,
+    "volta":203958.189953
+  },
+  "comum":{
+    "dps":213535.7003891,
+    "porAcerto":222818.3208504,
+    "velocidade":6.36,
+    "vida":32956
+  },
+  "conferido":206176.37062638,
+  "custo":15.251572327044,
+  "custoVida":1.4150943396226,
+  "dps":206176.37062638,
+  "dpsEfeitoFixo":206176.37062638,
+  "ehp":13136.565613442,
+  "escudo":4855,
+  "estados":[],
+  "estagios":10,
+  "evasao":232,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":80,
+    "custoMana":188,
+    "dano":10981.60294525,
+    "disparada":"Frost Bomb",
+    "fontes":[{
+        "energia":42.4,
+        "nome":"Shock",
+        "porUso":0.034812032182879
+      },{
+        "energia":42.4,
+        "nome":"Ignite",
+        "porUso":0.84276729559748
+      }],
+    "guardaSobra":false,
+    "maximo":80,
+    "meioCusto":0,
+    "nome":"Cast on Elemental Ailment",
+    "recarga":4.62,
+    "reembolso":0,
+    "taxa":0.20199060960781,
+    "taxaPob":0.21645021645022
+  },
+  "habilidade":203958.189953,
+  "invest":"entrada",
+  "mana":733,
+  "manaPorSegundo":34.65,
+  "manaPorUso":0,
+  "movimento":1.229,
+  "rajada":206176.37062638,
+  "recargaEscudo":606.9,
+  "regenVida":0,
+  "res":[30,-10,30,60],
+  "spec":{
+    "arma":"staff",
+    "disparada":"Frost Bomb",
+    "encadeada":[],
+    "entrou":"melhor magia",
+    "estimado":562074.83657693,
+    "familia":"magia",
+    "gatilho":"Cast on Elemental Ailment",
+    "gema":"Flameblast",
+    "id":"Metadata/Items/Gems/SkillGemFlameblast",
+    "itens":["Loreweave","Atsak's Sight","Doedre's Tenure"],
+    "linhagem":"Xoph's Pyre",
+    "naBusca":562074.83657693,
+    "nome":"Flameblast + Cast on Elemental Ailment + Frost Bomb (staff)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Elemental Ailment + Frost Bomb",
+        "tipo":"partida"
+      },{
+        "antes":243507,
+        "depois":324934,
+        "peca":"Xoph's Pyre",
+        "tipo":"linhagem"
+      },{
+        "antes":324934,
+        "depois":373256,
+        "peca":"Loreweave",
+        "tipo":"item"
+      },{
+        "antes":373256,
+        "depois":461567,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":461567,
+        "depois":562074,
+        "peca":"Doedre's Tenure",
+        "tipo":"item"
+      }],
+    "suportes":["Extraction","Concentrated Area","Elemental Penetration"],
+    "sustenta":1,
+    "tipo":"Spell"
+  },
+  "sustenta":1,
+  "velocidade":0.46033584250145,
+  "vida":1796
+}

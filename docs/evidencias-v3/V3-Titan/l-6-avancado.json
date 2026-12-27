@@ -1,0 +1,117 @@
+{
+  "armadura":21136,
+  "asc":"Titan",
+  "bloqueio":25,
+  "canaliza":1.7817431610535,
+  "classe":"Warrior",
+  "cobertura":{
+    "com":1318862.5413033,
+    "dura":12,
+    "fica":1,
+    "parte":0.69404192,
+    "porSegundo":0.057836826666667,
+    "sem":1318862.5413033,
+    "vale":0.00012443344671342,
+    "volta":1318862.5413033
+  },
+  "comum":{
+    "area":20,
+    "dps":1195501.5138244,
+    "encadeia":0,
+    "perfura":0,
+    "porAcerto":184943.337796,
+    "projeteis":1,
+    "velocidade":0.74646,
+    "vida":32956
+  },
+  "conferido":1319026.651915,
+  "custo":152.72084237601,
+  "custoVida":0,
+  "dps":1319026.651915,
+  "ehp":102019.56665743,
+  "escudo":129,
+  "estados":[],
+  "evasao":31798,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":80,
+    "custoMana":118,
+    "dano":2837.4760721486,
+    "disparada":"Frost Bomb",
+    "fontes":[{
+        "energia":13.87,
+        "nome":"evento",
+        "porUso":0.46488888888889
+      }],
+    "guardaSobra":false,
+    "maximo":80,
+    "meioCusto":0,
+    "nome":"Cast on Critical",
+    "recarga":6.006,
+    "reembolso":0,
+    "taxa":0.057836826666667,
+    "taxaPob":0.057836826666667
+  },
+  "habilidade":1318862.5413033,
+  "invest":"avancado",
+  "mana":746,
+  "manaPorSegundo":29.8,
+  "manaPorUso":0,
+  "movimento":0.97,
+  "rajada":1319026.651915,
+  "recargaEscudo":16.1,
+  "regenVida":26.4,
+  "res":[74,34,34,27],
+  "spec":{
+    "arma":"bow",
+    "disparada":"Frost Bomb",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":305525.84566613,
+    "familia":"ataque",
+    "gatilho":"Cast on Critical",
+    "gema":"Snipe",
+    "id":"Metadata/Items/Gems/SkillGemSnipe",
+    "itens":["Venopuncture","Apron of Emiran","Atsak's Sight"],
+    "linhagem":"Uul-Netol's Embrace",
+    "naBusca":307542.98914402,
+    "nome":"Snipe + Cast on Critical + Frost Bomb (bow)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Critical + Frost Bomb",
+        "tipo":"partida"
+      },{
+        "antes":94666,
+        "depois":142085,
+        "peca":"Venopuncture",
+        "tipo":"item"
+      },{
+        "antes":147535,
+        "depois":202757,
+        "peca":"Apron of Emiran",
+        "tipo":"item"
+      },{
+        "antes":206329,
+        "depois":255141,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":261202,
+        "depois":307542,
+        "peca":"Uul-Netol's Embrace",
+        "tipo":"linhagem"
+      }],
+    "suportes":["Window of Opportunity II","Concentrated Area","Brutality II"],
+    "sustenta":0.92377069001054,
+    "tipo":"Attack"
+  },
+  "sustenta":1,
+  "velocidade":0.74646,
+  "vida":2642
+}

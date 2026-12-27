@@ -1,0 +1,125 @@
+{
+ "pasta": "REF-Invoker",
+ "candidatas": [
+  {
+   "arquivo": "m-1-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Cyclone (sword1d)",
+   "invest": "avancado",
+   "familia": "ataque",
+   "gema": "Cyclone",
+   "arma": "sword1d",
+   "itens": [],
+   "entrou": "guia real, peças livres",
+   "motor": 173388.91935366,
+   "rajadaMotor": 173388.91935366,
+   "rajada": 167564.98871464573,
+   "sustentado": {
+    "10": 171754.11343251282,
+    "30": 173150.4883384695,
+    "60": 173150.48833847043
+   },
+   "acumulado": {
+    "3": 502694.9661439372,
+    "10": 1717541.1343251283,
+    "30": 5194514.650154085,
+    "60": 10389029.300308226
+   },
+   "chefe": 173150.4883384695,
+   "disparosPorSegundo": 0,
+   "limpeza": {
+    "dps": 180426.76770374,
+    "golpesPorMonstro": 2,
+    "monstrosPorSegundo": 4.139025
+   },
+   "sobrevivencia": {
+    "ehp": 107577.97473991,
+    "vida": 2179,
+    "escudo": 1884,
+    "res": [
+     82,
+     82,
+     82,
+     54
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 235.5
+   },
+   "mobilidade": {
+    "velocidade": 0.96,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [],
+   "simulacaoContraMotor": -0.0013751225630754815,
+   "naFrente": true
+  },
+  {
+   "arquivo": "m-2-avancado.json",
+   "valida": true,
+   "faltaAtributo": 0,
+   "nome": "Cyclone (sword1d, peças do guia)",
+   "invest": "avancado",
+   "familia": "ataque",
+   "gema": "Cyclone",
+   "arma": "sword1d",
+   "itens": [
+    "Berek's Pass",
+    "Berek's Respite",
+    "Mageblood"
+   ],
+   "linhagem": "Vorana's Siege",
+   "entrou": "guia real, peças do guia",
+   "motor": 143459.9536209,
+   "rajadaMotor": 143459.9536209,
+   "rajada": 142706.40177327543,
+   "sustentado": {
+    "10": 143326.8643896813,
+    "30": 143326.86438968085,
+    "60": 129056.22421235271
+   },
+   "acumulado": {
+    "3": 428119.2053198263,
+    "10": 1433268.6438968128,
+    "30": 4299805.931690426,
+    "60": 7743373.452741163
+   },
+   "chefe": 143326.86438968085,
+   "disparosPorSegundo": 0,
+   "limpeza": {
+    "dps": 164793.00796508,
+    "golpesPorMonstro": 2,
+    "monstrosPorSegundo": 3.853575
+   },
+   "sobrevivencia": {
+    "ehp": 100963.32408419,
+    "vida": 1834,
+    "escudo": 2069,
+    "res": [
+     82,
+     82,
+     82,
+     54
+    ],
+    "regenVida": 0,
+    "recargaEscudo": 258.6
+   },
+   "mobilidade": {
+    "velocidade": 0.989,
+    "paradoParaAtacar": false
+   },
+   "condicoes": [
+    "fica sem mana: ataca 90% de um minuto"
+   ],
+   "simulacaoContraMotor": -0.0009277099835877101,
+   "naFrente": true
+  }
+ ],
+ "melhores": {
+  "rajada": "Cyclone (sword1d) [avancado]",
+  "umMinuto": "Cyclone (sword1d) [avancado]",
+  "limpeza": "Cyclone (sword1d) [avancado]",
+  "sobrevivencia": "Cyclone (sword1d) [avancado]",
+  "equilibrio": "Cyclone (sword1d) [avancado]"
+ }
+}

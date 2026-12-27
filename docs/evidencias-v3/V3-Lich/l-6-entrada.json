@@ -1,0 +1,118 @@
+{
+  "armadura":524,
+  "asc":"Lich",
+  "bloqueio":0,
+  "canaliza":1.6978145424837,
+  "classe":"Witch",
+  "cobertura":{
+    "com":74287.421977431,
+    "dura":12,
+    "fica":0.99703000204978,
+    "parte":0.2738815037594,
+    "porSegundo":0.022823458646617,
+    "sem":73983.56869158,
+    "vale":0.0044882167735139,
+    "volta":74287.421977431
+  },
+  "comum":{
+    "area":20,
+    "dps":75311.710783878,
+    "encadeia":0,
+    "perfura":0,
+    "porAcerto":94425.138003125,
+    "projeteis":1,
+    "velocidade":0.78336,
+    "vida":32956
+  },
+  "conferido":74318.78785024,
+  "custo":135.31454248366,
+  "custoVida":0,
+  "dps":74094.989494546,
+  "dpsEfeitoFixo":74315.622985546,
+  "ehp":11471.170175253,
+  "escudo":4184,
+  "estados":[],
+  "evasao":334,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":80,
+    "custoMana":118,
+    "dano":1235.6150113437,
+    "disparada":"Frost Bomb",
+    "fontes":[{
+        "energia":40.4,
+        "nome":"evento",
+        "porUso":0.058270676691729
+      }],
+    "guardaSobra":false,
+    "maximo":80,
+    "meioCusto":0,
+    "nome":"Cast on Critical",
+    "recarga":6.006,
+    "reembolso":0,
+    "taxa":0.022823458646617,
+    "taxaPob":0.022823458646617
+  },
+  "habilidade":74066.788486431,
+  "invest":"entrada",
+  "mana":604,
+  "manaPorSegundo":17.3,
+  "manaPorUso":0,
+  "movimento":1.188,
+  "rajada":74094.989494546,
+  "recargaEscudo":523,
+  "regenVida":0,
+  "res":[33,33,38,60],
+  "spec":{
+    "arma":"bow",
+    "disparada":"Frost Bomb",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":382763.09052333,
+    "familia":"ataque",
+    "gatilho":"Cast on Critical",
+    "gema":"Snipe",
+    "id":"Metadata/Items/Gems/SkillGemSnipe",
+    "itens":["Atsak's Sight","Edyrn's Tusks","Rondel of Fragility"],
+    "linhagem":"Uul-Netol's Embrace",
+    "naBusca":382523.48863553,
+    "nome":"Snipe + Cast on Critical + Frost Bomb (bow)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Critical + Frost Bomb",
+        "tipo":"partida"
+      },{
+        "antes":125401,
+        "depois":183249,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":192834,
+        "depois":262602,
+        "peca":"Edyrn's Tusks",
+        "tipo":"item"
+      },{
+        "antes":264839,
+        "depois":338347,
+        "peca":"Uul-Netol's Embrace",
+        "tipo":"linhagem"
+      },{
+        "antes":333067,
+        "depois":382523,
+        "peca":"Rondel of Fragility",
+        "tipo":"item"
+      }],
+    "suportes":["Window of Opportunity II","Concentrated Area","Brutality II"],
+    "sustenta":0.9996712721652,
+    "tipo":"Attack"
+  },
+  "sustenta":1,
+  "velocidade":0.78336,
+  "vida":1576
+}

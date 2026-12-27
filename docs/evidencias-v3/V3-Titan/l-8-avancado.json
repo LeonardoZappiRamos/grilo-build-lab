@@ -1,0 +1,112 @@
+{
+  "armadura":5293,
+  "asc":"Titan",
+  "bloqueio":0,
+  "classe":"Warrior",
+  "cobertura":{
+    "com":483653.04066882,
+    "dura":1.353,
+    "fica":1,
+    "parte":0.273977088,
+    "porSegundo":0.202496,
+    "sem":483653.04066882,
+    "vale":0.0036686344897829,
+    "volta":483653.04066882
+  },
+  "comum":{
+    "area":10,
+    "dps":471723.76999285,
+    "porAcerto":93438.87881056,
+    "velocidade":1.5066666666667,
+    "vida":32956
+  },
+  "conferido":485427.38689491,
+  "custo":0,
+  "custoVida":0,
+  "dps":485427.38689491,
+  "ehp":120487.21291016,
+  "escudo":932,
+  "estados":[],
+  "evasao":16326,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":80,
+    "custoMana":109,
+    "dano":8762.3766695939,
+    "disparada":"Essence Drain",
+    "fontes":[{
+        "energia":31.4,
+        "nome":"evento",
+        "porUso":0.4032
+      }],
+    "guardaSobra":false,
+    "maximo":80,
+    "meioCusto":0,
+    "nome":"Cast on Critical",
+    "reembolso":0,
+    "taxa":0.202496,
+    "taxaPob":0.202496
+  },
+  "habilidade":483653.04066882,
+  "invest":"avancado",
+  "mana":856,
+  "manaPorSegundo":34.2,
+  "manaPorUso":0,
+  "movimento":1.152,
+  "rajada":485427.38689491,
+  "recargaEscudo":116.5,
+  "regenVida":9.8,
+  "res":[82,82,82,0],
+  "spec":{
+    "arma":"wand",
+    "disparada":"Essence Drain",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":285768.51672969,
+    "familia":"magia",
+    "gatilho":"Cast on Critical",
+    "gema":"Bone Blast",
+    "id":"Metadata/Items/Gems/SkillGemBoneBlast",
+    "itens":["Atsak's Sight","Doedre's Tenure","Loreweave"],
+    "linhagem":"Uul-Netol's Embrace",
+    "naBusca":285768.51672969,
+    "nome":"Bone Blast + Cast on Critical + Essence Drain (wand)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Cast on Critical + Essence Drain",
+        "tipo":"partida"
+      },{
+        "antes":132167,
+        "depois":189840,
+        "peca":"Uul-Netol's Embrace",
+        "tipo":"linhagem"
+      },{
+        "antes":189840,
+        "depois":220667,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":220667,
+        "depois":256174,
+        "peca":"Doedre's Tenure",
+        "tipo":"item"
+      },{
+        "antes":256174,
+        "depois":285768,
+        "peca":"Loreweave",
+        "tipo":"item"
+      }],
+    "suportes":["Extraction","Concentrated Area","Brutality II"],
+    "sustenta":1,
+    "tipo":"Spell"
+  },
+  "sustenta":1,
+  "velocidade":1.5066666666667,
+  "vida":1963
+}

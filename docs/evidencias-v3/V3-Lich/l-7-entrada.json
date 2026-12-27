@@ -1,0 +1,113 @@
+{
+  "armadura":524,
+  "asc":"Lich",
+  "bloqueio":0,
+  "classe":"Witch",
+  "cobertura":{
+    "com":213816.02866563,
+    "dura":0,
+    "fica":1,
+    "parte":1,
+    "porSegundo":0.22926222222222,
+    "sem":213816.02866563,
+    "vale":0.0063782796359051,
+    "volta":213816.02866563
+  },
+  "comum":{
+    "area":19,
+    "dps":215157.63991856,
+    "porAcerto":228778.371875,
+    "velocidade":0.5828,
+    "vida":32956
+  },
+  "conferido":215179.8070871,
+  "custo":131,
+  "custoVida":0,
+  "dps":215179.8070871,
+  "ehp":13825.937811039,
+  "escudo":3751,
+  "estados":[],
+  "evasao":232,
+  "frasco":{
+    "dura":3,
+    "mana":310,
+    "usos":7
+  },
+  "gatilho":{
+    "capacidade":500,
+    "custo":110,
+    "custoMana":0,
+    "dano":5948.552745625,
+    "disparada":"Arc",
+    "fontes":[{
+        "energia":19.86,
+        "nome":"evento",
+        "porUso":1.9472340425532
+      }],
+    "guardaSobra":false,
+    "maximo":110,
+    "meioCusto":0,
+    "nome":"Thundergod's Wrath",
+    "reembolso":0.35,
+    "taxa":0.22926222222222,
+    "taxaPob":0.22926222222222
+  },
+  "habilidade":213816.02866563,
+  "invest":"entrada",
+  "mana":690,
+  "manaPorSegundo":24.5,
+  "manaPorUso":0,
+  "movimento":1.188,
+  "rajada":215179.8070871,
+  "rajadaCondicional":215179.8070871,
+  "recargaEscudo":468.9,
+  "regenVida":0,
+  "res":[43,43,73,60],
+  "spec":{
+    "arma":"mace2",
+    "disparada":"Arc",
+    "encadeada":[],
+    "entrou":"entre as maiores",
+    "estimado":363916.02081624,
+    "familia":"ataque",
+    "gatilho":"Thundergod's Wrath",
+    "gema":"Hammer of the Gods",
+    "id":"Metadata/Items/Gems/SkillGemHammerOfTheGods",
+    "itens":["Edyrn's Tusks","Atsak's Sight"],
+    "linhagem":"Uul-Netol's Embrace",
+    "naBusca":363916.02081624,
+    "nome":"Hammer of the Gods + Thundergod's Wrath + Arc (mace2)",
+    "nomesDosNos":[],
+    "nos":[],
+    "passos":[{
+        "peca":"Fire Spell on Hit + Firestorm",
+        "tipo":"partida"
+      },{
+        "antes":155887,
+        "depois":224015,
+        "peca":"Edyrn's Tusks",
+        "tipo":"item"
+      },{
+        "antes":224015,
+        "depois":286014,
+        "peca":"Uul-Netol's Embrace",
+        "tipo":"linhagem"
+      },{
+        "antes":286014,
+        "depois":365310,
+        "peca":"Atsak's Sight",
+        "tipo":"item"
+      },{
+        "antes":365310,
+        "depois":363916,
+        "peca":"Thundergod's Wrath + Arc",
+        "tipo":"gatilho"
+      }],
+    "suportes":["Brutality II","Concentrated Area","Heavy Swing"],
+    "sustenta":1,
+    "tipo":"Attack"
+  },
+  "sustenta":1,
+  "velocidade":0.5828,
+  "vida":1958
+}

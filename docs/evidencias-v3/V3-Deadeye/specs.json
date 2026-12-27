@@ -1,0 +1,463 @@
+[
+ {
+  "nome": "Hammer of the Gods + Fire Spell on Hit + Firestorm (mace2)",
+  "gema": "Hammer of the Gods",
+  "id": "Metadata/Items/Gems/SkillGemHammerOfTheGods",
+  "arma": "mace2",
+  "tipo": "Attack",
+  "familia": "ataque",
+  "suportes": [
+   "Brutality II",
+   "Concentrated Area",
+   "Heavy Swing"
+  ],
+  "itens": [
+   "Venopuncture",
+   "Atsak's Sight",
+   "Apron of Emiran",
+   "Rondel of Fragility"
+  ],
+  "nos": [],
+  "nomesDosNos": [],
+  "gatilho": "Fire Spell on Hit",
+  "disparada": "Firestorm",
+  "estimado": 340356.5221688,
+  "naBusca": 340356.5221688,
+  "sustenta": 0.93088456816927,
+  "encadeada": [
+   "Apron of Emiran"
+  ],
+  "passos": [
+   {
+    "peca": "Fire Spell on Hit + Firestorm",
+    "tipo": "partida"
+   },
+   {
+    "antes": 128536,
+    "depois": 184899,
+    "peca": "Venopuncture",
+    "tipo": "item"
+   },
+   {
+    "antes": 184899,
+    "depois": 243924,
+    "peca": "Atsak's Sight",
+    "tipo": "item"
+   },
+   {
+    "antes": 243924,
+    "depois": 307119,
+    "peca": "Apron of Emiran",
+    "tipo": "item"
+   },
+   {
+    "antes": 307119,
+    "depois": 340356,
+    "peca": "Rondel of Fragility",
+    "tipo": "item"
+   }
+  ],
+  "entrou": "melhor ataque"
+ },
+ {
+  "nome": "Flameblast + Cast on Elemental Ailment + Frost Bomb (staff)",
+  "gema": "Flameblast",
+  "id": "Metadata/Items/Gems/SkillGemFlameblast",
+  "arma": "staff",
+  "tipo": "Spell",
+  "familia": "magia",
+  "suportes": [
+   "Extraction",
+   "Concentrated Area",
+   "Elemental Penetration"
+  ],
+  "itens": [
+   "Doedre's Tenure",
+   "Atsak's Sight",
+   "Loreweave"
+  ],
+  "nos": [],
+  "nomesDosNos": [],
+  "linhagem": "Xoph's Pyre",
+  "gatilho": "Cast on Elemental Ailment",
+  "disparada": "Frost Bomb",
+  "estimado": 471636.94368745,
+  "naBusca": 471636.94368745,
+  "sustenta": 1,
+  "encadeada": [],
+  "passos": [
+   {
+    "peca": "Cast on Elemental Ailment + Frost Bomb",
+    "tipo": "partida"
+   },
+   {
+    "antes": 208103,
+    "depois": 276979,
+    "peca": "Xoph's Pyre",
+    "tipo": "linhagem"
+   },
+   {
+    "antes": 276979,
+    "depois": 331484,
+    "peca": "Doedre's Tenure",
+    "tipo": "item"
+   },
+   {
+    "antes": 331484,
+    "depois": 393011,
+    "peca": "Atsak's Sight",
+    "tipo": "item"
+   },
+   {
+    "antes": 393011,
+    "depois": 471636,
+    "peca": "Loreweave",
+    "tipo": "item"
+   }
+  ],
+  "entrou": "melhor magia"
+ },
+ {
+  "nome": "Skeletal Sniper (sceptre)",
+  "gema": "Skeletal Sniper",
+  "id": "Metadata/Items/Gems/SkillGemSkeletalSniper",
+  "arma": "sceptre",
+  "tipo": "Minion",
+  "familia": "lacaio",
+  "suportes": [
+   "Feeding Frenzy II",
+   "Brutality II",
+   "Heft"
+  ],
+  "itens": [
+   "Bones of Ullr",
+   "Enfolding Dawn",
+   "Evergrasping Ring"
+  ],
+  "nos": [],
+  "nomesDosNos": [],
+  "linhagem": "Dialla's Desire",
+  "estimado": 57583.145054343,
+  "naBusca": 57583.145054343,
+  "sustenta": 1,
+  "encadeada": [],
+  "passos": [
+   {
+    "antes": 21043,
+    "depois": 26782,
+    "peca": "Bones of Ullr",
+    "tipo": "item"
+   },
+   {
+    "antes": 26782,
+    "depois": 36667,
+    "peca": "Dialla's Desire",
+    "tipo": "linhagem"
+   },
+   {
+    "antes": 36667,
+    "depois": 48125,
+    "peca": "Enfolding Dawn",
+    "tipo": "item"
+   },
+   {
+    "antes": 48125,
+    "depois": 57583,
+    "peca": "Evergrasping Ring",
+    "tipo": "item"
+   }
+  ],
+  "entrou": "melhor lacaio"
+ },
+ {
+  "nome": "Hammer of the Gods + Thundergod's Wrath + Arc (mace2)",
+  "gema": "Hammer of the Gods",
+  "id": "Metadata/Items/Gems/SkillGemHammerOfTheGods",
+  "arma": "mace2",
+  "tipo": "Attack",
+  "familia": "ataque",
+  "suportes": [
+   "Brutality II",
+   "Concentrated Area",
+   "Heavy Swing"
+  ],
+  "itens": [
+   "Venopuncture",
+   "Atsak's Sight",
+   "Apron of Emiran"
+  ],
+  "nos": [],
+  "nomesDosNos": [],
+  "gatilho": "Thundergod's Wrath",
+  "disparada": "Arc",
+  "estimado": 306210.73114247,
+  "naBusca": 306210.73114247,
+  "sustenta": 0.99483846979922,
+  "encadeada": [
+   "Apron of Emiran"
+  ],
+  "passos": [
+   {
+    "peca": "Fire Spell on Hit + Firestorm",
+    "tipo": "partida"
+   },
+   {
+    "antes": 128536,
+    "depois": 184899,
+    "peca": "Venopuncture",
+    "tipo": "item"
+   },
+   {
+    "antes": 184899,
+    "depois": 243924,
+    "peca": "Atsak's Sight",
+    "tipo": "item"
+   },
+   {
+    "antes": 243924,
+    "depois": 307119,
+    "peca": "Apron of Emiran",
+    "tipo": "item"
+   },
+   {
+    "antes": 307119,
+    "depois": 306210,
+    "peca": "Thundergod's Wrath + Arc",
+    "tipo": "gatilho"
+   }
+  ],
+  "entrou": "melhor com peças que só rendem juntas"
+ },
+ {
+  "nome": "Flameblast + Elemental Invocation + Frost Bomb (staff)",
+  "gema": "Flameblast",
+  "id": "Metadata/Items/Gems/SkillGemFlameblast",
+  "arma": "staff",
+  "tipo": "Spell",
+  "familia": "magia",
+  "suportes": [
+   "Extraction",
+   "Concentrated Area",
+   "Elemental Penetration"
+  ],
+  "itens": [
+   "Scold's Bridle",
+   "Loreweave"
+  ],
+  "nos": [],
+  "nomesDosNos": [],
+  "linhagem": "Xoph's Pyre",
+  "gatilho": "Elemental Invocation",
+  "disparada": "Frost Bomb",
+  "estimado": 400785.04791834,
+  "naBusca": 400785.04791834,
+  "sustenta": 1,
+  "encadeada": [],
+  "passos": [
+   {
+    "peca": "Cast on Elemental Ailment + Frost Bomb",
+    "tipo": "partida"
+   },
+   {
+    "antes": 208103,
+    "depois": 276979,
+    "peca": "Xoph's Pyre",
+    "tipo": "linhagem"
+   },
+   {
+    "antes": 276979,
+    "depois": 342139,
+    "peca": "Scold's Bridle",
+    "tipo": "item"
+   },
+   {
+    "antes": 342139,
+    "depois": 400785,
+    "peca": "Loreweave",
+    "tipo": "item"
+   },
+   {
+    "antes": 400785,
+    "depois": 400785,
+    "peca": "Elemental Invocation + Frost Bomb",
+    "tipo": "gatilho"
+   }
+  ],
+  "entrou": "entre as maiores"
+ },
+ {
+  "nome": "Plasma Blast + Cast on Elemental Ailment + Frost Bomb (crossbow)",
+  "gema": "Plasma Blast",
+  "id": "Metadata/Items/Gems/SkillGemPlasmaBlast",
+  "arma": "crossbow",
+  "tipo": "Attack",
+  "familia": "ataque",
+  "suportes": [
+   "Elemental Penetration",
+   "Chaos Attunement",
+   "Deliberation"
+  ],
+  "itens": [
+   "Atsak's Sight",
+   "Ming's Heart",
+   "Loreweave"
+  ],
+  "nos": [],
+  "nomesDosNos": [],
+  "linhagem": "Xoph's Pyre",
+  "gatilho": "Cast on Elemental Ailment",
+  "disparada": "Frost Bomb",
+  "estimado": 322367.27509405,
+  "naBusca": 320684.6150797,
+  "sustenta": 1,
+  "encadeada": [],
+  "passos": [
+   {
+    "peca": "Cast on Elemental Ailment + Frost Bomb",
+    "tipo": "partida"
+   },
+   {
+    "antes": 173115,
+    "depois": 205199,
+    "peca": "Xoph's Pyre",
+    "tipo": "linhagem"
+   },
+   {
+    "antes": 208239,
+    "depois": 232467,
+    "peca": "Atsak's Sight",
+    "tipo": "item"
+   },
+   {
+    "antes": 236056,
+    "depois": 271229,
+    "peca": "Ming's Heart",
+    "tipo": "item"
+   },
+   {
+    "antes": 274817,
+    "depois": 320684,
+    "peca": "Loreweave",
+    "tipo": "item"
+   }
+  ],
+  "entrou": "entre as maiores"
+ },
+ {
+  "nome": "Snipe + Cast on Critical + Frost Bomb (bow)",
+  "gema": "Snipe",
+  "id": "Metadata/Items/Gems/SkillGemSnipe",
+  "arma": "bow",
+  "tipo": "Attack",
+  "familia": "ataque",
+  "suportes": [
+   "Window of Opportunity II",
+   "Concentrated Area",
+   "Brutality II"
+  ],
+  "itens": [
+   "Venopuncture",
+   "Apron of Emiran",
+   "Atsak's Sight"
+  ],
+  "nos": [],
+  "nomesDosNos": [],
+  "linhagem": "Uul-Netol's Embrace",
+  "gatilho": "Cast on Critical",
+  "disparada": "Frost Bomb",
+  "estimado": 322112.61944945,
+  "naBusca": 324257.49992248,
+  "sustenta": 0.92262104619614,
+  "encadeada": [],
+  "passos": [
+   {
+    "peca": "Cast on Critical + Frost Bomb",
+    "tipo": "partida"
+   },
+   {
+    "antes": 101789,
+    "depois": 151637,
+    "peca": "Venopuncture",
+    "tipo": "item"
+   },
+   {
+    "antes": 157361,
+    "depois": 213397,
+    "peca": "Apron of Emiran",
+    "tipo": "item"
+   },
+   {
+    "antes": 217173,
+    "depois": 268931,
+    "peca": "Atsak's Sight",
+    "tipo": "item"
+   },
+   {
+    "antes": 275378,
+    "depois": 324257,
+    "peca": "Uul-Netol's Embrace",
+    "tipo": "linhagem"
+   }
+  ],
+  "entrou": "entre as maiores"
+ },
+ {
+  "nome": "Reap + Spellslinger + Essence Drain (staff)",
+  "gema": "Reap",
+  "id": "Metadata/Items/Gems/SkillGemReap",
+  "arma": "staff",
+  "tipo": "Spell",
+  "familia": "magia",
+  "suportes": [
+   "Extraction",
+   "Concentrated Area",
+   "Brutality II"
+  ],
+  "itens": [
+   "Doedre's Tenure",
+   "Atsak's Sight",
+   "Edyrn's Tusks"
+  ],
+  "nos": [],
+  "nomesDosNos": [],
+  "linhagem": "Uul-Netol's Embrace",
+  "gatilho": "Spellslinger",
+  "disparada": "Essence Drain",
+  "estimado": 306464.47488667,
+  "naBusca": 306464.47488667,
+  "sustenta": 1,
+  "encadeada": [],
+  "supoe": "taxa feita por nós a partir do texto do jogo; o Path of Building não calcula",
+  "passos": [
+   {
+    "peca": "Spellslinger + Essence Drain",
+    "tipo": "partida"
+   },
+   {
+    "antes": 125146,
+    "depois": 184518,
+    "peca": "Uul-Netol's Embrace",
+    "tipo": "linhagem"
+   },
+   {
+    "antes": 184518,
+    "depois": 213207,
+    "peca": "Doedre's Tenure",
+    "tipo": "item"
+   },
+   {
+    "antes": 213207,
+    "depois": 268614,
+    "peca": "Atsak's Sight",
+    "tipo": "item"
+   },
+   {
+    "antes": 268614,
+    "depois": 306464,
+    "peca": "Edyrn's Tusks",
+    "tipo": "item"
+   }
+  ],
+  "entrou": "entre as maiores"
+ }
+]
