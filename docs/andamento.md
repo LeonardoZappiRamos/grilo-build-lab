@@ -16,7 +16,7 @@ Atualizado em 28 de dezembro de 2026.
 - Caminho completo, com etapa intermediária e investimento máximo.
 - Troca de build passo a passo, com antes e depois.
 - Builds recalculadas: 41 ficaram melhores.
-- Recálculo geral de 28/12: 87 das 397 builds e 14 das 26 de endgame mudaram.
+- Recálculo geral de 28/12: 87 das 397 builds e 12 das 26 de endgame mudaram.
 - Pontos trancados da árvore não entram mais nas builds.
 
 ### Motor novo de descoberta (só no código, sem tela no app)

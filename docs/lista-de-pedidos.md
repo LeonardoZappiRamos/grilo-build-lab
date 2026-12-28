@@ -164,9 +164,9 @@ Conferido em 22 de dezembro de 2026, relendo as mensagens desde 18 de dezembro. 
 
 ## Recálculo geral (autorizado em 27/12/2026, na branch local)
 
-- **As 397 builds foram refeitas** com as regras de agora (390 por arma e 7 de habilidade escolhida): 87 mudaram e 310 continuam a mesma build. As 26 disputas de endgame também: 14 mudaram.
-- **Build antiga só sai se a nova ganhar na mesma régua.** Quatro por arma e quatro de endgame voltaram para a antiga, porque ela rendia mais medida com a regra nova.
-- **Falta virar automático:** quando a build da campanha muda, a antiga precisa continuar na disputa do endgame. Desta vez foi conferido à parte.
+- **As 397 builds foram refeitas** com as regras de agora (390 por arma e 7 de habilidade escolhida): 87 mudaram e 310 continuam a mesma build. As 26 disputas de endgame também: 12 mudaram, 8 com build ou equipamento novo e 4 só com o número acertado.
+- **Build antiga só sai se a nova ganhar na mesma régua.** Quatro por arma e nove de endgame voltaram para a antiga, porque ela rendia mais medida com a regra nova.
+- **Falta virar automático:** quando a build da campanha muda, a antiga precisa continuar na disputa do endgame, e o equipamento antigo também. A escolha de equipamento às vezes para num conjunto pior. Desta vez foi conferido à parte.
 - **Flameblast vence o endgame das 26 ascensões.** A conta foi conferida à mão, mas o tempo dos 10 estágios não foi medido no jogo.
 
 ## Regra de entrega

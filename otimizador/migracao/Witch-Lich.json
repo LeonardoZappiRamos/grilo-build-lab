@@ -1,103 +1,8 @@
 {
  "arvore": {
-  "comuns": 14,
-  "entra": 107,
+  "comuns": 112,
+  "entra": 9,
   "pegar": [
-   42736,
-   4203,
-   49046,
-   8569,
-   46034,
-   41029,
-   25557,
-   4059,
-   10382,
-   48736,
-   61403,
-   4739,
-   47177,
-   11672,
-   48030,
-   62436,
-   3215,
-   3251,
-   10131,
-   50755,
-   19355,
-   62230,
-   45319,
-   26135,
-   2335,
-   24165,
-   8908,
-   13711,
-   30562,
-   47307,
-   36302,
-   22290,
-   32404,
-   5501,
-   30555,
-   53960,
-   49220,
-   21336,
-   62984,
-   15975,
-   48198,
-   13411,
-   34136,
-   29479,
-   50469,
-   32701,
-   26598,
-   144,
-   26098,
-   33366,
-   10944,
-   55193,
-   4157,
-   34168,
-   40783,
-   57710,
-   8616,
-   46819,
-   14543,
-   49512,
-   15885,
-   42680,
-   12367,
-   36358,
-   19112,
-   3492,
-   3472,
-   26682,
-   10398,
-   4328,
-   3463,
-   26885,
-   59775,
-   20782,
-   52191,
-   57724,
-   54883,
-   34473,
-   11679,
-   7424,
-   36994,
-   27491,
-   1823,
-   14446,
-   58022,
-   5186,
-   6800,
-   32438,
-   55149,
-   39987,
-   18913,
-   12419,
-   56063,
-   4061,
-   29432,
    44733,
    57373,
    38300,
@@ -106,92 +11,22 @@
    30979,
    8631,
    32660,
-   24483,
-   29361,
-   17366,
-   56349
+   24483
   ],
-  "sai": 107,
+  "sai": 9,
   "tirar": [
-   116,
-   2138,
-   6006,
-   6715,
    9642,
-   14294,
    14328,
    14934,
-   19125,
-   34006,
-   35324,
-   38105,
-   39130,
-   41372,
-   44299,
-   45918,
-   46604,
-   47759,
-   48530,
-   48821,
-   49455,
-   52454,
-   55104,
-   56640,
-   58016,
-   58387,
    58930,
-   63891,
-   64046,
-   65016,
    517,
-   858,
-   1878,
-   7378,
-   10452,
-   13537,
-   19779,
-   31238,
-   33254,
-   34290,
-   45522,
    52429,
-   53975,
-   54521,
-   55101,
-   57832,
-   4925,
    6294,
-   6752,
-   22314,
-   42999,
-   43893,
-   46300,
-   63021,
-   1433,
    4847,
-   19240,
-   23091,
-   34840,
-   45885,
-   3041,
-   29148,
-   53697,
-   47555,
-   51184,
-   29502,
-   62677,
-   37974,
-   59362,
-   15618,
-   1826,
-   46554,
-   29009,
-   5314,
-   39037,
-   50816
+   19240
   ],
   "total": 113,
-  "voltam": 31
+  "voltam": 0
  },
  "ascensao": "Lich",
  "classe": "Witch",
@@ -211,12 +46,12 @@
     "+3 to Level of all Spell Skills",
     "73% increased Critical Hit Chance for Spells",
     "30% increased Cast Speed",
-    "39% increased Critical Spell Damage Bonus"
+    "25% increased Curse Magnitudes"
    ],
    "motivo": "é a arma da build nova",
    "nova": {
-    "dps": 496020.83507929,
-    "ehp": 28817.572025713,
+    "dps": 548875.0978764,
+    "ehp": 32240.239808723,
     "falta": 0
    },
    "ordem": 1,
@@ -241,8 +76,8 @@
     "Legacy of Stibnite"
    ],
    "nova": {
-    "dps": 600789.85053145,
-    "ehp": 68781.493704973,
+    "dps": 665375.0250269,
+    "ehp": 61642.868056371,
     "falta": 0
    },
    "ordem": 2,
@@ -269,8 +104,8 @@
     "+89 to maximum Energy Shield"
    ],
    "nova": {
-    "dps": 995672.61873311,
-    "ehp": 77531.330687829,
+    "dps": 1099300.5747439,
+    "ehp": 70439.630951269,
     "falta": 0
    },
    "ordem": 3,
@@ -296,8 +131,8 @@
    ],
    "motivo": "é a arma da build nova",
    "nova": {
-    "dps": 1479783.1285717,
-    "ehp": 79031.913527845,
+    "dps": 1629672.5729918,
+    "ehp": 71894.008641874,
     "falta": 0
    },
    "ordem": 4,
@@ -305,17 +140,16 @@
   },
   {
    "base": "Ornate Ringmail",
-   "dano": 155.6,
-   "defesa": 120.8,
+   "dano": 136.9,
+   "defesa": 152,
    "farm": {
-    "dps": 617597.31269302,
-    "ehp": 67743.131224513,
-    "nota": 22.232388034448
+    "dps": 572407.11989842,
+    "ehp": 77303.185369284,
+    "nota": 22.262010214352
    },
    "fecha": true,
    "linhas": [
     "Adds 5 to 18 Physical Damage to Attacks",
-    "Gain 15% of Damage as Extra Chaos Damage",
     "Gain 25% of Damage as Extra Chaos Damage",
     "+400 to Accuracy Rating",
     "+40 to maximum Mana",
@@ -323,11 +157,12 @@
     "+7% to Quality of all Skills",
     "15% increased Cast Speed",
     "Your Maximum Resistances are 82%",
-    "+15% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier"
+    "+15% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier",
+    "You and Allies in your Presence have +37% to Chaos Resistance"
    ],
    "nova": {
-    "dps": 1953733.5549486,
-    "ehp": 80290.994011579,
+    "dps": 2003560.5292031,
+    "ehp": 87205.758866928,
     "falta": 0
    },
    "ordem": 5,
@@ -338,9 +173,9 @@
   {
    "base": "Abyssal Signet",
    "farm": {
-    "dps": 617597.31269302,
-    "ehp": 67743.131224513,
-    "nota": 22.232388034448
+    "dps": 572407.11989842,
+    "ehp": 77303.185369284,
+    "nota": 22.262010214352
    },
    "fecha": true,
    "guardar": true,
@@ -353,8 +188,8 @@
    ],
    "motivo": "na build de farm perde defesa",
    "nova": {
-    "dps": 2944808.8934515,
-    "ehp": 76965.331537727,
+    "dps": 3025381.6501946,
+    "ehp": 78188.28427094,
     "falta": 0
    },
    "ordem": 6,
@@ -362,49 +197,56 @@
    "unico": "Grip of Kulemak"
   },
   {
-   "base": "Ring",
+   "base": "Amethyst Ring",
+   "dano": 143,
+   "defesa": 146.7,
    "farm": {
-    "dps": 617597.31269302,
-    "ehp": 67743.131224513,
-    "nota": 22.232388034448
+    "dps": 586960.20738437,
+    "ehp": 75675.578525394,
+    "nota": 22.270093204754
    },
    "fecha": true,
-   "guardar": true,
    "linhas": [
-    "Reflects opposite Ring"
+    "+13% to Chaos Resistance",
+    "30% increased Mana Regeneration Rate",
+    "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+    "100% increased Ignite Magnitude",
+    "60% reduced Ignite Duration on Enemies",
+    "Withered you inflict also increases Fire Hit Damage Taken",
+    "Withered does not expire on Enemies Ignited by you"
    ],
-   "motivo": "na build de farm não muda nada",
    "nova": {
-    "dps": 3716487.5673787,
-    "ehp": 73904.210397022,
+    "dps": 3799711.3198437,
+    "ehp": 75984.560441522,
     "falta": 0
    },
    "ordem": 7,
    "slot": "Ring 2",
-   "unico": "Kalandra's Touch"
+   "unico": "Blackflame",
+   "usarJa": true
   },
   {
    "base": "Ancestral Tiara",
-   "dano": 165.6,
-   "defesa": 156.2,
+   "dano": 151.4,
+   "defesa": 194.5,
    "farm": {
-    "dps": 641791.82852423,
-    "ehp": 78596.20589812,
-    "nota": 22.389693977124
+    "dps": 607398.28470112,
+    "ehp": 90331.937948048,
+    "nota": 22.445947601333
    },
    "fecha": true,
    "linhas": [
-    "100% increased Energy Shield",
-    "+73 to maximum Energy Shield",
     "+45% to Cold Resistance",
     "+45% to Fire Resistance",
+    "100% increased Energy Shield",
+    "+73 to maximum Energy Shield",
+    "34% increased Critical Hit Chance",
     "42% increased Energy Shield",
-    "+49 to maximum Life",
-    "34% increased Critical Hit Chance"
+    "+49 to maximum Life"
    ],
    "nova": {
-    "dps": 3849621.1974054,
-    "ehp": 88238.873863138,
+    "dps": 3936904.3346876,
+    "ehp": 89857.77138044,
     "falta": 0
    },
    "ordem": 8,
@@ -413,12 +255,12 @@
   },
   {
    "base": "Sirenscale Gloves",
-   "dano": 175.4,
-   "defesa": 183.8,
+   "dano": 159.9,
+   "defesa": 226.3,
    "farm": {
-    "dps": 665410.9730513,
-    "ehp": 87046.622994455,
-    "nota": 22.507530147061
+    "dps": 627836.36201788,
+    "ehp": 100079.41426696,
+    "nota": 22.561019861824
    },
    "fecha": true,
    "linhas": [
@@ -431,8 +273,8 @@
     "+49 to maximum Life"
    ],
    "nova": {
-    "dps": 3975900.5029732,
-    "ehp": 96656.34607253,
+    "dps": 4074404.0439168,
+    "ehp": 98209.6535944,
     "falta": 0
    },
    "ordem": 9,
@@ -441,12 +283,12 @@
   },
   {
    "base": "Sekhema Sandals",
-   "dano": 175.4,
-   "defesa": 256.8,
+   "dano": 159.9,
+   "defesa": 268,
    "farm": {
-    "dps": 665410.9730513,
-    "ehp": 109452.89059553,
-    "nota": 22.660106937873
+    "dps": 627836.36201788,
+    "ehp": 112880.93050129,
+    "nota": 22.60814959933
    },
    "fecha": true,
    "linhas": [
@@ -456,11 +298,11 @@
     "+60 to maximum Energy Shield",
     "42% increased Energy Shield",
     "+136 to Stun Threshold",
-    "+27% to Chaos Resistance"
+    "+33 to Intelligence"
    ],
    "nova": {
-    "dps": 3975900.5029732,
-    "ehp": 104958.36012077,
+    "dps": 4074404.0439168,
+    "ehp": 109618.62948581,
     "falta": 0
    },
    "ordem": 10,
@@ -468,25 +310,25 @@
    "usarJa": true
   }
  ],
- "conferencias": 26,
+ "conferencias": 124,
  "de": {
   "arma": "staff",
   "gema": "Flameblast",
   "pacote": "maldicao"
  },
  "depoisDaTroca": {
-  "Dex": 54,
-  "Int": 160,
-  "Str": 164,
-  "caos": 53,
-  "dps": 496020.83507929,
-  "ehp": 28817.572025713,
+  "Dex": 31,
+  "Int": 166,
+  "Str": 86,
+  "caos": 60,
+  "dps": 548875.0978764,
+  "ehp": 32240.239808723,
   "espiritoLivre": 70,
   "falta": 0,
-  "fogo": 65,
-  "frio": 65,
-  "nota": 21.32939548331,
-  "raio": 65
+  "fogo": 70,
+  "frio": 70,
+  "nota": 21.520429329282,
+  "raio": 70
  },
  "farm": {
   "Dex": 31,
@@ -505,23 +347,23 @@
  "fecha": true,
  "melhorDesde": 1,
  "nova": {
-  "Dex": 54,
-  "Int": 160,
-  "Str": 164,
-  "caos": 53,
-  "dps": 196719.90722641,
-  "ehp": 28817.572025713,
+  "Dex": 31,
+  "Int": 166,
+  "Str": 86,
+  "caos": 60,
+  "dps": 217918.1713179,
+  "ehp": 30633.833776684,
   "espiritoLivre": 70,
   "falta": 0,
-  "fogo": 65,
-  "frio": 65,
-  "nota": 20.404561544879,
-  "raio": 65
+  "fogo": 70,
+  "frio": 70,
+  "nota": 20.55579389862,
+  "raio": 70
  },
  "para": {
   "arma": "wand",
   "gema": "Flameblast",
-  "vida1": true
+  "pacote": "maldicao"
  },
  "pendente": [],
  "trocarDepois": 1,
@@ -539,7 +381,7 @@
  ],
  "entradas": {
   "campanha": "a695f4be0a80e62ce151a2cf956d6880",
-  "endgame": "08bc0a8a5d73514cf4d574e87807c6de"
+  "endgame": "3c60152083ac1cffeacc79cdbd598bb1"
  },
  "calculadoEm": "2026-12-28"
 }

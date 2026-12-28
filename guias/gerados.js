@@ -7343,71 +7343,35 @@
   "endgame": {
    "mesma": false,
    "gema": "Flameblast",
-   "arma": "Varinha e foco com 1 de vida (Chaos Inoculation)",
+   "arma": "Varinha e foco com duas maldições (Whispers of Doom)",
    "suportes": [
     "Concentrated Area",
     "Extraction",
     "Considered Casting",
     "Deliberation",
-    "Fire Mastery"
+    "Eternal Flame II"
    ],
-   "linhagem": {
-    "trocas": [
-     {
-      "entra": "Dialla's Desire",
-      "sai": "Fire Mastery"
-     }
-    ],
-    "antes": {
-     "dps": 3975900.5029732,
-     "ehp": 104958.36012077
-    },
-    "dano": 1
-   },
-   "dps": 4033935,
-   "ehp": 104958,
+   "linhagem": null,
+   "dps": 4074404,
+   "ehp": 109619,
    "esta": {
     "dps": 3784566,
     "ehp": 95886
    },
    "tirar": [
-    "Whispers of Doom",
-    "Entropy",
-    "Raw Destruction",
-    "Sacrificial Blood",
-    "Intense Flames",
-    "Mind Over Matter",
-    "Insightfulness",
-    "Enhanced Barrier",
     "Dampening Shield",
-    "Spiral into Insanity",
-    "All Natural",
-    "Potent Incantation",
-    "Spiral into Mania",
-    "Burnout"
+    "Spiral into Mania"
    ],
    "por": [
-    "Pure Chaos",
-    "Inner Faith",
     "Slow Burn",
-    "Mindful Awareness",
-    "Direct Approach",
-    "Lingering Horror",
-    "Turn the Clock Forward",
-    "Step Like Mist",
-    "Crashing Wave",
-    "Subterfuge Mask",
-    "Flow Like Water",
-    "Event Horizon",
-    "Chaos Inoculation",
-    "Spaghettification"
+    "Direct Approach"
    ],
-   "pontosMudam": 76,
+   "pontosMudam": 9,
    "ascTirar": [],
    "ascPor": [],
    "escadaInicio": {
-    "dps": 196719.90722641,
-    "ehp": 28817.572025713
+    "dps": 220842.88340035,
+    "ehp": 30633.833776684
    },
    "escada": [
     {
@@ -7425,10 +7389,10 @@
       "+3 to Level of all Spell Skills",
       "73% increased Critical Hit Chance for Spells",
       "30% increased Cast Speed",
-      "39% increased Critical Spell Damage Bonus"
+      "25% increased Curse Magnitudes"
      ],
-     "dano": 152.1,
-     "defesa": 0
+     "dano": 149.8,
+     "defesa": 5.2
     },
     {
      "slot": "Cinto",
@@ -7471,8 +7435,8 @@
       "Legacy of Jade",
       "Legacy of Stibnite"
      ],
-     "dano": 205.4,
-     "defesa": 138.7
+     "dano": 201.3,
+     "defesa": 101.2
     },
     {
      "slot": "Amuleto",
@@ -7491,8 +7455,8 @@
       "50% increased maximum Energy Shield",
       "+89 to maximum Energy Shield"
      ],
-     "dano": 406.1,
-     "defesa": 169
+     "dano": 397.8,
+     "defesa": 129.9
     },
     {
      "slot": "Mão secundária",
@@ -7511,8 +7475,8 @@
       "34% increased Critical Spell Damage Bonus",
       "100% increased Energy Shield"
      ],
-     "dano": 652.2,
-     "defesa": 174.2
+     "dano": 637.9,
+     "defesa": 134.7
     },
     {
      "slot": "Peitoral",
@@ -7530,16 +7494,16 @@
        "vezes": 1
       },
       {
-       "id": "explicit.stat_3398787959",
-       "linha": "Gain 13% of Damage as Extra Chaos Damage",
-       "min": 13,
+       "id": "explicit.stat_4032948616",
+       "linha": "+6% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier",
+       "min": 6,
        "versao": true,
        "vezes": 1
       },
       {
-       "id": "explicit.stat_4032948616",
-       "linha": "+9% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier",
-       "min": 9,
+       "id": "explicit.stat_1404134612",
+       "linha": "You and Allies in your Presence have +19% to Chaos Resistance",
+       "min": 19,
        "versao": true,
        "vezes": 1
       },
@@ -7550,14 +7514,13 @@
       },
       {
        "id": "explicit.stat_3655769732",
-       "linha": "+4% to Quality of all Skills",
-       "min": 4
+       "linha": "+6% to Quality of all Skills",
+       "min": 6
       }
      ],
      "naoLidas": [],
      "linhas": [
       "Adds 5 to 18 Physical Damage to Attacks",
-      "Gain 15% of Damage as Extra Chaos Damage",
       "Gain 25% of Damage as Extra Chaos Damage",
       "+400 to Accuracy Rating",
       "+40 to maximum Mana",
@@ -7565,10 +7528,11 @@
       "+7% to Quality of all Skills",
       "15% increased Cast Speed",
       "Your Maximum Resistances are 82%",
-      "+15% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier"
+      "+15% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier",
+      "You and Allies in your Presence have +37% to Chaos Resistance"
      ],
-     "dano": 893.2,
-     "defesa": 178.6
+     "dano": 807.2,
+     "defesa": 184.7
     },
     {
      "slot": "Anel",
@@ -7615,23 +7579,38 @@
       "25% increased Critical Damage Bonus",
       "40% increased Ignite Magnitude"
      ],
-     "dano": 1397,
-     "defesa": 167.1
+     "dano": 1274.9,
+     "defesa": 155.2
     },
     {
      "slot": "Segundo anel",
      "slotEn": "Ring 2",
-     "base": "Ring",
+     "base": "Amethyst Ring",
      "tipo": "Ring",
      "sub": null,
-     "unico": "Kalandra's Touch",
-     "busca": [],
-     "naoLidas": [],
-     "linhas": [
-      "Reflects opposite Ring"
+     "unico": "Blackflame",
+     "busca": [
+      {
+       "id": "explicit.stat_3791899485",
+       "linha": "90% increased Ignite Magnitude",
+       "min": 90
+      }
      ],
-     "dano": 1789.2,
-     "defesa": 156.5
+     "naoLidas": [
+      "Withered you inflict also increases Fire Hit Damage Taken",
+      "Withered does not expire on Enemies Ignited by you"
+     ],
+     "linhas": [
+      "+13% to Chaos Resistance",
+      "30% increased Mana Regeneration Rate",
+      "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+      "100% increased Ignite Magnitude",
+      "60% reduced Ignite Duration on Enemies",
+      "Withered you inflict also increases Fire Hit Damage Taken",
+      "Withered does not expire on Enemies Ignited by you"
+     ],
+     "dano": 1626.7,
+     "defesa": 148
     },
     {
      "slot": "Capacete",
@@ -7643,16 +7622,16 @@
      "busca": [],
      "naoLidas": [],
      "linhas": [
-      "100% increased Energy Shield",
-      "+73 to maximum Energy Shield",
       "+45% to Cold Resistance",
       "+45% to Fire Resistance",
+      "100% increased Energy Shield",
+      "+73 to maximum Energy Shield",
+      "34% increased Critical Hit Chance",
       "42% increased Energy Shield",
-      "+49 to maximum Life",
-      "34% increased Critical Hit Chance"
+      "+49 to maximum Life"
      ],
-     "dano": 1856.9,
-     "defesa": 206.2
+     "dano": 1688,
+     "defesa": 193.3
     },
     {
      "slot": "Luvas",
@@ -7672,8 +7651,8 @@
       "42% increased Energy Shield",
       "+49 to maximum Life"
      ],
-     "dano": 1921.1,
-     "defesa": 235.4
+     "dano": 1744.9,
+     "defesa": 220.6
     },
     {
      "slot": "Botas",
@@ -7691,24 +7670,24 @@
       "+60 to maximum Energy Shield",
       "42% increased Energy Shield",
       "+136 to Stun Threshold",
-      "+27% to Chaos Resistance"
+      "+33 to Intelligence"
      ],
-     "dano": 1921.1,
-     "defesa": 264.2
+     "dano": 1744.9,
+     "defesa": 257.8
     }
    ],
    "ranking": [
     {
      "gema": "Flameblast",
-     "arma": "Varinha e foco com 1 de vida (Chaos Inoculation)",
-     "dps": 4033935,
-     "ehp": 104958
+     "arma": "Varinha e foco com duas maldições (Whispers of Doom)",
+     "dps": 4074404,
+     "ehp": 109619
     },
     {
      "gema": "Flameblast",
-     "arma": "Varinha e foco com duas maldições (Whispers of Doom)",
-     "dps": 3947390,
-     "ehp": 105052
+     "arma": "Varinha e foco com 1 de vida (Chaos Inoculation)",
+     "dps": 4033935,
+     "ehp": 104958
     },
     {
      "gema": "Flameblast",
@@ -7749,62 +7728,41 @@
      "espirito": 70
     },
     "depois": {
-     "dps": 496021,
-     "ehp": 28818,
-     "fogo": 65,
-     "frio": 65,
-     "raio": 65,
-     "caos": 53,
-     "Str": 164,
-     "Dex": 54,
-     "Int": 160,
+     "dps": 548875,
+     "ehp": 32240,
+     "fogo": 70,
+     "frio": 70,
+     "raio": 70,
+     "caos": 60,
+     "Str": 86,
+     "Dex": 31,
+     "Int": 166,
      "espirito": 70
     },
     "fecha": true,
     "pendente": [],
-    "conferencias": 26,
+    "conferencias": 124,
     "farm": {
      "dps": 241596,
      "ehp": 30675
     },
     "nova": {
-     "dps": 196720,
-     "ehp": 28818
+     "dps": 217918,
+     "ehp": 30634
     },
     "fim": {
-     "dps": 496021,
-     "ehp": 28818
+     "dps": 548875,
+     "ehp": 32240
     },
     "trocarDepois": 1,
     "melhorDesde": 1,
     "pontos": {
-     "sai": 107,
-     "entra": 107,
-     "voltam": 31,
+     "sai": 9,
+     "entra": 9,
+     "voltam": 0,
      "ordem": [
-      "Melding",
-      "Patient Barrier",
-      "Turn the Clock Forward",
-      "Inner Faith",
-      "Practiced Signs",
-      "Critical Overload",
-      "Flow Like Water",
-      "Mindful Awareness",
-      "Step Like Mist",
-      "Subterfuge Mask",
-      "Crashing Wave",
-      "Blackflame Covenant",
-      "Void",
-      "Sudden Escalation",
-      "Event Horizon",
-      "Spaghettification",
-      "Heavy Buffer",
-      "Illuminated Crown",
-      "Pure Chaos",
-      "Lingering Horror",
       "Slow Burn",
-      "Direct Approach",
-      "Chaos Inoculation"
+      "Direct Approach"
      ]
     },
     "vestir": [
@@ -7832,8 +7790,8 @@
        "ehp": 30675
       },
       "nova": {
-       "dps": 496021,
-       "ehp": 28818
+       "dps": 548875,
+       "ehp": 32240
       }
      },
      {
@@ -7848,8 +7806,8 @@
        "ehp": 58363
       },
       "nova": {
-       "dps": 600790,
-       "ehp": 68781
+       "dps": 665375,
+       "ehp": 61643
       }
      },
      {
@@ -7864,8 +7822,8 @@
        "ehp": 66445
       },
       "nova": {
-       "dps": 995673,
-       "ehp": 77531
+       "dps": 1099301,
+       "ehp": 70440
       }
      },
      {
@@ -7880,8 +7838,8 @@
        "ehp": 66445
       },
       "nova": {
-       "dps": 1479783,
-       "ehp": 79032
+       "dps": 1629673,
+       "ehp": 71894
       }
      },
      {
@@ -7892,12 +7850,12 @@
       "motivo": null,
       "soCom": null,
       "farm": {
-       "dps": 617597,
-       "ehp": 67743
+       "dps": 572407,
+       "ehp": 77303
       },
       "nova": {
-       "dps": 1953734,
-       "ehp": 80291
+       "dps": 2003561,
+       "ehp": 87206
       }
      },
      {
@@ -7908,28 +7866,28 @@
       "motivo": "na build de farm perde defesa",
       "soCom": null,
       "farm": {
-       "dps": 617597,
-       "ehp": 67743
+       "dps": 572407,
+       "ehp": 77303
       },
       "nova": {
-       "dps": 2944809,
-       "ehp": 76965
+       "dps": 3025382,
+       "ehp": 78188
       }
      },
      {
       "slot": "Segundo anel",
-      "nome": "Kalandra's Touch",
-      "unico": "Kalandra's Touch",
-      "usarJa": false,
-      "motivo": "na build de farm não muda nada",
+      "nome": "Blackflame",
+      "unico": "Blackflame",
+      "usarJa": true,
+      "motivo": null,
       "soCom": null,
       "farm": {
-       "dps": 617597,
-       "ehp": 67743
+       "dps": 586960,
+       "ehp": 75676
       },
       "nova": {
-       "dps": 3716488,
-       "ehp": 73904
+       "dps": 3799711,
+       "ehp": 75985
       }
      },
      {
@@ -7940,12 +7898,12 @@
       "motivo": null,
       "soCom": null,
       "farm": {
-       "dps": 641792,
-       "ehp": 78596
+       "dps": 607398,
+       "ehp": 90332
       },
       "nova": {
-       "dps": 3849621,
-       "ehp": 88239
+       "dps": 3936904,
+       "ehp": 89858
       }
      },
      {
@@ -7956,12 +7914,12 @@
       "motivo": null,
       "soCom": null,
       "farm": {
-       "dps": 665411,
-       "ehp": 87047
+       "dps": 627836,
+       "ehp": 100079
       },
       "nova": {
-       "dps": 3975901,
-       "ehp": 96656
+       "dps": 4074404,
+       "ehp": 98210
       }
      },
      {
@@ -7972,17 +7930,17 @@
       "motivo": null,
       "soCom": null,
       "farm": {
-       "dps": 665411,
-       "ehp": 109453
+       "dps": 627836,
+       "ehp": 112881
       },
       "nova": {
-       "dps": 3975901,
-       "ehp": 104958
+       "dps": 4074404,
+       "ehp": 109619
       }
      }
     ]
    },
-   "calculadoEm": "2026-12-28"
+   "calculadoEm": "2026-12-26"
   },
   "atributos": {
    "Dex": 0,
@@ -11168,71 +11126,35 @@
   "endgame": {
    "mesma": false,
    "gema": "Flameblast",
-   "arma": "Varinha e foco com 1 de vida (Chaos Inoculation)",
+   "arma": "Varinha e foco com duas maldições (Whispers of Doom)",
    "suportes": [
     "Concentrated Area",
     "Extraction",
     "Considered Casting",
     "Deliberation",
-    "Fire Mastery"
+    "Eternal Flame II"
    ],
-   "linhagem": {
-    "trocas": [
-     {
-      "entra": "Dialla's Desire",
-      "sai": "Fire Mastery"
-     }
-    ],
-    "antes": {
-     "dps": 3975900.5029732,
-     "ehp": 104958.36012077
-    },
-    "dano": 1
-   },
-   "dps": 4033935,
-   "ehp": 104958,
+   "linhagem": null,
+   "dps": 4074404,
+   "ehp": 109619,
    "esta": {
     "dps": 3784566,
     "ehp": 95886
    },
    "tirar": [
-    "Whispers of Doom",
-    "Entropy",
-    "Raw Destruction",
-    "Sacrificial Blood",
-    "Intense Flames",
-    "Mind Over Matter",
-    "Insightfulness",
-    "Enhanced Barrier",
     "Dampening Shield",
-    "Spiral into Insanity",
-    "All Natural",
-    "Potent Incantation",
-    "Spiral into Mania",
-    "Burnout"
+    "Spiral into Mania"
    ],
    "por": [
-    "Pure Chaos",
-    "Inner Faith",
     "Slow Burn",
-    "Mindful Awareness",
-    "Direct Approach",
-    "Lingering Horror",
-    "Turn the Clock Forward",
-    "Step Like Mist",
-    "Crashing Wave",
-    "Subterfuge Mask",
-    "Flow Like Water",
-    "Event Horizon",
-    "Chaos Inoculation",
-    "Spaghettification"
+    "Direct Approach"
    ],
-   "pontosMudam": 76,
+   "pontosMudam": 9,
    "ascTirar": [],
    "ascPor": [],
    "escadaInicio": {
-    "dps": 196719.90722641,
-    "ehp": 28817.572025713
+    "dps": 220842.88340035,
+    "ehp": 30633.833776684
    },
    "escada": [
     {
@@ -11250,10 +11172,10 @@
       "+3 to Level of all Spell Skills",
       "73% increased Critical Hit Chance for Spells",
       "30% increased Cast Speed",
-      "39% increased Critical Spell Damage Bonus"
+      "25% increased Curse Magnitudes"
      ],
-     "dano": 152.1,
-     "defesa": 0
+     "dano": 149.8,
+     "defesa": 5.2
     },
     {
      "slot": "Cinto",
@@ -11296,8 +11218,8 @@
       "Legacy of Jade",
       "Legacy of Stibnite"
      ],
-     "dano": 205.4,
-     "defesa": 138.7
+     "dano": 201.3,
+     "defesa": 101.2
     },
     {
      "slot": "Amuleto",
@@ -11316,8 +11238,8 @@
       "50% increased maximum Energy Shield",
       "+89 to maximum Energy Shield"
      ],
-     "dano": 406.1,
-     "defesa": 169
+     "dano": 397.8,
+     "defesa": 129.9
     },
     {
      "slot": "Mão secundária",
@@ -11336,8 +11258,8 @@
       "34% increased Critical Spell Damage Bonus",
       "100% increased Energy Shield"
      ],
-     "dano": 652.2,
-     "defesa": 174.2
+     "dano": 637.9,
+     "defesa": 134.7
     },
     {
      "slot": "Peitoral",
@@ -11355,16 +11277,16 @@
        "vezes": 1
       },
       {
-       "id": "explicit.stat_3398787959",
-       "linha": "Gain 13% of Damage as Extra Chaos Damage",
-       "min": 13,
+       "id": "explicit.stat_4032948616",
+       "linha": "+6% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier",
+       "min": 6,
        "versao": true,
        "vezes": 1
       },
       {
-       "id": "explicit.stat_4032948616",
-       "linha": "+9% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier",
-       "min": 9,
+       "id": "explicit.stat_1404134612",
+       "linha": "You and Allies in your Presence have +19% to Chaos Resistance",
+       "min": 19,
        "versao": true,
        "vezes": 1
       },
@@ -11375,14 +11297,13 @@
       },
       {
        "id": "explicit.stat_3655769732",
-       "linha": "+4% to Quality of all Skills",
-       "min": 4
+       "linha": "+6% to Quality of all Skills",
+       "min": 6
       }
      ],
      "naoLidas": [],
      "linhas": [
       "Adds 5 to 18 Physical Damage to Attacks",
-      "Gain 15% of Damage as Extra Chaos Damage",
       "Gain 25% of Damage as Extra Chaos Damage",
       "+400 to Accuracy Rating",
       "+40 to maximum Mana",
@@ -11390,10 +11311,11 @@
       "+7% to Quality of all Skills",
       "15% increased Cast Speed",
       "Your Maximum Resistances are 82%",
-      "+15% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier"
+      "+15% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier",
+      "You and Allies in your Presence have +37% to Chaos Resistance"
      ],
-     "dano": 893.2,
-     "defesa": 178.6
+     "dano": 807.2,
+     "defesa": 184.7
     },
     {
      "slot": "Anel",
@@ -11440,23 +11362,38 @@
       "25% increased Critical Damage Bonus",
       "40% increased Ignite Magnitude"
      ],
-     "dano": 1397,
-     "defesa": 167.1
+     "dano": 1274.9,
+     "defesa": 155.2
     },
     {
      "slot": "Segundo anel",
      "slotEn": "Ring 2",
-     "base": "Ring",
+     "base": "Amethyst Ring",
      "tipo": "Ring",
      "sub": null,
-     "unico": "Kalandra's Touch",
-     "busca": [],
-     "naoLidas": [],
-     "linhas": [
-      "Reflects opposite Ring"
+     "unico": "Blackflame",
+     "busca": [
+      {
+       "id": "explicit.stat_3791899485",
+       "linha": "90% increased Ignite Magnitude",
+       "min": 90
+      }
      ],
-     "dano": 1789.2,
-     "defesa": 156.5
+     "naoLidas": [
+      "Withered you inflict also increases Fire Hit Damage Taken",
+      "Withered does not expire on Enemies Ignited by you"
+     ],
+     "linhas": [
+      "+13% to Chaos Resistance",
+      "30% increased Mana Regeneration Rate",
+      "Ignite you inflict deals Chaos Damage instead of Fire Damage",
+      "100% increased Ignite Magnitude",
+      "60% reduced Ignite Duration on Enemies",
+      "Withered you inflict also increases Fire Hit Damage Taken",
+      "Withered does not expire on Enemies Ignited by you"
+     ],
+     "dano": 1626.7,
+     "defesa": 148
     },
     {
      "slot": "Capacete",
@@ -11468,16 +11405,16 @@
      "busca": [],
      "naoLidas": [],
      "linhas": [
-      "100% increased Energy Shield",
-      "+73 to maximum Energy Shield",
       "+45% to Cold Resistance",
       "+45% to Fire Resistance",
+      "100% increased Energy Shield",
+      "+73 to maximum Energy Shield",
+      "34% increased Critical Hit Chance",
       "42% increased Energy Shield",
-      "+49 to maximum Life",
-      "34% increased Critical Hit Chance"
+      "+49 to maximum Life"
      ],
-     "dano": 1856.9,
-     "defesa": 206.2
+     "dano": 1688,
+     "defesa": 193.3
     },
     {
      "slot": "Luvas",
@@ -11497,8 +11434,8 @@
       "42% increased Energy Shield",
       "+49 to maximum Life"
      ],
-     "dano": 1921.1,
-     "defesa": 235.4
+     "dano": 1744.9,
+     "defesa": 220.6
     },
     {
      "slot": "Botas",
@@ -11516,24 +11453,24 @@
       "+60 to maximum Energy Shield",
       "42% increased Energy Shield",
       "+136 to Stun Threshold",
-      "+27% to Chaos Resistance"
+      "+33 to Intelligence"
      ],
-     "dano": 1921.1,
-     "defesa": 264.2
+     "dano": 1744.9,
+     "defesa": 257.8
     }
    ],
    "ranking": [
     {
      "gema": "Flameblast",
-     "arma": "Varinha e foco com 1 de vida (Chaos Inoculation)",
-     "dps": 4033935,
-     "ehp": 104958
+     "arma": "Varinha e foco com duas maldições (Whispers of Doom)",
+     "dps": 4074404,
+     "ehp": 109619
     },
     {
      "gema": "Flameblast",
-     "arma": "Varinha e foco com duas maldições (Whispers of Doom)",
-     "dps": 3947390,
-     "ehp": 105052
+     "arma": "Varinha e foco com 1 de vida (Chaos Inoculation)",
+     "dps": 4033935,
+     "ehp": 104958
     },
     {
      "gema": "Flameblast",
@@ -11574,62 +11511,41 @@
      "espirito": 70
     },
     "depois": {
-     "dps": 496021,
-     "ehp": 28818,
-     "fogo": 65,
-     "frio": 65,
-     "raio": 65,
-     "caos": 53,
-     "Str": 164,
-     "Dex": 54,
-     "Int": 160,
+     "dps": 548875,
+     "ehp": 32240,
+     "fogo": 70,
+     "frio": 70,
+     "raio": 70,
+     "caos": 60,
+     "Str": 86,
+     "Dex": 31,
+     "Int": 166,
      "espirito": 70
     },
     "fecha": true,
     "pendente": [],
-    "conferencias": 26,
+    "conferencias": 124,
     "farm": {
      "dps": 241596,
      "ehp": 30675
     },
     "nova": {
-     "dps": 196720,
-     "ehp": 28818
+     "dps": 217918,
+     "ehp": 30634
     },
     "fim": {
-     "dps": 496021,
-     "ehp": 28818
+     "dps": 548875,
+     "ehp": 32240
     },
     "trocarDepois": 1,
     "melhorDesde": 1,
     "pontos": {
-     "sai": 107,
-     "entra": 107,
-     "voltam": 31,
+     "sai": 9,
+     "entra": 9,
+     "voltam": 0,
      "ordem": [
-      "Melding",
-      "Patient Barrier",
-      "Turn the Clock Forward",
-      "Inner Faith",
-      "Practiced Signs",
-      "Critical Overload",
-      "Flow Like Water",
-      "Mindful Awareness",
-      "Step Like Mist",
-      "Subterfuge Mask",
-      "Crashing Wave",
-      "Blackflame Covenant",
-      "Void",
-      "Sudden Escalation",
-      "Event Horizon",
-      "Spaghettification",
-      "Heavy Buffer",
-      "Illuminated Crown",
-      "Pure Chaos",
-      "Lingering Horror",
       "Slow Burn",
-      "Direct Approach",
-      "Chaos Inoculation"
+      "Direct Approach"
      ]
     },
     "vestir": [
@@ -11657,8 +11573,8 @@
        "ehp": 30675
       },
       "nova": {
-       "dps": 496021,
-       "ehp": 28818
+       "dps": 548875,
+       "ehp": 32240
       }
      },
      {
@@ -11673,8 +11589,8 @@
        "ehp": 58363
       },
       "nova": {
-       "dps": 600790,
-       "ehp": 68781
+       "dps": 665375,
+       "ehp": 61643
       }
      },
      {
@@ -11689,8 +11605,8 @@
        "ehp": 66445
       },
       "nova": {
-       "dps": 995673,
-       "ehp": 77531
+       "dps": 1099301,
+       "ehp": 70440
       }
      },
      {
@@ -11705,8 +11621,8 @@
        "ehp": 66445
       },
       "nova": {
-       "dps": 1479783,
-       "ehp": 79032
+       "dps": 1629673,
+       "ehp": 71894
       }
      },
      {
@@ -11717,12 +11633,12 @@
       "motivo": null,
       "soCom": null,
       "farm": {
-       "dps": 617597,
-       "ehp": 67743
+       "dps": 572407,
+       "ehp": 77303
       },
       "nova": {
-       "dps": 1953734,
-       "ehp": 80291
+       "dps": 2003561,
+       "ehp": 87206
       }
      },
      {
@@ -11733,28 +11649,28 @@
       "motivo": "na build de farm perde defesa",
       "soCom": null,
       "farm": {
-       "dps": 617597,
-       "ehp": 67743
+       "dps": 572407,
+       "ehp": 77303
       },
       "nova": {
-       "dps": 2944809,
-       "ehp": 76965
+       "dps": 3025382,
+       "ehp": 78188
       }
      },
      {
       "slot": "Segundo anel",
-      "nome": "Kalandra's Touch",
-      "unico": "Kalandra's Touch",
-      "usarJa": false,
-      "motivo": "na build de farm não muda nada",
+      "nome": "Blackflame",
+      "unico": "Blackflame",
+      "usarJa": true,
+      "motivo": null,
       "soCom": null,
       "farm": {
-       "dps": 617597,
-       "ehp": 67743
+       "dps": 586960,
+       "ehp": 75676
       },
       "nova": {
-       "dps": 3716488,
-       "ehp": 73904
+       "dps": 3799711,
+       "ehp": 75985
       }
      },
      {
@@ -11765,12 +11681,12 @@
       "motivo": null,
       "soCom": null,
       "farm": {
-       "dps": 641792,
-       "ehp": 78596
+       "dps": 607398,
+       "ehp": 90332
       },
       "nova": {
-       "dps": 3849621,
-       "ehp": 88239
+       "dps": 3936904,
+       "ehp": 89858
       }
      },
      {
@@ -11781,12 +11697,12 @@
       "motivo": null,
       "soCom": null,
       "farm": {
-       "dps": 665411,
-       "ehp": 87047
+       "dps": 627836,
+       "ehp": 100079
       },
       "nova": {
-       "dps": 3975901,
-       "ehp": 96656
+       "dps": 4074404,
+       "ehp": 98210
       }
      },
      {
@@ -11797,17 +11713,17 @@
       "motivo": null,
       "soCom": null,
       "farm": {
-       "dps": 665411,
-       "ehp": 109453
+       "dps": 627836,
+       "ehp": 112881
       },
       "nova": {
-       "dps": 3975901,
-       "ehp": 104958
+       "dps": 4074404,
+       "ehp": 109619
       }
      }
     ]
    },
-   "calculadoEm": "2026-12-28"
+   "calculadoEm": "2026-12-26"
   },
   "atributos": {
    "Dex": 0,
@@ -15010,13 +14926,13 @@
      }
     ],
     "antes": {
-     "dps": 1304184.6046179,
-     "ehp": 114049.06021026
+     "dps": 1593608.8305941,
+     "ehp": 90574.342178928
     },
-    "dano": 4
+    "dano": 5
    },
-   "dps": 1360345,
-   "ehp": 114049,
+   "dps": 1669332,
+   "ehp": 90574,
    "esta": {
     "dps": 954585,
     "ehp": 105063
@@ -15064,7 +14980,7 @@
    "ascTirar": [],
    "ascPor": [],
    "escadaInicio": {
-    "dps": 67524.948795472,
+    "dps": 68635.635615385,
     "ehp": 24225.012821757
    },
    "escada": [
@@ -15085,7 +15001,7 @@
       "73% increased Critical Hit Chance for Spells",
       "25% increased Curse Magnitudes"
      ],
-     "dano": 133.4,
+     "dano": 131.1,
      "defesa": 4.9
     },
     {
@@ -15097,8 +15013,8 @@
      "unico": "Mageblood",
      "busca": [
       {
-       "id": "explicit.stat_264262054|4",
-       "linha": "Legacy of Diamond",
+       "id": "explicit.stat_264262054|3",
+       "linha": "Legacy of Bismuth",
        "versao": true,
        "vezes": 2
       },
@@ -15125,12 +15041,12 @@
       "Has 3 Charm Slot",
       "20% of Flask Recovery applied Instantly",
       "All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have",
-      "Legacy of Diamond",
+      "Legacy of Bismuth",
       "Legacy of Jade",
       "Legacy of Sulphur"
      ],
-     "dano": 227.5,
-     "defesa": 89.7
+     "dano": 185.6,
+     "defesa": 110.4
     },
     {
      "slot": "Amuleto",
@@ -15149,8 +15065,8 @@
       "50% increased maximum Energy Shield",
       "+89 to maximum Energy Shield"
      ],
-     "dano": 447,
-     "defesa": 121.3
+     "dano": 377,
+     "defesa": 139.4
     },
     {
      "slot": "Anel",
@@ -15204,8 +15120,8 @@
       "40% increased Ignite Magnitude",
       "Targets affected by Abyssal Wasting you inflict are Blinded"
      ],
-     "dano": 652.2,
-     "defesa": 166.9
+     "dano": 462.5,
+     "defesa": 239.5
     },
     {
      "slot": "Mão secundária",
@@ -15224,8 +15140,8 @@
       "59% increased Critical Hit Chance for Spells",
       "34% increased Critical Spell Damage Bonus"
      ],
-     "dano": 883,
-     "defesa": 227.5
+     "dano": 776.2,
+     "defesa": 316.5
     },
     {
      "slot": "Peitoral",
@@ -15243,6 +15159,13 @@
        "vezes": 1
       },
       {
+       "id": "explicit.stat_3398787959",
+       "linha": "Gain 13% of Damage as Extra Chaos Damage",
+       "min": 13,
+       "versao": true,
+       "vezes": 1
+      },
+      {
        "id": "explicit.stat_4032948616",
        "linha": "+8% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier",
        "min": 8,
@@ -15250,26 +15173,20 @@
        "vezes": 1
       },
       {
-       "id": "explicit.stat_4032948616",
-       "linha": "+9% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier",
-       "min": 9,
-       "versao": true,
-       "vezes": 1
+       "id": "explicit.stat_798767971",
+       "linha": "Your Maximum Resistances are 79%",
+       "min": 79
       },
       {
        "id": "explicit.stat_3655769732",
        "linha": "+5% to Quality of all Skills",
        "min": 5
-      },
-      {
-       "id": "explicit.stat_798767971",
-       "linha": "Your Maximum Resistances are 79%",
-       "min": 79
       }
      ],
      "naoLidas": [],
      "linhas": [
       "Adds 5 to 18 Physical Damage to Attacks",
+      "Gain 15% of Damage as Extra Chaos Damage",
       "Gain 25% of Damage as Extra Chaos Damage",
       "+400 to Accuracy Rating",
       "+40 to maximum Mana",
@@ -15277,26 +15194,30 @@
       "+7% to Quality of all Skills",
       "15% increased Cast Speed",
       "Your Maximum Resistances are 82%",
-      "+10% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier",
-      "+15% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier"
+      "+10% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier"
      ],
-     "dano": 1122.3,
-     "defesa": 285.1
+     "dano": 1073.6,
+     "defesa": 290.2
     },
     {
      "slot": "Segundo anel",
      "slotEn": "Ring 2",
-     "base": "Ring",
+     "base": "Biostatic Ring",
      "tipo": "Ring",
      "sub": null,
-     "unico": "Kalandra's Touch",
+     "unico": null,
      "busca": [],
      "naoLidas": [],
      "linhas": [
-      "Reflects opposite Ring"
+      "+45% to Cold Resistance",
+      "40% increased Chaos Damage",
+      "20% increased Cast Speed",
+      "+233 to Evasion Rating",
+      "Adds 24 to 37 Cold damage to Attacks",
+      "+13 to all Attributes"
      ],
-     "dano": 1325.7,
-     "defesa": 342.7
+     "dano": 1222.5,
+     "defesa": 309.4
     },
     {
      "slot": "Capacete",
@@ -15325,8 +15246,8 @@
       "+20 to Intelligence",
       "Critical Hits Poison the enemy"
      ],
-     "dano": 1831.4,
-     "defesa": 223.1
+     "dano": 1682.4,
+     "defesa": 257
     },
     {
      "slot": "Botas",
@@ -15347,38 +15268,44 @@
       "42% increased Evasion and Energy Shield",
       "+136 to Stun Threshold"
      ],
-     "dano": 1831.4,
-     "defesa": 299.6
+     "dano": 1682.4,
+     "defesa": 331
     },
     {
      "slot": "Luvas",
      "slotEn": "Gloves",
-     "base": "Secured Wraps",
+     "base": "Fine Bracers",
      "tipo": "Gloves",
-     "sub": "Evasion/Energy Shield",
-     "unico": null,
-     "busca": [],
-     "naoLidas": [],
-     "linhas": [
-      "+45% to Cold Resistance",
-      "+45% to Lightning Resistance",
-      "Gain Deflection Rating equal to 23% of Evasion Rating",
-      "100% increased Evasion and Energy Shield",
-      "+78 to Evasion Rating",
-      "+25 to maximum Energy Shield",
-      "42% increased Evasion and Energy Shield",
-      "+49 to maximum Life"
+     "sub": "Evasion",
+     "unico": "Maligaro's Virtuosity",
+     "busca": [
+      {
+       "id": "explicit.stat_2375316951",
+       "linha": "25% increased Critical Hit Chance",
+       "min": 25
+      }
      ],
-     "dano": 1831.4,
-     "defesa": 370.8
+     "naoLidas": [
+      "Your Critical Hit Chance cannot be Rerolled"
+     ],
+     "linhas": [
+      "80% increased Evasion Rating",
+      "30% increased Critical Hit Chance",
+      "5% increased Attack Speed",
+      "+20 to Dexterity",
+      "Your Critical Hit Chance cannot be Rerolled",
+      "Your Critical Damage Bonus is 250%"
+     ],
+     "dano": 2221.8,
+     "defesa": 273.9
     }
    ],
    "ranking": [
     {
      "gema": "Flameblast",
      "arma": "Varinha e foco com 1 de vida (Chaos Inoculation)",
-     "dps": 1360345,
-     "ehp": 114049
+     "dps": 1669332,
+     "ehp": 90574
     },
     {
      "gema": "Flameblast",
@@ -15425,11 +15352,11 @@
      "espirito": 10
     },
     "depois": {
-     "dps": 221116,
-     "ehp": 45966,
-     "fogo": 65,
-     "frio": 70,
-     "raio": 70,
+     "dps": 194939,
+     "ehp": 50963,
+     "fogo": 75,
+     "frio": 75,
+     "raio": 75,
      "caos": 35,
      "Str": 171,
      "Dex": 69,
@@ -15448,8 +15375,8 @@
      "ehp": 24225
     },
     "fim": {
-     "dps": 221116,
-     "ehp": 45966
+     "dps": 194939,
+     "ehp": 50963
     },
     "trocarDepois": 2,
     "melhorDesde": 1,
@@ -15513,12 +15440,12 @@
       "motivo": null,
       "soCom": null,
       "farm": {
-       "dps": 143082,
-       "ehp": 44349
+       "dps": 132573,
+       "ehp": 45660
       },
       "nova": {
-       "dps": 221116,
-       "ehp": 45966
+       "dps": 194939,
+       "ehp": 50963
       }
      },
      {
@@ -15529,12 +15456,12 @@
       "motivo": "na build de farm não muda nada",
       "soCom": null,
       "farm": {
-       "dps": 143082,
-       "ehp": 44349
+       "dps": 132573,
+       "ehp": 45660
       },
       "nova": {
-       "dps": 369355,
-       "ehp": 53620
+       "dps": 325759,
+       "ehp": 57991
       }
      },
      {
@@ -15545,12 +15472,12 @@
       "motivo": "na build de farm faltaria atributo ou Espírito",
       "soCom": null,
       "farm": {
-       "dps": 143082,
-       "ehp": 44349
+       "dps": 132573,
+       "ehp": 45660
       },
       "nova": {
-       "dps": 507915,
-       "ehp": 64668
+       "dps": 443648,
+       "ehp": 82241
       }
      },
      {
@@ -15561,12 +15488,12 @@
       "motivo": "é a arma da build nova",
       "soCom": null,
       "farm": {
-       "dps": 143082,
-       "ehp": 44349
+       "dps": 132573,
+       "ehp": 45660
       },
       "nova": {
-       "dps": 663788,
-       "ehp": 79344
+       "dps": 583504,
+       "ehp": 100905
       }
      },
      {
@@ -15577,28 +15504,28 @@
       "motivo": "na build de farm faltaria atributo ou Espírito",
       "soCom": null,
       "farm": {
-       "dps": 143082,
-       "ehp": 44349
+       "dps": 132573,
+       "ehp": 45660
       },
       "nova": {
-       "dps": 825334,
-       "ehp": 93302
+       "dps": 787574,
+       "ehp": 94521
       }
      },
      {
       "slot": "Segundo anel",
-      "nome": "Kalandra's Touch",
-      "unico": "Kalandra's Touch",
-      "usarJa": false,
-      "motivo": "na build de farm perde defesa",
+      "nome": "Biostatic Ring",
+      "unico": null,
+      "usarJa": true,
+      "motivo": null,
       "soCom": null,
       "farm": {
-       "dps": 143082,
-       "ehp": 44349
+       "dps": 140076,
+       "ehp": 45248
       },
       "nova": {
-       "dps": 962701,
-       "ehp": 107249
+       "dps": 891779,
+       "ehp": 99178
       }
      },
      {
@@ -15609,12 +15536,12 @@
       "motivo": "na build de farm perde defesa",
       "soCom": null,
       "farm": {
-       "dps": 143082,
-       "ehp": 44349
+       "dps": 140076,
+       "ehp": 45248
       },
       "nova": {
-       "dps": 1304185,
-       "ehp": 78280
+       "dps": 1204318,
+       "ehp": 86495
       }
      },
      {
@@ -15625,33 +15552,33 @@
       "motivo": "na build de farm faltaria atributo ou Espírito",
       "soCom": null,
       "farm": {
-       "dps": 143082,
-       "ehp": 44349
+       "dps": 140076,
+       "ehp": 45248
       },
       "nova": {
-       "dps": 1304185,
-       "ehp": 96808
+       "dps": 1204318,
+       "ehp": 104401
       }
      },
      {
       "slot": "Luvas",
-      "nome": "Secured Wraps",
-      "unico": null,
+      "nome": "Maligaro's Virtuosity",
+      "unico": "Maligaro's Virtuosity",
       "usarJa": false,
-      "motivo": "na build de farm faltaria atributo ou Espírito",
+      "motivo": "na build de farm perde defesa",
       "soCom": null,
       "farm": {
-       "dps": 143082,
-       "ehp": 44349
+       "dps": 140076,
+       "ehp": 45248
       },
       "nova": {
-       "dps": 1304185,
-       "ehp": 114049
+       "dps": 1578370,
+       "ehp": 90574
       }
      }
     ]
    },
-   "calculadoEm": "2026-12-28"
+   "calculadoEm": "2026-12-26"
   },
   "atributos": {
    "Dex": 17,
@@ -71158,17 +71085,17 @@
     "trocas": [
      {
       "entra": "Xoph's Pyre",
-      "sai": "Fire Attunement"
+      "sai": "Fire Exposure"
      }
     ],
     "antes": {
-     "dps": 1706309.2036043,
-     "ehp": 65246.628682823
+     "dps": 1999553.0022753,
+     "ehp": 55958.617936454
     },
-    "dano": 2
+    "dano": 1
    },
-   "dps": 1748273,
-   "ehp": 65247,
+   "dps": 2028704,
+   "ehp": 55959,
    "esta": {
     "dps": 543964,
     "ehp": 64640
@@ -71210,8 +71137,8 @@
    ],
    "ascPor": [
     "Totem Damage",
-    "Minion Damage",
     "Unleash Hell!",
+    "Minion Damage",
     "Spirit"
    ],
    "escadaInicio": {
@@ -71278,8 +71205,8 @@
        "min": 375
       },
       {
-       "id": "explicit.stat_1563503803",
-       "linha": "20% chance to Avoid Chaos Damage from Hits",
+       "id": "explicit.stat_3743375737",
+       "linha": "20% chance to Avoid Cold Damage from Hits",
        "min": 20
       }
      ],
@@ -71305,8 +71232,8 @@
      "unico": "Mageblood",
      "busca": [
       {
-       "id": "explicit.stat_264262054|3",
-       "linha": "Legacy of Bismuth",
+       "id": "explicit.stat_264262054|4",
+       "linha": "Legacy of Diamond",
        "versao": true,
        "vezes": 2
       },
@@ -71333,12 +71260,12 @@
       "Has 3 Charm Slot",
       "20% of Flask Recovery applied Instantly",
       "All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have",
-      "Legacy of Bismuth",
+      "Legacy of Diamond",
       "Legacy of Granite",
       "Legacy of Sulphur"
      ],
-     "dano": 678.3,
-     "defesa": 116
+     "dano": 789,
+     "defesa": 114
     },
     {
      "slot": "Segundo anel",
@@ -71391,8 +71318,70 @@
       "6% increased Intelligence",
       "40% increased Ignite Magnitude"
      ],
-     "dano": 954.6,
-     "defesa": 105.1
+     "dano": 1124.3,
+     "defesa": 87.9
+    },
+    {
+     "slot": "Anel",
+     "slotEn": "Ring 1",
+     "base": "Biostatic Ring",
+     "tipo": "Ring",
+     "sub": null,
+     "unico": null,
+     "busca": [],
+     "naoLidas": [],
+     "linhas": [
+      "+33 to Intelligence",
+      "40% increased Fire Damage",
+      "+45% to Fire Resistance",
+      "+27% to Chaos Resistance",
+      "+139 to maximum Life",
+      "+233 to Evasion Rating"
+     ],
+     "dano": 1230.4,
+     "defesa": 100.3
+    },
+    {
+     "slot": "Capacete",
+     "slotEn": "Helmet",
+     "base": "Gladiatorial Helm",
+     "tipo": "Helmet",
+     "sub": "Armour/Evasion",
+     "unico": null,
+     "busca": [],
+     "naoLidas": [],
+     "linhas": [
+      "+179 to maximum Life",
+      "+45% to Cold Resistance",
+      "+45% to Fire Resistance",
+      "34% increased Critical Hit Chance",
+      "42% increased Armour and Evasion",
+      "+49 to maximum Life",
+      "100% increased Armour and Evasion"
+     ],
+     "dano": 1277.4,
+     "defesa": 122.4
+    },
+    {
+     "slot": "Botas",
+     "slotEn": "Boots",
+     "base": "Blacksteel Sabatons",
+     "tipo": "Boots",
+     "sub": "Armour/Evasion",
+     "unico": null,
+     "busca": [],
+     "naoLidas": [],
+     "linhas": [
+      "+45% to Fire Resistance",
+      "+45% to Lightning Resistance",
+      "+159 to maximum Life",
+      "+43% of Armour also applies to Elemental Damage",
+      "100% increased Armour and Evasion",
+      "+85 to Armour",
+      "+78 to Evasion Rating"
+     ],
+     "dano": 1277.4,
+     "defesa": 151.6
     },
     {
      "slot": "Luvas",
@@ -71419,78 +71408,16 @@
       "Your Critical Hit Chance cannot be Rerolled",
       "Your Critical Damage Bonus is 250%"
      ],
-     "dano": 1213.1,
-     "defesa": 94
-    },
-    {
-     "slot": "Anel",
-     "slotEn": "Ring 1",
-     "base": "Biostatic Ring",
-     "tipo": "Ring",
-     "sub": null,
-     "unico": null,
-     "busca": [],
-     "naoLidas": [],
-     "linhas": [
-      "+33 to Intelligence",
-      "40% increased Fire Damage",
-      "+45% to Fire Resistance",
-      "+27% to Chaos Resistance",
-      "+139 to maximum Life",
-      "+233 to Evasion Rating"
-     ],
-     "dano": 1327,
-     "defesa": 106.3
-    },
-    {
-     "slot": "Capacete",
-     "slotEn": "Helmet",
-     "base": "Gladiatorial Helm",
-     "tipo": "Helmet",
-     "sub": "Armour/Evasion",
-     "unico": null,
-     "busca": [],
-     "naoLidas": [],
-     "linhas": [
-      "+179 to maximum Life",
-      "+45% to Cold Resistance",
-      "+45% to Fire Resistance",
-      "34% increased Critical Hit Chance",
-      "42% increased Armour and Evasion",
-      "+49 to maximum Life",
-      "100% increased Armour and Evasion"
-     ],
-     "dano": 1408.2,
-     "defesa": 126.2
-    },
-    {
-     "slot": "Botas",
-     "slotEn": "Boots",
-     "base": "Blacksteel Sabatons",
-     "tipo": "Boots",
-     "sub": "Armour/Evasion",
-     "unico": null,
-     "busca": [],
-     "naoLidas": [],
-     "linhas": [
-      "+45% to Fire Resistance",
-      "+45% to Lightning Resistance",
-      "+159 to maximum Life",
-      "+43% of Armour also applies to Elemental Damage",
-      "100% increased Armour and Evasion",
-      "+85 to Armour",
-      "+78 to Evasion Rating"
-     ],
-     "dano": 1408.2,
-     "defesa": 156
+     "dano": 1667.5,
+     "defesa": 119.6
     }
    ],
    "ranking": [
     {
      "gema": "Flameblast",
      "arma": "Cajado",
-     "dps": 1748273,
-     "ehp": 65247
+     "dps": 2028704,
+     "ehp": 55959
     },
     {
      "gema": "Comet",
@@ -71669,8 +71596,8 @@
        "ehp": 34550
       },
       "nova": {
-       "dps": 880543,
-       "ehp": 55061
+       "dps": 1005736,
+       "ehp": 54536
       }
      },
      {
@@ -71685,24 +71612,8 @@
        "ehp": 34550
       },
       "nova": {
-       "dps": 1193088,
-       "ehp": 52280
-      }
-     },
-     {
-      "slot": "Luvas",
-      "nome": "Maligaro's Virtuosity",
-      "unico": "Maligaro's Virtuosity",
-      "usarJa": false,
-      "motivo": "na build de farm faltaria atributo ou Espírito",
-      "soCom": null,
-      "farm": {
-       "dps": 145296,
-       "ehp": 34550
-      },
-      "nova": {
-       "dps": 1485553,
-       "ehp": 49455
+       "dps": 1368922,
+       "ehp": 47891
       }
      },
      {
@@ -71717,8 +71628,8 @@
        "ehp": 34550
       },
       "nova": {
-       "dps": 1614398,
-       "ehp": 52588
+       "dps": 1487590,
+       "ehp": 51054
       }
      },
      {
@@ -71733,8 +71644,8 @@
        "ehp": 34550
       },
       "nova": {
-       "dps": 1706309,
-       "ehp": 57639
+       "dps": 1541737,
+       "ehp": 56689
       }
      },
      {
@@ -71749,13 +71660,29 @@
        "ehp": 34550
       },
       "nova": {
-       "dps": 1706309,
-       "ehp": 65247
+       "dps": 1541737,
+       "ehp": 64112
+      }
+     },
+     {
+      "slot": "Luvas",
+      "nome": "Maligaro's Virtuosity",
+      "unico": "Maligaro's Virtuosity",
+      "usarJa": false,
+      "motivo": "na build de farm faltaria atributo ou Espírito",
+      "soCom": null,
+      "farm": {
+       "dps": 145296,
+       "ehp": 34550
+      },
+      "nova": {
+       "dps": 1988575,
+       "ehp": 55959
       }
      }
     ]
    },
-   "calculadoEm": "2026-12-28"
+   "calculadoEm": "2026-12-26"
   },
   "atributos": {
    "Dex": 0,
@@ -74881,29 +74808,29 @@
   "endgame": {
    "mesma": false,
    "gema": "Flameblast",
-   "arma": "Varinha e foco",
+   "arma": "Varinha e foco com 1 de vida (Chaos Inoculation)",
    "suportes": [
+    "Extraction",
     "Concentrated Area",
-    "Fire Exposure",
     "Considered Casting",
-    "Fire Attunement",
-    "Deliberation"
+    "Deliberation",
+    "Fire Mastery"
    ],
    "linhagem": {
     "trocas": [
      {
-      "entra": "Xoph's Pyre",
-      "sai": "Fire Attunement"
+      "entra": "Dialla's Desire",
+      "sai": "Fire Mastery"
      }
     ],
     "antes": {
-     "dps": 1579618.6052529,
-     "ehp": 119317.30780532
+     "dps": 2042787.3000041,
+     "ehp": 89986.324038817
     },
-    "dano": 2
+    "dano": 1
    },
-   "dps": 1611964,
-   "ehp": 119317,
+   "dps": 2064522,
+   "ehp": 89986,
    "esta": {
     "dps": 415015,
     "ehp": 120682
@@ -74911,33 +74838,51 @@
    "tirar": [
     "Tempered Defences",
     "Unexpected Finesse",
+    "Afterimage",
+    "Battle-hardened",
     "Giant's Blood",
     "Crushing Verdict",
+    "Mutewind Agility",
+    "Backup Plan",
+    "Brinerot Ferocity",
+    "Defiance",
+    "Insulated Treads",
     "Leather Bound Gauntlets",
+    "Strong Chin",
+    "Redblade Discipline",
+    "Feel no Pain",
+    "Careful Consideration",
     "Split the Earth",
     "Giantslayer",
     "Quick Sand",
-    "Sand in the Eyes"
+    "Path of the Renegade",
+    "Sand in the Eyes",
+    "Tolerant Equipment"
    ],
    "por": [
-    "Knight of Tarcus",
-    "Incendiary",
-    "Knight of Izaro",
-    "Blazing Arms",
-    "Exploit",
-    "Wasting",
-    "Alchemical Oil",
-    "Exposed to the Inferno",
-    "Deterioration",
-    "Stopping Power",
-    "Smoke Inhalation"
+    "Pure Chaos",
+    "Heavy Buffer",
+    "Sudden Escalation",
+    "Blackflame Covenant",
+    "Mindful Awareness",
+    "Vile Wounds",
+    "Patient Barrier",
+    "Spectral Ward",
+    "Crashing Wave",
+    "Subterfuge Mask",
+    "Flow Like Water",
+    "Mind Over Matter",
+    "First Principle of the Hollow",
+    "Chaos Inoculation",
+    "Immolation",
+    "Void"
    ],
-   "pontosMudam": 64,
+   "pontosMudam": 113,
    "ascTirar": [],
    "ascPor": [],
    "escadaInicio": {
-    "dps": 76390.354414288,
-    "ehp": 27300.119602321
+    "dps": 94850.733642252,
+    "ehp": 24087.292501581
    },
    "escada": [
     {
@@ -74955,30 +74900,10 @@
       "+3 to Level of all Spell Skills",
       "30% increased Cast Speed",
       "73% increased Critical Hit Chance for Spells",
-      "25% increased Curse Magnitudes"
+      "39% increased Critical Spell Damage Bonus"
      ],
-     "dano": 150.1,
+     "dano": 147.5,
      "defesa": 0
-    },
-    {
-     "slot": "Amuleto",
-     "slotEn": "Amulet",
-     "base": "Corona Amulet",
-     "tipo": "Amulet",
-     "sub": null,
-     "unico": null,
-     "busca": [],
-     "naoLidas": [],
-     "linhas": [
-      "+24 to all Attributes",
-      "+3 to Level of all Spell Skills",
-      "+45% to Lightning Resistance",
-      "45% increased Spell Damage",
-      "+159 to maximum Life",
-      "8% increased maximum Life"
-     ],
-     "dano": 345.1,
-     "defesa": 13
     },
     {
      "slot": "Cinto",
@@ -74995,8 +74920,8 @@
        "vezes": 2
       },
       {
-       "id": "explicit.stat_264262054|6",
-       "linha": "Legacy of Granite",
+       "id": "explicit.stat_264262054|7",
+       "linha": "Legacy of Jade",
        "versao": true,
        "vezes": 1
       },
@@ -75018,72 +74943,35 @@
       "20% of Flask Recovery applied Instantly",
       "All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have",
       "Legacy of Diamond",
-      "Legacy of Granite",
+      "Legacy of Jade",
       "Legacy of Sulphur"
      ],
-     "dano": 519.3,
-     "defesa": 65.9
+     "dano": 263.1,
+     "defesa": 57.1
     },
     {
-     "slot": "Peitoral",
-     "slotEn": "Body Armour",
-     "base": "Knight Armour",
-     "tipo": "Body Armour",
-     "sub": "Armour/Evasion",
-     "unico": "Perfidy",
-     "busca": [
-      {
-       "id": "explicit.stat_2451402625",
-       "linha": "375% increased Armour and Evasion",
-       "min": 375
-      },
-      {
-       "id": "explicit.stat_2415497478",
-       "linha": "20% chance to Avoid Physical Damage from Hits",
-       "min": 20
-      },
-      {
-       "id": "explicit.stat_3743375737",
-       "linha": "20% chance to Avoid Cold Damage from Hits",
-       "min": 20
-      }
-     ],
-     "naoLidas": [],
-     "linhas": [
-      "450% increased Armour and Evasion",
-      "30% chance to Avoid Physical Damage from Hits",
-      "30% chance to Avoid Fire Damage from Hits",
-      "30% chance to Avoid Cold Damage from Hits",
-      "30% chance to Avoid Lightning Damage from Hits",
-      "30% chance to Avoid Chaos Damage from Hits",
-      "Enemies in your Presence are Intimidated"
-     ],
-     "dano": 572.8,
-     "defesa": 210.3
-    },
-    {
-     "slot": "Mão secundária",
-     "slotEn": "Weapon 2",
-     "base": "Tasalian Focus",
-     "tipo": "Focus",
+     "slot": "Amuleto",
+     "slotEn": "Amulet",
+     "base": "Corona Amulet",
+     "tipo": "Amulet",
      "sub": null,
      "unico": null,
      "busca": [],
      "naoLidas": [],
      "linhas": [
-      "21% more Spell Damage",
-      "+1 to Level of all Spell Skills",
-      "27% increased Cast Speed",
-      "34% increased Critical Spell Damage Bonus",
-      "59% increased Critical Hit Chance for Spells",
-      "100% increased Energy Shield"
+      "+24 to all Attributes",
+      "+3 to Level of all Spell Skills",
+      "+45% to Lightning Resistance",
+      "45% increased Spell Damage",
+      "50% increased maximum Energy Shield",
+      "50% increased Evasion Rating"
      ],
-     "dano": 894.7,
-     "defesa": 215.5
+     "dano": 517.4,
+     "defesa": 80.3
     },
     {
-     "slot": "Segundo anel",
-     "slotEn": "Ring 2",
+     "slot": "Anel",
+     "slotEn": "Ring 1",
      "base": "Abyssal Signet",
      "tipo": "Ring",
      "sub": null,
@@ -75097,15 +74985,16 @@
        "vezes": 1
       },
       {
-       "id": "explicit.stat_2505884597",
-       "linha": "Gain 10% of Damage as Extra Cold Damage",
-       "min": 10,
+       "id": "explicit.stat_2106365538",
+       "linha": "35% increased Evasion Rating",
+       "min": 35,
        "versao": true,
        "vezes": 1
       },
       {
-       "id": "explicit.stat_656461285",
-       "linha": "6% increased Intelligence",
+       "id": "explicit.stat_3033371881",
+       "linha": "Gain Deflection Rating equal to 15% of Evasion Rating",
+       "min": 15,
        "versao": true,
        "vezes": 1
       },
@@ -75127,107 +75016,219 @@
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
       "Gain 12% of Damage as Extra Lightning Damage",
-      "Gain 12% of Damage as Extra Cold Damage",
-      "6% increased Intelligence",
+      "40% increased Evasion Rating",
+      "Gain Deflection Rating equal to 20% of Evasion Rating",
       "40% increased Ignite Magnitude",
       "Targets affected by Abyssal Wasting you inflict are Blinded"
      ],
-     "dano": 1261.8,
-     "defesa": 201.6
+     "dano": 738.7,
+     "defesa": 115.8
+    },
+    {
+     "slot": "Peitoral",
+     "slotEn": "Body Armour",
+     "base": "Ornate Ringmail",
+     "tipo": "Body Armour",
+     "sub": "Armour/Energy Shield",
+     "unico": "Loreweave",
+     "busca": [
+      {
+       "id": "explicit.stat_3398787959",
+       "linha": "Gain 13% of Damage as Extra Chaos Damage",
+       "min": 13,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_3398787959",
+       "linha": "Gain 13% of Damage as Extra Chaos Damage",
+       "min": 13,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_4032948616",
+       "linha": "+9% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier",
+       "min": 9,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_798767971",
+       "linha": "Your Maximum Resistances are 79%",
+       "min": 79
+      },
+      {
+       "id": "explicit.stat_3655769732",
+       "linha": "+5% to Quality of all Skills",
+       "min": 5
+      },
+      {
+       "id": "explicit.stat_1050105434",
+       "linha": "+20 to maximum Mana",
+       "min": 20
+      }
+     ],
+     "naoLidas": [],
+     "linhas": [
+      "Adds 5 to 18 Physical Damage to Attacks",
+      "Gain 15% of Damage as Extra Chaos Damage",
+      "Gain 25% of Damage as Extra Chaos Damage",
+      "+400 to Accuracy Rating",
+      "+40 to maximum Mana",
+      "20% reduced Rarity of Items found",
+      "+7% to Quality of all Skills",
+      "15% increased Cast Speed",
+      "Your Maximum Resistances are 82%",
+      "+15% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier"
+     ],
+     "dano": 1048.1,
+     "defesa": 148.7
+    },
+    {
+     "slot": "Mão secundária",
+     "slotEn": "Weapon 2",
+     "base": "Tasalian Focus",
+     "tipo": "Focus",
+     "sub": null,
+     "unico": null,
+     "busca": [],
+     "naoLidas": [],
+     "linhas": [
+      "21% more Spell Damage",
+      "100% increased Energy Shield",
+      "+90 to maximum Energy Shield",
+      "59% increased Critical Hit Chance for Spells",
+      "27% increased Cast Speed",
+      "34% increased Critical Spell Damage Bonus"
+     ],
+     "dano": 1361.7,
+     "defesa": 205.8
     },
     {
      "slot": "Botas",
      "slotEn": "Boots",
-     "base": "Blacksteel Sabatons",
+     "base": "Daggerfoot Shoes",
      "tipo": "Boots",
-     "sub": "Armour/Evasion",
+     "sub": "Evasion/Energy Shield",
      "unico": null,
      "busca": [],
      "naoLidas": [],
      "linhas": [
       "+45% to Fire Resistance",
       "+45% to Lightning Resistance",
-      "+43% of Armour also applies to Elemental Damage",
-      "+159 to maximum Life",
-      "100% increased Armour and Evasion",
-      "+85 to Armour",
-      "+78 to Evasion Rating"
+      "Gain Deflection Rating equal to 23% of Evasion Rating",
+      "100% increased Evasion and Energy Shield",
+      "+78 to Evasion Rating",
+      "+25 to maximum Energy Shield",
+      "42% increased Evasion and Energy Shield",
+      "+136 to Stun Threshold"
      ],
-     "dano": 1261.8,
-     "defesa": 306.1
+     "dano": 1361.7,
+     "defesa": 283.6
     },
     {
      "slot": "Luvas",
      "slotEn": "Gloves",
-     "base": "Fine Bracers",
+     "base": "Secured Wraps",
      "tipo": "Gloves",
-     "sub": "Evasion",
-     "unico": "Maligaro's Virtuosity",
-     "busca": [
-      {
-       "id": "explicit.stat_2375316951",
-       "linha": "25% increased Critical Hit Chance",
-       "min": 25
-      }
-     ],
-     "naoLidas": [
-      "Your Critical Hit Chance cannot be Rerolled"
-     ],
-     "linhas": [
-      "80% increased Evasion Rating",
-      "30% increased Critical Hit Chance",
-      "5% increased Attack Speed",
-      "+20 to Dexterity",
-      "Your Critical Hit Chance cannot be Rerolled",
-      "Your Critical Damage Bonus is 250%"
-     ],
-     "dano": 1799.8,
-     "defesa": 214.9
-    },
-    {
-     "slot": "Anel",
-     "slotEn": "Ring 1",
-     "base": "Biostatic Ring",
-     "tipo": "Ring",
-     "sub": null,
+     "sub": "Evasion/Energy Shield",
      "unico": null,
      "busca": [],
      "naoLidas": [],
      "linhas": [
-      "+33 to Intelligence",
-      "+45% to Fire Resistance",
-      "40% increased Fire Damage",
-      "+27% to Chaos Resistance",
-      "+233 to Evasion Rating",
-      "+139 to maximum Life"
+      "+45% to Cold Resistance",
+      "+45% to Lightning Resistance",
+      "34% increased Critical Hit Chance",
+      "100% increased Evasion and Energy Shield",
+      "+78 to Evasion Rating",
+      "+25 to maximum Energy Shield",
+      "42% increased Evasion and Energy Shield",
+      "+49 to maximum Life"
      ],
-     "dano": 1967.8,
-     "defesa": 251.6
+     "dano": 1417.8,
+     "defesa": 312.5
+    },
+    {
+     "slot": "Segundo anel",
+     "slotEn": "Ring 2",
+     "base": "Prismatic Ring",
+     "tipo": "Ring",
+     "sub": null,
+     "unico": "The Taming",
+     "busca": [
+      {
+       "id": "explicit.stat_2901986750",
+       "linha": "+15% to all Elemental Resistances",
+       "min": 15
+      },
+      {
+       "id": "explicit.stat_3388405805",
+       "linha": "15% increased Damage for each type of Elemental Ailment on Enemy",
+       "min": 15
+      }
+     ],
+     "naoLidas": [
+      "Wind Skills which can be boosted by Elemental Ground Surfaces have:",
+      "(25-50)% chance to count as being boosted by Ignited Ground,",
+      "(25-50)% chance to count as being boosted by Shocked Ground,",
+      "(25-50)% chance to count as being boosted by Chilled Ground"
+     ],
+     "linhas": [
+      "+10% to all Elemental Resistances",
+      "+20% to all Elemental Resistances",
+      "20% increased Damage for each type of Elemental Ailment on Enemy",
+      "Wind Skills which can be boosted by Elemental Ground Surfaces have:",
+      "50% chance to count as being boosted by Ignited Ground,",
+      "50% chance to count as being boosted by Shocked Ground,",
+      "50% chance to count as being boosted by Chilled Ground"
+     ],
+     "dano": 1545.8,
+     "defesa": 317.9
     },
     {
      "slot": "Capacete",
      "slotEn": "Helmet",
-     "base": "Gladiatorial Helm",
+     "base": "Veiled Mask",
      "tipo": "Helmet",
-     "sub": "Armour/Evasion",
-     "unico": null,
-     "busca": [],
+     "sub": "Evasion/Energy Shield",
+     "unico": "Atsak's Sight",
+     "busca": [
+      {
+       "id": "explicit.stat_1999113824",
+       "linha": "130% increased Evasion and Energy Shield",
+       "min": 130
+      },
+      {
+       "id": "explicit.stat_2375316951",
+       "linha": "35% increased Critical Hit Chance",
+       "min": 35
+      },
+      {
+       "id": "explicit.stat_328541901",
+       "linha": "+15 to Intelligence",
+       "min": 15
+      }
+     ],
      "naoLidas": [],
      "linhas": [
-      "100% increased Armour and Evasion",
-      "+102 to Armour",
-      "+94 to Evasion Rating",
-      "+45% to Cold Resistance",
-      "+45% to Fire Resistance",
-      "42% increased Armour and Evasion",
-      "+49 to maximum Life",
-      "Gain Deflection Rating equal to 23% of Evasion Rating"
+      "150% increased Evasion and Energy Shield",
+      "40% increased Critical Hit Chance",
+      "+20 to Dexterity",
+      "+20 to Intelligence",
+      "Critical Hits Poison the enemy"
      ],
-     "dano": 1967.8,
-     "defesa": 337.1
+     "dano": 2053.7,
+     "defesa": 273.6
     }
    ],
    "ranking": [
+    {
+     "gema": "Flameblast",
+     "arma": "Varinha e foco com 1 de vida (Chaos Inoculation)",
+     "dps": 2064522,
+     "ehp": 89986
+    },
     {
      "gema": "Flameblast",
      "arma": "Varinha e foco",
@@ -75239,12 +75240,6 @@
      "arma": "Cajado",
      "dps": 1498380,
      "ehp": 113732
-    },
-    {
-     "gema": "Flameblast",
-     "arma": "Varinha e foco com 1 de vida (Chaos Inoculation)",
-     "dps": 1404908,
-     "ehp": 101639
     },
     {
      "gema": "Flameblast",
@@ -75279,63 +75274,55 @@
      "espirito": 70
     },
     "depois": {
-     "dps": 473052,
-     "ehp": 45303,
-     "fogo": 73,
-     "frio": 73,
-     "raio": 75,
-     "caos": 43,
-     "Str": 80,
+     "dps": 344423,
+     "ehp": 37831,
+     "fogo": 65,
+     "frio": 70,
+     "raio": 70,
+     "caos": 35,
+     "Str": 45,
      "Dex": 70,
-     "Int": 158,
-     "espirito": 10
+     "Int": 304,
+     "espirito": 70
     },
     "fecha": true,
     "pendente": [],
-    "conferencias": 21,
+    "conferencias": 20,
     "farm": {
      "dps": 131049,
      "ehp": 35071
     },
     "nova": {
-     "dps": 76390,
-     "ehp": 27300
+     "dps": 93202,
+     "ehp": 24087
     },
     "fim": {
-     "dps": 473052,
-     "ehp": 45303
+     "dps": 344423,
+     "ehp": 37831
     },
-    "trocarDepois": 3,
+    "trocarDepois": 2,
     "melhorDesde": 1,
     "pontos": {
-     "sai": 112,
-     "entra": 112,
-     "voltam": 48,
+     "sai": 113,
+     "entra": 113,
+     "voltam": 0,
      "ordem": [
-      "Battle-hardened",
-      "Defiance",
-      "Afterimage",
-      "Strong Chin",
-      "Brinerot Ferocity",
-      "Redblade Discipline",
-      "Mutewind Agility",
-      "Path of the Renegade",
-      "Backup Plan",
-      "Incendiary",
-      "Careful Consideration",
-      "Exposed to the Inferno",
-      "Smoke Inhalation",
-      "Knight of Tarcus",
-      "Knight of Izaro",
-      "Wasting",
-      "Exploit",
-      "Insulated Treads",
-      "Feel no Pain",
-      "Tolerant Equipment",
-      "Alchemical Oil",
-      "Blazing Arms",
-      "Deterioration",
-      "Stopping Power"
+      "Spectral Ward",
+      "First Principle of the Hollow",
+      "Subterfuge Mask",
+      "Patient Barrier",
+      "Sudden Escalation",
+      "Blackflame Covenant",
+      "Mind Over Matter",
+      "Vile Wounds",
+      "Void",
+      "Heavy Buffer",
+      "Pure Chaos",
+      "Immolation",
+      "Crashing Wave",
+      "Flow Like Water",
+      "Mindful Awareness",
+      "Chaos Inoculation"
      ]
     },
     "vestir": [
@@ -75363,24 +75350,8 @@
        "ehp": 35071
       },
       "nova": {
-       "dps": 191026,
-       "ehp": 27300
-      }
-     },
-     {
-      "slot": "Amuleto",
-      "nome": "Corona Amulet",
-      "unico": null,
-      "usarJa": false,
-      "motivo": "na build de farm faltaria atributo ou Espírito",
-      "soCom": null,
-      "farm": {
-       "dps": 131049,
-       "ehp": 35071
-      },
-      "nova": {
-       "dps": 339981,
-       "ehp": 30839
+       "dps": 233092,
+       "ehp": 24087
       }
      },
      {
@@ -75395,14 +75366,14 @@
        "ehp": 35071
       },
       "nova": {
-       "dps": 473052,
-       "ehp": 45303
+       "dps": 344423,
+       "ehp": 37831
       }
      },
      {
-      "slot": "Peitoral",
-      "nome": "Perfidy",
-      "unico": "Perfidy",
+      "slot": "Amuleto",
+      "nome": "Corona Amulet",
+      "unico": null,
       "usarJa": false,
       "motivo": "na build de farm faltaria atributo ou Espírito",
       "soCom": null,
@@ -75411,8 +75382,40 @@
        "ehp": 35071
       },
       "nova": {
-       "dps": 513979,
-       "ehp": 84700
+       "dps": 585591,
+       "ehp": 43426
+      }
+     },
+     {
+      "slot": "Anel",
+      "nome": "Grip of Kulemak",
+      "unico": "Grip of Kulemak",
+      "usarJa": false,
+      "motivo": "na build de farm faltaria atributo ou Espírito",
+      "soCom": null,
+      "farm": {
+       "dps": 131049,
+       "ehp": 35071
+      },
+      "nova": {
+       "dps": 768778,
+       "ehp": 51971
+      }
+     },
+     {
+      "slot": "Peitoral",
+      "nome": "Loreweave",
+      "unico": "Loreweave",
+      "usarJa": false,
+      "motivo": "na build de farm faltaria atributo ou Espírito",
+      "soCom": null,
+      "farm": {
+       "dps": 131049,
+       "ehp": 35071
+      },
+      "nova": {
+       "dps": 1060902,
+       "ehp": 59896
       }
      },
      {
@@ -75427,29 +75430,13 @@
        "ehp": 35071
       },
       "nova": {
-       "dps": 759870,
-       "ehp": 86139
-      }
-     },
-     {
-      "slot": "Segundo anel",
-      "nome": "Grip of Kulemak",
-      "unico": "Grip of Kulemak",
-      "usarJa": false,
-      "motivo": "na build de farm faltaria atributo ou Espírito",
-      "soCom": null,
-      "farm": {
-       "dps": 131049,
-       "ehp": 35071
-      },
-      "nova": {
-       "dps": 1040308,
-       "ehp": 82332
+       "dps": 1368101,
+       "ehp": 73650
       }
      },
      {
       "slot": "Botas",
-      "nome": "Blacksteel Sabatons",
+      "nome": "Daggerfoot Shoes",
       "unico": null,
       "usarJa": false,
       "motivo": "na build de farm faltaria atributo ou Espírito",
@@ -75459,29 +75446,13 @@
        "ehp": 35071
       },
       "nova": {
-       "dps": 1040308,
-       "ehp": 110864
+       "dps": 1368101,
+       "ehp": 92393
       }
      },
      {
       "slot": "Luvas",
-      "nome": "Maligaro's Virtuosity",
-      "unico": "Maligaro's Virtuosity",
-      "usarJa": false,
-      "motivo": "na build de farm faltaria atributo ou Espírito",
-      "soCom": null,
-      "farm": {
-       "dps": 131049,
-       "ehp": 35071
-      },
-      "nova": {
-       "dps": 1451268,
-       "ehp": 85973
-      }
-     },
-     {
-      "slot": "Anel",
-      "nome": "Biostatic Ring",
+      "nome": "Secured Wraps",
       "unico": null,
       "usarJa": false,
       "motivo": "na build de farm faltaria atributo ou Espírito",
@@ -75491,14 +75462,30 @@
        "ehp": 35071
       },
       "nova": {
-       "dps": 1579619,
-       "ehp": 95986
+       "dps": 1422426,
+       "ehp": 99362
+      }
+     },
+     {
+      "slot": "Segundo anel",
+      "nome": "The Taming",
+      "unico": "The Taming",
+      "usarJa": false,
+      "motivo": "na build de farm faltaria atributo ou Espírito",
+      "soCom": null,
+      "farm": {
+       "dps": 131049,
+       "ehp": 35071
+      },
+      "nova": {
+       "dps": 1544258,
+       "ehp": 100653
       }
      },
      {
       "slot": "Capacete",
-      "nome": "Gladiatorial Helm",
-      "unico": null,
+      "nome": "Atsak's Sight",
+      "unico": "Atsak's Sight",
       "usarJa": false,
       "motivo": "na build de farm faltaria atributo ou Espírito",
       "soCom": null,
@@ -75507,13 +75494,13 @@
        "ehp": 35071
       },
       "nova": {
-       "dps": 1579619,
-       "ehp": 119317
+       "dps": 2023780,
+       "ehp": 89986
       }
      }
     ]
    },
-   "calculadoEm": "2026-12-28"
+   "calculadoEm": "2026-12-26"
   },
   "atributos": {
    "Dex": 0,
@@ -78491,20 +78478,20 @@
     "trocas": [
      {
       "entra": "Dialla's Desire",
-      "sai": "Fire Attunement"
+      "sai": "Swift Affliction II"
      }
     ],
     "antes": {
-     "dps": 8523186.1772466,
-     "ehp": 133869.65046125
+     "dps": 11286291.501523,
+     "ehp": 107435.82885335
     },
-    "dano": 6
+    "dano": 3
    },
-   "dps": 9020870,
-   "ehp": 133870,
+   "dps": 11632242,
+   "ehp": 107436,
    "esta": {
-    "dps": 9020870,
-    "ehp": 133870
+    "dps": 11632242,
+    "ehp": 107436
    },
    "tirar": [],
    "por": [],
@@ -78619,8 +78606,8 @@
        "min": 20
       },
       {
-       "id": "explicit.stat_42242677",
-       "linha": "20% chance to Avoid Fire Damage from Hits",
+       "id": "explicit.stat_1563503803",
+       "linha": "20% chance to Avoid Chaos Damage from Hits",
        "min": 20
       }
      ],
@@ -78646,22 +78633,8 @@
      "unico": "Grip of Kulemak",
      "busca": [
       {
-       "id": "explicit.stat_3015669065",
-       "linha": "Gain 10% of Damage as Extra Fire Damage",
-       "min": 10,
-       "versao": true,
-       "vezes": 1
-      },
-      {
        "id": "explicit.stat_3278136794",
-       "linha": "Gain 10% of Damage as Extra Lightning Damage",
-       "min": 10,
-       "versao": true,
-       "vezes": 1
-      },
-      {
-       "id": "explicit.stat_734614379",
-       "linha": "6% increased Strength",
+       "linha": "Gain 12% of Damage as Extra Lightning Damage",
        "versao": true,
        "vezes": 1
       },
@@ -78669,6 +78642,13 @@
        "id": "explicit.stat_3791899485",
        "linha": "35% increased Ignite Magnitude",
        "min": 35,
+       "versao": true,
+       "vezes": 1
+      },
+      {
+       "id": "explicit.stat_4043376133",
+       "linha": "80% increased Magnitude of Abyssal Wasting you inflict",
+       "min": 80,
        "versao": true,
        "vezes": 1
       },
@@ -78683,14 +78663,13 @@
      "naoLidas": [],
      "linhas": [
       "Inflict Abyssal Wasting on Hit",
-      "Gain 12% of Damage as Extra Fire Damage",
       "Gain 12% of Damage as Extra Lightning Damage",
-      "6% increased Strength",
       "40% increased Ignite Magnitude",
+      "100% increased Magnitude of Abyssal Wasting you inflict",
       "Abyssal Wasting also applies -15% to Fire Resistance"
      ],
-     "dano": 1599.3,
-     "defesa": 171.8
+     "dano": 1726.9,
+     "defesa": 170.1
     },
     {
      "slot": "Segundo anel",
@@ -78704,8 +78683,8 @@
      "linhas": [
       "Reflects opposite Ring"
      ],
-     "dano": 2431.2,
-     "defesa": 130.8
+     "dano": 3110.9,
+     "defesa": 127.4
     },
     {
      "slot": "Botas",
@@ -78725,38 +78704,30 @@
       "+43% of Armour also applies to Elemental Damage",
       "+159 to maximum Life"
      ],
-     "dano": 2431.2,
-     "defesa": 200.9
+     "dano": 3110.9,
+     "defesa": 196.6
     },
     {
      "slot": "Capacete",
      "slotEn": "Helmet",
-     "base": "Ancient Visor",
+     "base": "Gladiatorial Helm",
      "tipo": "Helmet",
      "sub": "Armour/Evasion",
-     "unico": "Decree of Acuity",
-     "busca": [
-      {
-       "id": "explicit.stat_1546604934",
-       "linha": "Gain 23% of Evasion Rating as extra Armour",
-       "min": 23
-      },
-      {
-       "id": "explicit.stat_2451402625",
-       "linha": "200% increased Armour and Evasion",
-       "min": 200
-      }
-     ],
+     "unico": null,
+     "busca": [],
      "naoLidas": [],
      "linhas": [
-      "250% increased Armour and Evasion",
-      "+35 to Dexterity",
-      "Gain 30% of Evasion Rating as extra Armour",
-      "You are Blind",
-      "The Effect of Blind on you is reversed"
+      "100% increased Armour and Evasion",
+      "+102 to Armour",
+      "+94 to Evasion Rating",
+      "42% increased Armour and Evasion",
+      "+49 to maximum Life",
+      "34% increased Critical Hit Chance",
+      "+45% to Fire Resistance",
+      "+45% to Cold Resistance"
      ],
-     "dano": 2431.2,
-     "defesa": 313.5
+     "dano": 3251.8,
+     "defesa": 244.1
     },
     {
      "slot": "Luvas",
@@ -78776,16 +78747,16 @@
       "+85 to Armour",
       "+78 to Evasion Rating"
      ],
-     "dano": 2431.2,
-     "defesa": 409
+     "dano": 3251.8,
+     "defesa": 308.5
     }
    ],
    "ranking": [
     {
      "gema": "Flameblast",
      "arma": "Cajado",
-     "dps": 9020870,
-     "ehp": 133870
+     "dps": 11632242,
+     "ehp": 107436
     },
     {
      "gema": "Flameblast",
@@ -78818,7 +78789,7 @@
      "ehp": 124724
     }
    ],
-   "calculadoEm": "2026-12-28"
+   "calculadoEm": "2026-12-26"
   },
   "atributos": {
    "Dex": 5,
