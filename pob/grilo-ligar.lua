@@ -429,7 +429,8 @@ end
 local function testeLe(override, id)
   if not override then return false end
   local nomes = nomesDoEstado(POR_ID[id])
-  for k in pairs(override) do if k ~= "addNodes" and k ~= "removeNodes" and k ~= "repSlotName" and k ~= "repItem" then return true end end
+  -- extraJewelFuncs: o Path of Building põe no pedido; vazio não muda nada, cheio é joia que mexe nos pontos em volta
+  for k, v in pairs(override) do if k ~= "addNodes" and k ~= "removeNodes" and k ~= "repSlotName" and k ~= "repItem" and not (k == "extraJewelFuncs" and type(v) == "table" and #v == 0) then return true end end
   for n in pairs(override.addNodes or {}) do if type(n) ~= "table" or leEstado(n.modList, nomes) then return true end end
   local it = override.repItem
   if it then if it.modList and leEstado(it.modList, nomes) then return true end for _, l in pairs(it.slotModList or {}) do if leEstado(l, nomes) then return true end end end
