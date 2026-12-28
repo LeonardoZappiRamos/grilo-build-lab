@@ -436,11 +436,35 @@ local function testeLe(override, id)
   if it then if it.modList and leEstado(it.modList, nomes) then return true end for _, l in pairs(it.slotModList or {}) do if leEstado(l, nomes) then return true end end end
   return false
 end
+-- Estado que só liga condições: se nada na build perguntou por elas durante a conta, ligar ou desligar dá o mesmo número, e a segunda conta é dispensável.
+-- O Path of Building monta o nome de cada condição que lê numa tabela (conditionName, em Classes/ModStore.lua). O vigia fica nela.
+local ESPIA, LIDO, vigia = { critico = { "CritRecently", "SkillCritRecently", "CritInPast8Sec" } }, {}, nil
+local function vigiar()
+  if vigia ~= nil then return vigia end
+  vigia = false
+  local f = common and common.classes and common.classes.ModStore and common.classes.ModStore.GetCondition
+  for i = 1, 20 do
+    if not f then break end local n, t = debug.getupvalue(f, i) if not n then break end
+    if n == "conditionName" and type(t) == "table" and getmetatable(t) then
+      local mt, de = getmetatable(t), {} local antes = mt.__index
+      for _, l in pairs(ESPIA) do for _, v in ipairs(l) do de[v] = "Condition:" .. v rawset(t, v, nil) end end
+      mt.__index = function(tt, v) local s = de[v] if s then LIDO[v] = true return s end return antes(tt, v) end
+      vigia = true break
+    end
+  end
+  return vigia
+end
+local function semLeitura(id) -- só responde sim quando tem certeza
+  if SEM_ATALHO or not vigia or not ESPIA[id] then return false end
+  for _, v in ipairs(ESPIA[id]) do if LIDO[v] then return false end end
+  return true
+end
 -- O dano de cada estado parcial pesa pelo tempo ligado: u com ele e 1 - u sem ele. Devolve por quanto multiplicar o dano medido com a lista "firme".
-local function pesar(f, override, o, firme, tempo)
+local function pesar(f, override, o, firme, tempo, espiado)
+  if espiado then local t = {} for id, u in pairs(tempo) do if not semLeitura(id) then t[id] = u end end if not next(t) then return nil end espiado = t end
   local a = assinatura() .. (build.mainSocketGroup or 1) .. "/" .. tostring(G.grupo() and G.grupo().mainActiveSkill)
   if semEfeito.a ~= a then semEfeito = { a = a } end
-  local l = {} for id in pairs(tempo) do if SEM_ATALHO or not semEfeito[id] or testeLe(override, id) then l[#l + 1] = id end end
+  local l = {} for id in pairs(espiado or tempo) do if SEM_ATALHO or not semEfeito[id] or testeLe(override, id) then l[#l + 1] = id end end
   if #l == 0 then return nil end
   table.sort(l)
   local cheio = G.dps(o) if not (cheio > 0) then return nil end
@@ -474,10 +498,11 @@ function M.calcular(f, override)
   if M.desligado then return f(override, false) end
   local firme, rajada, usa = estadosDe(build.calcsTab.mainOutput, override)
   listaCom(firme)
+  vigiar() LIDO = {}
   local o = f(override, false)
   local f2, r2, u2, _, tempo = estadosDe(o, override)
-  if not igual(f2, firme) then firme, rajada, usa = f2, r2, u2 listaCom(firme) o = f(override, false) tempo = select(5, estadosDe(o, override)) else rajada, usa = r2, u2 end
-  local peso = pesar(f, override, o, firme, tempo)
+  if not igual(f2, firme) then firme, rajada, usa = f2, r2, u2 listaCom(firme) LIDO = {} o = f(override, false) tempo = select(5, estadosDe(o, override)) else rajada, usa = r2, u2 end
+  local peso = pesar(f, override, o, firme, tempo, true)
   if usa then
     local tudo = {} for k in pairs(firme) do tudo[k] = true end for k in pairs(rajada) do tudo[k] = true end
     listaCom(tudo)

@@ -29,6 +29,10 @@ elseif modo == "affinity" then`);
       teste(f + ': mediu', a && b && a.v.length === PONTOS && b.v.length === PONTOS); if (!a || !b) return;
       teste(f + ': mesmo dano com e sem o atalho', a.v.every((x, i) => Math.abs(x / b.v[i] - 1) < 1e-6 || x === b.v[i]));
       console.log(`  ${f}: ${a.conta} contas a mais com o atalho, ${b.conta} sem`); if (b.conta >= PONTOS && a.conta < b.conta / 4) menos++; }));
+    // O vigia só vale para condição que o Path of Building lê pelo caminho comum (GetCondition). Se um patch passar a ler direto, o atalho erraria calado.
+    const nomes = ['CritRecently', 'SkillCritRecently', 'CritInPast8Sec'], mods = path.join(L.POB, 'Modules');
+    for (const m of fs.readdirSync(mods).filter(m => /^Calc.*\.lua$/.test(m))) { const x = fs.readFileSync(path.join(mods, m), 'utf8'); teste(m + ': não lê o crítico recente por fora', !nomes.some(n => x.includes('"' + n + '"') || x.includes('"Condition:' + n + '"'))); }
+    teste('o vigia ainda acha a tabela de condições', /local conditionName = setmetatable/.test(fs.readFileSync(path.join(L.POB, 'Classes/ModStore.lua'), 'utf8')));
     teste('o atalho corta as contas a mais em pelo menos duas builds', menos >= 2, menos);
   } finally { for (const f of [lig, oti]) fs.rmSync(path.join(L.POB, f), { force: true }); fs.rmSync(tmp, { recursive: true, force: true }); }
   console.log(`atalho: ${ok} ok, ${falhas} falhas`); process.exit(falhas ? 1 : 0);
