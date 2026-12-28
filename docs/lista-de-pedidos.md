@@ -169,6 +169,10 @@ Conferido em 22 de dezembro de 2026, relendo as mensagens desde 18 de dezembro. 
 - **Falta virar automático:** quando a build da campanha muda, a antiga precisa continuar na disputa do endgame, e o equipamento antigo também. A escolha de equipamento às vezes para num conjunto pior. Desta vez foi conferido à parte.
 - **Flameblast vence o endgame das 26 ascensões.** A conta foi conferida à mão, mas o tempo dos 10 estágios não foi medido no jogo.
 
+## Número da versão (pedido em 28/12/2026)
+
+- **Cada atualização do GitHub que muda o app ganha um número novo**, com a lista do que foi corrigido em `docs/atualizacoes.md` e `docs/notas-da-versao.md`. Nunca reenviar com o número anterior. Teste: `testes/testar-versao.js`.
+
 ## Regra de entrega
 
 - Todo trabalho terminado sai com o arquivo da auditoria anexado na conversa e a frase "Está aqui o arquivo da auditoria", além do texto colado. Sem o dono pedir. Regra de atendimento: não tem teste automático.

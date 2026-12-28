@@ -437,7 +437,7 @@ O pedido "Melhorar a build atual" roda em vários processos do LuaJIT (`scripts/
 
 O app é distribuído como pacote de dois cliques: o .zip traz o app, o Node.js (`runtime/node.exe`) e o LuaJIT (`runtime/luajit/`). `Abrir PQP.cmd` usa o Node de `runtime/` se existir; `otimizador/lista.js` procura o LuaJIT primeiro em `runtime/luajit/`.
 
-1. Mude a versão em `dados/versao.js` (e o número no `<title>` e na marca de `PQP.html`).
+1. Mude a versão em `dados/versao.js` (e o número no `<title>` e na marca de `PQP.html`). Todo envio ao GitHub que muda o app leva número novo e uma linha em `docs/atualizacoes.md`, mesmo sem publicar o Release. `node testes/testar-versao.js` confere.
 2. Se o guia mudou, edite `docs/guia-de-uso.html` e rode `node scripts/gerar-guia-pdf.mjs` (gera `Guia do PQP.pdf` com o Chrome ou o Edge sem janela).
 3. Rode todos os testes.
 4. `node scripts/montar-pacote.mjs` gera `PQP-<versão>.zip` na raiz (fora do Git). Ele leva o que o Git guarda, nunca `otimizador/pers/`.

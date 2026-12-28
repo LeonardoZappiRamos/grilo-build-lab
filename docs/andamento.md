@@ -2,9 +2,14 @@
 
 Atualizado em 28 de dezembro de 2026.
 
-> **Em obras.** Ainda estamos arrumando muita coisa. O código daqui é trabalho em andamento: pode ter erro, os números podem mudar e nada foi testado dentro do jogo. Para usar o app, baixe a versão publicada em [Releases](https://github.com/OhGrilo/grilo-build-lab/releases/latest), que hoje é a 0.3.4.
+> **Em obras.** Ainda estamos arrumando muita coisa. O código daqui é trabalho em andamento: pode ter erro, os números podem mudar e nada foi testado dentro do jogo. Para usar o app, baixe a versão publicada em [Releases](https://github.com/OhGrilo/grilo-build-lab/releases/latest), que hoje é a 0.3.4. O código daqui é a **0.3.5**: veja as [atualizações](atualizacoes.md).
 
-## Feito depois da 0.3.4, ainda não publicado
+## Feito na 0.3.5 (28/12), ainda não publicada para baixar
+
+### Correções da conta
+- Efeitos como crítico recente, Shock e Ignite contam pelo tempo em que ficam ligados. Acaba o dano exagerado perto do limite.
+- Leitura do personagem com todas as habilidades, lacaios, missões e Affinities.
+- Trocas conferidas nos dois conjuntos de armas.
 
 ### Melhorar a build atual
 - Três compras lado a lado: econômica, intermediária e máxima, com raros e únicos na mesma disputa.
@@ -49,6 +54,7 @@ Atualizado em 28 de dezembro de 2026.
 
 ## Para quem quer os detalhes
 
+- [Auditoria V4, com o recálculo geral](AUDITORIA-V4.md)
 - [Auditoria do motor de descoberta](AUDITORIA-MOTOR-DESCOBERTA-V3.md) e as [evidências](evidencias-v3/LEIA.md)
 - [Mercado e migração](relatorio-mercado-e-migracao.md) e as [7 etapas](relatorio-etapas.md)
 - [Lista de pedidos](lista-de-pedidos.md)
