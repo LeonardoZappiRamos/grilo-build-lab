@@ -1,0 +1,530 @@
+{
+ "arvore": {
+  "comuns": 8,
+  "entra": 113,
+  "pegar": [
+   50084,
+   45923,
+   52319,
+   48305,
+   37629,
+   55933,
+   32194,
+   49357,
+   38856,
+   21081,
+   25745,
+   31890,
+   38827,
+   1546,
+   50423,
+   46358,
+   30979,
+   44733,
+   29432,
+   4061,
+   27491,
+   36994,
+   7424,
+   1433,
+   43893,
+   55101,
+   58016,
+   31238,
+   45918,
+   6898,
+   11679,
+   15885,
+   42680,
+   49512,
+   14543,
+   10452,
+   1878,
+   14328,
+   18959,
+   58651,
+   5777,
+   44951,
+   46819,
+   3472,
+   19240,
+   3041,
+   858,
+   58387,
+   52454,
+   46604,
+   2138,
+   6744,
+   10156,
+   28950,
+   12777,
+   32597,
+   48552,
+   44495,
+   50104,
+   47168,
+   6006,
+   38105,
+   44299,
+   49455,
+   4847,
+   6294,
+   52429,
+   58930,
+   14934,
+   28002,
+   49938,
+   30494,
+   39710,
+   51821,
+   6416,
+   506,
+   64357,
+   50062,
+   65509,
+   41384,
+   51672,
+   31955,
+   12232,
+   29652,
+   6008,
+   58096,
+   26682,
+   10398,
+   48530,
+   39130,
+   14294,
+   12367,
+   36358,
+   19112,
+   3492,
+   13537,
+   872,
+   36556,
+   1502,
+   8631,
+   32660,
+   24483,
+   11087,
+   34096,
+   42635,
+   43036,
+   2244,
+   20499,
+   34327,
+   32078,
+   16940,
+   2653,
+   56640
+  ],
+  "sai": 113,
+  "tirar": [
+   869,
+   1823,
+   3823,
+   5501,
+   9642,
+   10192,
+   14666,
+   19125,
+   19355,
+   32404,
+   34006,
+   47759,
+   51184,
+   55104,
+   60230,
+   62230,
+   63891,
+   15408,
+   19779,
+   33254,
+   37974,
+   50816,
+   53975,
+   2254,
+   4925,
+   42999,
+   46554,
+   47307,
+   62677,
+   36302,
+   22290,
+   48821,
+   15618,
+   59795,
+   56935,
+   54521,
+   39886,
+   47555,
+   64370,
+   29148,
+   53697,
+   34840,
+   13855,
+   8616,
+   59362,
+   5314,
+   29009,
+   57710,
+   45885,
+   53396
+  ],
+  "total": 113,
+  "voltam": 63
+ },
+ "ascensao": "Oracle",
+ "classe": "Druid",
+ "compras": [
+  {
+   "base": "Dueling Wand",
+   "farm": {
+    "dps": 159607.37503945,
+    "ehp": 26818.908810738,
+    "nota": 20.137998243232
+   },
+   "fecha": true,
+   "guardar": true,
+   "linhas": [
+    "+4 to Level of all Fire Spell Skills",
+    "57% more Spell Damage",
+    "+3 to Level of all Spell Skills",
+    "73% increased Critical Hit Chance for Spells",
+    "30% increased Cast Speed",
+    "39% increased Critical Spell Damage Bonus"
+   ],
+   "motivo": "é a arma da build nova",
+   "nova": {
+    "dps": 364375.54557988,
+    "ehp": 25326.850041485,
+    "falta": 0
+   },
+   "ordem": 1,
+   "slot": "Weapon 1"
+  },
+  {
+   "base": "Corona Amulet",
+   "dano": 70.7,
+   "defesa": 12.8,
+   "farm": {
+    "dps": 272418.79760563,
+    "ehp": 30264.29790386,
+    "nota": 20.769305170218
+   },
+   "fecha": true,
+   "linhas": [
+    "+24 to all Attributes",
+    "+3 to Level of all Spell Skills",
+    "+45% to Lightning Resistance",
+    "45% increased Spell Damage",
+    "+89 to maximum Energy Shield",
+    "50% increased maximum Energy Shield"
+   ],
+   "nova": {
+    "dps": 608517.87716897,
+    "ehp": 28820.19967257,
+    "falta": 0
+   },
+   "ordem": 2,
+   "slot": "Amulet",
+   "usarJa": true
+  },
+  {
+   "base": "Utility Belt",
+   "dano": 70.7,
+   "defesa": 109.5,
+   "farm": {
+    "dps": 272418.79760563,
+    "ehp": 56189.712109731,
+    "nota": 21.264304934869
+   },
+   "fecha": true,
+   "linhas": [
+    "Has 3 Charm Slot",
+    "20% of Flask Recovery applied Instantly",
+    "All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have",
+    "Legacy of Bismuth",
+    "Legacy of Jade",
+    "Legacy of Stibnite"
+   ],
+   "nova": {
+    "dps": 608517.87716897,
+    "ehp": 55978.626827254,
+    "falta": 0
+   },
+   "ordem": 3,
+   "slot": "Belt",
+   "unico": "Mageblood",
+   "usarJa": true
+  },
+  {
+   "base": "Fine Bracers",
+   "farm": {
+    "dps": 272418.79760563,
+    "ehp": 56189.712109731,
+    "nota": 21.264304934869
+   },
+   "fecha": true,
+   "guardar": true,
+   "linhas": [
+    "80% increased Evasion Rating",
+    "30% increased Critical Hit Chance",
+    "5% increased Attack Speed",
+    "+20 to Dexterity",
+    "Your Critical Hit Chance cannot be Rerolled",
+    "Your Critical Damage Bonus is 250%"
+   ],
+   "motivo": "na build de farm faltaria atributo ou Espírito",
+   "nova": {
+    "dps": 1419875.0467276,
+    "ehp": 51510.520777118,
+    "falta": 0
+   },
+   "ordem": 4,
+   "slot": "Gloves",
+   "unico": "Maligaro's Virtuosity"
+  },
+  {
+   "base": "Ornate Ringmail",
+   "dano": 137.7,
+   "defesa": 170.4,
+   "farm": {
+    "dps": 379338.72879198,
+    "ehp": 72507.850135265,
+    "nota": 21.79935858797
+   },
+   "fecha": true,
+   "linhas": [
+    "Adds 5 to 18 Physical Damage to Attacks",
+    "Gain 15% of Damage as Extra Chaos Damage",
+    "Gain 25% of Damage as Extra Chaos Damage",
+    "+400 to Accuracy Rating",
+    "+40 to maximum Mana",
+    "20% reduced Rarity of Items found",
+    "+7% to Quality of all Skills",
+    "15% increased Cast Speed",
+    "Your Maximum Resistances are 82%",
+    "You and Allies in your Presence have +37% to Chaos Resistance"
+   ],
+   "nova": {
+    "dps": 1942681.6555087,
+    "ehp": 66268.828178247,
+    "falta": 0
+   },
+   "ordem": 5,
+   "slot": "Body Armour",
+   "unico": "Loreweave",
+   "usarJa": true
+  },
+  {
+   "base": "Abyssal Signet",
+   "dano": 185.1,
+   "defesa": 216,
+   "farm": {
+    "dps": 455031.82574626,
+    "ehp": 84757.88415385,
+    "nota": 22.106177517846
+   },
+   "fecha": true,
+   "linhas": [
+    "Inflict Abyssal Wasting on Hit",
+    "40% increased Evasion Rating",
+    "Gain Deflection Rating equal to 20% of Evasion Rating",
+    "40% increased Ignite Magnitude",
+    "Targets affected by Abyssal Wasting you inflict are Debilitated",
+    "40% increased Magnitude of Shock you inflict"
+   ],
+   "nova": {
+    "dps": 2318641.3282981,
+    "ehp": 79210.699040369,
+    "falta": 0
+   },
+   "ordem": 6,
+   "slot": "Ring 1",
+   "unico": "Grip of Kulemak",
+   "usarJa": true
+  },
+  {
+   "base": "Tasalian Focus",
+   "farm": {
+    "dps": 455031.82574626,
+    "ehp": 84757.88415385,
+    "nota": 22.106177517846
+   },
+   "fecha": true,
+   "guardar": true,
+   "linhas": [
+    "21% more Spell Damage",
+    "+1 to Level of all Spell Skills",
+    "100% increased Energy Shield",
+    "59% increased Critical Hit Chance for Spells",
+    "27% increased Cast Speed",
+    "34% increased Critical Spell Damage Bonus"
+   ],
+   "motivo": "é a arma da build nova",
+   "nova": {
+    "dps": 2921129.5943678,
+    "ehp": 81686.194614793,
+    "falta": 0
+   },
+   "ordem": 7,
+   "slot": "Weapon 2"
+  },
+  {
+   "base": "Biostatic Ring",
+   "dano": 219.9,
+   "defesa": 263.4,
+   "farm": {
+    "dps": 510541.57775514,
+    "ehp": 97470.680955364,
+    "nota": 22.33308304758
+   },
+   "fecha": true,
+   "linhas": [
+    "+45% to Cold Resistance",
+    "+27% to Chaos Resistance",
+    "40% increased Chaos Damage",
+    "20% increased Cast Speed",
+    "+233 to Evasion Rating",
+    "+179 to maximum Mana"
+   ],
+   "nova": {
+    "dps": 3225939.9238342,
+    "ehp": 90332.038547941,
+    "falta": 0
+   },
+   "ordem": 8,
+   "slot": "Ring 2",
+   "usarJa": true
+  },
+  {
+   "base": "Cryptic Leggings",
+   "dano": 219.9,
+   "defesa": 354.1,
+   "farm": {
+    "dps": 510541.57775514,
+    "ehp": 121780.58980177,
+    "nota": 22.416519968345
+   },
+   "fecha": true,
+   "linhas": [
+    "+45% to Fire Resistance",
+    "+45% to Lightning Resistance",
+    "+43% of Armour also applies to Elemental Damage",
+    "100% increased Armour and Energy Shield",
+    "+85 to Armour",
+    "+25 to maximum Energy Shield",
+    "42% increased Armour and Energy Shield",
+    "+136 to Stun Threshold"
+   ],
+   "nova": {
+    "dps": 3225939.9238342,
+    "ehp": 112083.81554347,
+    "falta": 0
+   },
+   "ordem": 9,
+   "slot": "Boots",
+   "usarJa": true
+  },
+  {
+   "base": "Ancient Visor",
+   "dano": 219.9,
+   "defesa": 481.1,
+   "farm": {
+    "dps": 510541.57775514,
+    "ehp": 155856.17956369,
+    "nota": 22.465862503304
+   },
+   "fecha": true,
+   "linhas": [
+    "250% increased Armour and Evasion",
+    "+35 to Dexterity",
+    "Gain 30% of Evasion Rating as extra Armour",
+    "You are Blind",
+    "The Effect of Blind on you is reversed"
+   ],
+   "nova": {
+    "dps": 3225939.9238342,
+    "ehp": 144640.05420706,
+    "falta": 0
+   },
+   "ordem": 10,
+   "slot": "Helmet",
+   "unico": "Decree of Acuity",
+   "usarJa": true
+  }
+ ],
+ "conferencias": 20,
+ "de": {
+  "arma": "staff",
+  "gema": "Flameblast",
+  "pacote": "maldicao"
+ },
+ "depoisDaTroca": {
+  "Dex": 31,
+  "Int": 160,
+  "Str": 90,
+  "caos": 73,
+  "dps": 364375.54557988,
+  "ehp": 25326.850041485,
+  "espiritoLivre": 10,
+  "falta": 0,
+  "fogo": 70,
+  "frio": 70,
+  "nota": 20.886193240674,
+  "raio": 70
+ },
+ "farm": {
+  "Dex": 31,
+  "Int": 158,
+  "Str": 105,
+  "caos": 73,
+  "dps": 159607.37503945,
+  "ehp": 26818.908810738,
+  "espiritoLivre": 70,
+  "falta": 0,
+  "fogo": 73,
+  "frio": 73,
+  "nota": 20.137998243232,
+  "raio": 73
+ },
+ "fecha": true,
+ "melhorDesde": 1,
+ "nova": {
+  "Dex": 31,
+  "Int": 160,
+  "Str": 90,
+  "caos": 73,
+  "dps": 142916.66459335,
+  "ehp": 25326.850041485,
+  "espiritoLivre": 10,
+  "falta": 0,
+  "fogo": 70,
+  "frio": 70,
+  "nota": 19.950274134215,
+  "raio": 70
+ },
+ "para": {
+  "arma": "wand",
+  "gema": "Flameblast"
+ },
+ "pendente": [],
+ "trocarDepois": 1,
+ "vestir": [
+  "Amulet",
+  "Belt",
+  "Body Armour",
+  "Boots",
+  "Gloves",
+  "Helmet",
+  "Ring 1",
+  "Ring 2",
+  "Weapon 1",
+  "Weapon 2"
+ ],
+ "entradas": {
+  "campanha": "4f495940226cc46561b2c1383a873f23",
+  "endgame": "f27a9d7a2aff4e29bb8f720f2694ca87"
+ },
+ "calculadoEm": "2026-12-28"
+}

@@ -216,9 +216,9 @@
   {
    "base": "Dueling Wand",
    "farm": {
-    "dps": 113777.75521158,
+    "dps": 114924.13479549,
     "ehp": 32392.769541545,
-    "nota": 19.950588206086
+    "nota": 19.960613301724
    },
    "fecha": true,
    "guardar": true,
@@ -232,7 +232,7 @@
    ],
    "motivo": "é a arma da build nova",
    "nova": {
-    "dps": 158620.8696695,
+    "dps": 157597.73764009,
     "ehp": 25421.309751227,
     "falta": 0
    },
@@ -241,25 +241,25 @@
   },
   {
    "base": "Utility Belt",
-   "dano": 15.4,
-   "defesa": 41,
+   "dano": 24.5,
+   "defesa": 36.9,
    "farm": {
-    "dps": 131250.92100122,
-    "ehp": 45659.575645009,
-    "nota": 20.368066238315
+    "dps": 143082.43939095,
+    "ehp": 44348.877238258,
+    "nota": 20.431075407091
    },
    "fecha": true,
    "linhas": [
     "Has 3 Charm Slot",
     "20% of Flask Recovery applied Instantly",
     "All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have",
-    "Legacy of Bismuth",
+    "Legacy of Diamond",
     "Legacy of Jade",
     "Legacy of Sulphur"
    ],
    "nova": {
-    "dps": 195992.06858115,
-    "ehp": 50962.83020975,
+    "dps": 221115.67463973,
+    "ehp": 45966.474306834,
     "falta": 0
    },
    "ordem": 2,
@@ -270,9 +270,9 @@
   {
    "base": "Corona Amulet",
    "farm": {
-    "dps": 131250.92100122,
-    "ehp": 45659.575645009,
-    "nota": 20.368066238315
+    "dps": 143082.43939095,
+    "ehp": 44348.877238258,
+    "nota": 20.431075407091
    },
    "fecha": true,
    "guardar": true,
@@ -286,8 +286,8 @@
    ],
    "motivo": "na build de farm não muda nada",
    "nova": {
-    "dps": 327388.31883135,
-    "ehp": 57991.147495864,
+    "dps": 369354.63244816,
+    "ehp": 53619.955473562,
     "falta": 0
    },
    "ordem": 3,
@@ -296,9 +296,9 @@
   {
    "base": "Abyssal Signet",
    "farm": {
-    "dps": 131250.92100122,
-    "ehp": 45659.575645009,
-    "nota": 20.368066238315
+    "dps": 143082.43939095,
+    "ehp": 44348.877238258,
+    "nota": 20.431075407091
    },
    "fecha": true,
    "guardar": true,
@@ -312,8 +312,8 @@
    ],
    "motivo": "na build de farm faltaria atributo ou Espírito",
    "nova": {
-    "dps": 386094.39267321,
-    "ehp": 82240.840648754,
+    "dps": 507915.05482035,
+    "ehp": 64668.011450302,
     "falta": 0
    },
    "ordem": 4,
@@ -323,9 +323,9 @@
   {
    "base": "Tasalian Focus",
    "farm": {
-    "dps": 131250.92100122,
-    "ehp": 45659.575645009,
-    "nota": 20.368066238315
+    "dps": 143082.43939095,
+    "ehp": 44348.877238258,
+    "nota": 20.431075407091
    },
    "fecha": true,
    "guardar": true,
@@ -339,8 +339,8 @@
    ],
    "motivo": "é a arma da build nova",
    "nova": {
-    "dps": 601411.4259942,
-    "ehp": 100904.62218251,
+    "dps": 663788.43955185,
+    "ehp": 79343.805476847,
     "falta": 0
    },
    "ordem": 5,
@@ -349,15 +349,14 @@
   {
    "base": "Ornate Ringmail",
    "farm": {
-    "dps": 131250.92100122,
-    "ehp": 45659.575645009,
-    "nota": 20.368066238315
+    "dps": 143082.43939095,
+    "ehp": 44348.877238258,
+    "nota": 20.431075407091
    },
    "fecha": true,
    "guardar": true,
    "linhas": [
     "Adds 5 to 18 Physical Damage to Attacks",
-    "Gain 15% of Damage as Extra Chaos Damage",
     "Gain 25% of Damage as Extra Chaos Damage",
     "+400 to Accuracy Rating",
     "+40 to maximum Mana",
@@ -365,12 +364,13 @@
     "+7% to Quality of all Skills",
     "15% increased Cast Speed",
     "Your Maximum Resistances are 82%",
-    "+10% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier"
+    "+10% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier",
+    "+15% to Fire and Cold Resistances per Equipped Item with a Lightning Resistance Modifier"
    ],
    "motivo": "na build de farm faltaria atributo ou Espírito",
    "nova": {
-    "dps": 805509.34871265,
-    "ehp": 94521.446767025,
+    "dps": 825334.42613231,
+    "ehp": 93301.815195837,
     "falta": 0
    },
    "ordem": 6,
@@ -378,38 +378,33 @@
    "unico": "Loreweave"
   },
   {
-   "base": "Biostatic Ring",
-   "dano": 21.9,
-   "defesa": 39.7,
+   "base": "Ring",
    "farm": {
-    "dps": 138679.19850642,
-    "ehp": 45248.168009856,
-    "nota": 20.415877481146
+    "dps": 143082.43939095,
+    "ehp": 44348.877238258,
+    "nota": 20.431075407091
    },
    "fecha": true,
+   "guardar": true,
    "linhas": [
-    "+45% to Cold Resistance",
-    "40% increased Chaos Damage",
-    "20% increased Cast Speed",
-    "+233 to Evasion Rating",
-    "Adds 24 to 37 Cold damage to Attacks",
-    "+13 to all Attributes"
+    "Reflects opposite Ring"
    ],
+   "motivo": "na build de farm perde defesa",
    "nova": {
-    "dps": 907722.3412852,
-    "ehp": 99178.441088431,
+    "dps": 962701.23551634,
+    "ehp": 107248.59695083,
     "falta": 0
    },
    "ordem": 7,
    "slot": "Ring 2",
-   "usarJa": true
+   "unico": "Kalandra's Touch"
   },
   {
    "base": "Veiled Mask",
    "farm": {
-    "dps": 138679.19850642,
-    "ehp": 45248.168009856,
-    "nota": 20.415877481146
+    "dps": 143082.43939095,
+    "ehp": 44348.877238258,
+    "nota": 20.431075407091
    },
    "fecha": true,
    "guardar": true,
@@ -422,8 +417,8 @@
    ],
    "motivo": "na build de farm perde defesa",
    "nova": {
-    "dps": 1223342.3843321,
-    "ehp": 86494.612138598,
+    "dps": 1304184.6046179,
+    "ehp": 78279.909454405,
     "falta": 0
    },
    "ordem": 8,
@@ -433,9 +428,9 @@
   {
    "base": "Daggerfoot Shoes",
    "farm": {
-    "dps": 138679.19850642,
-    "ehp": 45248.168009856,
-    "nota": 20.415877481146
+    "dps": 143082.43939095,
+    "ehp": 44348.877238258,
+    "nota": 20.431075407091
    },
    "fecha": true,
    "guardar": true,
@@ -451,42 +446,43 @@
    ],
    "motivo": "na build de farm faltaria atributo ou Espírito",
    "nova": {
-    "dps": 1223342.3843321,
-    "ehp": 104401.27296948,
+    "dps": 1304184.6046179,
+    "ehp": 96808.453117154,
     "falta": 0
    },
    "ordem": 9,
    "slot": "Boots"
   },
   {
-   "base": "Fine Bracers",
+   "base": "Secured Wraps",
    "farm": {
-    "dps": 138679.19850642,
-    "ehp": 45248.168009856,
-    "nota": 20.415877481146
+    "dps": 143082.43939095,
+    "ehp": 44348.877238258,
+    "nota": 20.431075407091
    },
    "fecha": true,
    "guardar": true,
    "linhas": [
-    "80% increased Evasion Rating",
-    "30% increased Critical Hit Chance",
-    "5% increased Attack Speed",
-    "+20 to Dexterity",
-    "Your Critical Hit Chance cannot be Rerolled",
-    "Your Critical Damage Bonus is 250%"
+    "+45% to Cold Resistance",
+    "+45% to Lightning Resistance",
+    "Gain Deflection Rating equal to 23% of Evasion Rating",
+    "100% increased Evasion and Energy Shield",
+    "+78 to Evasion Rating",
+    "+25 to maximum Energy Shield",
+    "42% increased Evasion and Energy Shield",
+    "+49 to maximum Life"
    ],
-   "motivo": "na build de farm perde defesa",
+   "motivo": "na build de farm faltaria atributo ou Espírito",
    "nova": {
-    "dps": 1593608.8305941,
-    "ehp": 90574.342178928,
+    "dps": 1304184.6046179,
+    "ehp": 114049.06021026,
     "falta": 0
    },
    "ordem": 10,
-   "slot": "Gloves",
-   "unico": "Maligaro's Virtuosity"
+   "slot": "Gloves"
   }
  ],
- "conferencias": 23,
+ "conferencias": 24,
  "de": {
   "arma": "spear",
   "gema": "Explosive Spear"
@@ -496,27 +492,27 @@
   "Int": 159,
   "Str": 171,
   "caos": 35,
-  "dps": 195992.06858115,
-  "ehp": 50962.83020975,
+  "dps": 221115.67463973,
+  "ehp": 45966.474306834,
   "espiritoLivre": 70,
   "falta": 0,
-  "fogo": 75,
-  "frio": 75,
-  "nota": 20.856931732024,
-  "raio": 75
+  "fogo": 65,
+  "frio": 70,
+  "nota": 20.894997256804,
+  "raio": 70
  },
  "farm": {
   "Dex": 158,
   "Int": 41,
   "Str": 71,
   "caos": 60,
-  "dps": 113777.75521158,
+  "dps": 114924.13479549,
   "ehp": 32392.769541545,
   "espiritoLivre": 10,
   "falta": 0,
   "fogo": 73,
   "frio": 73,
-  "nota": 19.950588206086,
+  "nota": 19.960613301724,
   "raio": 73
  },
  "fecha": true,
@@ -526,13 +522,13 @@
   "Int": 159,
   "Str": 171,
   "caos": 60,
-  "dps": 68635.635615385,
+  "dps": 67524.948795472,
   "ehp": 24225.012821757,
   "espiritoLivre": 70,
   "falta": 0,
   "fogo": 65,
   "frio": 70,
-  "nota": 19.127874492739,
+  "nota": 19.111560004293,
   "raio": 70
  },
  "para": {
@@ -555,8 +551,8 @@
   "Weapon 2"
  ],
  "entradas": {
-  "campanha": "e587c53bb52fe905f527f8c37396d98c",
-  "endgame": "eb514112c926de21c703096cfc7211cb"
+  "campanha": "b67d679a14486af9d7031daeba337535",
+  "endgame": "9b035f2e318047b08daee4db9d486fdd"
  },
- "calculadoEm": "2026-12-26"
+ "calculadoEm": "2026-12-28"
 }

@@ -1,19 +1,96 @@
 {
  "hoje": {
-  "dps": 130240.83924573,
-  "ehp": 26153.713243658
+  "dps": 130927.59330519,
+  "ehp": 26289.476111702
  },
- "joias": [],
+ "joias": [
+  {
+   "caminho": 1,
+   "dano": 7.2,
+   "defesa": -1.7,
+   "dps": 140384.28633639,
+   "ehp": 25852.034204519,
+   "encaixe": 25970,
+   "nome": "From Nothing",
+   "pega": [
+    {
+     "id": 52191,
+     "linhas": [
+      "53% increased Chaos Damage",
+      "Lose 3% of maximum Life and Energy Shield when you use a Chaos Skill"
+     ],
+     "nome": "Event Horizon"
+    }
+   ],
+   "pontos": 2,
+   "tira": [
+    {
+     "id": 1823,
+     "nome": "Illuminated Crown"
+    },
+    {
+     "id": 2653,
+     "nome": "Channelling Damage and Speed"
+    }
+   ],
+   "valor": 0.049466883852787,
+   "versao": "Resonance"
+  },
+  {
+   "caminho": 1,
+   "dano": -0.2,
+   "defesa": 6.3,
+   "dps": 130621.00797919,
+   "ehp": 27935.622529021,
+   "encaixe": 25970,
+   "nome": "From Nothing",
+   "pega": [
+    {
+     "id": 62034,
+     "linhas": [
+      "+30% of Armour also applies to Elemental Damage"
+     ],
+     "nome": "Prism Guard"
+    },
+    {
+     "id": 52669,
+     "linhas": [
+      "20% increased Fire Damage",
+      "15% increased Ignite Magnitude",
+      "30% reduced Magnitude of Ignite on you"
+     ],
+     "nome": "Flamekeeper"
+    }
+   ],
+   "pontos": 3,
+   "tira": [
+    {
+     "id": 1823,
+     "nome": "Illuminated Crown"
+    },
+    {
+     "id": 2653,
+     "nome": "Channelling Damage and Speed"
+    },
+    {
+     "id": 34096,
+     "nome": "Spell Damage"
+    }
+   ],
+   "valor": 0.046241003684095,
+   "versao": "Blood Magic"
+  }
+ ],
  "melhor": {
-  "dano": -6.4,
-  "defesa": 0,
+  "dano": 7.2,
+  "defesa": -1.7,
   "nome": "From Nothing",
-  "pontos": 7,
-  "valor": -0.066171663777567,
+  "pontos": 2,
+  "valor": 0.049466883852787,
   "versao": "Resonance"
  },
- "testadas": 201,
- "entrada": "aa9d042a8d6de8dc35ef52679831c615",
+ "testadas": 177,
+ "entrada": "ed9be02735f3c56013354b89aa0bb030",
  "gema": "Flameblast",
  "arma": "wand"
 }

@@ -64,7 +64,6 @@
    37695,
    11813,
    30456,
-   26556,
    48736,
    3251,
    10131,
@@ -109,12 +108,13 @@
    3472,
    26682,
    10398,
-   59657,
    7424,
    36994,
    27491,
    42999,
    4925,
+   19779,
+   63891,
    56349,
    37
   ],
@@ -260,8 +260,8 @@
    ],
    "motivo": "é a arma da build nova",
    "nova": {
-    "dps": 235454.79455029,
-    "ehp": 32981.5776033,
+    "dps": 248179.32347617,
+    "ehp": 30996.137105541,
     "falta": 0
    },
    "ordem": 1,
@@ -286,8 +286,8 @@
    ],
    "motivo": "na build de farm faltaria atributo ou Espírito",
    "nova": {
-    "dps": 328317.08900823,
-    "ehp": 56951.527085857,
+    "dps": 344576.62940107,
+    "ehp": 51175.749808783,
     "falta": 0
    },
    "ordem": 2,
@@ -313,8 +313,8 @@
    ],
    "motivo": "na build de farm faltaria atributo ou Espírito",
    "nova": {
-    "dps": 548768.06236795,
-    "ehp": 64246.812767909,
+    "dps": 573799.37332911,
+    "ehp": 57694.733674353,
     "falta": 0
    },
    "ordem": 3,
@@ -339,8 +339,8 @@
    ],
    "motivo": "na build de farm faltaria atributo ou Espírito",
    "nova": {
-    "dps": 767336.19793504,
-    "ehp": 75483.168607525,
+    "dps": 774701.74385495,
+    "ehp": 68825.480753065,
     "falta": 0
    },
    "ordem": 4,
@@ -366,8 +366,8 @@
    ],
    "motivo": "é a arma da build nova",
    "nova": {
-    "dps": 1138723.6471688,
-    "ehp": 77602.909188635,
+    "dps": 1174519.0837953,
+    "ehp": 70758.258182232,
     "falta": 0
    },
    "ordem": 5,
@@ -390,8 +390,8 @@
     "+10% to all Elemental Resistances per Socket filled"
    ],
    "nova": {
-    "dps": 1138723.6471688,
-    "ehp": 129430.61264297,
+    "dps": 1174519.0837953,
+    "ehp": 116269.51779012,
     "falta": 0
    },
    "ordem": 6,
@@ -418,8 +418,8 @@
    ],
    "motivo": "na build de farm faltaria atributo ou Espírito",
    "nova": {
-    "dps": 1287847.7321738,
-    "ehp": 140500.86365768,
+    "dps": 1329194.5808955,
+    "ehp": 126797.18836661,
     "falta": 0
    },
    "ordem": 7,
@@ -443,13 +443,41 @@
    ],
    "motivo": "na build de farm perde defesa",
    "nova": {
-    "dps": 1727342.2182462,
-    "ehp": 99807.544275642,
+    "dps": 1785411.0597845,
+    "ehp": 90206.612092025,
     "falta": 0
    },
    "ordem": 8,
    "slot": "Helmet",
    "unico": "Atsak's Sight"
+  },
+  {
+   "base": "Daggerfoot Shoes",
+   "farm": {
+    "dps": 172675.17851631,
+    "ehp": 49296.149568882,
+    "nota": 20.703670551216
+   },
+   "fecha": true,
+   "guardar": true,
+   "linhas": [
+    "+45% to Fire Resistance",
+    "+45% to Lightning Resistance",
+    "Gain Deflection Rating equal to 23% of Evasion Rating",
+    "100% increased Evasion and Energy Shield",
+    "+78 to Evasion Rating",
+    "+25 to maximum Energy Shield",
+    "42% increased Evasion and Energy Shield",
+    "+136 to Stun Threshold"
+   ],
+   "motivo": "na build de farm faltaria atributo ou Espírito",
+   "nova": {
+    "dps": 1785411.0597845,
+    "ehp": 114307.26462538,
+    "falta": 0
+   },
+   "ordem": 9,
+   "slot": "Boots"
   },
   {
    "base": "Secured Wraps",
@@ -472,44 +500,16 @@
     "+49 to maximum Life"
    ],
    "nova": {
-    "dps": 1808654.8720524,
-    "ehp": 108540.30080033,
-    "falta": 0
-   },
-   "ordem": 9,
-   "slot": "Gloves",
-   "usarJa": true
-  },
-  {
-   "base": "Daggerfoot Shoes",
-   "farm": {
-    "dps": 167834.52226972,
-    "ehp": 52255.172481632,
-    "nota": 20.721870381885
-   },
-   "fecha": true,
-   "guardar": true,
-   "linhas": [
-    "+45% to Fire Resistance",
-    "+45% to Lightning Resistance",
-    "Gain Deflection Rating equal to 23% of Evasion Rating",
-    "100% increased Evasion and Energy Shield",
-    "+78 to Evasion Rating",
-    "+25 to maximum Energy Shield",
-    "42% increased Evasion and Energy Shield",
-    "+136 to Stun Threshold"
-   ],
-   "motivo": "na build de farm faltaria atributo ou Espírito",
-   "nova": {
-    "dps": 1808654.8720524,
-    "ehp": 128627.69837017,
+    "dps": 1871128.7890223,
+    "ehp": 119051.08970372,
     "falta": 0
    },
    "ordem": 10,
-   "slot": "Boots"
+   "slot": "Gloves",
+   "usarJa": true
   }
  ],
- "conferencias": 20,
+ "conferencias": 21,
  "de": {
   "arma": "mace2",
   "gema": "Sunder",
@@ -519,14 +519,14 @@
   "Dex": 70,
   "Int": 294,
   "Str": 40,
-  "caos": 65,
-  "dps": 235454.79455029,
-  "ehp": 32981.5776033,
+  "caos": 35,
+  "dps": 344576.62940107,
+  "ehp": 51175.749808783,
   "espiritoLivre": 80,
   "falta": 0,
-  "fogo": 70,
+  "fogo": 65,
   "frio": 70,
-  "nota": 20.692266265598,
+  "nota": 21.424507165461,
   "raio": 70
  },
  "farm": {
@@ -549,14 +549,14 @@
   "Dex": 70,
   "Int": 294,
   "Str": 40,
-  "caos": 65,
-  "dps": 95019.421991167,
-  "ehp": 32981.5776033,
+  "caos": 60,
+  "dps": 99321.473482152,
+  "ehp": 30996.137105541,
   "espiritoLivre": 80,
   "falta": 0,
-  "fogo": 70,
+  "fogo": 65,
   "frio": 70,
-  "nota": 19.784834915503,
+  "nota": 19.779447245697,
   "raio": 70
  },
  "para": {
@@ -565,7 +565,7 @@
   "vida1": true
  },
  "pendente": [],
- "trocarDepois": 1,
+ "trocarDepois": 2,
  "vestir": [
   "Amulet",
   "Belt",
@@ -579,8 +579,8 @@
   "Weapon 2"
  ],
  "entradas": {
-  "campanha": "f4295266b39ee6c50d0b207a2625dc88",
-  "endgame": "a2ce7337938d48e5235a1cbe7098ec3a"
+  "campanha": "aea794cb4d0547a66d18497248a77ae9",
+  "endgame": "6372c9da86fbc7e457c4552260f62e1f"
  },
- "calculadoEm": "2026-12-26"
+ "calculadoEm": "2026-12-28"
 }
