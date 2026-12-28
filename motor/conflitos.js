@@ -131,8 +131,8 @@
     return r;
   }
 
-  // Sugere como distribuir os nós "Attribute" já pegos para atender às gemas.
-  function planoAtributos(classe, rotaAteAgora, necessidade, equipamento) {
+  // Sugere como distribuir os nós "Attribute" já pegos para atender às gemas e, na sobra, seguir a preferência da build.
+  function planoAtributos(classe, rotaAteAgora, necessidade, equipamento, preferencia) {
     let livres = 0;
     const fixos = { Str: 0, Dex: 0, Int: 0 };
     for (const no of rotaAteAgora) {
@@ -146,7 +146,17 @@
     const dist = { Str: 0, Dex: 0, Int: 0 };
     let resto = livres;
     for (const k of ['Str', 'Int', 'Dex']) { const n = Math.min(resto, Math.ceil(falta(k) / 5)); dist[k] = n; resto -= n; }
-    dist.Dex += resto;
+    if (resto > 0) {
+      const alvo = typeof preferencia === 'string' && Object.hasOwn(dist, preferencia) ? { [preferencia]: 1 }
+        : preferencia && (preferencia.Str || preferencia.Dex || preferencia.Int) ? preferencia
+          : (necessidade.Str || necessidade.Dex || necessidade.Int) ? necessidade
+            : { Str: base.Str, Dex: base.Dex, Int: base.Int };
+      const soma = (alvo.Str || 0) + (alvo.Dex || 0) + (alvo.Int || 0) || 1;
+      while (resto-- > 0) {
+        const melhor = ['Str', 'Int', 'Dex'].reduce((m, k) => ((alvo[k] || 0) / soma - dist[k] / Math.max(1, livres)) > ((alvo[m] || 0) / soma - dist[m] / Math.max(1, livres)) ? k : m, 'Str');
+        dist[melhor]++;
+      }
+    }
     const total = {}; const faltaFinal = {};
     for (const k in base) { total[k] = base[k] + fixos[k] + (eq[k] || 0) + dist[k] * 5; faltaFinal[k] = Math.max(0, necessidade[k] - total[k]); }
     return { livres, dist, total, falta: faltaFinal, base, fixos, eq };
