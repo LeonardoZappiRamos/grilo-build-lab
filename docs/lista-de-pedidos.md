@@ -160,6 +160,7 @@ Conferido em 22 de dezembro de 2026, relendo as mensagens desde 18 de dezembro. 
 - **Nada de tudo ou nada.** Crítico recente, Shock, Ignite, Poison, Bleeding, cargas, Rage e o que depende deles contam pela fração do tempo em que ficam ligados. Vale para toda classe, no guia, no Melhorar e no Mudar. Teste: `testes/testar-degrau.js`.
 - **Subir um pouco um atributo sobe um pouco o dano.** O teste sobe velocidade e crítico aos poucos em seis builds e reprova qualquer salto.
 - **Lista de peça com ganho errado foi medida de novo**, sem mexer na build (75 das 397, mais as joias de alcance dos guias). O dano gravado das builds só muda no recálculo geral.
+- **O cálculo não pode ficar mais lento sem aviso.** Estado que não muda nada na build não custa conta a mais por ponto testado. Teste: `testes/testar-atalho.js`.
 
 ## Regra de entrega
 
