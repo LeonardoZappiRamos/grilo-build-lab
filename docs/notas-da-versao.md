@@ -23,6 +23,7 @@
 
 ### Ainda sem conferência completa
 - **Nada foi medido dentro do jogo.** Os números são do Path of Building e servem para comparar.
+- **As builds prontas repetem demais.** Snipe vence com arco nas 26 ascensões, por exemplo. É sinal de falha na escolha, ainda em investigação.
 - **Flameblast vence o endgame das 26 ascensões.** A conta foi conferida à mão, mas o tempo de carregar os 10 estágios não foi medido no jogo.
 - **Acolyte of Chayula de cajado** conta com 10 chamas roxas. Sem elas, o dano da build de campanha cai de 467 mil para 180 mil.
 - O dano do Squire e de outros aliados com peças próprias não é calculado.
@@ -47,7 +48,7 @@ O **Guia do PQP.pdf**, também abaixo, tem o passo a passo, a parte de seguranç
 - **Baixe só desta página.** Se alguém mandar o app por outro link, não abra.
 - O Windows pode mostrar "O Windows protegeu o computador", porque o app não tem assinatura digital paga. Clique em **Mais informações** e **Executar assim mesmo**.
 - **Os números são estimativas** e as builds prontas não foram testadas dentro do jogo. Use para comparar opções.
-- **A mesma habilidade pode repetir em várias ascensões.** Isso acontece quando ela é mais forte no próprio jogo.
+- **As builds prontas são um ponto de partida, não as melhores do jogo.** A mesma habilidade ainda repete em quase todas as ascensões para cada arma, e estamos investigando o motivo.
 - O botão **Achar a melhor para mim** consulta o mercado oficial de um jeito que a Grinding Gear Games não autoriza para programas de fora. O app avisa antes, e o uso é opcional. Dá para fazer a mesma conta colando a página.
 
 Projeto de fãs, sem ligação com a Grinding Gear Games.

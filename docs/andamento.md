@@ -2,9 +2,9 @@
 
 Atualizado em 28 de dezembro de 2026.
 
-> **Em obras.** Ainda estamos arrumando muita coisa. O código daqui é trabalho em andamento: pode ter erro, os números podem mudar e nada foi testado dentro do jogo. Para usar o app, baixe a versão publicada em [Releases](https://github.com/OhGrilo/grilo-build-lab/releases/latest), que hoje é a 0.3.4. O código daqui é a **0.3.5**: veja as [atualizações](atualizacoes.md).
+> **Em obras.** Ainda estamos arrumando muita coisa. O código daqui é trabalho em andamento: pode ter erro, os números podem mudar e nada foi testado dentro do jogo. Para usar o app, baixe a versão publicada em [Releases](https://github.com/OhGrilo/grilo-build-lab/releases/latest), que hoje é a **0.3.5**. Veja as [atualizações](atualizacoes.md).
 
-## Feito na 0.3.5 (28/12), ainda não publicada para baixar
+## Feito na 0.3.5 (28/12)
 
 ### Correções da conta
 - Efeitos como crítico recente, Shock e Ignite contam pelo tempo em que ficam ligados. Acaba o dano exagerado perto do limite.
@@ -33,6 +33,7 @@ Atualizado em 28 de dezembro de 2026.
 ## O que ainda falta
 
 ### Antes de refazer as contas de todas as ascensões
+- **Descobrir por que as builds prontas repetem.** A mesma habilidade vence com a mesma arma em quase todas as ascensões, sinal de que a ascensão pesa pouco na escolha.
 - O orçamento quase não muda de 5 a 100 Divines e não chega à build avançada.
 - A montagem às vezes para em uma solução ruim quando existe outra bem melhor.
 - Medir no jogo o tempo dos 10 estágios da Flameblast e se a magia disparada por gatilho gasta mana.
