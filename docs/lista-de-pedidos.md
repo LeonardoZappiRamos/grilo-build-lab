@@ -159,8 +159,15 @@ Conferido em 22 de dezembro de 2026, relendo as mensagens desde 18 de dezembro. 
 
 - **Nada de tudo ou nada.** Crítico recente, Shock, Ignite, Poison, Bleeding, cargas, Rage e o que depende deles contam pela fração do tempo em que ficam ligados. Vale para toda classe, no guia, no Melhorar e no Mudar. Teste: `testes/testar-degrau.js`.
 - **Subir um pouco um atributo sobe um pouco o dano.** O teste sobe velocidade e crítico aos poucos em seis builds e reprova qualquer salto.
-- **Lista de peça com ganho errado foi medida de novo**, sem mexer na build (75 das 397, mais as joias de alcance dos guias). O dano gravado das builds só muda no recálculo geral.
+- **Lista de peça com ganho errado foi medida de novo**, sem mexer na build (75 das 397, mais as joias de alcance dos guias). O dano gravado das builds foi trocado no recálculo geral de 28/12/2026.
 - **O cálculo não pode ficar mais lento sem aviso.** Estado que não muda nada na build não custa conta a mais por ponto testado. Teste: `testes/testar-atalho.js`.
+
+## Recálculo geral (autorizado em 27/12/2026, na branch local)
+
+- **As 397 builds foram refeitas** com as regras de agora (390 por arma e 7 de habilidade escolhida): 87 mudaram e 310 continuam a mesma build. As 26 disputas de endgame também: 14 mudaram.
+- **Build antiga só sai se a nova ganhar na mesma régua.** Quatro por arma e quatro de endgame voltaram para a antiga, porque ela rendia mais medida com a regra nova.
+- **Falta virar automático:** quando a build da campanha muda, a antiga precisa continuar na disputa do endgame. Desta vez foi conferido à parte.
+- **Flameblast vence o endgame das 26 ascensões.** A conta foi conferida à mão, mas o tempo dos 10 estágios não foi medido no jogo.
 
 ## Regra de entrega
 
