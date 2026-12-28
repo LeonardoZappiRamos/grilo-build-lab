@@ -16,12 +16,16 @@ import * as drops from './drops.mjs';
 import { criar as criarOfertas } from './ofertas.mjs';
 import { criarPedidos } from './pedidos.mjs';
 import { atualizar, lerManifesto, MANIFESTO, REINICIAR } from './atualizar-app.mjs';
+import { criarOAuth } from './oauth.mjs';
+import { listarPersonagensPoE2, buscarPersonagemPoE2, converterParaPoBXml, criarVinculos } from './poe-api.mjs';
 
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..');
 const TIPOS = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json', '.png': 'image/png', '.webp': 'image/webp' };
 const PORTA = Number(process.env.PORTA) || 5173;
-const HOSTS = new Set([`127.0.0.1:${PORTA}`, `localhost:${PORTA}`]);
-const ORIGENS = new Set([...HOSTS].map(h => 'http://' + h));
+const HOST = process.env.HOST || '127.0.0.1';
+const EXTRA_HOSTS = (process.env.PQP_HOST || '').split(',').map(s => s.trim()).filter(Boolean);
+const HOSTS = new Set([`127.0.0.1:${PORTA}`, `localhost:${PORTA}`, ...EXTRA_HOSTS]);
+const ORIGENS = new Set([...HOSTS].flatMap(h => ['http://' + h, 'https://' + h]));
 const SEGURANCA = { 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'no-referrer', 'Cache-Control': 'no-cache',
   'Content-Security-Policy': "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" };
 
@@ -168,6 +172,8 @@ async function importar(link) {
   } finally { importando = false; }
 }
 const ofertas = criarOfertas({ PERS, rodarLua, precos });
+const oauth = criarOAuth({ PERS, portaPadrao: PORTA });
+const vinculos = criarVinculos({ PERS });
 // O personagem depois de uma troca: um personagem novo, lido do zero, com o de antes guardado para poder voltar.
 async function salvarNovo(p, xml, trocas, r) {
   const id = resumoHash(xml), arq = join(PERS, id + '.xml'), saida = join(PERS, id + '.json');
@@ -405,6 +411,128 @@ async function gerarPdf(q) {
 }
 async function api(req, res, url) {
   const json = (cod, obj) => res.writeHead(cod, { ...SEGURANCA, 'Content-Type': 'application/json' }).end(JSON.stringify(obj));
+  if (url.pathname === '/api/oauth/estado' && req.method === 'GET') return json(200, await oauth.estado(req.headers.host));
+  if (url.pathname === '/api/oauth/entrar' && req.method === 'GET') {
+    try {
+      const destino = await oauth.iniciar(req.headers.host);
+      res.writeHead(302, { ...SEGURANCA, Location: destino }).end();
+    } catch (e) {
+      res.writeHead(302, { ...SEGURANCA, Location: '/?' + new URLSearchParams({ oauth: 'erro', msg: e.message || 'Erro ao iniciar OAuth.' }) }).end();
+    }
+    return;
+  }
+  if (url.pathname === '/api/oauth/callback' && req.method === 'GET') {
+    try {
+      await oauth.concluirCallback(Object.fromEntries(url.searchParams), req.headers.host);
+      res.writeHead(302, { ...SEGURANCA, Location: '/?oauth=ok' }).end();
+    } catch (e) {
+      res.writeHead(302, { ...SEGURANCA, Location: '/?' + new URLSearchParams({ oauth: 'erro', msg: e.message || 'Falha no login OAuth.' }) }).end();
+    }
+    return;
+  }
+  if (url.pathname === '/api/poe/personagens' && req.method === 'GET') {
+    try {
+      const { token, conta, userAgent } = await oauth.tokenValido(req.headers.host);
+      const [chars, vinc] = await Promise.all([listarPersonagensPoE2(token, userAgent), vinculos.listar(conta)]);
+      return json(200, { conta, personagens: chars.map(c => ({ ...c, vinculo: vinc[c.name] || null })) });
+    } catch (e) {
+      return json(e.status === 401 ? 401 : 502, { erro: e.message || 'Não consegui buscar os personagens no Path of Exile 2.' });
+    }
+  }
+  if (url.pathname === '/api/vinculos' && req.method === 'GET') {
+    try {
+      const st = await oauth.estado(req.headers.host);
+      return json(200, { vinculos: await vinculos.listar(st.conta) });
+    } catch {
+      return json(200, { vinculos: {} });
+    }
+  }
+  if (req.method === 'POST' && ['/api/oauth/config', '/api/oauth/sair', '/api/poe/sincronizar', '/api/vinculos/vincular', '/api/vinculos/desvincular'].includes(url.pathname)) {
+    if (!ORIGENS.has(req.headers.origin) || !/^application\/json\b/.test(req.headers['content-type'] || '')) return json(403, { erro: 'Pedido recusado.' });
+    const corpo = await lerCorpo(req, 8192);
+    if (url.pathname === '/api/oauth/config') {
+      try { await oauth.salvarConfig(corpo); return json(200, await oauth.estado(req.headers.host)); }
+      catch (e) { return json(400, { erro: e.message || 'Configuração inválida.' }); }
+    }
+    if (url.pathname === '/api/oauth/sair') {
+      await oauth.sair();
+      return json(200, { ok: true });
+    }
+    if (url.pathname === '/api/poe/sincronizar') {
+      const nome = typeof corpo.nome === 'string' ? corpo.nome.trim() : '';
+      if (!nome || nome.length > 60) return json(400, { erro: 'Nome de personagem inválido.' });
+      if (importando) return json(429, { erro: 'Já estou lendo outro personagem. Espere alguns segundos.' });
+      importando = true;
+      try {
+        const { token, conta, userAgent } = await oauth.tokenValido(req.headers.host);
+        const char = await buscarPersonagemPoE2(nome, token, userAgent);
+        const xml = converterParaPoBXml(char, L.ASCENSOES);
+        const id = resumoHash(xml), arq = join(PERS, id + '.xml'), saida = join(PERS, id + '.json');
+        let p = await lerPersonagem(id);
+        if (!p) {
+          await writeFile(arq, xml);
+          if (!await rodarLua(['grilo-otimizar.lua', 'personagem', arq, saida + '.tmp'], 90e3) || !existsSync(saida + '.tmp')) {
+            await rm(arq, { force: true });
+            return [500, 'Não consegui calcular esta build no Path of Building.'];
+          }
+          p = { ...await lerJson(saida + '.tmp'), id, nome: char.name || nome, liga: char.league || '' };
+          await rm(saida + '.tmp', { force: true });
+          if (!L.ASCENSOES.some(([c]) => c === p.classe)) {
+            await rm(arq, { force: true });
+            return json(422, { erro: 'Ainda não sei analisar builds desta classe.' });
+          }
+          await writeFile(saida, JSON.stringify(p));
+        }
+        const principal = (p.habilidades || []).find(h => h.principal) || {};
+        const vinculo = await vinculos.vincular(conta, {
+          personagemNome: char.name || nome,
+          liga: char.league || p.liga || '',
+          classeChar: char.class || p.ascensao || p.classe,
+          modo: 'personagem',
+          classe: p.classe,
+          ascensao: p.ascensao,
+          arma: p.arma || '',
+          gema: principal.gema || '*',
+          personagemId: p.id,
+          nivel: p.nivel || char.level || 1,
+          dps: (p.atual && p.atual.dps) || 0,
+          ehp: (p.atual && p.atual.ehp) || 0,
+          titulo: principal.gema ? `${p.ascensao} · ${principal.gema}` : p.ascensao,
+        });
+        return json(200, { personagem: p, vinculo });
+      } catch (e) {
+        return json(e.status === 401 ? 401 : 502, { erro: e.message || 'Erro ao sincronizar personagem.' });
+      } finally { importando = false; }
+    }
+    if (url.pathname === '/api/vinculos/vincular') {
+      const st = await oauth.estado(req.headers.host);
+      const nome = typeof corpo.personagemNome === 'string' ? corpo.personagemNome.trim() : '';
+      if (!nome || nome.length > 60) return json(400, { erro: 'Escolha um personagem primeiro.' });
+      const vinculo = await vinculos.vincular(st.conta, {
+        personagemNome: nome,
+        liga: typeof corpo.liga === 'string' ? corpo.liga.slice(0, 60) : '',
+        classeChar: typeof corpo.classeChar === 'string' ? corpo.classeChar.slice(0, 60) : '',
+        modo: corpo.modo === 'personagem' ? 'personagem' : 'guia',
+        classe: typeof corpo.classe === 'string' ? corpo.classe.slice(0, 40) : '',
+        ascensao: typeof corpo.ascensao === 'string' ? corpo.ascensao.slice(0, 40) : '',
+        arma: typeof corpo.arma === 'string' ? corpo.arma.slice(0, 40) : '',
+        gema: typeof corpo.gema === 'string' ? corpo.gema.slice(0, 60) : '*',
+        personagemId: typeof corpo.personagemId === 'string' && ID.test(corpo.personagemId) ? corpo.personagemId : null,
+        nivel: Number(corpo.nivel) || 1,
+        dps: Number(corpo.dps) || 0,
+        ehp: Number(corpo.ehp) || 0,
+        titulo: typeof corpo.titulo === 'string' ? corpo.titulo.slice(0, 120) : '',
+      });
+      return json(200, { vinculo });
+    }
+    if (url.pathname === '/api/vinculos/desvincular') {
+      const st = await oauth.estado(req.headers.host);
+      const nome = typeof corpo.personagemNome === 'string' ? corpo.personagemNome.trim() : '';
+      if (!nome) return json(400, { erro: 'Informe o personagem.' });
+      await vinculos.desvincular(st.conta, nome);
+      return json(200, { ok: true });
+    }
+  }
   if (url.pathname === '/api/versao' && req.method === 'GET') return json(200, await versao());
   if (url.pathname === '/api/atualizar' && req.method === 'GET') return json(200, atualizacao);
   if (url.pathname === '/api/drops' && req.method === 'GET') return json(200, await drops.estado());
@@ -529,4 +657,4 @@ createServer(async (req, res) => {
     const corpo = await readFile(arquivo);
     res.writeHead(200, { ...SEGURANCA, 'Content-Type': TIPOS[extname(arquivo)] }).end(corpo);
   } catch (e) { if (e.code !== 'ENOENT') console.error(req.method, e); if (!res.headersSent) res.writeHead(404); res.end(); }
-}).listen(PORTA, '127.0.0.1', () => { console.log(`PQP em http://127.0.0.1:${PORTA}`); drops.config().then(c => { if (c.janelinha) drops.ligar(PORTA); }); });
+}).listen(PORTA, HOST, () => { console.log(`PQP em http://${HOST === '0.0.0.0' ? '127.0.0.1' : HOST}:${PORTA}`); drops.config().then(c => { if (c.janelinha) drops.ligar(PORTA); }); });

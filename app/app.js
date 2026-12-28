@@ -2413,6 +2413,42 @@
     estado = validarEstado(null); lido = meu = null; avisoMigracao = ''; tudo();
   }
 
+  window.PQP_CONTA = {
+    abrirPersonagem(p) {
+      if (!Object.hasOwn(ABAS_LIDO, estado.modo)) usarModo('melhorar');
+      receberPersonagem(p);
+    },
+    abrirGuia({ classe, ascensao, arma, gema, nivel }) {
+      usarModo('zero');
+      const cls = classesValidas().find(c => c.nome === classe);
+      if (cls) {
+        estado.classe = cls.nome;
+        estado.asc = cls.ascensoes.some(a => a.nome === ascensao) ? ascensao : cls.ascensoes.find(a => a.nome).nome;
+      }
+      const p = perfil();
+      if (arma && Object.hasOwn(OPC.armas, arma)) p.arma = arma;
+      if (gema) p.gema = gema;
+      if (Number.isFinite(nivel) && nivel >= 1 && nivel <= 100) p.nivel = Math.round(nivel);
+      tudo();
+    },
+    buildAtual() {
+      const p = perfil();
+      const hp = meu ? habPrincipal(meu) : null;
+      return {
+        modo: meu && Object.hasOwn(ABAS_LIDO, estado.modo) ? 'personagem' : 'guia',
+        classe: meu ? meu.classe : estado.classe,
+        ascensao: meu ? meu.ascensao : estado.asc,
+        arma: meu ? (meu.arma || '') : (p.arma || ''),
+        gema: meu ? ((hp && hp.gema) || '*') : (p.gema || '*'),
+        nivel: meu ? meu.nivel : p.nivel,
+        personagemId: meu ? meu.id : null,
+        dps: meu && meu.atual ? (meu.atual.dps || 0) : 0,
+        ehp: meu && meu.atual ? (meu.atual.ehp || 0) : 0,
+        titulo: meu ? `${meu.ascensao || meu.classe}${hp && hp.gema ? ' · ' + hp.gema : ''}` : `${estado.asc} · ${OPC.armas[p.arma]?.nome || p.arma || 'Melhor'}${p.gema && p.gema !== '*' ? ' · ' + p.gema : ''}`,
+      };
+    },
+  };
+
   tudo();
   abrirGuardado();
 })();

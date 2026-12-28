@@ -168,3 +168,14 @@ footer button{min-height:36px;padding:6px 10px;font-size:13px}
 .tabela tr.melhor td{font-weight:600;background:#e8c27f14}
 .pedido-linha label:has(select){min-width:min(100%,250px)}.pedido-linha select{width:100%}
 .oferta li textarea{width:100%;max-width:560px;min-height:52px;display:block;margin-top:8px}
+/* Conta PoE 2 (OAuth) e vínculo de build por personagem */
+.conta-poe{margin:14px 0 4px;background:var(--painel);border:1px solid var(--borda);border-radius:12px;padding:12px 16px}
+.conta-poe-topo{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.conta-poe-topo .titulo{font-weight:600;color:var(--ouro)}
+.conta-poe-acoes{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.conta-poe-acoes button,.conta-poe-acoes a.btn{min-height:36px;padding:6px 12px;font-size:14px;text-decoration:none;display:inline-flex;align-items:center}
+.conta-poe-cfg{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin-top:12px;padding-top:12px;border-top:1px solid var(--borda)}
+.conta-poe-pers{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:end;margin-top:12px;padding-top:12px;border-top:1px solid var(--borda)}
+.conta-poe-vinculo{margin-top:10px;padding:10px 12px;border:1px solid var(--borda);border-radius:8px;background:#0f1721;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.conta-poe-prog{font-size:13px;color:var(--menta);margin-top:4px}
+@media (max-width:640px){.conta-poe-pers{grid-template-columns:1fr}}
