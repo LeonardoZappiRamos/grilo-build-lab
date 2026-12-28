@@ -80,12 +80,26 @@ footer button{min-height:36px;padding:6px 10px;font-size:13px}
 }
 @media (max-width:420px){.mais[open]{grid-template-columns:1fr}.preco{width:76px}.linha-item{flex-wrap:wrap}}
 @media print{
-  :root{--fundo:#fff;--painel:#fff;--texto:#111;--suave:#333;--borda:#bbb;--ouro:#7a5410;--menta:#0d6b5a}
-  body{background:#fff;color:#111}
+  @page{size:A4;margin:12mm 12mm 14mm 12mm}
+  :root{--fundo:#fff;--painel:#fff;--texto:#111;--suave:#444;--borda:#cfd8e3;--ouro:#7a5410;--menta:#0d6b5a}
+  body{background:#fff;color:#111;font-size:10.5pt;line-height:1.45}
   .escolha,.abas,footer button,.mapa{display:none}
-  .painel,details.fase,.gema{break-inside:avoid;background:#fff}
+  .painel,.destaque,.gema,.numeros div,.troca>div,.variante,details.fase{background:#fff!important;color:#111!important;border-color:#cfd8e3!important;box-shadow:none!important}
+  .numeros div{background:#f6f8fa!important}
+  .aviso-topo{background:#fff8e1!important;border-color:#d4a72c!important;color:#4d3800!important}
+  .sai{color:#b42318!important}.entra{color:#0d6b5a!important}
+  .grade{grid-template-columns:1fr!important}
+  .tabela.itens3{min-width:0!important;width:100%!important;table-layout:auto!important}
+  thead{display:table-header-group}
+  h1,h2,h3,h4,summary,.pdf-titulo{break-after:avoid}
+  .gema,.passo,.linha-item,.numeros,.troca>div,.variante,tr,.pdf-desenho{break-inside:avoid}
   details.fase>.corpo{display:block}
-  .etiqueta,.sup span{background:#eee;color:#111;border-color:#999}
+  .etiqueta,.sup span{background:#f1f5f9!important;color:#111!important;border:1px solid #cbd5e1!important}
+  .e-erro{background:#fee2e2!important;color:#991b1b!important;border-color:#fca5a5!important}
+  .e-aviso{background:#fef3c7!important;color:#92400e!important;border-color:#fcd34d!important}
+  .e-ok{background:#d1fae5!important;color:#065f46!important;border-color:#6ee7b7!important}
+  .e-info{background:#e0f2fe!important;color:#075985!important;border-color:#7dd3fc!important}
+  .e-testar{background:#f3e8ff!important;color:#6b21a8!important;border-color:#d8b4fe!important}
 }
 /* Conjuntos de armas */
 .variante{border:1px solid var(--borda);border-radius:10px;padding:14px;margin:12px 0;background:#0f1721}
@@ -150,15 +164,19 @@ footer button{min-height:36px;padding:6px 10px;font-size:13px}
 
 /* PDF: a tela some e só o documento com todas as abas é impresso */
 .abas button.pdf{margin-left:auto;border-color:var(--borda)}
-#impressao{position:absolute;left:-10000px;top:0;width:1000px}
-#impressao .mapa{display:block;height:520px}#impressao .mapa canvas{width:100%;height:100%}
-.pdf-desenho{width:100%;height:auto;border-radius:8px}
+#impressao{position:absolute;left:-10000px;top:0;width:760px}
+#impressao .mapa{display:block;height:460px}#impressao .mapa canvas{width:100%;height:100%}
+.pdf-desenho{width:100%;height:auto;border-radius:8px;border:1px solid #cfd8e3}
 @media print{
   body.imprimindo>*:not(#impressao){display:none!important}
   body.imprimindo #impressao{position:static;width:auto}
-  #impressao .pdf-aba{break-before:page}
-  #impressao .pdf-capa{border-bottom:2px solid #7a5410;margin-bottom:12px}
-  .pdf-desenho{break-inside:avoid;max-height:24cm;object-fit:contain}
+  #impressao .pdf-aba{margin-top:20px;padding-top:10px;border-top:1px solid #cfd8e3}
+  #impressao .pdf-aba:first-of-type{margin-top:0;padding-top:0;border-top:0}
+  #impressao .pdf-titulo{font-size:16pt;color:#7a5410;margin:0 0 10px}
+  #impressao .pdf-capa{border-bottom:2px solid #7a5410;padding-bottom:8px;margin-bottom:16px}
+  #impressao .pdf-capa h1{margin:2px 0 4px;font-size:22pt}
+  #impressao .pdf-capa p{margin:0;color:#444}
+  .pdf-desenho{max-height:22cm;object-fit:contain}
 }
 @media print{#impressao .mapa{display:block;height:auto}}
 .drops .ajustes{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-end;margin:8px 0}.drops .ajustes label{display:flex;flex-direction:column;gap:4px}.drops .ajustes label.linha{flex-direction:row;align-items:center}.drops .ajustes input[type=number]{width:120px}.drops .ajustes input[type=checkbox]{width:auto;min-height:0}.drops h3{margin-top:18px}

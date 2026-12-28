@@ -38,11 +38,27 @@ const pares = new Set(JSON.parse(readFileSync(L.ETAPA_A, 'utf8')).resultados.fil
 const tarefas = new Map(); // arquivo de saída -> { estado, inicio, erro }
 const fila = []; let rodando = 0;
 
+const FORMAS_TALISMAN = {
+  bear: ['Furious Slam', 'Fury of the Mountain', 'Rampage'],
+  wolf: ['Lunar Assault', 'Arctic Howl', 'Cross Slash'],
+  wyvern: ['Oil Barrage', 'Rolling Magma', 'Wing Blast', 'Flame Breath'],
+};
+function gemaDaForma(classe, asc, forma) {
+  const lista = FORMAS_TALISMAN[forma]; if (!lista) return null;
+  const pronta = lista.find(g => existsSync(L.arquivo(classe, asc, 'talisman', g)));
+  if (pronta) return pronta;
+  const m = (() => { try { return JSON.parse(readFileSync(L.arquivo(classe, asc, 'talisman', '*'), 'utf8')); } catch { return null; } })();
+  if (m && m.vencedor && lista.includes(m.vencedor.gema)) return '*';
+  const top = JSON.parse(readFileSync(L.ETAPA_A, 'utf8')).resultados.filter(e => e.arma === 'talisman' && e.dps > 0 && lista.includes(e.gema)).sort((a, b) => b.dps - a.dps)[0];
+  return top ? top.gema : null;
+}
 // Só passa combinação que existe nas listas: nada do pedido vira caminho ou comando sem estar nelas.
 function validar(q) {
   const t = k => typeof q[k] === 'string' ? q[k] : '';
-  const [classe, asc, arma, gema] = [t('classe'), t('asc'), t('arma'), t('gema')];
+  const [classe, asc, arma, forma] = [t('classe'), t('asc'), t('arma'), t('forma')];
+  let gema = t('gema');
   if (!L.ASCENSOES.some(([c, a]) => c === classe && a === asc) || !Object.hasOwn(L.ARMA_NOME, arma)) return null;
+  if (arma === 'talisman' && gema === '*' && Object.hasOwn(FORMAS_TALISMAN, forma)) gema = gemaDaForma(classe, asc, forma) || gema;
   if (gema !== '*' && !pares.has(arma + '|' + gema)) return null;
   return { classe, asc, arma, gema };
 }
@@ -290,7 +306,14 @@ async function validarMudanca(q) {
   const { asc, arma } = q; let { gema } = q;
   if (!L.ASCENSOES.some(([c, a]) => c === p.classe && a === asc) || typeof arma !== 'string' || !Object.hasOwn(L.ARMA_NOME, arma) || typeof gema !== 'string') return null;
   const dele = arma === p.arma && p.habilidades.some(h => h.gema === gema && h.dps > 0);
-  if (gema === '*') { const g = await lerGuia({ classe: p.classe, asc, arma, gema }); gema = g && g.guia ? g.guia.gema : (JSON.parse(readFileSync(L.ETAPA_A, 'utf8')).resultados.find(e => e.arma === arma && e.dps > 0) || {}).gema; }
+  if (gema === '*') {
+    if (arma === 'talisman' && typeof q.forma === 'string' && Object.hasOwn(FORMAS_TALISMAN, q.forma)) {
+      const lista = FORMAS_TALISMAN[q.forma];
+      gema = (JSON.parse(readFileSync(L.ETAPA_A, 'utf8')).resultados.filter(e => e.arma === 'talisman' && e.dps > 0 && lista.includes(e.gema)).sort((a, b) => b.dps - a.dps)[0] || {}).gema;
+    } else {
+      const g = await lerGuia({ classe: p.classe, asc, arma, gema }); gema = g && g.guia ? g.guia.gema : (JSON.parse(readFileSync(L.ETAPA_A, 'utf8')).resultados.find(e => e.arma === arma && e.dps > 0) || {}).gema;
+    }
+  }
   if (!gema || !(dele || pares.has(arma + '|' + gema))) return null;
   const m = { asc: asc === p.ascensao ? asc : L.ascCalculo(asc), arma, gema, porItem: 10, foco: q.foco === 'itens' ? 'itens' : 'tudo' };
   // Arma secundária (conjunto II): as habilidades que o cálculo vai medir saem da lista do app, nunca do pedido.

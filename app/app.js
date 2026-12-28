@@ -58,7 +58,12 @@
   // ---------- estado salvo, validado ----------
   const numero = (v, min, max, padrao) => (typeof v === 'number' && Number.isFinite(v) && v >= min && v <= max) ? v : padrao;
   const ESPACO_PT = { 'Weapon 1': 'Arma', 'Weapon 2': 'Mão secundária', Helmet: 'Capacete', 'Body Armour': 'Peitoral', Gloves: 'Luvas', Boots: 'Botas', Amulet: 'Amuleto', 'Ring 1': 'Anel 1', 'Ring 2': 'Anel 2', 'Ring 3': 'Anel 3', Belt: 'Cinto' };
-  const PERFIL_PADRAO = () => ({ nivel: 1, saldo: 0, pontos: null, espirito: null, ato: null, pontosConjunto: null, foco: 'equilibrado', segundaArma: 'talvez', variante: null, arma: null, gema: '*', estilo: null, tenho: {}, precos: {} });
+  const FORMAS_TALISMAN = {
+    bear: { nome: 'Urso (Bear)', gemas: ['Furious Slam', 'Fury of the Mountain', 'Rampage'] },
+    wolf: { nome: 'Lobo (Wolf)', gemas: ['Lunar Assault', 'Arctic Howl', 'Cross Slash'] },
+    wyvern: { nome: 'Wyvern', gemas: ['Oil Barrage', 'Rolling Magma', 'Wing Blast', 'Flame Breath'] },
+  };
+  const PERFIL_PADRAO = () => ({ nivel: 1, saldo: 0, pontos: null, espirito: null, ato: null, pontosConjunto: null, foco: 'equilibrado', segundaArma: 'talvez', variante: null, arma: null, forma: null, gema: '*', estilo: null, tenho: {}, precos: {} });
   function validarPerfil(p) {
     const out = PERFIL_PADRAO();
     if (!p || typeof p !== 'object') return out;
@@ -71,7 +76,7 @@
     if (FOCOS.some(f => f[0] === p.foco)) out.foco = p.foco;
     if (['talvez', 'sim', 'nao'].includes(p.segundaArma)) out.segundaArma = p.segundaArma;
     if (typeof p.variante === 'string' && /^[a-z0-9-]{1,30}$/.test(p.variante)) out.variante = p.variante;
-    if (typeof p.arma === 'string' && Object.hasOwn(OPC.armas, p.arma)) { out.arma = p.arma; if (typeof p.gema === 'string' && /^[A-Za-z' ,:-]{1,50}$/.test(p.gema)) out.gema = p.gema; }
+    if (typeof p.arma === 'string' && Object.hasOwn(OPC.armas, p.arma)) { out.arma = p.arma; if (p.arma === 'talisman' && Object.hasOwn(FORMAS_TALISMAN, p.forma)) out.forma = p.forma; if (typeof p.gema === 'string' && /^[A-Za-z' ,:-]{1,50}$/.test(p.gema)) out.gema = p.gema; }
     if (ESTILOS.includes(p.estilo)) out.estilo = p.estilo;
     for (const [k, v] of Object.entries(p.tenho || {})) if (typeof k === 'string' && k.length < 60 && v === true) out.tenho[k] = true;
     for (const [k, v] of Object.entries(p.precos || {})) if (typeof k === 'string' && k.length < 60) { const n = numero(v, 0, 1e6, null); if (n !== null) out.precos[k] = n; }
@@ -137,8 +142,8 @@
 
   // ---------- builds por arma e habilidade (servidor local) ----------
   const pedidos = new Map(); // combinação -> { estado, guia, segundos, erro }
-  const chavePedido = () => { const p = perfil(); return [estado.classe, estado.asc, p.arma, p.gema].join('|'); };
-  const combinacao = () => { const p = perfil(); return { classe: estado.classe, asc: estado.asc, arma: p.arma, gema: p.gema }; };
+  const chavePedido = () => { const p = perfil(); return [estado.classe, estado.asc, p.arma, p.arma === 'talisman' ? (p.forma || '') : '', p.gema].join('|'); };
+  const combinacao = () => { const p = perfil(); const c = { classe: estado.classe, asc: estado.asc, arma: p.arma, gema: p.gema }; if (p.arma === 'talisman' && p.forma) c.forma = p.forma; return c; };
   async function consultar(chave, c, calcular) {
     const guarda = r => { pedidos.set(chave, r); if (perfil().arma && chavePedido() === chave) desenhar(); };
     try {
@@ -223,7 +228,8 @@
       const d = guia.atributos;
       return { nec, plan: { livres: d.Str + d.Dex + d.Int, dist: d, falta: { Str: 0, Dex: 0, Int: 0 } }, nivel };
     }
-    return { nec, plan: C.planoAtributos(plano.classe, nos, nec, equipamentoAtributos(guia, p)), nivel };
+    const pref = guia.atributos || (guia.fases.length ? C.necessidadeAtributos(guia, guia.fases[guia.fases.length - 1], G, 90) : null);
+    return { nec, plan: C.planoAtributos(plano.classe, nos, nec, equipamentoAtributos(guia, p), pref), nivel };
   }
 
   // Compras: peças essenciais primeiro. Se uma essencial não cabe, guarda o dinheiro para ela.
@@ -269,16 +275,25 @@
     $('arma').replaceChildren(estado.modo === 'melhorar' ? (p.arma ? '' : h('option', { value: '' }, 'Escolha a arma')) : h('option', { value: '' }, '★ A melhor para esta ascensão' + (guiaDe(estado.classe, estado.asc) ? ' (' + guiaDe(estado.classe, estado.asc).arma.toLowerCase() + ')' : '')),
       ...Object.entries(OPC.armas).map(([id, a]) => h('option', { value: id }, a.nome + (meu && meu.arma === id ? ' · a sua' : ''))));
     $('arma').value = p.arma || '';
-    const gemas = p.arma ? OPC.armas[p.arma].gemas.filter(g => !g.asc || g.asc === estado.asc) : [];
+    const comForma = p.arma === 'talisman';
+    $('campo-forma').hidden = !comForma;
+    if (comForma) {
+      $('forma').replaceChildren(h('option', { value: '' }, 'Qualquer transformação'), ...Object.entries(FORMAS_TALISMAN).map(([id, f]) => h('option', { value: id }, f.nome)));
+      $('forma').value = p.forma && Object.hasOwn(FORMAS_TALISMAN, p.forma) ? p.forma : '';
+    } else p.forma = null;
+    const formaAtiva = comForma && p.forma && FORMAS_TALISMAN[p.forma];
+    const gemasTodas = p.arma ? OPC.armas[p.arma].gemas.filter(g => !g.asc || g.asc === estado.asc) : [];
+    const gemas = formaAtiva ? gemasTodas.filter(g => formaAtiva.gemas.includes(g.n)) : gemasTodas;
     // Habilidades do personagem lido que o app não usa em builds do zero também podem ser escolhidas.
-    const minhas = meu && meu.classe === estado.classe && p.arma === meu.arma ? meu.habilidades.filter(x => x.dps > 0 && ['Attack', 'Spell', 'Minion', 'Channelling', 'Totem', 'Trap', 'Warcry', 'Shapeshift'].includes(x.tipo) && !gemas.some(g => g.n === x.gema)).map(x => x.gema) : [];
+    const minhas = meu && meu.classe === estado.classe && p.arma === meu.arma ? meu.habilidades.filter(x => x.dps > 0 && ['Attack', 'Spell', 'Minion', 'Channelling', 'Totem', 'Trap', 'Warcry', 'Shapeshift'].includes(x.tipo) && !gemasTodas.some(g => g.n === x.gema) && (!formaAtiva || formaAtiva.gemas.includes(x.gema))).map(x => x.gema) : [];
     for (const n of new Set(minhas)) gemas.push({ n, nv: 1, minha: true });
     const esperando = !meu && !!estado.personagem && estado.modo !== 'zero'; // logo depois de abrir, o personagem ainda está chegando: não apaga a escolha
     if (p.gema !== '*' && !esperando && !gemas.some(g => g.n === p.gema)) p.gema = '*';
     const daAtual = meu && habPrincipal(meu), secundaria = querSecundaria();
     $('rotulo-gema').textContent = secundaria ? 'Habilidade da arma secundária' : 'Habilidade principal';
     const m = p.arma && melhorDe(p.arma);
-    $('gema').replaceChildren(h('option', { value: '*' }, p.arma ? secundaria ? '★ O app escolhe' : '★ A melhor com esta arma' + (m ? ' (' + m.gema + ')' : '') : 'Escolha a arma primeiro'), ...gemas.map(g => h('option', { value: g.n }, g.n + (g.minha || daAtual && p.arma === meu.arma && g.n === daAtual.gema ? ' · a sua' : g.nv > 1 ? ' · nível ' + g.nv : '') + (g.cond ? ' · só com cargas ou condição' : ''))));
+    const rotuloMelhor = !p.arma ? 'Escolha a arma primeiro' : secundaria ? '★ O app escolhe' : formaAtiva ? '★ A melhor em ' + formaAtiva.nome + (m && formaAtiva.gemas.includes(m.gema) ? ' (' + m.gema + ')' : '') : '★ A melhor com esta arma' + (m ? ' (' + m.gema + ')' : '');
+    $('gema').replaceChildren(h('option', { value: '*' }, rotuloMelhor), ...gemas.map(g => h('option', { value: g.n }, g.n + (g.minha || daAtual && p.arma === meu.arma && g.n === daAtual.gema ? ' · a sua' : g.nv > 1 ? ' · nível ' + g.nv : '') + (g.cond ? ' · só com cargas ou condição' : ''))));
     $('gema').value = p.gema; $('gema').disabled = !p.arma;
     $('nivel').value = p.nivel;
     $('pontos').value = p.pontos === null ? '' : p.pontos;
@@ -292,7 +307,7 @@
     const a = perfil(), leva = meu && estado.classe === meu.classe && classe === meu.classe;
     estado.classe = classe; estado.asc = asc;
     const p = perfil(); p.saldo = a.saldo;
-    if (leva) Object.assign(p, { nivel: a.nivel, pontos: a.pontos, ato: a.ato, espirito: a.espirito, arma: a.arma, gema: a.gema, estilo: a.estilo });
+    if (leva) Object.assign(p, { nivel: a.nivel, pontos: a.pontos, ato: a.ato, espirito: a.espirito, arma: a.arma, forma: a.forma, gema: a.gema, estilo: a.estilo });
   }
   $('classe').addEventListener('change', e => {
     const cls = A.classes.find(c => c.nome === e.target.value);
@@ -302,7 +317,8 @@
     montarEscolha(); desenhar();
   });
   $('asc').addEventListener('change', e => { mudarPara(estado.classe, e.target.value); montarEscolha(); desenhar(); });
-  $('arma').addEventListener('change', e => { const p = perfil(); p.arma = Object.hasOwn(OPC.armas, e.target.value) ? e.target.value : null; p.estilo = null; p.gema = meu && p.arma === meu.arma ? habPrincipal(meu).gema : '*'; montarEscolha(); desenhar(); });
+  $('arma').addEventListener('change', e => { const p = perfil(); p.arma = Object.hasOwn(OPC.armas, e.target.value) ? e.target.value : null; p.forma = null; p.estilo = null; p.gema = meu && p.arma === meu.arma ? habPrincipal(meu).gema : '*'; montarEscolha(); desenhar(); });
+  $('forma').addEventListener('change', e => { const p = perfil(); p.forma = Object.hasOwn(FORMAS_TALISMAN, e.target.value) ? e.target.value : null; if (p.gema !== '*' && p.forma && !FORMAS_TALISMAN[p.forma].gemas.includes(p.gema)) p.gema = '*'; montarEscolha(); desenhar(); });
   $('gema').addEventListener('change', e => { perfil().gema = e.target.value; montarEscolha(); desenhar(); });
   for (const [id, n] of [['ir-comeco', 1], ['ir-fim', 90]]) $(id).addEventListener('click', () => { const p = perfil(); p.nivel = n; p.pontos = null; p.ato = null; montarEscolha(); desenhar(); });
   // Campos numéricos: só gravam valores válidos; campo vazio volta ao valor salvo ao sair.
@@ -1308,6 +1324,7 @@
     const guia = p.arma ? null : guiaDe(estado.classe, estado.asc), arma = p.arma || (guia && guia.armaId) || null;
     if (!arma) return null;
     const m = { id: meu.id, asc: estado.asc, arma, gema: p.arma ? p.gema : guia.gema || '*', foco };
+    if (arma === 'talisman' && p.forma && m.gema === '*') m.forma = p.forma;
     // Quem só quer melhorar e tem o conjunto II vazio ganha uma sugestão de arma secundária.
     return foco === 'itens' && !outraArma() && armaConhecida() && !lista(meu.itens2).length ? { ...m, sec: 'auto', sgema: '*', uso: 'mapas' } : m;
   }
@@ -2386,7 +2403,7 @@
     caixa.querySelectorAll('details').forEach(d => { d.open = true; });
     await new Promise(r => setTimeout(r, 400)); // deixa a árvore se desenhar (o desenho espera a página estar na frente)
     caixa.querySelectorAll('canvas').forEach(c => { try { if (c.width && c.height) c.replaceWith(h('img', { class: 'pdf-desenho', src: c.toDataURL('image/png'), alt: c.getAttribute('aria-label') || '' })); } catch { /* sem desenho */ } });
-    caixa.querySelectorAll('section.peca, button, input, select, textarea, .dica-no').forEach(e => e.remove()); // o que é para clicar não serve no papel
+    caixa.querySelectorAll('section.peca, .buscar, .nota-nivel, .miudo, .quero, .dica-no, button, input, select, textarea').forEach(e => e.remove()); // o que é para clicar não serve no papel
     // As imagens das peças carregam só quando aparecem na tela; no PDF, todas têm de estar prontas antes de imprimir.
     const imgs = [...caixa.querySelectorAll('img')]; imgs.forEach(i => { i.loading = 'eager'; });
     await Promise.race([Promise.all(imgs.map(i => i.complete ? null : new Promise(r => { i.addEventListener('load', r, { once: true }); i.addEventListener('error', r, { once: true }); }))), new Promise(r => setTimeout(r, 8000))]);
