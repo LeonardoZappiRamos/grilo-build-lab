@@ -1,6 +1,6 @@
 # Auditoria V4 do motor do PQP
 
-27/12/2026, atualizada em 28/12/2026 com o recálculo geral. Base: `5a48c1b`. Ramo local `auditoria-v4`, 23 commits em cima de `7986984`. Enviado ao GitHub em 28/12 como **0.3.5**, por ordem do dono. Nenhuma versão nova foi publicada para baixar.
+27/12/2026, atualizada em 28/12/2026 com o recálculo geral. Base: `5a48c1b`. Ramo local `auditoria-v4`, 23 commits em cima de `7986984`. Enviado ao GitHub em 28/12 como **0.3.5**, por ordem do dono. A versão para baixar foi publicada no mesmo dia, também por ordem dele.
 
 > As pastas `evidencias/`, `testes/` e `comandos/` citadas aqui ficam no pacote entregue ao dono do projeto, não neste repositório.
 
