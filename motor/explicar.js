@@ -208,10 +208,11 @@
   function build(v, nos, ctx) {
     const p = v.prova || {}, k = v.ciclo && !v.ciclo.semFonte ? v.ciclo : null, dono = k ? v.gema : null, continua = k && k.dela >= 0.99 * k.semParar, junta = k && k.enquanto, passos = [], grupos = [];
     const ativas = k ? lst(k.fontes).filter(f => f.porSegundo > 0) : [], gemasFonte = ativas.filter(f => f.tipo === 'gema');
-    const ligadas = [...new Set([...gemasFonte.filter(f => f.espirito).map(f => f.nome), ...lst(ctx.buffs)])];
+    const ligadas = [...new Set([...gemasFonte.filter(f => f.espirito).map(f => f.nome), ...lst(ctx.buffs).filter(b => !MALDICAO[b])])], maldicoes = lst(ctx.buffs).filter(b => MALDICAO[b]);
     const plural = k && k.recurso !== 'glory' && k.recurso !== 'combo', quanto = k ? plural ? `${k.precisa} ${k.nome.toLowerCase()}` : `${k.precisa} de ${k.nome}` : '';
     // como a luta acontece
     if (ligadas.length) passos.push({ titulo: 'Antes de lutar', texto: `Deixe ligado: ${ligadas.join(', ')}. São efeitos permanentes: você liga uma vez e eles ficam.` });
+    if (maldicoes.length) passos.push({ titulo: 'Enfraqueça o alvo', texto: `Lance ${maldicoes.join(' e ')} no inimigo forte e repita quando acabar. ${maldicoes.length > 1 ? 'O jogo só aceita uma maldição por alvo, a não ser que a sua árvore ou um item aumente esse limite. ' : ''}Em monstro comum, pode pular.` });
     if (k) {
       const marca = gemasFonte.filter(f => !f.espirito);
       if (marca.length) passos.push({ titulo: 'Prepare o alvo', texto: `Use ${marca.map(f => f.nome).join(' e ')} no inimigo mais forte. ${marca.map(f => BUFF[f.nome] || '').join(' ')}`.trim() });

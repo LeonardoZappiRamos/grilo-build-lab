@@ -27,7 +27,8 @@ return function(c)
     return v - 0.03 * max(0, c.faltaRes(o) - res0) - (defeito and defeito(o) or 0.03 * max(0, X.faltaAtributos(o) - atr0)) - 0.05 * max(0, esp0 - (o.SpiritUnreserved or 0))
       - 4 * max(0, 0.995 - dps(o) / max(dAgora, 1)) - 4 * max(0, 0.95 - ehp(o) / max(e0, 1))
   end
-  local function respeita(o) return c.faltaRes(o) <= res0 and X.faltaAtributos(o) <= atr0 + 0.01 and (o.SpiritUnreserved or 0) >= esp0 end
+  local segura = assert(loadfile("grilo-conjuntos.lua"))()(calcular).guarda() -- o outro conjunto de armas também tem de continuar ligado
+  local function respeita(o, s, item) return c.faltaRes(o) <= res0 and X.faltaAtributos(o) <= atr0 + 0.01 and (o.SpiritUnreserved or 0) >= esp0 and segura({ repSlotName = s, repItem = item }) end
 
   -- o que cada peça de hoje tem de passar para a substituta
   local regra, meus = {}, {}
@@ -111,7 +112,7 @@ return function(c)
       local of, item = testar(l)
       local v = of and valor(of, dAgora)
       if v and (not melhor or v > melhor.v) then melhor = { v = v, o = of, item = item, l = l, tipo = "raro", modelo = it, quase = nivel == 0, facil = nivel == 2 } end
-      if melhor and respeita(melhor.o) and melhor.v > c.vAgora + 0.03 then break end
+      if melhor and melhor.v > c.vAgora + 0.03 and respeita(melhor.o, s, melhor.item) then break end
     end
     return melhor
   end
@@ -133,13 +134,13 @@ return function(c)
       local m
       for _, u in ipairs(c.unicos) do if u.slot == s and not meus[u.item.title or ""] and not nomes[u.item.title or ""] and (not plano.teto or u.preco <= plano.teto) and unicoServe(u.item, s) then
         local ok, oo = pcall(calcular, { repSlotName = s, repItem = u.item })
-        if ok and oo and respeita(oo) then
+        if ok and oo and respeita(oo, s, u.item) then
           local v = valor(oo, d)
           if v - c.vAgora > piso and (not m or v - plano.peso(u.preco) > m.s) then m = { v = v, s = v - plano.peso(u.preco), o = oo, item = u.item, tipo = "unico", preco = u.preco, nivel = u.nivel } end
         end
       end end
       local x = rara(s, plano, d)
-      if x and respeita(x.o) and x.v - c.vAgora > piso and (not m or x.v > m.s) then m = x end
+      if x and x.v - c.vAgora > piso and (not m or x.v > m.s) and respeita(x.o, s, x.item) then m = x end
       if m then m.ganho = m.v - c.vAgora m.dano = r1(100 * (dps(m.o) / max(d, 1) - 1)) m.defesa = r1(100 * (ehp(m.o) / max(ehp(o), 1) - 1)) end
       return m
     end
@@ -195,10 +196,10 @@ return function(c)
       local l = {}
       for _, u in ipairs(c.unicos) do if u.slot == s and not meus[u.item.title or ""] and unicoServe(u.item, s) then
         local ok, oo = pcall(calcular, { repSlotName = s, repItem = u.item })
-        if ok and oo and respeita(oo) then local v = valor(oo, d) - v0 if v > 0.03 then l[#l + 1] = { u = u, v = v, o = oo } end
+        if ok and oo and respeita(oo, s, u.item) then local v = valor(oo, d) - v0 if v > 0.03 then l[#l + 1] = { u = u, v = v, o = oo } end
         elseif ok and oo and X.faltaAtributos(oo) <= atr0 + 0.01 and (oo.SpiritUnreserved or 0) >= esp0 and dps(oo) >= 0.995 * d and ehp(oo) >= 0.9 * e then
           local falta = c.faltaRes(oo) - res0 local v = nota(oo) - n0 - 0.004 * falta
-          if falta <= 75 and v > 0.05 then l[#l + 1] = { u = u, v = v, o = oo, falta = falta } end
+          if falta <= 75 and v > 0.05 and segura({ repSlotName = s, repItem = u.item }) then l[#l + 1] = { u = u, v = v, o = oo, falta = falta } end
         end
       end end
       table.sort(l, function(a, b) if a.v ~= b.v then return a.v > b.v end return (a.u.item.title or "") < (b.u.item.title or "") end)

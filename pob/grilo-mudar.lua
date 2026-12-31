@@ -14,33 +14,110 @@ end
 local function itemNoSlot(s) local sl = build.itemsTab.slots[s] return sl and build.itemsTab.items[sl.selItemId] end
 local SLOTS = { "Weapon 1", "Weapon 2", "Helmet", "Body Armour", "Gloves", "Boots", "Amulet", "Ring 1", "Ring 2", "Belt" }
 
-local function abrir(arq)
-  local f = assert(io.open(arq, "rb")) local xml = f:read("*a") f:close()
-  loadBuildFromXML(xml, "personagem") X.travas(build.spec)
-  reconstruir()
-end
--- Gema de gatilho (Cast on X, Spellslinger, Blasphemy) só dispara: quem age é a gema que está dentro dela. Devolve a de dentro, e o gatilho em terceiro.
-local function gemaAtiva(gr)
-  local meta, im
-  for i, g in ipairs(gr.gemList or {}) do
-    local ge = g.gemData and g.gemData.grantedEffect or g.grantedEffect
-    if ge and not ge.support and g.enabled ~= false then
-      if meta then return g, i, meta end
-      if g.gemData and g.gemData.tags and g.gemData.tags.meta then meta, im = g, i else return g, i end
-    end
+local M_colheita -- só se sabe quem colhe Impale depois de ler as habilidades
+-- O simulador testa todas as combinações dos números de uma linha. Com base desconhecida ele lê a identificação da peça (20 e poucos números) como atributo e
+-- perde meio minuto por peça. Nenhum atributo do jogo tem mais de 4 números: linha com mais de 10 e sem faixa de valor volta como veio.
+local function semTravar()
+  if itemLib.griloFaixa then return end
+  itemLib.griloFaixa = itemLib.applyRange
+  function itemLib.applyRange(l, ...)
+    if #l > 40 and not l:find("%(%-?%d+%.?%d*%-") then local _, n = l:gsub("%d+%.?%d*", "") if n > 10 then return l end end
+    return itemLib.griloFaixa(l, ...)
   end
-  return meta, im
+end
+local function abrir(arq)
+  semTravar()
+  local f = assert(io.open(arq, "rb")) local xml = f:read("*a") f:close()
+  loadBuildFromXML(xml, "personagem")
+  X.AFIN = assert(loadfile("grilo-afinidades.lua"))()(build.calcsTab.calcs, X.ler("../dados/afinidades.json"))
+  -- peça de base que o simulador não conhece some inteira da conta: ver grilo-pecas.lua
+  local ler = assert(loadfile("grilo-pecas.lua"))()
+  local function existe(id) local it = build.itemsTab.items[id] return it and it.base and true or false end
+  local certo, pecas = ler(xml, existe, data.itemBases)
+  if certo then xml = certo loadBuildFromXML(xml, "personagem") local _, sobra = ler(xml, existe, data.itemBases) for _, p in ipairs(sobra.perdidas) do pecas.perdidas[#pecas.perdidas + 1] = p end end
+  X.PECAS = (#pecas.trocadas > 0 or #pecas.perdidas > 0) and pecas or nil
+  X.travas(build.spec)
+  local ok, r = pcall(function() return assert(loadfile("grilo-missoes.lua"))()(xml, X.ler("../dados/missoes-arvore.json"), build.configTab.input) end)
+  X.MISSOES = ok and r or nil if not ok then log("missões não lidas", r) end
+  if X.MISSOES then build.configTab:BuildModList() end
+  reconstruir()
+  M_colheita()
+end
+-- As Affinities em uso hoje, com quantas peças contam e o que ficou sem conta.
+function X.afinidades() local env = build.calcsTab.mainEnv local l = X.AFIN and env and env.player and X.AFIN.usa(env.player.itemList) or {} return #l > 0 and l or nil end
+-- Quem executa cada habilidade, o que se sabe do dano dela e os requisitos por conjunto: regras em grilo-atores.lua.
+local ATORES = assert(loadfile("grilo-atores.lua"))()
+-- O Impale só vira dano quando um golpe de ATAQUE o tira do alvo, e quem crava não tira. Sem ninguém que faça isso na build, a estimativa do app contaria
+-- um dano que não existe: a Bonestorm de uma feiticeira sem nenhum ataque valia 16 vezes o que faz, e virava a principal.
+-- Lacaio conta como quem tira (ele ataca). O ataque básico da arma não conta: ninguém para de lançar magia para bater com a varinha.
+M_colheita = function()
+  local tem = false
+  for _, gr in ipairs(build.skillsTab.socketGroupList) do if gr.enabled ~= false and ATORES.origem(gr) ~= "basico" then for _, x in ipairs(ATORES.ativas(gr)) do
+    if x.g.enabled ~= false then local ty = x.ge.skillTypes or {}
+      if (ty[SkillType.Attack] or ty[SkillType.CreatesMinion]) and not X.IMPALE.da(x.ge, 0) or (x.ge.description or ""):find("[Ee]xtract Impales? from") then tem = true end end
+  end end end
+  X.IMPALE.ligado = tem
+  return tem
+end
+-- A habilidade que age no grupo (a de dentro, se houver gatilho), a posição dela e o gatilho. Com nome ou id, acha a pedida em qualquer posição.
+local function gemaAtiva(gr, nome, id)
+  local x = ATORES.do_grupo(gr, nome, id)
+  if x then return x.g, x.indice, x.recipiente end
+end
+-- Aponta a conta para uma habilidade do grupo. Devolve o índice dela na lista do simulador, ou nada se ele não a criou.
+-- Uma gema pode criar mais de uma habilidade (o totem e o disparo do totem). A primeira costuma ser só a que põe o totem no chão, com dano zero: vale a que bate.
+local function indicesDe(gr, g) local t = {} for k, a in ipairs(gr.displaySkillList or {}) do if a.activeEffect and a.activeEffect.srcInstance == g then t[#t + 1] = k end end return t end
+local function indiceDe(gr, g)
+  local t = indicesDe(gr, g)
+  if #t < 2 then return t[1] end
+  local antes, melhor, md = gr.mainActiveSkill, t[1], -1
+  for _, k in ipairs(t) do gr.mainActiveSkill = k reconstruir() local o = build.calcsTab.mainOutput or {} local d = max(o.CombinedDPS or 0, o.TotalDPS or 0, o.Minion and (o.Minion.CombinedDPS or 0) or 0) if d > md then melhor, md = k, d end end
+  gr.mainActiveSkill = antes reconstruir()
+  return melhor
+end
+-- O motor lê a primeira gema do grupo para saber que habilidade está medindo. Para medir outra, ele recebe o mesmo grupo visto a partir dela.
+local function visto(gr, x)
+  if x.indice == 1 then return gr end
+  local l = { x.g } for _, g in ipairs(gr.gemList) do local ge = ATORES.efeito(g) if ge and ge.support then l[#l + 1] = g end end
+  return setmetatable({ gemList = l }, { __index = gr, __newindex = gr })
+end
+-- Mede uma habilidade só, seja qual for a posição dela, e deixa o grupo como estava.
+local function medir(i, gr, x)
+  local antes = gr.mainActiveSkill
+  build.mainSocketGroup = i X.usarGrupo(gr) reconstruir()
+  local k, d, ok = indiceDe(gr, x.g), 0, true
+  if k then
+    if k ~= (gr.mainActiveSkill or 1) and (#(gr.displaySkillList or {}) > 1) then gr.mainActiveSkill = k reconstruir() end
+    X.usarGrupo(visto(gr, x)) ok, d = pcall(function() return dps(build.calcsTab.mainOutput) end) X.usarGrupo(gr)
+  end
+  local lacaio = build.calcsTab.mainOutput and build.calcsTab.mainOutput.Minion and true or false
+  gr.mainActiveSkill = antes
+  if not ok then log("conta falhou", x.id, tostring(d)) end
+  return ok and d or 0, not ok, lacaio, k
+end
+-- Deixa a build na habilidade escolhida: grupo, parte e régua. É a mesma função no "hoje" e no "depois".
+local function apontar(i, x)
+  local gr = build.skillsTab.socketGroupList[i]
+  build.mainSocketGroup = i X.usarGrupo(gr) reconstruir()
+  if x and #(gr.displaySkillList or {}) > 1 then local k = indiceDe(gr, x.g) if k and k ~= (gr.mainActiveSkill or 1) then gr.mainActiveSkill = k reconstruir() end end
 end
 -- A mesma habilidade pode estar em dois grupos (ex.: Living Bomb em dois gatilhos). Vale o grupo que mais causa dano.
 -- A régua (X.usarGrupo) precisa saber qual é a habilidade: sem isso o "hoje" sai sem as partes que o "depois" conta (ex.: a Comet com infusão), e o ganho parece maior do que é.
-local function usarPrincipal(nome)
+local usarPrincipal
+function usarPrincipal(nome, id)
   X.usarGrupo(build.skillsTab.socketGroupList[build.mainSocketGroup])
-  if not nome then return end
-  local l = {} for i, gr in ipairs(build.skillsTab.socketGroupList) do local g = gemaAtiva(gr) if g and g.gemData and g.gemData.name == nome then l[#l + 1] = i end end
+  if not nome and not id then return end
+  local l = {}
+  for i, gr in ipairs(build.skillsTab.socketGroupList) do for _, x in ipairs(ATORES.ativas(gr)) do
+    if (id and x.id == id) or (not id and x.g.gemData and x.g.gemData.name == nome) then l[#l + 1] = { i, x } end
+  end end
+  if #l == 0 and id then return usarPrincipal(nome) end
   if #l == 0 then return end
   local melhor, md = l[1], -1
-  if #l > 1 then for _, i in ipairs(l) do build.mainSocketGroup = i X.usarGrupo(build.skillsTab.socketGroupList[i]) reconstruir() local ok, d = pcall(function() return dps(build.calcsTab.mainOutput) end) if ok and d > md then melhor, md = i, d end end end
-  build.mainSocketGroup = melhor X.usarGrupo(build.skillsTab.socketGroupList[melhor]) reconstruir()
+  -- o que está dentro de um companheiro é dele: só vale se a pessoa não tiver a habilidade em outro lugar
+  if #l > 1 then for _, c in ipairs(l) do local d = medir(c[1], build.skillsTab.socketGroupList[c[1]], c[2]) if c[2].ator == "companheiro" and c[2].recipiente then d = -0.5 end if d > md then melhor, md = c, d end end end
+  apontar(melhor[1], melhor[2])
+  return melhor[2]
 end
 local function suportesDe(gr)
   local t = {}
@@ -67,12 +144,14 @@ local function resumo(o)
     fogo = o.FireResist, frio = o.ColdResist, raio = o.LightningResist, caos = o.ChaosResist, forca = o.Str, destreza = o.Dex, inteligencia = o.Int, falta = X.faltaAtributos(o), nota = nota(o) }
 end
 -- O papel de cada habilidade na build: sai dos textos das gemas e dos itens, não só do dano.
-local function papel(i, gr, g, principal, dano)
+local function papel(x, gr, g, ehPrincipal)
   local ge, tem = g.gemData.grantedEffect, {}
   for _, s in ipairs(suportesDe(gr)) do tem[s.name] = true end
   local tags = g.gemData.tagString or ""
   local function linhaDe(slots, txt) for _, s in ipairs(slots) do local it = itemNoSlot(s) if it then for _, l in ipairs(X.linhasDoItem(it)) do if l:find(txt, 1, true) then return it.title or it.name end end end end end
-  if i == principal then return X.IMPALE.da(ge, g.quality) and "dano_impale" or "dano" end
+  if ehPrincipal then return X.IMPALE.da(ge, g.quality) and "dano_impale" or "dano" end
+  if x.temDentro then return x.g.gemData.gemType == "Minion" and "companheiro" or "recipiente" end
+  if x.recipiente and x.ator == "companheiro" then return "doCompanheiro" end
   if tem["Excision"] then return "extrai" end
   local congela = linhaDe({ "Weapon 1 Swap", "Weapon 2 Swap", "Weapon 1", "Weapon 2" }, "Freezes targets with Opening Blows")
   if congela and tags:find("Strike") then return "congela", congela end
@@ -141,7 +220,8 @@ end
 -- Retrato do personagem: quem é, o que usa e quanto rende hoje.
 -- Linhas que o Path of Building não entende (em itens, joias e árvore): o cálculo ignora, então a pessoa precisa saber.
 local SEM_PESO = { "^Bonded:", "Destroys all Augment Sockets", "Experience gain", "additional Crafted Modifier", "^You discovered", "^You infiltrated", "Light Radius", "Rarity of Items" } -- não muda dano nem defesa
-local function ignorada(l) if l:find("Impale") and X.IMPALE.ligado then return false end for _, t in ipairs(SEM_PESO) do if l:find(t) then return false end end return not X.traduzida(l) end
+-- Affinity é contada à parte (grilo-afinidades.lua), e o que falta dela aparece no aviso de leitura.
+local function ignorada(l) if X.AFIN and X.AFIN.lista[l:match("Grants (%a+ %a+ Affinity)") or ""] then return false end if l:find("Impale") and X.IMPALE.ligado then return false end for _, t in ipairs(SEM_PESO) do if l:find(t) then return false end end return not X.traduzida(l) end
 local function naoMede()
   local out = {}
   local function doItem(it, slot)
@@ -169,36 +249,57 @@ end
 
 function M.personagem(arq, saida)
   abrir(arq)
-  local principal = build.mainSocketGroup
-  local habs = {}
-  for i, gr in ipairs(build.skillsTab.socketGroupList) do
-    local g, _, gat = gemaAtiva(gr)
-    if g and g.gemData then
-      build.mainSocketGroup = i X.usarGrupo(gr) reconstruir()
-      local ok, d = pcall(function() return dps(build.calcsTab.mainOutput) end)
-      habs[#habs + 1] = { gema = g.gemData.name, gatilho = gat and gat.gemData.name or nil, nivel = g.level, qualidade = g.quality, suportes = nomes(suportesDe(gr)), dps = ok and d or 0, grupo = i, tipo = g.gemData.gemType, tags = g.gemData.tagString }
+  local doSite, grupos = build.mainSocketGroup, build.skillsTab.socketGroupList
+  local habs, fichas, soltas, extras = {}, {}, {}, {}
+  for i, gr in ipairs(grupos) do
+    local l, sup, origem = ATORES.ativas(gr), nomes(suportesDe(gr)), ATORES.origem(gr)
+    local marcada = i == doSite and (ATORES.do_grupo(gr)) or nil
+    for _, x in ipairs(l) do
+      x.gr, x.grupo, x.nSuportes, x.origem, x.doSite = gr, i, #sup, origem, x == marcada
+      x.gema = x.g.gemData and x.g.gemData.name or x.ge.name
+      x.gatilho = x.recipiente and x.recipiente.gemData.name or nil
+      x.causa = ATORES.causaDano(x.ge, SkillType)
+      x.suportes = sup
+      if x.g.gemData then fichas[#fichas + 1] = x else soltas[#soltas + 1] = x end -- sem gema (ex.: Thorns): entra só na lista de fontes de dano
     end
   end
-  -- O site marca uma habilidade qualquer como principal. Vale a que mais causa dano, se ganhar com folga.
-  local melhor, doSite
-  for _, x in ipairs(habs) do if x.grupo == principal then doSite = x end
-    -- ataque básico que vem com a arma (sem suportes) não é a build de ninguém
-    if ((x.tipo == "Attack" or x.tipo == "Spell") and #x.suportes >= 2 or x.grupo == principal) and (not melhor or x.dps > melhor.dps) then melhor = x end end
-  if melhor and (not doSite or melhor.dps > 1.3 * doSite.dps) then principal = melhor.grupo end
-  local grP = build.skillsTab.socketGroupList[principal]
-  build.mainSocketGroup = principal X.usarGrupo(nil) reconstruir() local soPob = dps(calcular(nil)) X.usarGrupo(grP) reconstruir()
-  local comPartes = dps(calcular(nil)) local estimado = soPob > 0 and math.abs(comPartes / soPob - 1) > 0.02 and { pob = soPob, app = comPartes } or nil
-  local desl = M.desligadas(build.skillsTab.socketGroupList[principal])
-  -- com gema desligada, o que se lê de cada habilidade mudou: mede de novo
-  if #desl > 0 then for _, x in ipairs(habs) do build.mainSocketGroup = x.grupo X.usarGrupo(build.skillsTab.socketGroupList[x.grupo]) reconstruir() local ok, d = pcall(function() return dps(build.calcsTab.mainOutput) end) x.dps = ok and d or 0 end build.mainSocketGroup = principal X.usarGrupo(grP) reconstruir() end
-  local impale
-  for _, x in ipairs(habs) do
-    local gr = build.skillsTab.socketGroupList[x.grupo]
-    local ativa = gemaAtiva(gr) x.principal = x.grupo == principal
-    if ativa then x.papel, x.papelItem = papel(x.grupo, gr, ativa, principal, x.dps) else x.papel, x.desligada, x.dps = "apoio", true, 0 end -- o jogo não deixa usar: falta atributo
+  local function medirTodas()
+    for _, l in ipairs({ fichas, soltas }) do for _, x in ipairs(l) do
+      local lacaio x.dps, x.falhou, lacaio, x.parte = 0, nil, false, nil
+      if not x.inativa then x.dps, x.falhou, lacaio, x.parte = medir(x.grupo, x.gr, x) end
+      -- Encaixada num companheiro, a habilidade é usada por ele. A conta não tem esse personagem, então o número (o do jogador) não vale.
+      x.modelo = nil if x.recipiente and x.ator == "companheiro" then x.modelo = false x.dps = 0 end
+      if x.temDentro and x.ator == "companheiro" and not lacaio then x.modelo = false x.dps = 0 end
+      x.estado = ATORES.estado(x)
+    end end
   end
-  build.mainSocketGroup = principal reconstruir()
-  do local g = gemaAtiva(build.skillsTab.socketGroupList[principal] or {}) local i = g and g.gemData and X.IMPALE.da(g.gemData.grantedEffect, g.quality)
+  medirTodas()
+  -- a pessoa pode dizer qual é a dela: isso vale mais que qualquer número
+  local pedida = os.getenv("PQP_PRINCIPAL") local manual if pedida and pedida ~= "" then for _, x in ipairs(fichas) do if x.id == pedida and not (x.recipiente and x.ator == "companheiro") then manual = x break end end end
+  local escolhida, porque = ATORES.escolher(fichas, manual)
+  apontar(escolhida.grupo, escolhida)
+  local desl = M.desligadas(escolhida, fichas)
+  -- com gema desligada, o que se lê de cada habilidade mudou: mede de novo e reavalia a escolha
+  if #desl > 0 then medirTodas() escolhida, porque = ATORES.escolher(fichas, manual) end
+  local principal = escolhida.grupo
+  local grP = grupos[principal]
+  apontar(principal, escolhida)
+  local comPartes = dps(calcular(nil)) X.usarGrupo(nil) local soPob = dps(calcular(nil)) X.usarGrupo(grP)
+  local estimado = soPob > 0 and math.abs(comPartes / soPob - 1) > 0.02 and { pob = soPob, app = comPartes } or nil
+  for _, x in ipairs(fichas) do
+    local h = { gema = x.gema, id = x.id, gatilho = x.gatilho, recipiente = x.temDentro or nil, nivel = x.g.level, qualidade = x.g.quality, suportes = x.suportes, dps = x.dps, grupo = x.grupo, posicao = x.posicao,
+      tipo = x.g.gemData.gemType, tags = x.g.gemData.tagString, ator = x.ator, origem = x.origem, estado = x.estado, principal = x == escolhida, desligada = x.inativa or nil, requisito = x.requisito,
+      conjuntos = { x.gr.set1 ~= false, x.gr.set2 ~= false, x.gr.set3 ~= false } }
+    if x.inativa then h.papel = "apoio" else h.papel, h.papelItem = papel(x, x.gr, x.g, x == escolhida) end -- inativa: o jogo não deixa usar, falta atributo
+    habs[#habs + 1] = h
+  end
+  for _, x in ipairs(soltas) do extras[#extras + 1] = { gema = x.gema, id = x.id, dps = x.dps, estado = x.estado, ator = x.ator, origem = x.origem } end
+  local cobertura = ATORES.cobertura(fichas) cobertura.porque, cobertura.outrasFontes = porque, extras
+  -- o companheiro que usa equipamento próprio: o arquivo do Path of Building não traz as peças dele
+  for _, x in ipairs(fichas) do if x.temDentro and x.modelo == false then cobertura.companheiro = { gema = x.gema, equipamento = "não veio no arquivo", veste = (x.ge.description or ""):find("given equipment", 1, true) and true or nil } end end
+  local impale
+  apontar(principal, escolhida)
+  do local g = escolhida.g local i = g and g.gemData and X.IMPALE.da(g.gemData.grantedEffect, g.quality)
     if i then
       local w, e = itemNoSlot("Weapon 1"), nil
       local guardado, mh = X.IMPALE.guardado(build.calcsTab.mainOutput, i)
@@ -220,7 +321,7 @@ function M.personagem(arq, saida)
   local pts, ptsAsc = pontosComuns()
   local certoR, rot = pcall(function() return assert(loadfile("grilo-rotacao.lua"))(X, { itemNoSlot = itemNoSlot }).medir() end) if not certoR then log("parried", tostring(rot)) rot = nil end
   local certoE, eco = pcall(function() return assert(loadfile("grilo-rotacao.lua"))(X, { itemNoSlot = itemNoSlot }).eco() end) if not certoE then log("eco", tostring(eco)) eco = nil end
-  X.gravar(saida, { v = 13, eco = eco, estimado = estimado, desligadas = desl, parried = rot, atributos = atributosDasPecas(build.calcsTab.mainOutput), naoMede = naoMede(), itens2 = itens2, joias = joias, classe = build.spec.curClassName, ascensao = build.spec.curAscendClassName, nivel = build.characterLevel, atual = resumo(build.calcsTab.mainOutput),
+  X.gravar(saida, { v = 16, missoes = X.MISSOES, pecasBase = X.PECAS, afinidades = X.afinidades(), porque = porque, cobertura = cobertura, pecasSemAtributo = M.pecasSemAtributo, suportesSemAtributo = M.suportesSemAtributo, eco = eco, estimado = estimado, desligadas = desl, parried = rot, atributos = atributosDasPecas(build.calcsTab.mainOutput), naoMede = naoMede(), itens2 = itens2, joias = joias, classe = build.spec.curClassName, ascensao = build.spec.curAscendClassName, nivel = build.characterLevel, atual = resumo(build.calcsTab.mainOutput),
     arma = armaDoItem(itemNoSlot("Weapon 1")), habilidades = habs, impale = impale, itens = itens, nos = comum, ascensaoNos = asc, pontos = pts, pontosAsc = ptsAsc })
 end
 
@@ -312,7 +413,7 @@ local function entregar(arq, obj) X.gravar(arq .. ".tmp", obj) os.rename(arq .. 
 -- Uma tentativa de trocar pontos da árvore, na build como o processo principal a deixou.
 function M.refino(pedido, saida)
   local e = X.ler(pedido.refino)
-  loadBuildFromXML(e.xml, "personagem") X.travas(build.spec)
+  loadBuildFromXML(e.xml, "personagem") X.AFIN = assert(loadfile("grilo-afinidades.lua"))()(build.calcsTab.calcs, X.ler("../dados/afinidades.json")) X.travas(build.spec)
   X.nivelFim(build.characterLevel) X.danoPrimeiro() if e.vida1 then X.vida1(true) end
   build.mainSocketGroup = e.grupo
   local cfg = build.configTab.input for k in pairs(cfg) do cfg[k] = nil end for k, v in pairs(e.cfg) do cfg[k] = v end
@@ -321,28 +422,83 @@ function M.refino(pedido, saida)
   if math.abs(v - e.nota) > 1e-6 then log("a build não chegou igual", v, e.nota, dps(calcular(nil)), ehp(calcular(nil))) X.gravar(saida, { falhou = true }) return end
   X.gravar(saida, { melhora = refinar({}, e.pontos, true, pedido.tanto, nil, e.inicial) })
 end
--- Gema que pede mais atributo do que o personagem tem em TODOS os conjuntos de armas está desligada no jogo, mas o Path of Building continua contando
--- (ex.: uma marca que o personagem não consegue usar somava dano). Ela sai da conta sempre, mesmo que o número caia, e a pessoa é avisada de quanto caiu.
--- A habilidade principal não é desligada aqui: a falta de atributo dela aparece como requisito que falta.
-function M.desligadas(principal)
-  local l, ATR2 = {}, { { "Str", "reqStr" }, { "Dex", "reqDex" }, { "Int", "reqInt" } }
+-- Espaço vazio também se melhora. As buscas partem da peça de hoje, então quem não usa foco, luva ou cinto nunca recebia sugestão deles.
+-- Aqui o espaço vazio ganha uma peça em branco, que não dá nada nem pede nada, só para a busca ter de onde partir. O tipo da mão esquerda é o que a arma usa
+-- (foco, escudo, aljava, outra arma); com arma de duas mãos não há mão esquerda. Ela nunca aparece para a pessoa: vazia = true.
+function M.pecasVazias(arma, L, gema, soMao) -- que tipo de peça cabe em cada espaço vazio
+  local l = {}
+  if not itemNoSlot("Weapon 2") and itemNoSlot("Weapon 1") and arma and armaDoItem(itemNoSlot("Weapon 1")) == arma then for _, it in ipairs(X.itensArma(arma, L, X.elementoTags(gema and gema.tagString or ""), gema and gema.name) or {}) do if it.slot == "Weapon 2" then l[#l + 1] = it end end end
+  if not soMao then for _, it in ipairs(X.itensArmadura(build.spec.curClassName, L)) do if not itemNoSlot(it.slot) then l[#l + 1] = it end end end
+  local r = {}
+  for _, x in ipairs(l) do
+    local b = new("Item"):Item(x.raw)
+    if b.base and build.itemsTab.slots[x.slot] then
+      local i = new("Item"):Item("Rarity: RARE\nGrilo Busca\n" .. b.baseName .. "\nItem Level: 82\nQuality: 0\nImplicits: 0") i:BuildModList()
+      i.vazia = true r[#r + 1] = { slot = x.slot, item = i }
+    end
+  end
+  return r
+end
+function M.espacosVazios(arma, L, gema, soMao)
+  local feitos = {}
+  for _, x in ipairs(M.pecasVazias(arma, L, gema, soMao)) do local i, b = x.item, x.item
+    do
+      local a = calcular(nil) local da, ea = dps(a), ehp(a)
+      build.itemsTab:AddItem(i, true) -- monta a peça de novo, por isso os números da base só são zerados depois
+      for _, t in ipairs({ "armourData", "requirements" }) do for k, v in pairs(i[t] or {}) do if type(v) == "number" then i[t][k] = 0 end end end
+      build.itemsTab.slots[x.slot]:SetSelItemId(i.id) build.itemsTab:PopulateSlots() reconstruir()
+      local o = calcular(nil)
+      if build.itemsTab.slots[x.slot].selItemId ~= i.id or math.abs(dps(o) / max(1, da) - 1) > 0.002 or math.abs(ehp(o) / max(1, ea) - 1) > 0.002 then -- a peça em branco não pode mudar o "hoje"
+        log("espaço vazio não serve", x.slot, b.baseName, da, dps(o), ea, ehp(o))
+        build.itemsTab.slots[x.slot]:SetSelItemId(0) build.itemsTab:PopulateSlots() reconstruir()
+      else feitos[#feitos + 1] = x.slot end
+    end
+  end
+  return feitos
+end
+-- Conta de cada conjunto de armas em uso, com as regras de requisito que valem nele.
+function M.estados()
   local sets = { 1 } for n, s in ipairs({ "Weapon 1 Swap", "Weapon 1 Set 3" }) do local a, b = build.itemsTab.slots[s], build.itemsTab.slots[(s:gsub("Weapon 1", "Weapon 2"))] if a and (a.selItemId or 0) > 0 or b and (b.selItemId or 0) > 0 then sets[#sets + 1] = n + 1 end end
-  local tem = {} for _, n in ipairs(sets) do local ok, o = pcall(calcular, { weaponSet = n }) if ok and o then for _, a in ipairs(ATR2) do tem[a[1]] = max(tem[a[1]] or 0, o[a[1]] or 0) end end end
-  local o = calcular(nil) for _, a in ipairs(ATR2) do tem[a[1]] = max(tem[a[1]] or 0, o[a[1]] or 0) end
-  for _, gr in ipairs(build.skillsTab.socketGroupList) do if gr ~= principal and gr.enabled ~= false and not gr.source then for _, g in ipairs(gr.gemList or {}) do
-    if g.gemData and g.enabled ~= false and not g.gemData.grantedEffect.support then
-      for _, a in ipairs(ATR2) do
-        local pede = g[a[2]] or 0
-        if g.enabled ~= false and pede > tem[a[1]] then
-          local d0, e0 = dps(o), ehp(o)
-          g.enabled = false build.skillsTab:ProcessSocketGroup(gr) reconstruir()
-          local n = calcular(nil)
-          l[#l + 1] = { gema = g.gemData.name, atributo = a[1], pede = pede, tem = tem[a[1]], dano = r1(100 * (dps(n) / max(1, d0) - 1)), vida = r1(100 * (ehp(n) / max(1, e0) - 1)) }
-          log("desligada no jogo", g.gemData.name, pede, tem[a[1]], dps(n) - d0) o = n
-        end
+  local env, l = build.calcsTab and build.calcsTab.mainEnv, {}
+  local function tem(k) return env and env.modDB and env.modDB:Flag(nil, k) and true or false end
+  local regras = { ignora = tem("IgnoreAttributeRequirements"), maior = tem("GemAttributeRequirementsSatisfiedByHighestAttribute"), forca = tem("StrengthSatisfiesMeleeWeaponsAndSkills") }
+  local C = assert(loadfile("grilo-conjuntos.lua"))()(calcular)
+  for _, n in ipairs(sets) do local o, erro = C.conta(nil, n) if o then l[#l + 1] = { conjunto = n, o = o, regras = regras } else log("conjunto sem conta", n, tostring(erro)) end end
+  return l, env
+end
+-- Gema que não cumpre todos os requisitos ao mesmo tempo em nenhum conjunto em que pode ser usada está desligada no jogo, mas o Path of Building continua contando
+-- (ex.: uma marca que o personagem não consegue usar somava dano). Ela sai da conta sempre, mesmo que o número caia, e a pessoa é avisada de quanto caiu.
+-- A habilidade principal (e o gatilho dela) não é desligada aqui: a falta de atributo dela aparece como requisito que falta.
+-- Gema concedida não pede atributo do jogador. A que está dentro de um companheiro fica fora: não está confirmado se quem precisa do atributo é ele.
+function M.desligadas(principal, fichas)
+  local l, estados, env = {}, M.estados()
+  if not fichas then fichas = {} for i, gr in ipairs(build.skillsTab.socketGroupList) do for _, x in ipairs(ATORES.ativas(gr)) do x.gr, x.grupo = gr, i fichas[#fichas + 1] = x end end end
+  local o = calcular(nil)
+  for _, x in ipairs(fichas) do local g, gr = x.g, x.gr
+    if g.gemData and g.enabled ~= false and gr.enabled ~= false and not gr.source and not (g.fromItem or g.fromTree or g.fromNode) and not (x.recipiente and x.ator == "companheiro") then
+      local q = ATORES.requisito(g, gr, estados)
+      local dona = principal and (g == principal.g or g == principal.recipiente)
+      if q.parcial or (dona and not q.ok) then x.requisito = { usa = q.usa, cumpre = q.cumpre, falta = q.melhor and q.melhor.falta } end
+      if not q.ok and not dona then
+        local k, v for _, a in ipairs(ATORES.ATR) do local f = q.melhor.falta[a[1]] if f and (not v or f.pede - f.tem > v.pede - v.tem) then k, v = a[1], f end end
+        local d0, e0 = dps(o), ehp(o)
+        g.enabled = false x.inativa = true
+        -- sem o gatilho, o que está dentro dele também não sai
+        for _, y in ipairs(fichas) do if y.recipiente == g then y.inativa = true y.g.enabled = false end end
+        build.skillsTab:ProcessSocketGroup(gr) reconstruir()
+        local n = calcular(nil)
+        l[#l + 1] = { gema = g.gemData.name, id = x.id, grupo = x.grupo, atributo = k, pede = v.pede, tem = v.tem, falta = q.melhor.falta, conjunto = q.melhor.conjunto, conjuntos = q.usa, separados = q.separados or nil, dano = r1(100 * (dps(n) / max(1, d0) - 1)), vida = r1(100 * (ehp(n) / max(1, e0) - 1)) }
+        log("desligada no jogo", g.gemData.name, k, v.pede, v.tem, dps(n) - d0) o = n
       end
     end
-  end end end
+  end
+  M.pecasSemAtributo = ATORES.pecas(estados, { "Weapon 1", "Weapon 2", "Helmet", "Body Armour", "Gloves", "Boots", "Amulet", "Ring 1", "Ring 2", "Belt", "Weapon 1 Swap", "Weapon 2 Swap", "Weapon 1 Set 3", "Weapon 2 Set 3" })
+  -- suportes: 5 de atributo por suporte da cor, somados na build inteira. Qual deles o jogo desliga não dá para saber, então só avisa.
+  M.suportesSemAtributo = nil
+  for _, s in ipairs(env and env.requirementsTable or {}) do if s.source == "Support Gems" then
+    local q = ATORES.requisito({ reqStr = s.Str, reqDex = s.Dex, reqInt = s.Int }, {}, (function() local t = {} for _, e in ipairs(estados) do t[#t + 1] = { conjunto = e.conjunto, regras = { ignora = e.regras.ignora }, o = setmetatable({ GlobalGemAttributeRequirements = 1 }, { __index = e.o }) } end return t end)())
+    if #q.cumpre < #q.usa then M.suportesSemAtributo = { cumpre = q.cumpre, usa = q.usa, falta = q.melhor and q.melhor.falta } end
+  end end
   return l
 end
 function M.mudar(arq, pedido, saida)
@@ -350,7 +506,7 @@ function M.mudar(arq, pedido, saida)
   if pedido.refino then return M.refino(pedido, saida) end
   local precos, porItem = pedido.precos or {}, tonumber(pedido.porItem) or 10 -- teto em Divines de cada item sugerido
   abrir(arq)
-  usarPrincipal(pedido.principal)
+  local xPrincipal = usarPrincipal(pedido.principal, pedido.principalId)
   local L = build.characterLevel
   X.nivelFim(L)
   local res = { atual = resumo(build.calcsTab.mainOutput), etapas = {}, nivel = L, porItem = porItem }
@@ -360,7 +516,8 @@ function M.mudar(arq, pedido, saida)
   if pontosAsc == 0 then pontosAsc = X.ascNoNivel(L) end
   local grupos = build.skillsTab.socketGroupList
   local grVelho = grupos[build.mainSocketGroup]
-  local gVelha = grVelho and gemaAtiva(grVelho)
+  xPrincipal = xPrincipal or grVelho and ATORES.do_grupo(grVelho)
+  local gVelha = xPrincipal and xPrincipal.g
   local nSup = 2 for _, gr in ipairs(grupos) do nSup = max(nSup, #suportesDe(gr)) end
   local gemaNova = X.gemaPorNome(pedido.gema)
   if pedido.idGema then gemaNova = data.gems[pedido.idGema] or gemaNova end
@@ -376,9 +533,17 @@ function M.mudar(arq, pedido, saida)
   local mesmaAsc = pedido.asc == velhaAsc
   local soItens = pedido.foco == "itens" -- melhorar a build atual: itens e joias primeiro, a ascensão fica
   local ascFica = mesmaAsc and (mesmaGema or soItens)
-  if soItens then res.desligadas = M.desligadas(grVelho) if #res.desligadas > 0 then reconstruir() end end
+  if soItens then res.desligadas = M.desligadas(xPrincipal) if #res.desligadas > 0 then reconstruir() end end
   if soItens then X.danoPrimeiro() res.antes = resumo(nil) end -- quem já joga a build quer dano primeiro; resistências e vida efetiva vêm depois
   res.mesmaGema, res.mesmaAsc = mesmaGema and true or false, mesmaAsc
+  if pedido.so == "parceiras" then
+    if not mesmaGema then X.gravar(saida, { caminho = false }) return end -- a habilidade pedida não está no personagem: não há o que comparar
+    local meusSup, sups = {}, {} for _, gr in ipairs(grupos) do for _, s in ipairs(suportesDe(gr)) do meusSup[s.name] = true end end
+    for _, s in ipairs(X.SUPORTES) do if ({ 1, 16, 33, 45, 55 })[math.min(5, max(1, s.Tier or 1))] <= L and not travaUso(s.grantedEffect.description or "") and not semFonte(s.grantedEffect.description or "") then sups[#sups + 1] = s end end
+    local P = assert(loadfile("grilo-parceiras.lua"))()(X, { ATORES = ATORES, itemNoSlot = itemNoSlot })
+    X.gravar(saida, { caminho = P.achar({ L = L, nSup = math.min(nSup, 3), principal = build.mainSocketGroup, suportes = sups, meusSup = meusSup, proibido = function(g) return X.IMPALE.da(g.grantedEffect, 0) and true or false end }) or false }) return
+  end
+  if soItens then res.vazios = M.espacosVazios(pedido.arma, L, gemaNova) end
   if soItens and mesmaGema and not pedido.soApice and not pedido.partes and not pedido.soPlano and not pedido.so then X.procurar({ res = res, L = L, SLOTS = pedido.espacos or SLOTS, itemNoSlot = itemNoSlot, faltaRes = faltaRes }) end -- "quero trocar esta peça": medido na build como ela está
   -- Chaos Inoculation (vida 1): quem já usa mantém, com equipamento de escudo. Para quem não usa, o servidor pede um segundo
   -- cálculo com o pacote inteiro (querCI), porque o keystone sozinho nunca compensa.
@@ -389,7 +554,7 @@ function M.mudar(arq, pedido, saida)
   local trocados = {}                     -- slot -> ficha do que entra
   local original = {} for _, s in ipairs(SLOTS) do original[s] = itemNoSlot(s) end
   local function medirEm(s) return function(i) return nota(calcular({ repSlotName = s, repItem = i })) end end
-  local function fichaItem(it, s) return it and { busca = s and it.rarity == "UNIQUE" and X.unicos.pede(it, medirEm(s), 0.4) or nil, nome = it.title or it.name, base = it.baseName, raridade = it.rarity, tipo = it.type, sub = it.base and it.base.subType, linhas = X.linhasDoItem(it) } or nil end
+  local function fichaItem(it, s) return it and not it.vazia and { busca = s and it.rarity == "UNIQUE" and X.unicos.pede(it, medirEm(s), 0.4) or nil, nome = it.title or it.name, base = it.baseName, raridade = it.rarity, tipo = it.type, sub = it.base and it.base.subType, linhas = X.linhasDoItem(it) } or nil end
   local function etapa(nome) local x = resumo(nil) x.nome = nome res.etapas[#res.etapas + 1] = x log("etapa", nome, floor(x.dps), floor(x.ehp)) end
 
   if not mesmaGema then -- estados que a habilidade antiga causava não valem para a nova
@@ -453,10 +618,10 @@ function M.mudar(arq, pedido, saida)
   -- 2) habilidade e suportes
   if not mesmaAsc then -- habilidades que a ascensão antiga concedia saem com ela
     local donos = X.origem().asc
-    for i = #grupos, 1, -1 do local g = gemaAtiva(grupos[i]) if grupos[i] ~= grVelho and g and g.gemData and donos[g.gemData.name] == velhaAsc then table.remove(grupos, i) end end
+    for i = #grupos, 1, -1 do local dela = false for _, x in ipairs(ATORES.ativas(grupos[i])) do if x.g.gemData and donos[x.g.gemData.name] == velhaAsc then dela = true end end if grupos[i] ~= grVelho and dela then table.remove(grupos, i) end end
   end
   local grNovo, gemNova = nil, nil
-  for _, gr in ipairs(grupos) do local g = gemaAtiva(gr) if g and g.gemData and g.gemData.name == gemaNova.name and (not mesmaGema or gr == grVelho) then grNovo, gemNova = gr, g end end
+  for _, gr in ipairs(grupos) do local g = gemaAtiva(gr, gemaNova.name) if g and g.gemData and g.gemData.name == gemaNova.name and (not mesmaGema or gr == grVelho) then grNovo, gemNova = gr, g end end
   local supVelhos = grVelho and suportesDe(grVelho) or {}
   local supJa = grNovo and suportesDe(grNovo) or {}
   local meus = {} for _, gr in ipairs(grupos) do for _, s in ipairs(suportesDe(gr)) do meus[s.name] = s end end
@@ -476,7 +641,7 @@ function M.mudar(arq, pedido, saida)
   X.somarSuportes(meus)
   local parteAntes = mesmaGema and grVelho.mainActiveSkill
   -- build de gatilho: o grupo é remontado com a gema de gatilho na frente e a magia dentro, como a pessoa usa
-  local gatilho = mesmaGema and gemNova and select(3, gemaAtiva(grVelho)) or nil
+  local gatilho = mesmaGema and gemNova and xPrincipal and xPrincipal.recipiente or nil
   local frente, gemFrente = gatilho and gatilho.gemData or gemaNova, gatilho or gemNova
   local parteJa, parteJaCalcs = gemFrente and copyTable(gemFrente.statSet or {}), gemFrente and copyTable(gemFrente.statSetCalcs or {})
   local temJunto = false
@@ -592,6 +757,7 @@ function M.mudar(arq, pedido, saida)
   -- 5) itens: troca só o que melhora, com únicos dentro do investimento
   local gasto = 0
   local falta0 = X.faltaAtributos(calcular(nil))
+  local segura = assert(loadfile("grilo-conjuntos.lua"))()(calcular).guarda() -- em todos os conjuntos de armas
   local esp0 = calcular(nil).SpiritUnreserved or 0
   local cands = {}
   do -- a defesa das raras é a que a árvore nova fortalece, não a da classe; testa cada tipo e as misturas
@@ -657,7 +823,7 @@ function M.mudar(arq, pedido, saida)
         if ok and o and X.faltaAtributos(o) <= falta0 + 0.01 and faltaRes(o) <= res0 and ((o.SpiritUnreserved or 0) >= 0 or (o.SpiritUnreserved or 0) >= esp0) then
           local v = nota(o) - n0
           local atual = itemNoSlot(c.slot)
-          if not (mesmaGema and dps(o) < 0.99 * d0) and v > ((mesmaGema and atual and atual.rarity == "UNIQUE") and 0.1 or 0.03) then -- único do jogador pode ter efeito que o número não mostra
+          if not (mesmaGema and dps(o) < 0.99 * d0) and v > ((mesmaGema and atual and atual.rarity == "UNIQUE") and 0.1 or 0.03) and segura({ repSlotName = c.slot, repItem = c.item }) then -- único do jogador pode ter efeito que o número não mostra
             local m = { c = c, v = v, dano = r1(100 * (dps(o) / max(d0, 1) - 1)), defesa = r1(100 * (ehp(o) / max(e0, 1) - 1)) }
             if c.tipo == "raro" or c.preco <= porItem then
               local s = v * (c.tipo == "raro" and 1 or 1 - 0.3 * c.preco / max(porItem, 0.01))
@@ -762,7 +928,7 @@ function M.mudar(arq, pedido, saida)
       local ok, o = pcall(calcular, { repSlotName = s, repItem = c.item })
       if ok and o and X.faltaAtributos(o) <= faltaMax and faltaRes(o) <= resMax and (o.SpiritUnreserved or 0) >= espMin then
         local v = nota(o) - nB
-        if v > 0.03 then l[#l + 1] = { c = c, v = v, preco = c.preco or 0, dano = r1(100 * (dps(o) / max(dB, 1) - 1)), defesa = r1(100 * (ehp(o) / max(eB, 1) - 1)) } end
+        if v > 0.03 and segura({ repSlotName = s, repItem = c.item }) then l[#l + 1] = { c = c, v = v, preco = c.preco or 0, dano = r1(100 * (dps(o) / max(dB, 1) - 1)), defesa = r1(100 * (ehp(o) / max(eB, 1) - 1)) } end
       end
     end end
     table.sort(l, function(a, b) if a.preco ~= b.preco then return a.preco < b.preco end return a.v > b.v end)
@@ -788,7 +954,7 @@ function M.mudar(arq, pedido, saida)
   res.itens = {}
   for _, s in ipairs(SLOTS) do
     local t = trocados[s]
-    if t or original[s] then
+    if t or original[s] and not original[s].vazia then
       local f = { slot = s, antes = fichaItem(original[s]), acao = t and "trocar" or "manter" }
       if t then f.depois = fichaItem(t.item, t.tipo == "unico" and s) f.tipo = t.tipo f.preco = t.preco f.nivel = t.nivel f.dano = t.dano f.defesa = t.defesa f.ordem = t.ordem end
       res.itens[#res.itens + 1] = f
@@ -807,10 +973,10 @@ end
 -- Peça copiada do jogo ou do mercado: quanto ela muda na build como está hoje, em cada espaço onde cabe.
 local function prepararPeca(arq, pedido)
   abrir(arq)
-  usarPrincipal(pedido.principal)
+  local xPrincipal = usarPrincipal(pedido.principal, pedido.principalId)
   local cfg = build.configTab.input cfg.conditionMoving = nil cfg.conditionBeenHitRecently = true -- a mesma régua da análise
   build.configTab:BuildModList() reconstruir()
-  M.desligadas(build.skillsTab.socketGroupList[build.mainSocketGroup]) -- a mesma regra em toda conta: o que o jogo desliga não soma
+  M.desligadas(xPrincipal or ATORES.do_grupo(build.skillsTab.socketGroupList[build.mainSocketGroup])) -- a mesma regra em toda conta: o que o jogo desliga não soma
   return calcular(nil)
 end
 -- Mede uma peça nos espaços onde ela cabe. soSlot = só naquele espaço ("Joia" = qualquer encaixe da árvore).
@@ -828,7 +994,9 @@ local function medirPeca(texto, o0, soSlot)
     local certo, cabe = pcall(function() return build.itemsTab.slots[s] and build.itemsTab:IsItemValidForSlot(it, s) end)
     local atual = itemNoSlot(s)
     if soSlot and s ~= soSlot and not (soSlot == "Joia" and s:find("^Jewel")) then cabe = false end
-    if certo and cabe and not (s == "Weapon 2" and not atual) then
+    -- mão esquerda vazia: a peça serve se é do tipo que a arma usa (foco com varinha, escudo com maça...)
+    if certo and cabe and s == "Weapon 2" and not atual then local tipo M.tipoMao = M.tipoMao or function(a) for _, x in ipairs(X.itensArma(a, L, "", nil) or {}) do if x.slot == "Weapon 2" then local b = new("Item"):Item(x.raw) return b.base and b.type end end end tipo = M.tipoMao(armaDoItem(itemNoSlot("Weapon 1"))) cabe = tipo ~= nil and tipo == it.type end
+    if certo and cabe then
       local certo2, o = pcall(calcular, { repSlotName = s, repItem = it })
       -- peça nova costuma vir sem runa nem qualidade: mede também com as da peça de hoje, para a comparação ser justa
       local igualada
@@ -891,7 +1059,8 @@ function M.anuncios(arq, pedido, saida)
   pedido = X.ler(pedido)
   if pedido.ofertas then -- ofertas reais (grilo-ofertas.lua): candidatos ou simular
     prepararPeca(arq, pedido)
-    local O = assert(loadfile("grilo-ofertas.lua"))(X, { SLOTS = SLOTS, itemNoSlot = itemNoSlot, ignorada = ignorada, resumo = resumo, daKeystone = daKeystone, faltaRes = faltaRes })
+    local O = assert(loadfile("grilo-ofertas.lua"))(X, { SLOTS = SLOTS, itemNoSlot = itemNoSlot, ignorada = ignorada, resumo = resumo, daKeystone = daKeystone, faltaRes = faltaRes,
+      vazias = function() local g, w = gemaAtiva(build.skillsTab.socketGroupList[build.mainSocketGroup]), itemNoSlot("Weapon 1") return M.pecasVazias(w and armaDoItem(w), build.characterLevel, g and g.gemData) end })
     X.gravar(saida, O[pedido.ofertas == "simular" and "simular" or (pedido.ofertas == "melhoria" or pedido.ofertas == "equipar") and pedido.ofertas or "candidatos"](pedido)) return
   end
   local runa = {}

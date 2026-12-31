@@ -1,0 +1,212 @@
+{
+ "patch": "1.0.0C",
+ "centro": [
+  "7753",
+  "7855",
+  "9654",
+  "14354",
+  "17386",
+  "22820",
+  "30762",
+  "34570",
+  "44745",
+  "46213",
+  "48343",
+  "49123",
+  "49308",
+  "52660",
+  "55625",
+  "57906",
+  "61559",
+  "61963",
+  "64768"
+ ],
+ "fixas": {
+  "9654": {
+   "var": "questAct 4Eye of HinekoraSilent Hall",
+   "linha": "5% increased Maximum Mana"
+  },
+  "14354": {
+   "var": "questAct 3Azak BogIgnagduk",
+   "linha": "+30 to Spirit"
+  },
+  "17386": {
+   "var": "questAct 1Ogham ManorCandlemass",
+   "linha": "+20 to maximum Life"
+  },
+  "34570": {
+   "var": "questAct 1ClearfellBeira",
+   "linha": "+10% to Cold Resistance",
+   "inferida": true
+  },
+  "46213": {
+   "var": "questAct 1FreythornKing In The Mists",
+   "linha": "+30 to Spirit",
+   "inferida": true
+  },
+  "48343": {
+   "var": "questInterlude 2Khari CrossingMolten Shrine",
+   "linha": "5% increased maximum Life"
+  },
+  "49123": {
+   "var": "questAct 3Jiquani's MachinariumBlackjaw",
+   "linha": "+10% to Fire Resistance"
+  },
+  "49308": {
+   "var": "questAct 2Spires of DesharSisters of Garukhan Shrine",
+   "linha": "+10% to Lightning Resistance"
+  },
+  "55625": {
+   "var": "questInterlude 3Kriar VillageLythara",
+   "linha": "+40 to Spirit"
+  }
+ },
+ "efeitos": {
+  "1322": [
+   {
+    "var": "questAct 3Venom CryptsVenom Draught",
+    "val": "30% increased Elemental Ailment Threshold",
+    "nome": "Venom Draught of the Veil"
+   }
+  ],
+  "14927": [
+   {
+    "var": "questAct 4Halls Of The DeadTawhoa's Test",
+    "val": "+5 to Dexterity",
+    "nome": "Dexterity"
+   }
+  ],
+  "23584": [
+   {
+    "var": "questAct 3Venom CryptsVenom Draught",
+    "val": "25% increased Mana Regeneration Rate",
+    "nome": "Venom Draught of Clarity"
+   }
+  ],
+  "24890": [
+   {
+    "var": "questAct 4Halls Of The DeadTawhoa's Test",
+    "val": "+5% to Lightning Resistance",
+    "nome": "Lightning Tattoo of Tawhoa"
+   }
+  ],
+  "26297": [
+   {
+    "var": "questAct 4Halls Of The DeadNgamahu's Test",
+    "val": "+5 to Strength",
+    "nome": "Strength"
+   }
+  ],
+  "27836": [
+   {
+    "var": "questAct 4Halls Of The DeadTawhoa's Test",
+    "val": "+5 to Dexterity",
+    "nome": "Dexterity Tattoo of Tawhoa"
+   }
+  ],
+  "28333": [
+   {
+    "var": "questAct 4Eye of HinekoraTribal Medicine",
+    "val": "+15% of Armour also applies to Elemental Damage\n\tGain Deflection Rating equal to 12% of Evasion Rating\n\t12% faster start of Energy Shield Recharge",
+    "nome": "Rakiata's Lesson"
+   }
+  ],
+  "28411": [
+   {
+    "var": "questAct 4Halls Of The DeadNgamahu's Test",
+    "val": "+5 to Strength",
+    "nome": "Strength Tattoo of Ngamahu"
+   }
+  ],
+  "29191": [
+   {
+    "var": "questAct 4Halls Of The DeadTasalio's Test",
+    "val": "+5 to Intelligence",
+    "nome": "Intelligence Tattoo of Tasalio"
+   }
+  ],
+  "37114": [
+   {
+    "var": "questAct 4Abandoned PrisonGoddess of Justice",
+    "val": "30% increased Life Recovery from Flasks",
+    "nome": "Goddess of Justice"
+   }
+  ],
+  "37405": [
+   {
+    "var": "questAct 4Halls Of The DeadTasalio's Test",
+    "val": "+5% to Cold Resistance",
+    "nome": "Cold Tattoo of Tasalio"
+   }
+  ],
+  "47471": [
+   {
+    "var": "questAct 4Halls Of The DeadNgamahu's Test",
+    "val": "+5% to Fire Resistance",
+    "nome": "Fire Tattoo of Ngamahu"
+   }
+  ],
+  "51539": [
+   {
+    "var": "questAct 3Venom CryptsVenom Draught",
+    "val": "25% increased Stun Threshold",
+    "nome": "Venom Draught of Stone"
+   }
+  ],
+  "53229": [
+   {
+    "var": "questAct 2Valley of the TitansMedallion",
+    "val": "30% increased Charm Effect Duration\n\t+1 Charm Slot",
+    "nome": "Sun Clan Relic"
+   }
+  ],
+  "53541": [
+   {
+    "var": "questAct 4Eye of HinekoraTribal Medicine",
+    "val": "30% increased Global Armour, Evasion and Energy Shield",
+    "nome": "Kaom's Lesson"
+   }
+  ],
+  "57022": [
+   {
+    "var": "questAct 4Halls Of The DeadTasalio's Test",
+    "val": "+5 to Intelligence",
+    "nome": "Intelligence"
+   }
+  ],
+  "57480": [
+   {
+    "var": "questAct 4Abandoned PrisonGoddess of Justice",
+    "val": "30% increased Mana Recovery from Flasks",
+    "nome": "Goddess of Justice"
+   }
+  ],
+  "59392": [
+   {
+    "var": "questAct 2Valley of the TitansMedallion",
+    "val": "30% increased Charm Charges Gained\n\t+1 Charm Slot",
+    "nome": "Kabala Clan Relic"
+   }
+  ]
+ },
+ "escolhas": [
+  "questAct 2Valley of the TitansMedallion",
+  "questAct 3Venom CryptsVenom Draught",
+  "questAct 4Eye of HinekoraTribal Medicine",
+  "questAct 4Halls Of The DeadTawhoa's Test",
+  "questAct 4Halls Of The DeadTasalio's Test",
+  "questAct 4Halls Of The DeadNgamahu's Test",
+  "questAct 4Abandoned PrisonGoddess of Justice",
+  "questInterlude 2QimahSeven Pillars"
+ ],
+ "semEfeito": [
+  "Seven Pillars: +5% to all Elemental Resistances",
+  "Seven Pillars: 3% increased Movement Speed",
+  "Seven Pillars: 15% increased Global Armour, Evasion and Energy Shield",
+  "Seven Pillars: 20% increased Presence Area Of Effect",
+  "Seven Pillars: 12% increased Cooldown Recovery Rate",
+  "Seven Pillars: +5 to all Attributes",
+  "Seven Pillars: 5% increased Experience Gain -5% to all Elemental Resistances 3% reduced Movement Speed 15% reduced Global Armour, Evasion and Energy Shield 20% reduced Presence Area Of Effect 12% reduced Cooldown Recovery Rate 5% reduced Attributes"
+ ],
+ "semPonto": []
+}

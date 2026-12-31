@@ -73,6 +73,11 @@ node testes/testar-travas.js
 node testes/testar-melhorar.js
 node testes/testar-mercado.mjs
 node testes/testar-ofertas.js
+node testes/testar-parceiras.js
+node testes/testar-atores.js
+node testes/testar-conjuntos.js
+node testes/testar-cobertura.js
+node testes/testar-inventario.js
 node testes/testar-ofertas-mercado.mjs a
 node testes/testar-ofertas-mercado.mjs b
 node testes/testar-combinar.js
@@ -432,7 +437,7 @@ O pedido "Melhorar a build atual" roda em vários processos do LuaJIT (`scripts/
 
 O app é distribuído como pacote de dois cliques: o .zip traz o app, o Node.js (`runtime/node.exe`) e o LuaJIT (`runtime/luajit/`). `Abrir PQP.cmd` usa o Node de `runtime/` se existir; `otimizador/lista.js` procura o LuaJIT primeiro em `runtime/luajit/`.
 
-1. Mude a versão em `dados/versao.js` (e o número no `<title>` e na marca de `PQP.html`).
+1. Mude a versão em `dados/versao.js` (e o número no `<title>` e na marca de `PQP.html`). Todo envio ao GitHub que muda o app leva número novo e uma linha em `docs/atualizacoes.md`, mesmo sem publicar o Release. `node testes/testar-versao.js` confere.
 2. Se o guia mudou, edite `docs/guia-de-uso.html` e rode `node scripts/gerar-guia-pdf.mjs` (gera `Guia do PQP.pdf` com o Chrome ou o Edge sem janela).
 3. Rode todos os testes.
 4. `node scripts/montar-pacote.mjs` gera `PQP-<versão>.zip` na raiz (fora do Git). Ele leva o que o Git guarda, nunca `otimizador/pers/`.
@@ -495,3 +500,35 @@ Leia **todas as linhas** de cada keystone. Uma linha como "You can wield Two-Han
 - **Recálculo em separado**: `PQP_ESCOLHAS=recalculo/<nome>` grava em outra pasta; se existir `recalculo/<nome>-etapaA.json`, a triagem vem dele. Mudou item-modelo, refaça a triagem também.
 
 Exemplo medido (Master at Arms, Eviscerate, itens modelo do nível 90): uma espada 26.522 de dano/s e 38.020 de vida efetiva; Giant's Blood com duas espadas 38.085 e 27.356.
+
+## Ler o personagem inteiro (missões, base nova, Affinities)
+
+Tudo é aplicado na memória ao abrir o personagem (`abrir` em `pob/grilo-mudar.lua`); o Path of Building não é alterado.
+
+- `pob/grilo-missoes.lua` + `dados/missoes-arvore.json` (`node scripts/gerar-missoes-arvore.mjs`): pontos do centro da árvore viram as opções de missão do simulador. Sem nenhum ponto do centro (arquivo antigo), nada muda.
+- `pob/grilo-pecas.lua`: base desconhecida é lida pela base conhecida que termina o nome dela. Sem parecida, vai para `pecasBase.perdidas`.
+- `pob/grilo-afinidades.lua` + `dados/afinidades.json` (`node scripts/gerar-afinidades.mjs`): soma os bônus em toda conta. Joia, frasco e charm não contam como peça.
+- `semTravar`: linha com mais de 10 números não passa pela busca de combinações do simulador (custava 33 segundos por peça).
+- `Cobertura.leitura(p)` monta os avisos. Número do app diferente do site é pista de linha não lida: rastreie por fonte, nunca acerte constante.
+- Patch novo: rode os dois geradores e `node testes/testar-leitura-completa.js`.
+
+### A joia das Affinities nos guias
+
+- Só a Pale Sovereign's Demand dá Affinity, e o simulador não a tem na lista de únicos. `A.joia` (`pob/grilo-afinidades.lua`) monta a joia medindo todas as opções de cada degrau. `DISPARO.joiaAffinity` (`pob/grilo-otimizar.lua`) mede com a mesma conta das outras joias.
+- Builds prontas: `node otimizador/affinity.js 12` (uns 4 minutos) grava `otimizador/affinity.json`. Depois rode `node otimizador/montar-guias.js`. A marca amarra a medição à build. Mudou `dados/afinidades.json`: rode de novo.
+
+### Estado que fica ligado só em parte da luta
+
+- `estadosDe` (`pob/grilo-ligar.lua`) devolve `tempo[id]`, a fração do tempo de cada estado parcial. `pesar` mede o dano com e sem o estado e guarda o peso em `o.GriloTempo`, que `dps(o)` já multiplica. **Nunca volte a usar um corte** ("se passar de 80%, liga"): 1% de velocidade virava 41% de dano.
+- Estado que ajuda a si mesmo (crítico recente dá velocidade, que dá mais crítico) usa a fração do equilíbrio, `sem / (1 - com + sem)`.
+- Estado que ninguém aproveita não é medido de novo (`semEfeito`). Para conferir o atalho: `GRILO_SEM_ATALHO=1` tem de dar o mesmo resultado.
+- Continuam sendo sim ou não: Chill e Freeze (pela parte de frio no golpe) e o Rage que some sozinho quando se ganha a cada mais de 4 s. São regras de quantidade, não de tempo.
+- `otimizador/estados.json`: listas medidas de novo nas builds em que a regra antiga errava. A marca amarra à build; recalculou, ela sai sozinha.
+
+## O que combina com a habilidade e espaço vazio
+
+- `pob/grilo-parceiras.lua` coloca no personagem, uma por uma, cada habilidade que ele consegue usar e mede o ganho. Depois desliga cada habilidade da pessoa para provar de onde vem o ganho. Não tem nome de habilidade escrito. O guia do zero usa a mesma conta: a build vira um personagem (`migrar` com `soXml`).
+- **Espaço vazio:** `M.pecasVazias` diz que tipo de peça cabe. Qualquer busca que parta de "a peça de hoje" precisa aceitar esse modelo, senão quem não usa foco nunca recebe foco.
+- **Escolha da pessoa:** a variável `PQP_PRINCIPAL` leva o identificador da habilidade que a pessoa disse ser a dela e vale mais que a conta. O servidor guarda em `escolhida`.
+- **Impale:** só liga quando a build tem quem o extraia (`M_colheita`). Sem isso, magia física parecia causar várias vezes o dano real.
+- `testes/testar-parceiras.js` prova tudo isso com builds do próprio app, inclusive o caso em que o parceiro não pode aparecer.

@@ -1,26 +1,35 @@
-## O que mudou na 0.3.4
+## O que mudou na 0.3.5
 
-### Conserto importante
-- **O botão de analisar a build voltou a funcionar.** Na 0.3.3, "Melhorar a build atual" e "Mudar minha build" paravam com erro. Se você usa a 0.3.3, atualize.
+28 de dezembro de 2026. Esta lista reúne tudo o que foi feito depois da 0.3.4.
 
-### Novidades
-- **Filtro de drops com preços:** o app cria um filtro para o jogo com os preços do dia. O seu filtro antigo não é alterado.
-- **Janelinha de preço:** com ela ligada, Ctrl+C no item mostra LEVA, CONFERE ou LARGA por cima do jogo. Nos raros, ela busca os parecidos à venda no mercado. Vem desligada.
-- **Atualizar agora:** da próxima versão em diante, um clique no rodapé atualiza o app sem baixar tudo de novo. **Para chegar à 0.3.4, ainda é preciso baixar o .zip** e extrair por cima da mesma pasta.
-- **Itens únicos em "Melhorar":** uma lista dos únicos que superam os seus, com botão para procurar no mercado.
+### Corrigido
+- **Dano exagerado perto do limite de crítico.** Crítico recente, Shock, Ignite, Poison, Bleeding, cargas e Rage contavam como sempre ligados ou nunca ligados. Agora contam pelo tempo em que ficam ligados. Na Reap da Blood Mage, a joia Flesh Crucible aparecia com +104,6% de dano; o certo é +52,4%.
+- **Leitura do personagem.** O app lê todas as habilidades, inclusive as de lacaio e companheiro, conta as missões, as Affinities e as peças de base nova, e avisa quando falta alguma informação. De 12 personagens comparados com o site de origem, 11 batem em tudo.
+- **Trocas recomendadas** são conferidas nos dois conjuntos de armas. O app não sugere mais compra pelo dano quando não sabe calcular quem mata.
+- **Pontos trancados da árvore** saíram das builds prontas e do passo a passo.
+- **Eviscerate do Master at Arms** com espada de duas mãos voltou para a disputa.
+- **Dano multiplicado por engano** em habilidade de várias partes com gatilho.
+- **Como jogar:** cada fase mostra só habilidades da arma daquela fase.
+
+### Recalculado
+- **397 builds e o endgame das 26 ascensões**, com as regras corrigidas. Neste último recálculo, 87 builds e 12 endgames mudaram. Nenhum endgame ficou pior que o anterior, medido na mesma regra.
+- As maiores mudanças de endgame: Acolyte of Chayula, Infiltrator e Disciple of Varashta.
+
+### Novo
+- **Três compras lado a lado** em "Melhorar": econômica, intermediária e máxima, com raros e únicos na mesma disputa. O app também sabe dizer "fique como está".
+- **"Quero exatamente isto":** você marca o que a peça precisa ter.
+- **Caminho completo do zero ao endgame**, com a troca de build passo a passo.
+- **Joia das Affinities** nos guias, com as linhas que servem a cada build.
 
 ### Ainda sem conferência completa
-- O filtro foi testado fora do jogo. Falta confirmar que o jogo o aceita.
-- A janelinha funcionou no jogo com item do inventário. Falta testar com item no chão.
-- O "Atualizar agora" ainda não passou por uma troca de versão de verdade.
-- "Melhorar" pode sugerir uma troca que piora um pouco a build: apareceu em 1 de 5 personagens testados. Compare os números antes de comprar.
+- **Nada foi medido dentro do jogo.** Os números são do Path of Building e servem para comparar.
+- **As builds prontas repetem demais.** Snipe vence com arco nas 26 ascensões, por exemplo. É sinal de falha na escolha, ainda em investigação.
+- **Flameblast vence o endgame das 26 ascensões.** A conta foi conferida à mão, mas o tempo de carregar os 10 estágios não foi medido no jogo.
+- **Acolyte of Chayula de cajado** conta com 10 chamas roxas. Sem elas, o dano da build de campanha cai de 467 mil para 180 mil.
+- O dano do Squire e de outros aliados com peças próprias não é calculado.
+- O filtro de drops e a janelinha de preço seguem com os testes no jogo pendentes.
 
-### Erros conhecidos, já corrigidos para a próxima versão
-- **5 builds prontas usam um ponto trancado da árvore** (Path of the Renegade sem todos os pontos que o liberam): Knight com maça de duas mãos e com bastão, Tactician com maça de duas mãos, Titan com espada de duas mãos e com talismã. Em outras, o passo a passo manda pegar esse ponto cedo demais: pegue antes Mutewind Agility, Brinerot Ferocity e Redblade Discipline.
-- **Eviscerate no Master at Arms de espada de duas mãos** foi descartada por engano na busca. Escolha a habilidade na lista para ver a build.
-- As duas correções exigem recalcular o endgame, por isso ficaram para a próxima.
-
-O relatório completo está em [relatorio-auditoria-0.3.4.md](https://github.com/OhGrilo/grilo-build-lab/blob/main/docs/relatorio-auditoria-0.3.4.md).
+O relatório completo está em [AUDITORIA-V4.md](https://github.com/OhGrilo/grilo-build-lab/blob/main/docs/AUDITORIA-V4.md), e o histórico em [atualizacoes.md](https://github.com/OhGrilo/grilo-build-lab/blob/main/docs/atualizacoes.md).
 
 O **PQP (Poe que Pariu)** é o novo nome do Grilo Build Lab.
 
@@ -39,7 +48,7 @@ O **Guia do PQP.pdf**, também abaixo, tem o passo a passo, a parte de seguranç
 - **Baixe só desta página.** Se alguém mandar o app por outro link, não abra.
 - O Windows pode mostrar "O Windows protegeu o computador", porque o app não tem assinatura digital paga. Clique em **Mais informações** e **Executar assim mesmo**.
 - **Os números são estimativas** e as builds prontas não foram testadas dentro do jogo. Use para comparar opções.
-- **A mesma habilidade pode repetir em várias ascensões.** Isso acontece quando ela é mais forte no próprio jogo.
+- **As builds prontas são um ponto de partida, não as melhores do jogo.** A mesma habilidade ainda repete em quase todas as ascensões para cada arma, e estamos investigando o motivo.
 - O botão **Achar a melhor para mim** consulta o mercado oficial de um jeito que a Grinding Gear Games não autoriza para programas de fora. O app avisa antes, e o uso é opcional. Dá para fazer a mesma conta colando a página.
 
 Projeto de fãs, sem ligação com a Grinding Gear Games.

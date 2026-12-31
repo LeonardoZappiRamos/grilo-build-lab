@@ -57,7 +57,7 @@ return function(c)
   -- começa pelo encaixe cuja joia menos ajuda
   for _, e in ipairs(encaixes) do e.vale = e.item and nota(calcular(nil)) - nota(calcular({ repSlotName = e.slot, repItem = neutra })) or 0 end
   table.sort(encaixes, function(a, b) if a.vale ~= b.vale then return a.vale < b.vale end return a.id < b.id end)
-  local usado = {}
+  local usado, segura = {}, assert(loadfile("grilo-conjuntos.lua"))()(calcular).guarda() -- em todos os conjuntos de armas
   for _, e in ipairs(encaixes) do
     local o0 = calcular(nil) local n0, d0, e0, res0, f0 = nota(o0), dps(o0), ehp(o0), c.faltaRes(o0), X.faltaAtributos(o0)
     local melhor
@@ -65,7 +65,7 @@ return function(c)
       local ok, o = pcall(calcular, { repSlotName = e.slot, repItem = k.item })
       if ok and o and c.faltaRes(o) <= res0 and X.faltaAtributos(o) <= f0 and dps(o) >= 0.99 * d0 then
         local v = nota(o) - n0
-        if v > 0.015 and (not melhor or v > melhor.v) then melhor = { k = k, v = v, dano = r1(100 * (dps(o) / max(d0, 1) - 1)), defesa = r1(100 * (ehp(o) / max(e0, 1) - 1)) } end
+        if v > 0.015 and (not melhor or v > melhor.v) and segura({ repSlotName = e.slot, repItem = k.item }) then melhor = { k = k, v = v, dano = r1(100 * (dps(o) / max(d0, 1) - 1)), defesa = r1(100 * (ehp(o) / max(e0, 1) - 1)) } end
       end
     end end
     if melhor then

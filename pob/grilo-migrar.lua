@@ -4,6 +4,7 @@
 return function(X)
   local M = {}
   local dps, ehp, calcular = X.dps, X.ehp, X.calcular
+  local CONJ = assert(loadfile("grilo-conjuntos.lua"))()(calcular)
   local function r1(x) return math.floor(x * 10 + 0.5) / 10 end
   local function foto(o) o = o or calcular(nil) return { dps = dps(o), ehp = ehp(o), nota = X.nota(o), falta = X.faltaAtributos(o), espiritoLivre = o.SpiritUnreserved or 0, fogo = o.FireResist, frio = o.ColdResist, raio = o.LightningResist, caos = o.ChaosResist, Str = o.Str, Dex = o.Dex, Int = o.Int } end
   local function item(raw) local i = new("Item"):Item(raw) i:BuildModList() return i end
@@ -16,6 +17,11 @@ return function(X)
   end
 
   function M.rodar(classe, asc, A, eg, saida)
+    if eg.soXml then -- a build do guia como personagem, para passar pelas mesmas contas de quem importa o dele
+      X.montar(classe, asc, A, true)
+      local st = build.skillsTab if st.skillSets and st.skillSets[st.activeSkillSetId] then st.skillSets[st.activeSkillSetId].socketGroupList = st.socketGroupList end -- o motor troca a lista por outra; sem isto o arquivo sai sem habilidade nenhuma
+      local f = assert(io.open(saida, "wb")) f:write(build:SaveDB("pqp")) f:close() return
+    end
     local B, topo = eg.vencedor, {}
     for _, p in ipairs(eg.escada.passos) do for _, t in ipairs(B.itensTopo) do if t.slot == p.slot then topo[#topo + 1] = t end end end
     local res = { classe = classe, ascensao = asc, de = { arma = A.arma, gema = A.gema, vida1 = A.vida1 or nil, pacote = A.pacote }, para = { arma = B.arma, gema = B.gema, vida1 = B.vida1 or nil, pacote = B.pacote }, compras = {}, pendente = {}, conferencias = 0 }
@@ -119,7 +125,7 @@ res.compras[i].fecha = legal(b)
       for i, slot in ipairs(restam) do -- a conta é do personagem inteiro: há pontos e peças que mudam o que cada item pede
         if not (slot == "Weapon 2" and pecas["Weapon 1"] and not vestir["Weapon 1"]) then
           local ok, o = pcall(calcular, { repSlotName = slot, repItem = item(pecas[slot]) })
-          if ok and X.faltaAtributos(o) <= 0.01 and (o.SpiritUnreserved or 0) >= math.min(0, calcular(nil).SpiritUnreserved or 0) then achou = i break end
+          if ok and X.faltaAtributos(o) <= 0.01 and (o.SpiritUnreserved or 0) >= math.min(0, calcular(nil).SpiritUnreserved or 0) and CONJ.inteiro(CONJ.falta({ repSlotName = slot, repItem = item(pecas[slot]) })) then achou = i break end
         end
       end
       if not achou then break end
@@ -129,7 +135,7 @@ res.compras[i].fecha = legal(b)
     confere(#restam == 0, "não achei ordem para vestir: " .. table.concat(restam, ", "))
     X.acertar()
     local fim = foto() res.vestir = {} for _, x in ipairs(vestir) do res.vestir[#res.vestir + 1] = x end
-    confere(legal(fim), "no fim da troca falta atributo ou Espírito") confere(fim.dps > 0, "no fim da troca a habilidade não causa dano")
+    confere(legal(fim), "no fim da troca falta atributo ou Espírito") confere(CONJ.inteiro(CONJ.falta(nil)), "no fim da troca falta atributo em um dos conjuntos de armas") confere(fim.dps > 0, "no fim da troca a habilidade não causa dano")
     res.depoisDaTroca = fim
     if K > 0 then confere(math.abs(fim.dps - res.compras[K].nova.dps) <= 0.02 * res.compras[K].nova.dps, "a troca passo a passo não chegou no mesmo número da conta direta") end
     res.fecha = #res.pendente == 0

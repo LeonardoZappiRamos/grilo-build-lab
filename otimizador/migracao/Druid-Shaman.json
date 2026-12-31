@@ -120,19 +120,22 @@
   "sai": 113,
   "tirar": [
    872,
+   1502,
+   1823,
    2138,
    3492,
    6898,
-   7777,
    14934,
    19112,
    24483,
-   26739,
+   28267,
+   31326,
    31955,
    32660,
    34096,
    36358,
-   36556,
+   39716,
+   42635,
    42680,
    46604,
    48581,
@@ -146,47 +149,49 @@
    64357,
    506,
    858,
-   1502,
+   2672,
    6008,
    6416,
    8631,
+   11087,
+   12232,
    12367,
+   15885,
    17655,
    24338,
    29652,
+   38300,
    41129,
    41384,
-   42635,
+   45569,
    52429,
+   55596,
+   57373,
    65509,
    6294,
-   11087,
-   12232,
+   11679,
    15969,
    51821,
    59376,
    4847,
+   7424,
+   36994,
    39710,
    50084,
    50216,
-   15885,
-   37629,
-   11679,
-   7424,
-   30979,
-   45923,
-   52319,
-   48305,
    19240,
-   46358,
+   37629,
+   45923,
+   30979,
    63469,
    55933,
-   50423,
-   36994,
-   49512
+   52319,
+   46358,
+   48305,
+   50423
   ],
   "total": 113,
-  "voltam": 48
+  "voltam": 43
  },
  "ascensao": "Shaman",
  "classe": "Druid",
@@ -194,9 +199,9 @@
   {
    "base": "Dueling Wand",
    "farm": {
-    "dps": 183049.14974774,
-    "ehp": 26153.713243658,
-    "nota": 20.25494319023
+    "dps": 185768.437039,
+    "ehp": 26289.476111702,
+    "nota": 20.273831220003
    },
    "fecha": true,
    "guardar": true,
@@ -210,7 +215,7 @@
    ],
    "motivo": "é a arma da build nova",
    "nova": {
-    "dps": 300869.08467039,
+    "dps": 317954.4871629,
     "ehp": 34289.288254625,
     "falta": 0
    },
@@ -219,12 +224,12 @@
   },
   {
    "base": "Corona Amulet",
-   "dano": 66.1,
-   "defesa": 11.1,
+   "dano": 71.6,
+   "defesa": 11,
    "farm": {
-    "dps": 303968.99916408,
-    "ehp": 29063.994076695,
-    "nota": 20.84651610963
+    "dps": 318769.08599279,
+    "ehp": 29183.449289275,
+    "nota": 20.897338418597
    },
    "fecha": true,
    "linhas": [
@@ -236,7 +241,7 @@
     "+89 to maximum Energy Shield"
    ],
    "nova": {
-    "dps": 509662.31139954,
+    "dps": 555318.71794615,
     "ehp": 37927.935989335,
     "falta": 0
    },
@@ -247,23 +252,23 @@
   {
    "base": "Tasalian Focus",
    "farm": {
-    "dps": 303968.99916408,
-    "ehp": 29063.994076695,
-    "nota": 20.84651610963
+    "dps": 318769.08599279,
+    "ehp": 29183.449289275,
+    "nota": 20.897338418597
    },
    "fecha": true,
    "guardar": true,
    "linhas": [
     "21% more Spell Damage",
     "+1 to Level of all Spell Skills",
-    "59% increased Critical Hit Chance for Spells",
     "27% increased Cast Speed",
+    "59% increased Critical Hit Chance for Spells",
     "34% increased Critical Spell Damage Bonus",
     "100% increased Energy Shield"
    ],
    "motivo": "é a arma da build nova",
    "nova": {
-    "dps": 749122.36569872,
+    "dps": 840419.62096532,
     "ehp": 39798.24642712,
     "falta": 0
    },
@@ -272,25 +277,25 @@
   },
   {
    "base": "Utility Belt",
-   "dano": 123.7,
-   "defesa": 9.2,
+   "dano": 146.6,
+   "defesa": 29.3,
    "farm": {
-    "dps": 409546.34925929,
-    "ehp": 28561.472085152,
-    "nota": 21.130686978847
+    "dps": 458165.14712276,
+    "ehp": 33989.225289217,
+    "nota": 21.382049780573
    },
    "fecha": true,
    "linhas": [
     "Has 3 Charm Slot",
     "20% of Flask Recovery applied Instantly",
     "All Mage's Legacies have 50% increased effect per duplicate Mage's Legacy you have",
-    "Legacy of Amethyst",
     "Legacy of Diamond",
+    "Legacy of Granite",
     "Legacy of Sulphur"
    ],
    "nova": {
-    "dps": 997165.67793578,
-    "ehp": 42193.43567972,
+    "dps": 1141942.1956837,
+    "ehp": 44305.80170851,
     "falta": 0
    },
    "ordem": 4,
@@ -299,11 +304,43 @@
    "usarJa": true
   },
   {
+   "base": "Ornate Ringmail",
+   "dano": 169.7,
+   "defesa": 101.5,
+   "farm": {
+    "dps": 501058.29265556,
+    "ehp": 52974.936787727,
+    "nota": 21.826554174928
+   },
+   "fecha": true,
+   "linhas": [
+    "Adds 5 to 18 Physical Damage to Attacks",
+    "+400 to Accuracy Rating",
+    "+40 to maximum Mana",
+    "20% reduced Rarity of Items found",
+    "+7% to Quality of all Skills",
+    "15% increased Cast Speed",
+    "Your Maximum Resistances are 82%",
+    "+15% to Cold and Lightning Resistances per Equipped Item with a Fire Resistance Modifier",
+    "+30% of Armour also applies to Chaos Damage",
+    "You and Allies in your Presence have +37% to Chaos Resistance"
+   ],
+   "nova": {
+    "dps": 1251839.8661311,
+    "ehp": 75844.766307195,
+    "falta": 0
+   },
+   "ordem": 5,
+   "slot": "Body Armour",
+   "unico": "Loreweave",
+   "usarJa": true
+  },
+  {
    "base": "Abyssal Signet",
    "farm": {
-    "dps": 409546.34925929,
-    "ehp": 28561.472085152,
-    "nota": 21.130686978847
+    "dps": 501058.29265556,
+    "ehp": 52974.936787727,
+    "nota": 21.826554174928
    },
    "fecha": true,
    "guardar": true,
@@ -317,70 +354,45 @@
    ],
    "motivo": "na build de farm perde defesa",
    "nova": {
-    "dps": 1565256.3895211,
-    "ehp": 38414.508950528,
+    "dps": 1954371.8545276,
+    "ehp": 60563.029479615,
     "falta": 0
    },
-   "ordem": 5,
+   "ordem": 6,
    "slot": "Ring 1",
    "unico": "Grip of Kulemak"
   },
   {
    "base": "Ring",
+   "dano": 169.7,
+   "defesa": 111.3,
    "farm": {
-    "dps": 409546.34925929,
-    "ehp": 28561.472085152,
-    "nota": 21.130686978847
+    "dps": 501058.29265556,
+    "ehp": 55547.919790459,
+    "nota": 21.864495201008
    },
    "fecha": true,
-   "guardar": true,
    "linhas": [
     "Reflects opposite Ring"
    ],
-   "motivo": "na build de farm perde defesa",
    "nova": {
-    "dps": 2713121.8211018,
-    "ehp": 31106.161562742,
-    "falta": 0
-   },
-   "ordem": 6,
-   "slot": "Ring 2",
-   "unico": "Kalandra's Touch"
-  },
-  {
-   "base": "Grand Regalia",
-   "dano": 123.7,
-   "defesa": 54.5,
-   "farm": {
-    "dps": 409546.34925929,
-    "ehp": 40403.4671283,
-    "nota": 21.408164306853
-   },
-   "fecha": true,
-   "linhas": [
-    "400% increased Armour, Evasion and Energy Shield",
-    "+7 to all Attributes per Socket filled",
-    "12% increased Global Armour, Evasion and Energy Shield per Socket filled",
-    "+10% to all Elemental Resistances per Socket filled"
-   ],
-   "nova": {
-    "dps": 2713121.8211018,
-    "ehp": 54356.554500715,
+    "dps": 3370835.9379347,
+    "ehp": 53516.417560741,
     "falta": 0
    },
    "ordem": 7,
-   "slot": "Body Armour",
-   "unico": "Morior Invictus",
+   "slot": "Ring 2",
+   "unico": "Kalandra's Touch",
    "usarJa": true
   },
   {
    "base": "Cryptic Crown",
-   "dano": 123.7,
-   "defesa": 102.8,
+   "dano": 169.7,
+   "defesa": 182.2,
    "farm": {
-    "dps": 409546.34925929,
-    "ehp": 53052.804826565,
-    "nota": 21.626057292989
+    "dps": 501058.29265556,
+    "ehp": 74180.700087422,
+    "nota": 22.095897937029
    },
    "fecha": true,
    "linhas": [
@@ -394,8 +406,8 @@
     "+49 to maximum Life"
    ],
    "nova": {
-    "dps": 2713121.8211018,
-    "ehp": 71477.2664862,
+    "dps": 3370835.9379347,
+    "ehp": 77683.021632707,
     "falta": 0
    },
    "ordem": 8,
@@ -404,12 +416,12 @@
   },
   {
    "base": "Cryptic Leggings",
-   "dano": 123.7,
-   "defesa": 142.7,
+   "dano": 169.7,
+   "defesa": 239.7,
    "farm": {
-    "dps": 409546.34925929,
-    "ehp": 63479.459477866,
-    "nota": 21.76959773281
+    "dps": 501058.29265556,
+    "ehp": 89298.090666552,
+    "nota": 22.244276988804
    },
    "fecha": true,
    "linhas": [
@@ -422,8 +434,8 @@
     "+27% to Chaos Resistance"
    ],
    "nova": {
-    "dps": 2713121.8211018,
-    "ehp": 89468.55129152,
+    "dps": 3370835.9379347,
+    "ehp": 104049.65208018,
     "falta": 0
    },
    "ordem": 9,
@@ -432,12 +444,12 @@
   },
   {
    "base": "Adherent Cuffs",
-   "dano": 123.7,
-   "defesa": 179.4,
+   "dano": 169.7,
+   "defesa": 289.4,
    "farm": {
-    "dps": 409546.34925929,
-    "ehp": 73082.632695935,
-    "nota": 21.882295576789
+    "dps": 501058.29265556,
+    "ehp": 102365.28913368,
+    "nota": 22.353529905445
    },
    "fecha": true,
    "linhas": [
@@ -451,8 +463,8 @@
     "+49 to maximum Life"
    ],
    "nova": {
-    "dps": 2713121.8211018,
-    "ehp": 104333.08688617,
+    "dps": 3370835.9379347,
+    "ehp": 129312.54416167,
     "falta": 0
    },
    "ordem": 10,
@@ -460,7 +472,7 @@
    "usarJa": true
   }
  ],
- "conferencias": 19,
+ "conferencias": 20,
  "de": {
   "arma": "wand",
   "gema": "Flameblast"
@@ -470,27 +482,27 @@
   "Int": 158,
   "Str": 145,
   "caos": 60,
-  "dps": 300869.08467039,
+  "dps": 317954.4871629,
   "ehp": 34289.288254625,
   "espiritoLivre": 40,
   "falta": 0,
   "fogo": 75,
   "frio": 75,
-  "nota": 20.968527799607,
+  "nota": 21.023760635927,
   "raio": 75
  },
  "farm": {
   "Dex": 31,
   "Int": 160,
-  "Str": 90,
+  "Str": 75,
   "caos": 73,
-  "dps": 183049.14974774,
-  "ehp": 26153.713243658,
+  "dps": 185768.437039,
+  "ehp": 26289.476111702,
   "espiritoLivre": 10,
   "falta": 0,
   "fogo": 75,
   "frio": 75,
-  "nota": 20.25494319023,
+  "nota": 20.273831220003,
   "raio": 75
  },
  "fecha": true,
@@ -500,13 +512,13 @@
   "Int": 158,
   "Str": 145,
   "caos": 60,
-  "dps": 122942.14987154,
+  "dps": 123497.7341219,
   "ehp": 32611.663696254,
   "espiritoLivre": 40,
   "falta": 0,
   "fogo": 75,
   "frio": 75,
-  "nota": 20.033442090435,
+  "nota": 20.037950944065,
   "raio": 75
  },
  "para": {
@@ -529,8 +541,8 @@
   "Weapon 2"
  ],
  "entradas": {
-  "campanha": "aa9d042a8d6de8dc35ef52679831c615",
-  "endgame": "a1551bcb0f5f49f8d714395426c313ce"
+  "campanha": "ed9be02735f3c56013354b89aa0bb030",
+  "endgame": "03ace766cced68c220ebcc16f1bc1763"
  },
- "calculadoEm": "2026-12-26"
+ "calculadoEm": "2026-12-28"
 }

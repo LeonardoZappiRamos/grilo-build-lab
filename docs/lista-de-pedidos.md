@@ -118,6 +118,61 @@ Conferido em 22 de dezembro de 2026, relendo as mensagens desde 18 de dezembro. 
 - Build que não tem atributo para vestir o próprio equipamento não disputa e sai marcada. Teste: `testar-exploracao.js`.
 - Migração recusada mostra quanto o dano e a defesa mudam, para o jogador decidir. Teste: `testar-migrar-v3.js`.
 
+## Leitura do personagem e cobertura (V4, 27/12/2026, na branch local)
+
+- Quem mata sai da contribuição medida, seja de ataque, magia, lacaio, totem, gatilho ou habilidade concedida, e nunca do tipo da gema. Teste: `testar-atores.js`.
+- Toda habilidade do grupo aparece, com quem usa. Trocar a ordem das gemas não apaga nenhuma. Teste: `testar-atores.js`.
+- "Não sabemos", "a conta falhou", "desligada" e "zero" são coisas diferentes na tela. Teste: `testar-cobertura.js`.
+- Se quem mata pode ser um aliado que o cálculo não tem, o aviso vem antes de tudo e as compras por dano ficam travadas. Vale para qualquer companheiro, sem nome no código. Teste: `testar-cobertura.js`.
+- As peças do companheiro são coladas uma por uma e ficam guardadas por espaço. Atributo de item raro nunca é inventado.
+- Todos os requisitos têm de caber no mesmo conjunto de armas, na leitura e em toda troca recomendada. Testes: `testar-atores.js` e `testar-conjuntos.js`.
+- Inventário por identificador, com lacunas contadas e nada dado como validado no jogo sem medição. Teste: `testar-inventario.js`.
+
+## Jogar com a habilidade que a pessoa escolheu (27/12/2026, na branch local)
+
+- Espaço vazio também se melhora: mão esquerda (foco, escudo, aljava), elmo, luva, cinto e anel vazios entram na busca, na conta e nas ofertas. Teste: `testar-parceiras.js`.
+- O app procura o que combina com a habilidade medindo cada habilidade que o personagem consegue usar, com prova de liga e desliga. Nenhum nome escrito no código. Vale para quem importa e para o guia do zero. Teste: `testar-parceiras.js`.
+- Condição (cadáver, carga, esqueleto, congelar) aparece escrita e não entra como ganho garantido. Teste: `testar-parceiras.js`.
+- Duas maldições com limite de uma: a que não faz nada é avisada. Teste: `testar-parceiras.js`.
+- Dano de Impale só conta quando a build tem quem extraia o Impale. Teste: `testar-parceiras.js`.
+- A pessoa pode dizer qual habilidade mata na build dela. Isso vale mais que a conta. Teste: `testar-parceiras.js`.
+- "Como jogar" não manda usar habilidade de outra arma, não chama maldição de efeito permanente e respeita o limite de maldições. Quem espalha o dano da principal ao matar (texto do jogo) entra como a habilidade de grupo. Teste: `testar-como-jogar.js`.
+
+## O que vinha no arquivo e o app perdia calado (V4, 27/12/2026, na branch local)
+
+- **Recompensa de missão conta só para quem fez a missão.** O arquivo novo traz as recompensas como pontos no centro da árvore. O Path of Building instalado descarta os pontos e liga todas as fixas. Quem estava no meio da campanha ganhava 40 de Spirit que não tinha, e a escolha de resistência ou armadura sumia. Teste: `testes/testar-leitura-completa.js`.
+- **Peça de base nova entra inteira.** Antes a peça sumia da conta sem aviso. Se nenhuma base parecida existe, o app diz qual peça ficou de fora.
+- **As 97 Affinities contam**, com as peças de cada comparação. O que delas não dá para calcular aparece na tela.
+- **Conjunto de armas sem a habilidade da frente tem conta.** Antes a conta do outro conjunto falhava calada. Teste: `testes/testar-conjuntos.js`.
+- **Oferta forte de um espaço não some por causa de outra de espaço diferente**, porque as duas cabem juntas. Teste: `testes/testar-ofertas.js`.
+- **A escolha da habilidade principal é explicada sem contradição.** Teste: `testes/testar-cobertura.js`.
+- Como os pontos fixos foram ligados às missões: a fonte não dá texto a esses 9 pontos. A ligação foi provada comparando personagens que fizeram missões diferentes com os números do site. Clearfell e Freythorn (pontos 34570 e 46213) são inferidos: todos os personagens testados tinham os dois.
+
+## Affinities nos guias do zero (pedido em 27/12/2026, na branch local)
+
+- **A joia das Affinities disputa com as outras joias únicas do guia**, no mesmo encaixe e com a mesma régua. Cada build escolhe as três linhas dela. Nenhum nome de build no código. Teste: `testes/testar-affinity.js`.
+- **O guia diz qual linha importa mais**, com quantas peças contam e o que fica fora da conta.
+- **Um estado no limite não vira ganho da joia.** As duas pontas da comparação usam os mesmos estados ligados.
+- Build pronta não foi recalculada: só a joia foi medida nela. A medição vale só para aquela build. Build que a própria pessoa calculou é medida ao abrir.
+
+## Estado conta pelo tempo ligado (pedido em 27/12/2026, na branch local)
+
+- **Nada de tudo ou nada.** Crítico recente, Shock, Ignite, Poison, Bleeding, cargas, Rage e o que depende deles contam pela fração do tempo em que ficam ligados. Vale para toda classe, no guia, no Melhorar e no Mudar. Teste: `testes/testar-degrau.js`.
+- **Subir um pouco um atributo sobe um pouco o dano.** O teste sobe velocidade e crítico aos poucos em seis builds e reprova qualquer salto.
+- **Lista de peça com ganho errado foi medida de novo**, sem mexer na build (75 das 397, mais as joias de alcance dos guias). O dano gravado das builds foi trocado no recálculo geral de 28/12/2026.
+- **O cálculo não pode ficar mais lento sem aviso.** Estado que não muda nada na build não custa conta a mais por ponto testado. Teste: `testes/testar-atalho.js`.
+
+## Recálculo geral (autorizado em 27/12/2026, na branch local)
+
+- **As 397 builds foram refeitas** com as regras de agora (390 por arma e 7 de habilidade escolhida): 87 mudaram e 310 continuam a mesma build. As 26 disputas de endgame também: 12 mudaram, 8 com build ou equipamento novo e 4 só com o número acertado.
+- **Build antiga só sai se a nova ganhar na mesma régua.** Quatro por arma e nove de endgame voltaram para a antiga, porque ela rendia mais medida com a regra nova.
+- **Falta virar automático:** quando a build da campanha muda, a antiga precisa continuar na disputa do endgame, e o equipamento antigo também. A escolha de equipamento às vezes para num conjunto pior. Desta vez foi conferido à parte.
+- **Flameblast vence o endgame das 26 ascensões.** A conta foi conferida à mão, mas o tempo dos 10 estágios não foi medido no jogo.
+
+## Número da versão (pedido em 28/12/2026)
+
+- **Cada atualização do GitHub que muda o app ganha um número novo**, com a lista do que foi corrigido em `docs/atualizacoes.md` e `docs/notas-da-versao.md`. Nunca reenviar com o número anterior. Teste: `testes/testar-versao.js`.
+
 ## Regra de entrega
 
 - Todo trabalho terminado sai com o arquivo da auditoria anexado na conversa e a frase "Está aqui o arquivo da auditoria", além do texto colado. Sem o dono pedir. Regra de atendimento: não tem teste automático.

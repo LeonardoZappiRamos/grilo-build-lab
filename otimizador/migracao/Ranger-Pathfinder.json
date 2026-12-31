@@ -260,7 +260,7 @@
    ],
    "motivo": "é a arma da build nova",
    "nova": {
-    "dps": 241808.16810771,
+    "dps": 240789.39892796,
     "ehp": 43057.149131295,
     "falta": 0
    },
@@ -286,7 +286,7 @@
    ],
    "motivo": "na build de farm faltaria atributo ou Espírito",
    "nova": {
-    "dps": 405896.62537004,
+    "dps": 404309.12441626,
     "ehp": 49907.541770616,
     "falta": 0
    },
@@ -358,14 +358,15 @@
    "linhas": [
     "Inflict Abyssal Wasting on Hit",
     "Gain 12% of Damage as Extra Lightning Damage",
+    "40% increased Evasion Rating",
     "40% increased Critical Hit Chance",
-    "40% increased Ignite Magnitude",
-    "Targets affected by Abyssal Wasting you inflict are Blinded"
+    "Gain Deflection Rating equal to 20% of Evasion Rating",
+    "40% increased Ignite Magnitude"
    ],
    "motivo": "na build de farm faltaria atributo ou Espírito",
    "nova": {
-    "dps": 1135788.6272397,
-    "ehp": 81642.097335139,
+    "dps": 1112504.586353,
+    "ehp": 79770.309311507,
     "falta": 0
    },
    "ordem": 5,
@@ -392,8 +393,8 @@
    ],
    "motivo": "na build de farm faltaria atributo ou Espírito",
    "nova": {
-    "dps": 1222535.6511245,
-    "ehp": 131553.17976236,
+    "dps": 1203234.6491443,
+    "ehp": 129364.15170767,
     "falta": 0
    },
    "ordem": 6,
@@ -418,8 +419,8 @@
    ],
    "motivo": "na build de farm faltaria atributo ou Espírito",
    "nova": {
-    "dps": 1663104.8795285,
-    "ehp": 112491.69734297,
+    "dps": 1639468.2339168,
+    "ehp": 107007.92925345,
     "falta": 0
    },
    "ordem": 7,
@@ -445,8 +446,8 @@
    ],
    "motivo": "na build de farm faltaria atributo ou Espírito",
    "nova": {
-    "dps": 2166451.0583844,
-    "ehp": 93332.160178227,
+    "dps": 2148982.5735013,
+    "ehp": 94434.860501972,
     "falta": 0
    },
    "ordem": 8,
@@ -454,7 +455,7 @@
    "unico": "Maligaro's Virtuosity"
   },
   {
-   "base": "Biostatic Ring",
+   "base": "Ring",
    "farm": {
     "dps": 129820.37109375,
     "ehp": 33356.988443292,
@@ -463,21 +464,17 @@
    "fecha": true,
    "guardar": true,
    "linhas": [
-    "40% increased Chaos Damage",
-    "+45% to Cold Resistance",
-    "+27% to Chaos Resistance",
-    "20% increased Cast Speed",
-    "+233 to Evasion Rating",
-    "+179 to maximum Mana"
+    "Reflects opposite Ring"
    ],
-   "motivo": "na build de farm faltaria atributo ou Espírito",
+   "motivo": "na build de farm perde defesa",
    "nova": {
-    "dps": 2434611.5552607,
-    "ehp": 108133.32063686,
+    "dps": 2528687.3487834,
+    "ehp": 97548.227138381,
     "falta": 0
    },
    "ordem": 9,
-   "slot": "Ring 2"
+   "slot": "Ring 2",
+   "unico": "Kalandra's Touch"
   },
   {
    "base": "Drakeskin Boots",
@@ -499,15 +496,15 @@
    ],
    "motivo": "na build de farm faltaria atributo ou Espírito",
    "nova": {
-    "dps": 2434611.5552607,
-    "ehp": 128913.76514937,
+    "dps": 2528687.3487834,
+    "ehp": 112925.29048344,
     "falta": 0
    },
    "ordem": 10,
    "slot": "Boots"
   }
  ],
- "conferencias": 18,
+ "conferencias": 19,
  "de": {
   "arma": "mace2",
   "gema": "Rolling Slam",
@@ -518,13 +515,13 @@
   "Int": 161,
   "Str": 126,
   "caos": 65,
-  "dps": 241808.16810771,
+  "dps": 240789.39892796,
   "ehp": 43057.149131295,
   "espiritoLivre": 70,
   "falta": 0,
   "fogo": 70,
   "frio": 70,
-  "nota": 20.932149561733,
+  "nota": 20.927927549271,
   "raio": 70
  },
  "farm": {
@@ -548,13 +545,13 @@
   "Int": 161,
   "Str": 126,
   "caos": 65,
-  "dps": 99495.909207698,
+  "dps": 98422.63035117,
   "ehp": 40723.802406519,
   "espiritoLivre": 70,
   "falta": 0,
   "fogo": 70,
   "frio": 70,
-  "nota": 19.999555924675,
+  "nota": 19.988710265305,
   "raio": 70
  },
  "para": {
@@ -577,8 +574,8 @@
   "Weapon 2"
  ],
  "entradas": {
-  "campanha": "4cca80a565fe218d1707e30535e75213",
-  "endgame": "dba8e17bde97ebad9276b1e645252d0f"
+  "campanha": "e30261539313566958e4c09966dd56bb",
+  "endgame": "cd09da7f5856bdfda96b3d9203c10ce9"
  },
- "calculadoEm": "2026-12-26"
+ "calculadoEm": "2026-12-28"
 }

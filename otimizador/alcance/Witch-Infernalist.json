@@ -1,109 +1,48 @@
 {
  "hoje": {
-  "dps": 235284.96142744,
-  "ehp": 22371.216525336
+  "dps": 169381.44105195,
+  "ehp": 25475.819108704
  },
  "joias": [
   {
-   "caminho": 5,
-   "dano": -11.8,
-   "defesa": 11.6,
-   "dps": 207630.41413405,
-   "ehp": 24965.135725555,
-   "encaixe": 13511,
+   "caminho": 1,
+   "dano": 4.7,
+   "defesa": 0,
+   "dps": 177343.25033848,
+   "ehp": 25475.819108704,
+   "encaixe": 38615,
    "nome": "From Nothing",
    "pega": [
     {
-     "id": 53123,
+     "id": 52191,
      "linhas": [
-      "+3% to all Elemental Resistances"
+      "53% increased Chaos Damage",
+      "Lose 3% of maximum Life and Energy Shield when you use a Chaos Skill"
      ],
-     "nome": "Shaman"
-    },
-    {
-     "id": 34818,
-     "linhas": [
-      "+5% to Fire Resistance"
-     ],
-     "nome": "Fire Resistance"
-    },
-    {
-     "id": 54982,
-     "linhas": [
-      "+5% to Fire Resistance"
-     ],
-     "nome": "Fire Resistance"
-    },
-    {
-     "id": 21164,
-     "linhas": [
-      "Minions gain 15% of their maximum Life as Extra maximum Energy Shield",
-      "4% of Maximum Life Converted to Energy Shield"
-     ],
-     "nome": "Fleshcrafting"
-    },
-    {
-     "id": 11392,
-     "linhas": [
-      "Gain 5% of Damage as Extra Fire Damage",
-      "5% of Physical Damage taken as Fire Damage"
-     ],
-     "nome": "Molten Being"
+     "nome": "Event Horizon"
     }
    ],
-   "pontos": 10,
+   "pontos": 2,
    "tira": [
     {
-     "id": 8569,
-     "nome": "Strength"
-    },
-    {
-     "id": 22314,
-     "nome": "Spell and Minion Damage"
-    },
-    {
-     "id": 26682,
-     "nome": "Spell Critical Damage"
-    },
-    {
-     "id": 45522,
+     "id": 4925,
      "nome": "Chaos Damage"
     },
     {
-     "id": 47177,
-     "nome": "Intelligence"
-    },
-    {
-     "id": 48821,
-     "nome": "Spell Critical Damage"
-    },
-    {
-     "id": 49537,
-     "nome": "Speed with Elemental Skills"
-    },
-    {
-     "id": 55507,
-     "nome": "Elemental Damage"
-    },
-    {
-     "id": 59256,
-     "nome": "Critical Damage"
-    },
-    {
-     "id": 64046,
-     "nome": "Entropy"
+     "id": 19779,
+     "nome": "Chaos Damage"
     }
    ],
-   "valor": 0.094369362529207,
-   "versao": "Primal Hunger"
+   "valor": 0.045933637758726,
+   "versao": "Resonance"
   },
   {
-   "caminho": 5,
-   "dano": -6.1,
-   "defesa": 7.4,
-   "dps": 220931.40762774,
-   "ehp": 24029.732828229,
-   "encaixe": 13511,
+   "caminho": 1,
+   "dano": -2.5,
+   "defesa": 3.9,
+   "dps": 165124.63766522,
+   "ehp": 26477.023967185,
+   "encaixe": 38615,
    "nome": "From Nothing",
    "pega": [
     {
@@ -121,138 +60,81 @@
       "10% increased Magnitude of Ailments you inflict"
      ],
      "nome": "Ailment Effect"
-    },
-    {
-     "id": 4914,
-     "linhas": [
-      "+8% to Cold Resistance",
-      "15% increased Mana Flask Charges gained",
-      "Remove Chill on you when you use a Mana Flask"
-     ],
-     "nome": "Deep Chalice"
-    },
-    {
-     "id": 19195,
-     "linhas": [
-      "+8% to Lightning Resistance",
-      "15% increased Mana Flask Charges gained",
-      "Remove Shock on you when you use a Mana Flask"
-     ],
-     "nome": "Grounded Chalice"
-    },
-    {
-     "id": 21572,
-     "linhas": [
-      "12% increased Damage with Hits against Enemies affected by Elemental Ailments"
-     ],
-     "nome": "Damage against Ailments"
     }
    ],
-   "pontos": 10,
+   "pontos": 3,
    "tira": [
     {
-     "id": 8569,
-     "nome": "Strength"
-    },
-    {
-     "id": 22314,
-     "nome": "Spell and Minion Damage"
-    },
-    {
-     "id": 26682,
-     "nome": "Spell Critical Damage"
-    },
-    {
-     "id": 45522,
+     "id": 4925,
      "nome": "Chaos Damage"
     },
     {
-     "id": 47177,
-     "nome": "Intelligence"
+     "id": 19779,
+     "nome": "Chaos Damage"
     },
     {
-     "id": 48821,
-     "nome": "Spell Critical Damage"
-    },
-    {
-     "id": 49537,
-     "nome": "Speed with Elemental Skills"
-    },
-    {
-     "id": 55507,
-     "nome": "Elemental Damage"
-    },
-    {
-     "id": 59256,
-     "nome": "Critical Damage"
-    },
-    {
-     "id": 64046,
-     "nome": "Entropy"
+     "id": 42999,
+     "nome": "Chaos Damage"
     }
    ],
-   "valor": 0.080086258153454,
+   "valor": 0.029824565084631,
    "versao": "Oasis"
   },
   {
-   "caminho": 5,
-   "dano": 3.4,
-   "defesa": -0.2,
-   "dps": 243221.29525749,
-   "ehp": 22321.301915325,
-   "encaixe": 13511,
+   "caminho": 1,
+   "dano": 2.2,
+   "defesa": 0,
+   "dps": 173025.59034543,
+   "ehp": 25475.819108704,
+   "encaixe": 38615,
    "nome": "From Nothing",
    "pega": [
     {
-     "id": 52191,
+     "id": 33730,
      "linhas": [
-      "53% increased Chaos Damage",
-      "Lose 3% of maximum Life and Energy Shield when you use a Chaos Skill"
+      "50% increased Stun Threshold while Channelling",
+      "Channelling Skills deal 25% increased Damage"
      ],
-     "nome": "Event Horizon"
+     "nome": "Focused Channel"
+    },
+    {
+     "id": 58096,
+     "linhas": [
+      "20% increased Spell Damage",
+      "15% increased Skill Effect Duration"
+     ],
+     "nome": "Lasting Incantations"
     }
    ],
-   "pontos": 6,
+   "pontos": 3,
    "tira": [
     {
-     "id": 8569,
-     "nome": "Strength"
+     "id": 4925,
+     "nome": "Chaos Damage"
     },
     {
-     "id": 26682,
-     "nome": "Spell Critical Damage"
+     "id": 19779,
+     "nome": "Chaos Damage"
     },
     {
-     "id": 47177,
-     "nome": "Intelligence"
-    },
-    {
-     "id": 48821,
-     "nome": "Spell Critical Damage"
-    },
-    {
-     "id": 49537,
-     "nome": "Speed with Elemental Skills"
-    },
-    {
-     "id": 55507,
-     "nome": "Elemental Damage"
+     "id": 42999,
+     "nome": "Chaos Damage"
     }
    ],
-   "valor": 0.028706887576895,
-   "versao": "Resonance"
+   "valor": 0.021286161026591,
+   "versao": "Scarred Faith"
   }
  ],
  "melhor": {
-  "dano": -11.8,
-  "defesa": 11.6,
+  "dano": 4.7,
+  "defesa": 0,
   "nome": "From Nothing",
-  "pontos": 10,
-  "valor": 0.094369362529207,
-  "versao": "Primal Hunger"
+  "pontos": 2,
+  "valor": 0.045933637758726,
+  "versao": "Resonance"
  },
- "testadas": 138,
- "entrada": "48fac3234e8d455d44d3b2209be1c382",
+ "testadas": 205,
+ "entrada": "9445b9d51ab7eb3fd4a52d397749d342",
  "gema": "Flameblast",
- "arma": "staff"
+ "arma": "wand"
 }

@@ -178,7 +178,8 @@
       if (!ja) { por(faixa, m); continue; }
       cartoes[ja].faixas.push(faixa);
       // a mesma oferta ganhou de novo: procura outra que valha a pena em algum critério
-      const alt = l.find(x => !usados.has(x.id) && !Object.values(cartoes).some(y => domina(y, x)));
+      // Se há alternativa, vai a que mais ajuda: peças de espaços diferentes cabem juntas, então uma não tira a outra. Sem alternativa, a outra posição vira "próxima compra".
+      const livre = noEspaco => l.find(x => !usados.has(x.id) && !Object.values(cartoes).some(y => (!noEspaco || y.slot === x.slot) && domina(y, x))), alt = livre(false) && livre(true);
       if (alt) por(faixa, alt, `A melhor desta faixa é a mesma do cartão "${NOMES[ja]}". Esta é a melhor opção diferente.`);
       else lacunas[faixa] = `A melhor desta faixa é a mesma do cartão "${NOMES[ja]}", e nenhuma outra oferta avaliada compensa.`;
     }
@@ -272,7 +273,7 @@
     const vistos = new Set(), raras = [];
     if (!o.soUnicos) for (const p of cand.posicoes) {
       const s = /^Jewel/.test(p.slot) ? 'Joia' : p.slot; if (vistos.has(s) || !quer(p.slot) || !lista(p.pesos).length) continue; vistos.add(s);
-      const h = p.hoje || {}, warstaff = h.tipo === 'Staff' && h.sub === 'Warstaff', cat = CATEGORIA[s] || (warstaff ? 'weapon.warstaff' : CAT_TIPO[h.tipo]); if (!cat) continue;
+      const h = p.hoje || p.vazio || {}, warstaff = h.tipo === 'Staff' && h.sub === 'Warstaff', cat = CATEGORIA[s] || (warstaff ? 'weapon.warstaff' : CAT_TIPO[h.tipo]); if (!cat) continue;
       const elos = essenciais(p, cand.pecas, ((cand.hoje || {}).custoVida || 0) > 0), pedeElo = elos.filter(x => x.id), igual = pedeElo.map(x => x.id).join();
       const dona = raras.find(x => x.cat === cat && x.igual === igual); // duas armas iguais numa busca só, menos quando uma delas sustenta a build
        if (dona && (!lista(o.posicoes).length || o.posicoes.includes(p.slot) && o.posicoes.includes(dona.slot))) { dona.teto = Math.max(dona.teto, Number.isFinite(p.teto) ? p.teto : 0); continue; }

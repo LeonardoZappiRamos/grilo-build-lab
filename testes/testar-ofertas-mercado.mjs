@@ -26,7 +26,7 @@ try {
   teste('sem ligar a consulta, nada sai do computador', S.pedir(p, {})[0] === 403 && m.pedidos.length === 0);
   let r; if (PARTE !== 'b') {
   const t0 = Date.now(); r = await pedir(D(10)); const seg = Math.round((Date.now() - t0) / 1000);
-  teste('terminou', r.estado === 'pronto', r); teste('base certa', Math.abs(r.hoje.dps - 21357) < 1 && Math.abs(r.hoje.ehp - 19358) < 1, [r.hoje.dps, r.hoje.ehp]);
+  teste('terminou', r.estado === 'pronto', r); teste('base certa', Math.abs(r.hoje.dps - 21357) < 1 && Math.abs(r.hoje.ehp - 20464) < 1, [r.hoje.dps, r.hoje.ehp]);
   const c = r.cartoes; if (!c.intermediaria || !c.economica || !c.maximo) { teste('três cartões', false, [c.maximo?.id, c.intermediaria?.id, c.economica?.id, r.lacunas]); process.exit(1); } console.log(`  ${seg} s · ` + Object.entries(c).map(([k, x]) => `${k}: ${x.id} (${x.slot}) +${x.dano.toFixed(1)}% por ${x.custo.toFixed(2)} Div`).join(' · '));
   teste('três ofertas diferentes, com número de anúncio', new Set(Object.values(c).map(x => x.id)).size === 3, Object.keys(c));
   teste('todas servem hoje e melhoram', Object.values(c).every(x => x.classe === 'equipar' && x.ganho >= 1 && x.ehp >= 0.9 * r.hoje.ehp));
@@ -71,7 +71,7 @@ try {
   const pq = r.pacotes.find(x => [x.a, x.b].includes('amuleto-quase')); console.log('  guardar:', r.guardar.map(x => x.id + ' ' + x.depende.map(d => d.texto).join(' ')).join(' | ') || 'nenhum'); console.log('  pacotes:', r.pacotes.map(x => `${x.a}+${x.b} +${x.dano.toFixed(1)}% ordem ${x.ordem.join(' > ')}`).join(', ') || 'nenhum');
   teste('pacote de duas trocas resolve o atributo que falta, com ordem e custo dos dois', pq && pq.ordem[0].startsWith('Ring') && Math.abs(pq.custo - 3) < 1e-6 && !pq.pecas.some(x => x.id === 'amuleto-dano'), r.pacotes);
   // cache por objetivo: outro objetivo é outro trabalho
-  m.estado.itens = itensPadrao(); m.estado.recusar = b => Boolean(b.name); r = await pedir({ ...D(12), posicoes: ['Ring 1', 'Joia'] });
+  m.estado.itens = itensPadrao(); m.estado.recusar = b => Boolean(b.name); _teste.buscas.clear(); r = await pedir({ ...D(12), posicoes: ['Ring 1', 'Joia'] });
   teste('fonte de únicos fora: busca parcial avisada', r.cobertura.semUnicos && r.cobertura.falhas > 0 && r.cobertura.parcial, r.cobertura);
   teste('só procura na posição escolhida', Object.values(r.cartoes).every(x => ['Ring 1', 'Joia'].includes(x.slot)), Object.values(r.cartoes).map(x => x.slot));
   m.estado.recusar = null; m.estado.itens = itensPadrao().filter(x => /^(?:anel\d|joia)/.test(x.id)); _teste.buscas.clear(); r = await pedir({ ...D(9), posicoes: ['Ring 1'] });

@@ -1,19 +1,130 @@
 {
  "hoje": {
-  "dps": 121982.18096014,
-  "ehp": 28317.136434244
+  "dps": 96722.570983881,
+  "ehp": 33117.659420903
  },
- "joias": [],
+ "joias": [
+  {
+   "caminho": 0,
+   "dano": 9,
+   "defesa": 7.4,
+   "dps": 105454.81087094,
+   "ehp": 35575.352949283,
+   "encaixe": 46882,
+   "nome": "From Nothing",
+   "pega": [
+    {
+     "id": 29306,
+     "linhas": [
+      "8% of Damage is taken from Mana before Life",
+      "15% increased Attack Speed while not on Low Mana"
+     ],
+     "nome": "Chakra of Thought"
+    },
+    {
+     "id": 50817,
+     "linhas": [
+      "4% of Damage is taken from Mana before Life"
+     ],
+     "nome": "Damage from Mana"
+    }
+   ],
+   "pontos": 2,
+   "tira": [
+    {
+     "id": 10998,
+     "nome": "Strong Chin"
+    },
+    {
+     "id": 21438,
+     "nome": "Armour and Evasion"
+    }
+   ],
+   "valor": 0.14370234190272,
+   "versao": "Resonance"
+  },
+  {
+   "caminho": 0,
+   "dano": 0,
+   "defesa": 5,
+   "dps": 96722.570983881,
+   "ehp": 34784.78955041,
+   "encaixe": 46882,
+   "nome": "From Nothing",
+   "pega": [
+    {
+     "id": 9226,
+     "linhas": [
+      "10% of Damage is taken from Mana before Life",
+      "+15 to Intelligence"
+     ],
+     "nome": "Mental Perseverance"
+    }
+   ],
+   "pontos": 1,
+   "tira": [
+    {
+     "id": 10998,
+     "nome": "Strong Chin"
+    },
+    {
+     "id": 21438,
+     "nome": "Armour and Evasion"
+    }
+   ],
+   "valor": 0.039289683884778,
+   "versao": "Conduit"
+  },
+  {
+   "caminho": 0,
+   "dano": 3.6,
+   "defesa": -0.7,
+   "dps": 100208.45432111,
+   "ehp": 32881.368752916,
+   "encaixe": 46882,
+   "nome": "From Nothing",
+   "pega": [
+    {
+     "id": 11392,
+     "linhas": [
+      "Gain 5% of Damage as Extra Fire Damage",
+      "5% of Physical Damage taken as Fire Damage"
+     ],
+     "nome": "Molten Being"
+    },
+    {
+     "id": 53123,
+     "linhas": [
+      "+3% to all Elemental Resistances"
+     ],
+     "nome": "Shaman"
+    }
+   ],
+   "pontos": 2,
+   "tira": [
+    {
+     "id": 10998,
+     "nome": "Strong Chin"
+    },
+    {
+     "id": 21438,
+     "nome": "Armour and Evasion"
+    }
+   ],
+   "valor": 0.029677218378993,
+   "versao": "Primal Hunger"
+  }
+ ],
  "melhor": {
-  "dano": -8.1,
-  "defesa": 4.3,
+  "dano": 9,
+  "defesa": 7.4,
   "nome": "From Nothing",
-  "pontos": 7,
-  "valor": -0.050504631512549,
-  "versao": "Iron Reflexes"
+  "pontos": 2,
+  "valor": 0.14370234190272,
+  "versao": "Resonance"
  },
- "testadas": 169,
- "entrada": "448c29e2c25934db83607677b3342cff",
- "gema": "Rapid Assault",
+ "testadas": 266,
+ "entrada": "322ee6d259818b7cfabf062704514eaa",
+ "gema": "Explosive Spear",
  "arma": "spear"
 }

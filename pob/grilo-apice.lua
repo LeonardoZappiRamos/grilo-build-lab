@@ -18,6 +18,7 @@ return function(q)
   local SLOTS = c.SLOTS
   local oIni, uIni = calcular(nil), build.spec:CreateUndoState()
   local atr0 = X.faltaAtributos(oIni)
+  local segura = assert(loadfile("grilo-conjuntos.lua"))()(calcular).guarda() -- em todos os conjuntos de armas
 
   -- pontos "Atributo" da árvore (+5 cada): mudar de um para outro só custa ouro, então valem como reserva
   local function nos()
@@ -152,7 +153,7 @@ return function(q)
     local function tenta(l)
       for _, p in ipairs(l) do vai(p, true, true) end
       X.reconstruir()
-      local o = calcular(nil) local serve, v = X.faltaAtributos(o) <= atr0 + 0.01, semPeso(o)
+      local o = calcular(nil) local serve, v = X.faltaAtributos(o) <= atr0 + 0.01 and segura(nil), semPeso(o)
       for _, p in ipairs(l) do vai(p, false, true) end -- a conta só é refeita quando alguém vai ler o resultado
       return serve and v or nil
     end
@@ -251,7 +252,7 @@ return function(q)
       sinais.naArma, sinais.fora, sinais.todas = atrNaArma(), foraDaArma(), true
       for s in pairs(solta) do if est[s].tipo == "hoje" then sinais.todas = false end end
       if modo.id == "solta" and not atrNaArma() then pular.soltaPuro = true end
-      if not fechou or X.faltaAtributos(o) > atr0 + 0.01 or c.faltaRes(o) > c.faltaRes(oIni) then
+      if not fechou or X.faltaAtributos(o) > atr0 + 0.01 or c.faltaRes(o) > c.faltaRes(oIni) or not segura(nil) then
         res.naoFecha = res.naoFecha or {} res.naoFecha[#res.naoFecha + 1] = modo.id return
       end
       if modo.id == "livre" then

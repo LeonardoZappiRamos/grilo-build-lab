@@ -10,7 +10,7 @@ Licença MIT (arquivo `LICENSE`). Vale para o código escrito para o PQP: `app/`
 
 | O quê | De onde | Licença |
 |---|---|---|
-| Árvore passiva, gemas, bases, imagens das peças e textos em português dos nomes | [PoE2DB](https://poe2db.tw) | CC BY-NC-SA 3.0: uso **não comercial**, com crédito, e quem modificar compartilha pela mesma licença. Por isso o app não pode ser vendido. |
+| Árvore passiva, gemas, bases, tabela de Affinities, imagens das peças e textos em português dos nomes | [PoE2DB](https://poe2db.tw) | CC BY-NC-SA 3.0: uso **não comercial**, com crédito, e quem modificar compartilha pela mesma licença. Por isso o app não pode ser vendido. |
 | Cálculo de dano e defesa (pasta `pob/`) | [Path of Building Community PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | MIT (`pob/LICENSE.md`) |
 | Lista de nomes e atributos em português (`dados/traducao-pt.js`) | [Exiled Exchange 2](https://github.com/Kvan7/Exiled-Exchange-2), Copyright (c) 2020 Alexander Drozdov | MIT |
 | Textos de atributo em inglês e português | Mercado oficial ([pathofexile.com](https://www.pathofexile.com/trade2)) | Grinding Gear Games |

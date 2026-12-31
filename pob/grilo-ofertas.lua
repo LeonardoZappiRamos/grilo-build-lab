@@ -33,13 +33,13 @@ local function conjuntos()
   end
   return t
 end
-local function com(ov, set) local t = {} for k, v in pairs(ov or {}) do t[k] = v end t.weaponSet = set return t end
+local CONJ = assert(loadfile("grilo-conjuntos.lua"))()(calcular)
 -- Falta de atributo em cada conjunto de armas (a arma de preparo também tem de continuar ligada).
 local function faltas(ov, sets)
   local r = {}
   for _, n in ipairs(sets) do
-    local ok, o = pcall(calcular, com(ov, n))
-    if ok and o then local f = {} for _, k in ipairs(ATR) do local v = (o["Req" .. k] or 0) - (o[k] or 0) if v > 0.01 then f[k] = math.ceil(v) end end r[tostring(n)] = { falta = f, espirito = num(o.SpiritUnreserved) } end
+    local o = CONJ.conta(ov, n)
+    if o then local f = {} for _, k in ipairs(ATR) do local v = (o["Req" .. k] or 0) - (o[k] or 0) if v > 0.01 then f[k] = math.ceil(v) end end r[tostring(n)] = { falta = f, espirito = num(o.SpiritUnreserved) } end
   end
   return r
 end
@@ -181,6 +181,7 @@ local function fotografar()
   O.principal = build.skillsTab.socketGroupList[build.mainSocketGroup] O.parte = O.principal.mainActiveSkill
   O.conjunto = build.itemsTab.activeItemSet.weaponSet O.usa = {} for _, g in ipairs(build.skillsTab.socketGroupList) do local t = {} for _, k in ipairs({ "usingSkillSet", "set1", "set2", "set3" }) do t[k] = { g[k] } end O.usa[g] = t end
   O.original = {} for _, s in ipairs(posicoes()) do O.original[s] = H.itemNoSlot(s) end
+  O.modelo = {} if H.vazias then local ok, l = pcall(H.vazias) if ok then for _, x in ipairs(l) do O.modelo[x.slot] = x.item end else X.log("espaços vazios", l) end end -- o que cabe em cada espaço vazio: sem isto, quem não usa foco nunca recebia oferta de foco
   O.sets = conjuntos() O.o0 = calcular(nil) O.nos = nosHoje() O.falta0 = faltas(nil, O.sets)
   O.hoje = numeros(O.o0)
 end
@@ -221,7 +222,9 @@ local function montarItem(a)
 end
 local function cabe(it, s)
   local ok, sim = pcall(function() return build.itemsTab.slots[s] and build.itemsTab:IsItemValidForSlot(it, s) end)
-  return ok and sim and not (s == "Weapon 2" and not O.original[s]) and not (s:find("^Weapon") and not O.original[s])
+  if not (ok and sim) then return false end
+  if s:find("^Weapon") and not O.original[s] then local m = O.modelo and O.modelo[s] return m and m.type == it.type and (m.base.subType or "") == (it.base.subType or "") or false end -- mão vazia: só o par da arma de hoje
+  return true
 end
 
 -- O personagem está como antes? Se uma medição parou no meio, veste tudo de novo e refaz a árvore. Devolve false só se nem assim voltou.
@@ -337,8 +340,9 @@ function O.candidatos(pedido)
   local base = valor(O.o0)
   local vistos = {}
   for _, s in ipairs(posicoes(pedido.posicoes)) do
-    local it, joia = O.original[s], s:find("^Jewel") and true or false
-    local p = { slot = s, hoje = ficha(it), pesos = {}, arma = it and it.base.weapon and true or nil }
+    local it, joia = O.original[s] or O.modelo[s], s:find("^Jewel") and true or false
+    local vazio = it and it.vazia or nil
+    local p = { slot = s, hoje = not vazio and ficha(it) or nil, vazio = vazio and { tipo = it.type, sub = it.base.subType } or nil, pesos = {}, arma = it and it.base.weapon and true or nil }
     -- o código de busca de cada linha da peça de hoje: se uma delas mantém a build de pé, a busca pede outra igual
     if it then p.codigos = {} for _, l in ipairs(it.explicitModLines or {}) do if l.line then local id = X.unicos.codigo(l.line, (it.base.weapon or it.base.armour) and true or false) if id then p.codigos[#p.codigos + 1] = { linha = l.line, id = id } end end end end
     local wd = p.arma and it.weaponData and it.weaponData[1]

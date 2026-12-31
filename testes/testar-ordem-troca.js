@@ -12,6 +12,7 @@ local function rodar(SLOTS, hoje, novo)
   local function nos() return { Str = 0, Dex = 0, Int = 0 } end local function voltarArvore() end
   local function calcular() local da, pede, d = 0, 0, 0 for _, p in pairs(agora) do da = da + (p.da or 0) pede = math.max(pede, p.pede or 0) d = d + (p.dano or 0) end return { falta = math.max(0, pede - da), d = d } end
   local X = { faltaAtributos = function(o) return o.falta end, reconstruir = function() end } local function semPeso(o) return o.d end local function dps(o) return o.d end local function ehp() return 1 end
+  local segura = function() return calcular().falta == 0 end -- no motor: grilo-conjuntos.lua, provado em testar-conjuntos.js
 ${src.slice(i, j)}
   local ordem = ordemSegura({}) local t, pior = {}, 0
   for s, p in pairs(hoje) do agora[s] = p end

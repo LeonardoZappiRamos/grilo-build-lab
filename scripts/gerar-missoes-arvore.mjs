@@ -1,0 +1,16 @@
+// Recompensas permanentes de missão que aparecem como pontos no centro da árvore. Uso: node scripts/gerar-missoes-arvore.mjs
+// O Path of Building instalado só conhece essas recompensas como opções de configuração. Este arquivo liga uma coisa à outra: pob/grilo-missoes.lua lê e aplica.
+// Escolha (ex.: +5% de fogo ou +5 de Força): achada pelo TEXTO do efeito, não pelo número do ponto. Fixa: o ponto vem sem texto na fonte, então o número está na tabela abaixo,
+// provado comparando personagens que fizeram missões diferentes com os números do site (docs/lista-de-pedidos.md).
+import { readFileSync, writeFileSync } from 'node:fs'; import { join, dirname } from 'node:path'; import { fileURLToPath } from 'node:url';
+const R = join(dirname(fileURLToPath(import.meta.url)), '..'), t = readFileSync(join(R, 'dados/arvore.js'), 'utf8'), A = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)), q = readFileSync(join(R, 'pob/Data/QuestRewards.lua'), 'utf8');
+const norma = l => l.map(x => x.toLowerCase().replace(/\bglobal /g, '').replace(/\s+/g, ' ').trim()).filter(Boolean).sort().join('|');
+const FIXAS = { 34570: 'Beira', 46213: 'King In The Mists', 17386: 'Candlemass', 49308: 'Sisters of Garukhan Shrine', 49123: 'Blackjaw', 14354: 'Ignagduk', 9654: 'Silent Hall', 48343: 'Molten Shrine', 55625: 'Lythara' }, INFERIDAS = ['34570', '46213'];
+const missoes = q.split(/\n\t\{/).slice(1).map(b => { const c = k => (new RegExp(`\\["${k}"\\] = "([^"]*)"`).exec(b) || [])[1], op = /\["Options"\] = \{([\s\S]*?)\n\t\t\}/.exec(b); return { var: 'quest' + c('Description') + c('Area') + c('Info'), info: c('Info'), linha: c('Stat'), usa: !/\["useConfig"\] = false/.test(b), opcoes: op ? [...op[1].matchAll(/"((?:[^"\\]|\\.)*)"/g)].map(m => m[1].replace(/\\n/g, '\n').replace(/\\t/g, '\t')) : null }; }).filter(m => m.usa);
+const fixas = {}, efeitos = {}, sem = [];
+for (const [id, info] of Object.entries(FIXAS)) { const m = missoes.find(x => x.info === info && !x.opcoes); if (!m) throw new Error('missão sumiu: ' + info); fixas[id] = { var: m.var, linha: m.linha, ...(INFERIDAS.includes(id) ? { inferida: true } : {}) }; }
+for (const m of missoes) for (const o of m.opcoes || []) { const ids = Object.entries(A.substituicoes).filter(([, x]) => norma(x.s) === norma(o.split('\n'))).map(([k]) => k); if (!ids.length) sem.push(m.info + ': ' + o.replace(/\s+/g, ' ')); for (const id of ids) (efeitos[id] ??= []).push({ var: m.var, val: o, nome: A.substituicoes[id].n }); }
+const centro = Object.entries(A.nos).filter(([k, n]) => k !== 'root' && !n.n && !n.a && Math.hypot(n.x, n.y) < 3000).map(([k]) => k);
+const opcoes = missoes.filter(m => m.opcoes).map(m => m.var), soltos = missoes.filter(m => !m.opcoes && !Object.values(fixas).some(f => f.var === m.var)).map(m => m.info);
+writeFileSync(join(R, 'dados/missoes-arvore.json'), JSON.stringify({ patch: A.patch, centro, fixas, efeitos, escolhas: opcoes, semEfeito: sem, semPonto: soltos }, null, 1) + '\n');
+console.log('pontos do centro', centro.length, '| fixas', Object.keys(fixas).length, '| efeitos de escolha', Object.keys(efeitos).length, '| com mais de um dono', Object.values(efeitos).filter(x => x.length > 1).length, '| opções sem efeito', sem, '| fixas sem ponto', soltos);
