@@ -3,6 +3,9 @@
 body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 main,.topo,footer{width:min(1100px,94%);margin:auto}
 .topo{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0;border-bottom:1px solid var(--borda)}
+.topo-dir{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.btn-conta-topo{min-height:34px;padding:4px 12px;font-size:13px;border-radius:20px;background:#152131;border-color:var(--borda);color:var(--suave)}
+.btn-conta-topo[aria-expanded=true]{border-color:var(--ouro);color:var(--ouro)}
 .marca{font:bold 21px Georgia,serif;letter-spacing:3px}
 .marca small{font:600 11px system-ui;letter-spacing:1.5px;color:var(--suave)}
 .ouro{color:var(--ouro)}.menta{color:var(--menta)}
@@ -236,3 +239,23 @@ footer button{min-height:36px;padding:6px 10px;font-size:13px}
 .conta-poe-vinculo{margin-top:10px;padding:10px 12px;border:1px solid var(--borda);border-radius:8px;background:#0f1721;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .conta-poe-prog{font-size:13px;color:var(--menta);margin-top:4px}
 @media (max-width:640px){.conta-poe-pers{grid-template-columns:1fr}}
+/* Melhorias de usabilidade, navegação e toque */
+.abas-barra{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0}
+.abas-barra .abas{margin:0}
+.abas-acoes{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-left:auto}
+.btn-modo-abas{font-size:14px;border-color:var(--borda);color:var(--menta);background:#102226}
+.entrada-barra{display:flex;align-items:center;margin-bottom:10px}
+.voltar-inicio{margin-left:0}
+.opcoes button.modo-recomendado{border-color:#6b5520}
+.opcoes button b{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.guia-importar{margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--borda)}
+.guia-importar p{margin:0 0 6px;color:var(--texto)}
+.guia-importar ol{margin:0;padding-left:20px;color:var(--suave);font-size:14px}
+.guia-importar li{margin:3px 0}
+.acoes-calculo{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px}
+.drops-caixa>summary{cursor:pointer;color:var(--ouro);font-weight:600}
+.drops-caixa[open]>summary{margin-bottom:12px}
+.drops-caixa .drops{margin:0;border:0;padding:0;background:none}
+.oauth-avancado{margin-top:10px;padding-top:10px;border-top:1px solid var(--borda)}
+.oauth-avancado>summary{cursor:pointer;color:var(--suave);font-size:14px}
+@media (max-width:820px){.btn-mini,.miudo,.arvore-subabas button,.nota-nivel button,.conta-poe-acoes button,.conta-poe-acoes a.btn,.btn-conta-topo{min-height:44px}}

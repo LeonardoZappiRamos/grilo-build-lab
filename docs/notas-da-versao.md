@@ -1,3 +1,16 @@
+## O que mudou na 0.3.6
+
+31 de dezembro de 2026. Foco em simplicidade e navegação guiada para iniciantes.
+
+### Melhorado
+- **Modo Iniciante vs. Modo Avançado:** no caminho "Começar do zero", o app abre com as 3 abas essenciais (`Agora`, `Passo a passo` e `Árvore`), com um botão para alternar para todas as abas avançadas a qualquer momento.
+- **Entrada guiada:** destaque para "Começar do zero", botão "Trocar objetivo", passo a passo curto para copiar o link do `poe.ninja` / `Path of Building` e painel de conta PoE 2 (OAuth) recolhido no cabeçalho.
+- **Builds prontas primeiro:** o seletor de habilidade mostra por padrão o guia pronto de abertura imediata, deixando combinações personalizadas (~15 min) em opção separada.
+- **Quanto vale meu item e Melhorar:** caixa de `Ctrl+V` no topo de "Quanto vale meu item" e avisos recolhidos em "Melhorar".
+- **Acessibilidade, mobile e desempenho:** navegação por teclado nas abas (`tablist`), correção de rolagem em tabelas, alvos de toque `>= 44px` no mobile e menos realocações no canvas da árvore.
+
+---
+
 ## O que mudou na 0.3.5
 
 28 de dezembro de 2026. Esta lista reúne tudo o que foi feito depois da 0.3.4.

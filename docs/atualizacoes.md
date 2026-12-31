@@ -4,6 +4,7 @@ Cada envio com mudança no app ganha um número próprio. O número do seu app a
 
 | Versão | Data | Onde está | O que mudou |
 |---|---|---|---|
+| **0.3.6** | 31/12/2026 | [Para baixar](https://github.com/OhGrilo/grilo-build-lab/releases/tag/v0.3.6) | Interface simplificada para iniciantes (modo Iniciante com 3 abas e modo Avançado), entrada guiada, OAuth no topo discreto e acessibilidade/mobile melhorados. |
 | **0.3.5** | 28/12/2026 | [Para baixar](https://github.com/OhGrilo/grilo-build-lab/releases/tag/v0.3.5) | Dano exagerado corrigido, leitura completa do personagem, 397 builds e 26 endgames recalculados. [Lista completa](notas-da-versao.md) |
 | **0.3.4** | 25/12/2026 | [Para baixar](https://github.com/OhGrilo/grilo-build-lab/releases/tag/v0.3.4) | "Melhorar" e "Mudar" voltaram a funcionar, filtro de drops, janelinha de preço e "Atualizar agora" |
 

@@ -4,7 +4,7 @@ Planejador de builds de **Path of Exile 2**, em português, para quem acha o Pat
 
 Você escolhe ou cola a sua build. O app lê a árvore, os itens e as habilidades, faz as contas e diz o que procurar.
 
-> **Versão do código: 0.3.5** (28/12/2026), a mesma que está para baixar. O que mudou em cada uma: **[Atualizações](docs/atualizacoes.md)**.
+> **Versão do código: 0.3.6** (31/12/2026), a mesma que está para baixar. O que mudou em cada uma: **[Atualizações](docs/atualizacoes.md)**.
 
 > **Projeto em obras.** Ainda estamos arrumando tudo e falta muita coisa. As builds não foram testadas dentro do jogo e os números podem mudar. Para usar, baixe a versão publicada em **Releases**; o código daqui pode estar à frente dela. O que já foi feito e o que falta está em **[Onde o projeto está](docs/andamento.md)**.
 

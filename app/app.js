@@ -12,13 +12,14 @@
   const CORES_CONJ = { I: '#ff5a4a', II: '#5fd36a', III: '#4f9dff' };
   const FOCOS = [['mapas', 'Mais mapas'], ['equilibrado', 'Equilibrado'], ['chefes', 'Mais chefes']];
   const ABAS = [['agora', 'Agora'], ['explica', 'Como funciona'], ['escudeiro', 'Escudeiro'], ['passos', 'Passo a passo'], ['arvore', 'Árvore'], ['conjuntos', 'Alternativa de armas'], ['equip', 'Itens'], ['endgame', 'Endgame'], ['set2', 'Set secundário'], ['conflitos', 'Conflitos'], ['calculo', 'Como foi calculado']];
+  const ABAS_INICIANTE = new Set(['agora', 'passos', 'arvore', 'escudeiro']);
 
   // Os três caminhos do app. "zero" monta uma build; os outros dois partem de um personagem lido.
   const MODOS = {
-    zero: { nome: 'Começar do zero', texto: 'Escolha a classe, a arma e a habilidade. Receba a árvore, os itens e o passo a passo desde o nível 1.' },
-    mudar: { nome: 'Mudar minha build', texto: 'Você já está no endgame e quer trocar de ascensão, de arma ou de habilidade.', rotulo: 'Cole o link do seu personagem no poe.ninja', exemplo: 'https://poe.ninja/poe2/profile/…/character/…' },
-    melhorar: { nome: 'Melhorar a build atual', texto: 'Você gosta da sua build e quer saber que itens trocar para ela render mais.', rotulo: 'Cole o link ou o código do Path of Building (PoB)', exemplo: 'https://pobb.in/… ou o código que o PoB exporta' },
-    valor: { nome: 'Quanto vale meu item', texto: 'Filtro com os preços do dia, janelinha de preço dentro do jogo e a busca de itens parecidos no mercado.' },
+    zero: { nome: 'Começar do zero', destaque: 'Recomendado para iniciantes', texto: 'Escolha a classe, a arma e a habilidade. Receba a árvore, os itens e o passo a passo desde o nível 1.' },
+    mudar: { nome: 'Mudar minha build', texto: 'Você já está no endgame e quer trocar de ascensão, de arma ou de habilidade.', rotulo: 'Cole o link do seu personagem no poe.ninja', exemplo: 'https://poe.ninja/poe2/profile/…/character/…', guia: ['Abra poe.ninja/poe2 e entre em Builds.', 'Procure o nome do seu personagem.', 'Copie o endereço da página no navegador e cole aqui.'] },
+    melhorar: { nome: 'Melhorar a build atual', texto: 'Você gosta da sua build e quer saber que itens trocar para ela render mais.', rotulo: 'Cole o link ou o código do Path of Building (PoB)', exemplo: 'https://pobb.in/… ou o código que o PoB exporta', guia: ['No Path of Building, clique em Import/Export Build.', 'Clique em Generate e copie o código ou link (pobb.in).', 'Cole aqui (ou use um link do seu personagem no poe.ninja).'] },
+    valor: { nome: 'Quanto vale meu item', texto: 'Cole um item copiado do jogo para ver o preço, ou configure o filtro de drops e a janelinha.' },
   };
   const ABAS_LIDO = { mudar: [['resumo', 'Resumo'], ['fazer', 'O que fazer'], ['itens', 'Itens e joias'], ['numeros', 'Números']], melhorar: [['resumo', 'Resumo'], ['itens', 'Itens e joias'], ['fazer', 'Passivas e suportes'], ['numeros', 'Números']] };
   const ESTILOS = ['troca', 'mapas', 'chefe'];
@@ -63,7 +64,7 @@
     wolf: { nome: 'Lobo (Wolf)', gemas: ['Lunar Assault', 'Arctic Howl', 'Cross Slash'] },
     wyvern: { nome: 'Wyvern', gemas: ['Oil Barrage', 'Rolling Magma', 'Wing Blast', 'Flame Breath'] },
   };
-  const PERFIL_PADRAO = () => ({ nivel: 1, saldo: 0, pontos: null, espirito: null, ato: null, pontosConjunto: null, foco: 'equilibrado', segundaArma: 'talvez', variante: null, arma: null, forma: null, gema: '*', estilo: null, tenho: {}, precos: {} });
+  const PERFIL_PADRAO = () => ({ nivel: 1, saldo: 0, pontos: null, espirito: null, ato: null, pontosConjunto: null, foco: 'equilibrado', segundaArma: 'talvez', variante: null, arma: null, forma: null, gema: '*', personalizarGema: false, estilo: null, tenho: {}, precos: {} });
   function validarPerfil(p) {
     const out = PERFIL_PADRAO();
     if (!p || typeof p !== 'object') return out;
@@ -76,7 +77,7 @@
     if (FOCOS.some(f => f[0] === p.foco)) out.foco = p.foco;
     if (['talvez', 'sim', 'nao'].includes(p.segundaArma)) out.segundaArma = p.segundaArma;
     if (typeof p.variante === 'string' && /^[a-z0-9-]{1,30}$/.test(p.variante)) out.variante = p.variante;
-    if (typeof p.arma === 'string' && Object.hasOwn(OPC.armas, p.arma)) { out.arma = p.arma; if (p.arma === 'talisman' && Object.hasOwn(FORMAS_TALISMAN, p.forma)) out.forma = p.forma; if (typeof p.gema === 'string' && /^[A-Za-z' ,:-]{1,50}$/.test(p.gema)) out.gema = p.gema; }
+    if (typeof p.arma === 'string' && Object.hasOwn(OPC.armas, p.arma)) { out.arma = p.arma; if (p.arma === 'talisman' && Object.hasOwn(FORMAS_TALISMAN, p.forma)) out.forma = p.forma; if (typeof p.gema === 'string' && /^[A-Za-z' ,:-]{1,50}$/.test(p.gema)) out.gema = p.gema; out.personalizarGema = !!(p.personalizarGema || (out.gema && out.gema !== '*')); }
     if (ESTILOS.includes(p.estilo)) out.estilo = p.estilo;
     for (const [k, v] of Object.entries(p.tenho || {})) if (typeof k === 'string' && k.length < 60 && v === true) out.tenho[k] = true;
     for (const [k, v] of Object.entries(p.precos || {})) if (typeof k === 'string' && k.length < 60) { const n = numero(v, 0, 1e6, null); if (n !== null) out.precos[k] = n; }
@@ -84,12 +85,14 @@
   }
   const classesValidas = () => A.classes.filter(c => c.ascensoes.some(a => a.nome));
   function validarEstado(s) {
-    const e = { versao: VERSAO, classe: 'Shadow', asc: 'Infiltrator', modo: null, sel: {}, aba: 'agora', abaLido: 'resumo', perfis: {}, personagem: null, invest: {} };
+    const e = { versao: VERSAO, classe: 'Shadow', asc: 'Infiltrator', modo: null, sel: {}, aba: 'agora', abaLido: 'resumo', avancado: false, nivelAberto: false, perfis: {}, personagem: null, invest: {} };
     if (!s || typeof s !== 'object') return e;
     const cls = classesValidas().find(c => c.nome === s.classe);
     if (cls) { e.classe = cls.nome; e.asc = cls.ascensoes.some(a => a.nome === s.asc) ? s.asc : cls.ascensoes.find(a => a.nome).nome; }
     if (ABAS.some(a => a[0] === s.aba)) e.aba = s.aba;
     if (Object.hasOwn(MODOS, s.modo)) e.modo = s.modo;
+    e.avancado = !!(s.avancado);
+    e.nivelAberto = !!(s.nivelAberto);
     for (const m of Object.keys(MODOS)) { const x = s.sel && s.sel[m], c = x && classesValidas().find(k => k.nome === x.classe); if (c && c.ascensoes.some(a => a.nome && a.nome === x.asc)) e.sel[m] = { classe: c.nome, asc: x.asc, id: typeof x.id === 'string' && /^[0-9a-f]{16}$/.test(x.id) ? x.id : null }; }
     if (['resumo', 'fazer', 'itens', 'numeros'].includes(s.abaLido)) e.abaLido = s.abaLido;
     if (s.invest && typeof s.invest === 'object') for (const k of [...Object.keys(ESPACO_PT).flatMap(x => [x, x + '-custo', x + '-alto']), 'Joia', 'Secundaria']) { const x = s.invest[k]; if (x && Number.isInteger(x.v) && x.v >= 1 && x.v <= 1e6 && ['divine', 'exalted', 'chaos'].includes(x.m)) e.invest[k] = { v: x.v, m: x.m }; }
@@ -292,8 +295,15 @@
     const daAtual = meu && habPrincipal(meu), secundaria = querSecundaria();
     $('rotulo-gema').textContent = secundaria ? 'Habilidade da arma secundária' : 'Habilidade principal';
     const m = p.arma && melhorDe(p.arma);
-    const rotuloMelhor = !p.arma ? 'Escolha a arma primeiro' : secundaria ? '★ O app escolhe' : formaAtiva ? '★ A melhor em ' + formaAtiva.nome + (m && formaAtiva.gemas.includes(m.gema) ? ' (' + m.gema + ')' : '') : '★ A melhor com esta arma' + (m ? ' (' + m.gema + ')' : '');
-    $('gema').replaceChildren(h('option', { value: '*' }, rotuloMelhor), ...gemas.map(g => h('option', { value: g.n }, g.n + (g.minha || daAtual && p.arma === meu.arma && g.n === daAtual.gema ? ' · a sua' : g.nv > 1 ? ' · nível ' + g.nv : '') + (g.cond ? ' · só com cargas ou condição' : ''))));
+    const rotuloMelhor = !p.arma ? 'Guia recomendado da ascensão (⚡ abre na hora)' : secundaria ? '★ O app escolhe' : formaAtiva ? '★ A melhor em ' + formaAtiva.nome + (m && formaAtiva.gemas.includes(m.gema) ? ' (' + m.gema + ')' : '') : '★ A melhor com esta arma' + (m ? ' (' + m.gema + ') · ⚡ Guia pronto' : '');
+    const soProntas = estado.modo === 'zero' && !p.personalizarGema && !estado.avancado;
+    const opcoesGema = soProntas
+      ? (p.arma ? [h('option', { value: '__personalizar__' }, '⏳ Calcular outra habilidade personalizada (~15 min)…')] : [])
+      : gemas.map(g => {
+          const pronta = m && g.n === m.gema;
+          return h('option', { value: g.n }, g.n + (g.minha || daAtual && p.arma === meu.arma && g.n === daAtual.gema ? ' · a sua' : g.nv > 1 ? ' · nível ' + g.nv : '') + (g.cond ? ' · só com cargas ou condição' : '') + (estado.modo === 'zero' ? (pronta ? ' · ⚡ Guia pronto' : ' · ⏳ 10–20 min') : ''));
+        });
+    $('gema').replaceChildren(h('option', { value: '*' }, rotuloMelhor), ...opcoesGema);
     $('gema').value = p.gema; $('gema').disabled = !p.arma;
     $('nivel').value = p.nivel;
     $('pontos').value = p.pontos === null ? '' : p.pontos;
@@ -317,9 +327,13 @@
     montarEscolha(); desenhar();
   });
   $('asc').addEventListener('change', e => { mudarPara(estado.classe, e.target.value); montarEscolha(); desenhar(); });
-  $('arma').addEventListener('change', e => { const p = perfil(); p.arma = Object.hasOwn(OPC.armas, e.target.value) ? e.target.value : null; p.forma = null; p.estilo = null; p.gema = meu && p.arma === meu.arma ? habPrincipal(meu).gema : '*'; montarEscolha(); desenhar(); });
+  $('arma').addEventListener('change', e => { const p = perfil(); p.arma = Object.hasOwn(OPC.armas, e.target.value) ? e.target.value : null; p.forma = null; p.estilo = null; p.personalizarGema = false; p.gema = meu && p.arma === meu.arma ? habPrincipal(meu).gema : '*'; montarEscolha(); desenhar(); });
   $('forma').addEventListener('change', e => { const p = perfil(); p.forma = Object.hasOwn(FORMAS_TALISMAN, e.target.value) ? e.target.value : null; if (p.gema !== '*' && p.forma && !FORMAS_TALISMAN[p.forma].gemas.includes(p.gema)) p.gema = '*'; montarEscolha(); desenhar(); });
-  $('gema').addEventListener('change', e => { perfil().gema = e.target.value; montarEscolha(); desenhar(); });
+  $('gema').addEventListener('change', e => {
+    const p = perfil();
+    if (e.target.value === '__personalizar__') { p.personalizarGema = true; p.gema = '*'; montarEscolha(); return; }
+    p.gema = e.target.value; montarEscolha(); desenhar();
+  });
   for (const [id, n] of [['ir-comeco', 1], ['ir-fim', 90]]) $(id).addEventListener('click', () => { const p = perfil(); p.nivel = n; p.pontos = null; p.ato = null; montarEscolha(); desenhar(); });
   // Campos numéricos: só gravam valores válidos; campo vazio volta ao valor salvo ao sair.
   function ligarNumero(id, ler) {
@@ -755,7 +769,7 @@
       p.nivel > 1 ? h('p', { class: 'nota-nivel' }, `Mostrando o plano de quem já está no nível ${p.nivel}. Vai começar agora? `, h('button', { onclick: () => $('ir-comeco').click() }, 'Começar do nível 1')) : null,
       h('section', { class: 'painel destaque' },
         h('small', { class: 'ouro' }, `FASE ${idx + 1} DE ${guia.fases.length} · NÍVEIS ${f.niveis[0]}–${f.niveis[1]}`),
-        h('h1', {}, f.nome),
+        h('h2', {}, f.nome),
         h('p', {}, f.objetivo),
         achados.length ? h('p', {}, etiqueta('erro', achados.length + ' alerta(s) nesta fase'), ' ', h('button', { onclick: () => irPara('conflitos') }, 'Ver conflitos')) : h('p', {}, etiqueta('ok', 'Sem conflitos nesta fase'))),
       h('div', { class: 'grade' },
@@ -791,7 +805,7 @@
     const { plano, asc } = rotaDoGuia(guia);
     const caminho = guia.gerado ? Caminho.montar(guia) : [];
     return [caminho.length ? h('section', { class: 'painel' }, h('h2', {}, 'Do zero ao endgame'), h('p', {}, 'Para quem começa sem nada. Nenhuma fase até o nível 90 precisa de item único.'),
-        h('div', { class: 'rolagem' }, h('table', { class: 'tabela' }, h('thead', {}, h('tr', {}, ['Etapa', 'Habilidade e suportes', 'Arma', 'Ascensão', 'Dano/s', 'Vida efetiva', 'Quanto gastar'].map(t => h('th', {}, t)))), h('tbody', {}, caminho.map(l => h('tr', {}, h('td', {}, h('b', {}, l.etapa), h('br'), h('small', {}, `nível ${l.niveis}`)),
+        h('div', { class: 'rola' }, h('table', { class: 'tabela' }, h('thead', {}, h('tr', {}, ['Etapa', 'Habilidade e suportes', 'Arma', 'Ascensão', 'Dano/s', 'Vida efetiva', 'Quanto gastar'].map(t => h('th', {}, t)))), h('tbody', {}, caminho.map(l => h('tr', {}, h('td', {}, h('b', {}, l.etapa), h('br'), h('small', {}, `nível ${l.niveis}`)),
           h('td', {}, l.inicio ? h('small', {}, `Comece com ${l.inicio}. `) : null, h('b', {}, l.habilidade || '–'), l.suportes.length ? [h('br'), h('small', {}, l.suportes.join(', '))] : null, l.porque ? [h('br'), h('small', { class: 'porque' }, l.porque)] : null), h('td', {}, l.arma), h('td', {}, l.ascensao ? l.ascensao + ' de 8' : '–'), h('td', {}, l.dps ? fmt(l.dps) : '–'), h('td', {}, l.ehp ? fmt(l.ehp) : '–'), h('td', {}, l.custo))))))) : null,
       h('p', {}, 'O plano inteiro, do nível 1 ao endgame. A sua fase atual já vem aberta.'),
       guia.fases.map((f, i) => {
@@ -873,7 +887,8 @@
     function pintar() {
       const dpr = window.devicePixelRatio || 1, w = canvas.clientWidth, hh = canvas.clientHeight;
       if (!w || !hh) return;
-      canvas.width = w * dpr; canvas.height = hh * dpr;
+      const cw = Math.round(w * dpr), ch = Math.round(hh * dpr);
+      if (canvas.width !== cw || canvas.height !== ch) { canvas.width = cw; canvas.height = ch; }
       const c = canvas.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, w, hh);
       const filtrando = buscaSet.size > 0;
 
@@ -1037,7 +1052,7 @@
       if (!melhor) { dica.style.display = 'none'; return; }
       const n = Rota.noDaClasse(A, melhor, plano.classe);
       dica.replaceChildren(h('b', {}, n.n), faseDoNo.has(melhor) ? h('div', { class: 'ouro' }, `Rota: ponto ${ordemNo.get(melhor)} · fase ${faseDoNo.get(melhor) + 1}`) : null, conjDoNo.has(melhor) ? h('div', { class: 'ouro' }, `Conjunto de armas ${conjDoNo.get(melhor)}`) : null, ...(n.s || []).map(s => h('div', {}, s)));
-      dica.style.display = 'block'; dica.style.left = Math.min(mx + 14, b.width - 290) + 'px'; dica.style.top = (my + 14) + 'px';
+      dica.style.display = 'block'; dica.style.left = Math.max(0, Math.min(mx + 14, b.width - 290)) + 'px'; dica.style.top = (my + 14) + 'px';
     });
     canvas.addEventListener('pointerleave', () => { dica.style.display = 'none'; });
     canvas.addEventListener('wheel', e => {
@@ -1389,8 +1404,8 @@
   // Como o otimizador chegou nesta build: o que foi comparado e por quê.
   function abaCalculo(guia) {
     const c = guia.calculo, fmt = n => Math.round(n || 0).toLocaleString('pt-BR');
-    const tabela = (linhas, cab) => h('table', { class: 'tabela' }, h('thead', {}, h('tr', {}, cab.map(x => h('th', {}, x)))),
-      h('tbody', {}, linhas.map(l => h('tr', {}, l.map(x => h('td', {}, x))))));
+    const tabela = (linhas, cab) => h('div', { class: 'rola' }, h('table', { class: 'tabela' }, h('thead', {}, h('tr', {}, cab.map(x => h('th', {}, x)))),
+      h('tbody', {}, linhas.map(l => h('tr', {}, l.map(x => h('td', {}, x)))))));
     return [
       h('section', { class: 'painel destaque' }, h('h2', {}, 'Como o app chegou nesta build'),
         h('p', {}, `Tudo foi calculado pelo Path of Building (o mesmo programa que os jogadores usam), no nível ${c.nivel}, com ${c.pontos} pontos de passiva (nível + missões) e 8 de ascensão.`),
@@ -1431,12 +1446,15 @@
     const p = perfil(), d = pedidos.get(chavePedido()) || { estado: 'carregando' };
     const titulo = `${estado.asc} · ${OPC.armas[p.arma].nome}${p.gema === '*' ? '' : ' · ' + p.gema}`;
     const pedir = () => { const k = chavePedido(); pedidos.set(k, { estado: 'fila', segundos: 0 }); desenhar(); consultar(k, combinacao(), true); };
+    const m = (OPC.melhores[estado.classe + '/' + estado.asc] || []).find(x => x.arma === p.arma);
+    const voltarPronta = () => { p.gema = '*'; p.personalizarGema = false; if (!m) p.arma = null; montarEscolha(); desenhar(); };
+    const btnPronta = h('button', { type: 'button', onclick: voltarPronta }, m ? `Abrir guia pronto (${m.gema})` : 'Abrir guia recomendado da ascensão');
     if (d.estado === 'carregando') return [h('section', { class: 'painel destaque' }, h('h1', {}, titulo), h('p', {}, 'Abrindo a build…'))];
     if (d.estado === 'fila' || d.estado === 'calculando') return [h('section', { class: 'painel destaque' }, h('h1', {}, titulo), h('h3', {}, d.estado === 'fila' ? 'Na fila para calcular…' : `Calculando há ${d.segundos} segundos…`),
-      h('progress', { max: 1200, value: Math.min(1180, d.segundos || 0), 'aria-label': 'Progresso estimado' }), h('p', {}, 'Leva de 10 a 20 minutos. O app está testando ascensão, árvore, suportes, itens únicos, joias e set secundário. Pode mexer em outra build enquanto isso; esta fica guardada.'))];
+      h('progress', { max: 1200, value: Math.min(1180, d.segundos || 0), 'aria-label': 'Progresso estimado' }), h('p', {}, 'Leva de 10 a 20 minutos. O app está testando ascensão, árvore, suportes, itens únicos, joias e set secundário. Pode mexer em outra build enquanto isso; esta fica guardada.'), btnPronta)];
     return [h('section', { class: 'painel destaque' }, h('h1', {}, titulo),
-      d.estado === 'erro' ? h('p', {}, etiqueta('erro', 'Não deu certo'), ' ', d.erro) : h('p', {}, 'Esta combinação ainda não foi calculada. O app monta tudo para ela: árvore do nível 1 ao 90, suportes, itens, únicos que combinam e set secundário.'),
-      h('button', { class: 'principal', onclick: pedir }, d.estado === 'erro' ? 'Tentar de novo' : 'Montar esta build (10 a 20 minutos)'))];
+      d.estado === 'erro' ? h('p', {}, etiqueta('erro', 'Não deu certo'), ' ', d.erro) : h('p', {}, 'Esta combinação personalizada ainda não foi calculada. O app monta tudo para ela: árvore do nível 1 ao 90, suportes, itens, únicos que combinam e set secundário.'),
+      h('div', { class: 'acoes-calculo' }, h('button', { class: 'principal', onclick: pedir }, d.estado === 'erro' ? 'Tentar de novo' : 'Montar esta build (10 a 20 minutos)'), ' ', btnPronta))];
   }
 
   function semGuia() {
@@ -1486,14 +1504,23 @@
     if (Object.hasOwn(ABAS_LIDO, estado.modo)) { meu = p; const s = estado.sel[estado.modo]; if (!s || s.id !== p.id) escolhasDoPersonagem(); }
     tudo();
   }
-  // As três opções no topo. Escolhida uma, as outras encolhem e só aparecem os campos dela.
+  // As opções no topo. Escolhida uma, as outras encolhem e só aparecem os campos dela.
   function montarEntrada() {
     const modo = estado.modo, m = MODOS[modo];
     $('entrada').className = 'entrada' + (modo ? ' escolhida' : '');
-    $('entrada').replaceChildren(modo ? '' : h('h1', {}, 'O que você quer fazer?'), h('div', { class: 'opcoes' }, Object.entries(MODOS).map(([id, x]) => h('button', { type: 'button', 'aria-pressed': modo === id ? 'true' : 'false', onclick: () => { if (estado.modo !== id) { usarModo(id); tudo(); } } }, h('b', {}, x.nome), h('span', {}, x.texto)))));
+    $('entrada').replaceChildren(
+      modo ? h('div', { class: 'entrada-barra' }, h('button', { type: 'button', class: 'miudo voltar-inicio', onclick: () => { estado.modo = null; tudo(); } }, '← Trocar objetivo')) : h('h1', {}, 'O que você quer fazer?'),
+      h('div', { class: 'opcoes' }, Object.entries(MODOS).map(([id, x]) => h('button', { type: 'button', class: x.destaque ? 'modo-recomendado' : '', 'aria-pressed': modo === id ? 'true' : 'false', onclick: () => { if (estado.modo !== id) { usarModo(id); tudo(); } } },
+        h('b', {}, x.nome, !modo && x.destaque ? [' ', etiqueta('ok', x.destaque)] : null), h('span', {}, x.texto))))
+    );
     const le = Object.hasOwn(ABAS_LIDO, modo);
     $('importar').hidden = !le; $('form-ninja').hidden = !!meu;
-    if (le) { $('rotulo-link').textContent = m.rotulo; $('link-ninja').placeholder = m.exemplo; }
+    $('importar').querySelector('.guia-importar')?.remove();
+    if (le) {
+      $('rotulo-link').textContent = m.rotulo;
+      $('link-ninja').placeholder = m.exemplo;
+      if (!meu && m.guia) $('importar').prepend(h('div', { class: 'guia-importar' }, h('p', {}, h('b', {}, 'Como pegar o seu link ou código:')), h('ol', {}, m.guia.map(t => h('li', {}, t)))));
+    }
     $('escolha').hidden = !modo || modo === 'valor' || le && !meu;
     $('escolha').className = 'escolha modo-' + modo;
     for (const id of ['campo-classe', 'campo-asc']) $(id).hidden = modo === 'melhorar';
@@ -1688,7 +1715,7 @@
     const c = Cobertura.ler(meu), a = Cobertura.aviso(meu); if (!a) return telaLidaBase();
     const topo = h('section', { class: 'painel destaque', id: 'cobertura' }, h('p', {}, etiqueta(a.tipo, a.titulo), ' ', a.texto), fontesDeDano());
     if (!c.bloqueia) return [topo, telaLidaBase()];
-    if (estado.modo === 'melhorar') { $('abas').replaceChildren(); return [topo, blocoCompanheiro(c), comoFunciona(), avisoAtributos(), blocoOfertas()]; }
+    if (estado.modo === 'melhorar') { $('abas').replaceChildren(); $('abas-acoes').replaceChildren(); return [topo, blocoCompanheiro(c), comoFunciona(), avisoAtributos(), blocoOfertas()]; }
     return [topo, blocoCompanheiro(c), telaLidaBase()];
   }
   function fontesDeDano() {
@@ -1720,15 +1747,21 @@
     if (!mudancas.has(k)) { mudancas.set(k, { estado: 'carregando' }); consultarMudanca(m, false); }
     const d = mudancas.get(k), nomeGema = m.gema === '*' ? 'a melhor habilidade' : m.gema, sec = m.sec && m.sec !== 'auto' ? OPC.armas[m.sec].nome.toLowerCase() : null;
     const titulo = igual ? (sec ? `${hp.gema}, com ${sec} no conjunto II` : `Melhorar a sua ${nomeGema}`) : `${hp.gema} (${meu.ascensao || 'sem ascensão'}) → ${nomeGema} (${m.asc})${sec ? `, com ${sec} no conjunto II` : ''}`;
-    if (d.estado !== 'pronto') return [melhorar ? [blocoTrocado(), blocoOfertas(), blocoPedidos(), avisoRegua(), avisoEco(), blocoParried()] : null, h('section', { class: 'painel destaque' }, h('h1', {}, titulo),
-      d.estado === 'carregando' ? h('p', {}, 'Abrindo…')
-        : d.estado === 'fila' || d.estado === 'calculando' ? [h('h3', {}, d.estado === 'fila' ? 'Na fila para calcular…' : `Calculando há ${d.segundos} segundos…`), h('progress', { max: melhorar ? 150 : 360, value: Math.min(melhorar ? 145 : 350, d.segundos || 0), 'aria-label': 'Progresso estimado' }), h('p', {}, (melhorar ? 'Costuma levar uns 2 minutos; com pouca memória livre no computador, até 7.' : 'Leva de 3 a 7 minutos.') + ' O app parte dos seus itens, joias e árvore de verdade e mede cada troca.')]
-        : [d.estado === 'erro' ? h('p', {}, etiqueta('erro', 'Não deu certo'), ' ', d.erro) : h('p', {}, melhorar ? 'O app lê itens, árvore, ascensão, gemas e as ligações entre eles. Depois traz, para cada espaço, uma peça de custo-benefício e uma de alto investimento, com o dano em primeiro lugar.' : igual ? `O app mede as habilidades de ${sec} na sua árvore e diz o que melhorar no resto da build.` : 'O app parte da sua build real, testa gemas, ascensão, árvore, itens e joias, e compara com só melhorar a atual.'),
-          h('button', { class: 'principal', onclick: () => calcularMudanca(m, igual) }, d.estado === 'erro' ? 'Tentar de novo' : melhorar ? 'Analisar minha build e achar os melhores itens' : igual ? 'Calcular (2 a 5 minutos)' : 'Ver se vale a pena (2 a 5 minutos)')]), melhorar ? [blocoPeca(), avisoAtributos(), arvoreLida()] : null, comoFunciona()];
+    if (d.estado !== 'pronto') {
+      const avisos = melhorar ? [avisoRegua(), avisoEco(), blocoParried()].filter(Boolean) : [];
+      return [h('section', { class: 'painel destaque' }, h('h1', {}, titulo),
+        d.estado === 'carregando' ? h('p', {}, 'Abrindo…')
+          : d.estado === 'fila' || d.estado === 'calculando' ? [h('h3', {}, d.estado === 'fila' ? 'Na fila para calcular…' : `Calculando há ${d.segundos} segundos…`), h('progress', { max: melhorar ? 150 : 360, value: Math.min(melhorar ? 145 : 350, d.segundos || 0), 'aria-label': 'Progresso estimado' }), h('p', {}, (melhorar ? 'Costuma levar uns 2 minutos; com pouca memória livre no computador, até 7.' : 'Leva de 3 a 7 minutos.') + ' O app parte dos seus itens, joias e árvore de verdade e mede cada troca.')]
+          : [d.estado === 'erro' ? h('p', {}, etiqueta('erro', 'Não deu certo'), ' ', d.erro) : h('p', {}, melhorar ? 'O app lê itens, árvore, ascensão, gemas e as ligações entre eles. Depois traz, para cada espaço, uma peça de custo-benefício e uma de alto investimento, com o dano em primeiro lugar.' : igual ? `O app mede as habilidades de ${sec} na sua árvore e diz o que melhorar no resto da build.` : 'O app parte da sua build real, testa gemas, ascensão, árvore, itens e joias, e compara com só melhorar a atual.'),
+            h('button', { class: 'principal', onclick: () => calcularMudanca(m, igual) }, d.estado === 'erro' ? 'Tentar de novo' : melhorar ? 'Analisar minha build e achar os melhores itens' : igual ? 'Calcular (2 a 5 minutos)' : 'Ver se vale a pena (2 a 5 minutos)')]),
+        melhorar ? [blocoTrocado(), blocoOfertas(), blocoPedidos(), avisos.length ? h('details', { class: 'painel' }, h('summary', {}, `Avisos do cálculo (${avisos.length})`), avisos) : null, blocoPeca(), avisoAtributos(), arvoreLida()] : null, comoFunciona()];
+    }
     if (!abas.some(([id]) => id === estado.abaLido)) estado.abaLido = 'resumo';
     const FN = { resumo: lidoResumo, fazer: lidoFazer, itens: lidoItens, numeros: lidoNumeros };
-    $('abas').replaceChildren(...abas.map(([id, nome]) => h('button', { role: 'tab', 'aria-selected': estado.abaLido === id ? 'true' : 'false', onclick: () => { estado.abaLido = id; desenhar(); } }, nome)),
-      botaoPdf(() => ({ titulo: `${meu.nome} · ${titulo}`, abas: abas.map(([id, nome]) => [nome, () => FN[id](d.mudanca, igual, titulo, true)]) })));
+    const btns = abas.map(([id, nome]) => h('button', { role: 'tab', 'aria-selected': estado.abaLido === id ? 'true' : 'false', tabindex: estado.abaLido === id ? '0' : '-1', onclick: () => { estado.abaLido = id; desenhar(); } }, nome));
+    ligarSetasAbas($('abas'), btns);
+    $('abas').replaceChildren(...btns);
+    $('abas-acoes').replaceChildren(botaoPdf(() => ({ titulo: `${meu.nome} · ${titulo}`, abas: abas.map(([id, nome]) => [nome, () => FN[id](d.mudanca, igual, titulo, true)]) })));
     return { resumo: lidoResumo, fazer: lidoFazer, itens: lidoItens, numeros: lidoNumeros }[estado.abaLido](d.mudanca, igual, titulo);
   }
   // ---------- quero exatamente isto ----------
@@ -2613,8 +2646,11 @@
     };
     texto.addEventListener('input', avaliar);
     texto.addEventListener('focus', () => texto.select()); // o próximo Ctrl+V troca o item anterior
-    quadroValor = h('div', {}, painelDrops(), h('section', { class: 'painel peca valor' }, h('h2', {}, 'Quanto vale meu item'),
-      h('p', {}, 'No jogo, em inglês ou português: mouse em cima do item e Ctrl+C. Depois volte aqui e cole.'), texto, saida));
+    quadroValor = h('div', {},
+      h('section', { class: 'painel peca valor' }, h('h1', {}, 'Quanto vale meu item'),
+        h('p', {}, 'No jogo, em inglês ou português: passe o mouse em cima do item e aperte Ctrl+C. Depois volte aqui e cole.'), texto, saida),
+      h('details', { class: 'painel drops-caixa' }, h('summary', {}, 'Enquanto você joga: filtro de drops e janelinha (opcional)'), painelDrops())
+    );
     carregarValor().catch(() => { /* tenta de novo ao colar */ });
     return quadroValor;
   }
@@ -2643,21 +2679,44 @@
     return out;
   }
   // ---------- desenho principal ----------
-  function irPara(aba) { estado.aba = aba; desenhar(); window.scrollTo({ top: $('abas').offsetTop - 8, behavior: 'smooth' }); }
+  function ligarSetasAbas(container, btns) {
+    container.onkeydown = e => {
+      const i = btns.indexOf(document.activeElement);
+      if (i < 0) return;
+      let prox = -1;
+      if (e.key === 'ArrowRight') prox = (i + 1) % btns.length;
+      else if (e.key === 'ArrowLeft') prox = (i - 1 + btns.length) % btns.length;
+      else if (e.key === 'Home') prox = 0;
+      else if (e.key === 'End') prox = btns.length - 1;
+      if (prox >= 0) { e.preventDefault(); btns[prox].click(); const novos = [...container.querySelectorAll('[role=tab]')]; if (novos[prox]) novos[prox].focus(); }
+    };
+  }
+  function irPara(aba, focar) {
+    estado.aba = aba; desenhar();
+    if (focar) { const ativo = $('abas').querySelector('[aria-selected=true]'); if (ativo) ativo.focus(); }
+    else window.scrollTo({ top: $('abas').offsetTop - 8, behavior: 'smooth' });
+  }
   function desenhar() {
-    if (estado.modo === 'valor') { $('abas').replaceChildren(); $('estilo').replaceChildren(); $('conteudo').replaceChildren(telaValor()); rodape(); return; }
+    if (!estado.modo) { $('abas').replaceChildren(); $('abas-acoes').replaceChildren(); $('estilo').replaceChildren(); $('conteudo').replaceChildren(); rodape(); return; }
+    if (estado.modo === 'valor') { $('abas').replaceChildren(); $('abas-acoes').replaceChildren(); $('estilo').replaceChildren(); $('conteudo').replaceChildren(telaValor()); rodape(); return; }
     if (estado.modo !== 'zero') { desenharLido(); return; }
     $('estilo').replaceChildren();
     garantirBuild();
     const guia = guiaAtual(), p = perfil();
     const acD = guia ? analiseConjuntos(guia, p) : null;
-    const abasVisiveis = ABAS.filter(([id]) => guia && (id !== 'conjuntos' || (acD && acD.alternativaVence)) && (id !== 'calculo' || (guia && guia.calculo)) && (id !== 'explica' || guia.explica) && (id !== 'escudeiro' || guia.ascensao === 'Knight') && (id !== 'set2' || (guia && guia.conjunto2)) && (id !== 'endgame' || (guia && guia.endgame)));
+    const abasDisponiveis = ABAS.filter(([id]) => guia && (id !== 'conjuntos' || (acD && acD.alternativaVence)) && (id !== 'calculo' || (guia && guia.calculo)) && (id !== 'explica' || guia.explica) && (id !== 'escudeiro' || guia.ascensao === 'Knight') && (id !== 'set2' || (guia && guia.conjunto2)) && (id !== 'endgame' || (guia && guia.endgame)));
+    const abasVisiveis = estado.avancado ? abasDisponiveis : abasDisponiveis.filter(([id]) => ABAS_INICIANTE.has(id));
     if (guia && !abasVisiveis.some(([id]) => id === estado.aba)) estado.aba = 'agora';
     let n = 0;
     if (guia) n = achadosDoGuia(guia, p).filter(a => a.faseIdx === faseDoNivel(guia, p.nivel) && (a.nivel === 'erro' || a.nivel === 'aviso')).length;
-    $('abas').replaceChildren(...abasVisiveis.map(([id, nome]) => h('button', { role: 'tab', 'aria-selected': estado.aba === id ? 'true' : 'false', onclick: () => irPara(id) }, nome, id === 'conflitos' && n ? h('span', { class: 'conta' }, n) : null)),
+    const btns = abasVisiveis.map(([id, nome]) => h('button', { role: 'tab', 'aria-selected': estado.aba === id ? 'true' : 'false', tabindex: estado.aba === id ? '0' : '-1', onclick: e => irPara(id, e.detail === 0) }, nome, id === 'conflitos' && n ? h('span', { class: 'conta' }, n) : null));
+    ligarSetasAbas($('abas'), btns);
+    $('abas').replaceChildren(...btns);
+    $('abas-acoes').replaceChildren(
+      guia && abasDisponiveis.length > abasVisiveis.length || estado.avancado ? h('button', { type: 'button', class: 'btn-modo-abas', onclick: () => { estado.avancado = !estado.avancado; desenhar(); } }, estado.avancado ? 'Modo iniciante (3 abas)' : `Ver todas as abas (${abasDisponiveis.length})`) : null,
       guia ? botaoPdf(() => ({ titulo: [`${guia.classe} ${guia.ascensao}`, guia.gema, (OPC.armas[p.arma || guia.armaId] || {}).nome].filter(Boolean).join(' · '),
-        abas: abasVisiveis.map(([id, nome]) => [nome, () => ({ agora: abaAgora, explica: abaExplica, escudeiro: abaEscudeiro, passos: abaPassos, arvore: abaArvore, conjuntos: abaConjuntos, equip: abaEquip, endgame: abaEndgame, set2: abaSet2, conflitos: abaConflitos, calculo: abaCalculo }[id](guia, p))]) })) : '');
+        abas: abasDisponiveis.map(([id, nome]) => [nome, () => ({ agora: abaAgora, explica: abaExplica, escudeiro: abaEscudeiro, passos: abaPassos, arvore: abaArvore, conjuntos: abaConjuntos, equip: abaEquip, endgame: abaEndgame, set2: abaSet2, conflitos: abaConflitos, calculo: abaCalculo }[id](guia, p))]) })) : null
+    );
     let corpo;
     try {
       corpo = !guia ? (p.arma ? telaCalculo() : semGuia()) : { agora: abaAgora, explica: abaExplica, escudeiro: abaEscudeiro, passos: abaPassos, arvore: abaArvore, conjuntos: abaConjuntos, equip: abaEquip, endgame: abaEndgame, set2: abaSet2, conflitos: abaConflitos, calculo: abaCalculo }[estado.aba](guia, p);
@@ -2667,11 +2726,12 @@
   }
   function telaErro(err) {
     console.error(err);
-    return [h('section', { class: 'painel' }, h('h2', {}, 'Algo deu errado ao montar esta tela'), h('p', {}, String(err && err.message || err)), h('button', { onclick: restaurar }, 'Restaurar padrão'))];
+    return [h('section', { class: 'painel' }, h('h2', {}, 'Algo deu errado ao montar esta tela'), h('p', {}, String(err && err.message || err)),
+      h('div', { class: 'acoes-calculo' }, h('button', { type: 'button', class: 'principal', onclick: () => { estado.aba = 'agora'; estado.abaLido = 'resumo'; desenhar(); } }, 'Voltar para o início da build'), ' ', h('button', { type: 'button', onclick: restaurar }, 'Apagar dados salvos')))];
   }
   function desenharLido() {
     let corpo = [];
-    $('abas').replaceChildren(); $('estilo').replaceChildren();
+    $('abas').replaceChildren(); $('abas-acoes').replaceChildren(); $('estilo').replaceChildren();
     try { if (meu) { montarEstilo(); corpo = telaLida(); } } catch (err) { corpo = telaErro(err); }
     $('conteudo').replaceChildren(...[corpo].flat(Infinity).filter(Boolean));
     rodape();

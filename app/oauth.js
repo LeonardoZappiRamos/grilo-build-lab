@@ -22,6 +22,7 @@
   let selecionado = '';
   try { selecionado = localStorage.getItem(CHAVE_CHAR) || ''; } catch { /* sem storage */ }
   let mostrarConfig = false;
+  let painelVisivel = false;
   let carregando = false;
   let mensagem = null; // { tipo: 'ok'|'erro'|'info', texto: string }
 
@@ -191,19 +192,29 @@
     if (fim.nivel !== ini.nivel) partes.push(`Nível ${ini.nivel} → ${fim.nivel}`);
     if (ini.dps > 0 && fim.dps > 0) {
       const pct = Math.round(((fim.dps - ini.dps) / ini.dps) * 100);
-      partes.push(`DPS ${fmt(ini.dps)} → ${fmt(fim.dps)} (${pct >= 0 ? '+' : ''}${pct}%)`);
+      partes.push(`Dano/s ${fmt(ini.dps)} → ${fmt(fim.dps)} (${pct >= 0 ? '+' : ''}${pct}%)`);
     }
     if (ini.ehp > 0 && fim.ehp > 0) {
       const pct = Math.round(((fim.ehp - ini.ehp) / ini.ehp) * 100);
-      partes.push(`EHP ${fmt(ini.ehp)} → ${fmt(fim.ehp)} (${pct >= 0 ? '+' : ''}${pct}%)`);
+      partes.push(`Vida efetiva ${fmt(ini.ehp)} → ${fmt(fim.ehp)} (${pct >= 0 ? '+' : ''}${pct}%)`);
     }
     return partes.length ? `Progressão: ${partes.join(' · ')}` : null;
   }
 
   function desenhar() {
     const box = $('conta-poe');
+    const btnTopo = $('btn-conta-poe');
+    if (btnTopo) {
+      const pode = location.protocol !== 'file:' && !!oauthEstado;
+      btnTopo.hidden = !pode;
+      if (pode) {
+        btnTopo.textContent = oauthEstado.autenticado ? `Conta: ${(oauthEstado.conta && oauthEstado.conta.name) || 'Conectada'}` : 'Conta PoE 2';
+        btnTopo.setAttribute('aria-expanded', (oauthEstado.autenticado || painelVisivel) ? 'true' : 'false');
+        btnTopo.onclick = () => { painelVisivel = !painelVisivel; desenhar(); };
+      }
+    }
     if (!box) return;
-    if (location.protocol === 'file:' || !oauthEstado) { box.hidden = true; return; }
+    if (location.protocol === 'file:' || !oauthEstado || (!oauthEstado.autenticado && !painelVisivel && !mostrarConfig)) { box.hidden = true; return; }
     box.hidden = false;
 
     const acoes = [];
@@ -211,7 +222,8 @@
       if (oauthEstado.configurado) {
         acoes.push(el('a', { class: 'btn principal', href: '/api/oauth/entrar' }, 'Entrar com Path of Exile 2'));
       }
-      acoes.push(el('button', { type: 'button', onclick: () => { mostrarConfig = !mostrarConfig; desenhar(); } }, oauthEstado.configurado ? 'Configurar OAuth' : 'Conectar Path of Exile 2 (OAuth)'));
+      acoes.push(el('button', { type: 'button', onclick: () => { mostrarConfig = !mostrarConfig; desenhar(); } }, oauthEstado.configurado ? 'Configurar conexão' : 'Configurar conexão (OAuth)'));
+      acoes.push(el('button', { type: 'button', class: 'miudo', onclick: () => { painelVisivel = false; mostrarConfig = false; desenhar(); } }, 'Fechar'));
     } else {
       acoes.push(el('button', { type: 'button', disabled: carregando, onclick: async () => { carregando = true; desenhar(); await carregarPersonagens(); carregando = false; desenhar(); } }, 'Atualizar lista'));
       acoes.push(el('button', { type: 'button', disabled: carregando, onclick: sair }, 'Sair'));
@@ -220,9 +232,9 @@
     const filhos = [
       el('div', { class: 'conta-poe-topo' },
         el('div', {},
-          el('span', { class: 'titulo' }, oauthEstado.autenticado ? `Conta PoE 2: ${(oauthEstado.conta && oauthEstado.conta.name) || 'Conectada'}` : 'Path of Exile 2 · OAuth'),
+          el('span', { class: 'titulo' }, oauthEstado.autenticado ? `Conta PoE 2: ${(oauthEstado.conta && oauthEstado.conta.name) || 'Conectada'}` : 'Conta do Path of Exile 2'),
           ' ',
-          el('small', {}, oauthEstado.autenticado ? `${personagens.length} ${personagens.length === 1 ? 'personagem' : 'personagens'} · 1 build vinculada por personagem` : 'Conecte sua conta para sincronizar personagens e acompanhar sua progressão.')
+          el('small', {}, oauthEstado.autenticado ? `${personagens.length} ${personagens.length === 1 ? 'personagem' : 'personagens'} · 1 build vinculada por personagem` : 'Opcional: conecte sua conta para sincronizar personagens direto do jogo.')
         ),
         el('div', { class: 'conta-poe-acoes' }, acoes)
       )
@@ -234,14 +246,17 @@
     }
 
     if (!oauthEstado.autenticado && mostrarConfig) {
-      filhos.push(el('form', { class: 'conta-poe-cfg', onsubmit: salvarConfig },
-        el('label', {}, 'Client ID (GGG Developer)', el('input', { name: 'clientId', required: true, value: oauthEstado.clientId || '', placeholder: 'seu-client-id' })),
-        el('label', {}, 'Client Secret (opcional se usar PKCE)', el('input', { name: 'clientSecret', type: 'password', value: '', placeholder: oauthEstado.temSecret ? '(já configurado)' : 'deixe vazio para cliente público PKCE' })),
-        el('label', {}, 'Redirect URI cadastrada na GGG', el('input', { name: 'redirectUri', value: oauthEstado.redirectUri || `${location.origin}/api/oauth/callback` })),
-        el('label', {}, 'User-Agent (contato)', el('input', { name: 'userAgent', value: oauthEstado.userAgent || '' })),
-        el('div', { class: 'conta-poe-acoes' },
-          el('button', { type: 'submit', class: 'principal', disabled: carregando }, 'Salvar OAuth'),
-          el('button', { type: 'button', onclick: () => { mostrarConfig = false; desenhar(); } }, 'Cancelar')
+      filhos.push(el('details', { class: 'oauth-avancado', open: !oauthEstado.configurado },
+        el('summary', {}, 'Configuração de desenvolvedor (OAuth / GGG)'),
+        el('form', { class: 'conta-poe-cfg', onsubmit: salvarConfig },
+          el('label', {}, 'Client ID (GGG Developer)', el('input', { name: 'clientId', required: true, value: oauthEstado.clientId || '', placeholder: 'seu-client-id' })),
+          el('label', {}, 'Client Secret (opcional se usar PKCE)', el('input', { name: 'clientSecret', type: 'password', value: '', placeholder: oauthEstado.temSecret ? '(já configurado)' : 'deixe vazio para cliente público PKCE' })),
+          el('label', {}, 'Redirect URI cadastrada na GGG', el('input', { name: 'redirectUri', value: oauthEstado.redirectUri || `${location.origin}/api/oauth/callback` })),
+          el('label', {}, 'User-Agent (contato)', el('input', { name: 'userAgent', value: oauthEstado.userAgent || '' })),
+          el('div', { class: 'conta-poe-acoes' },
+            el('button', { type: 'submit', class: 'principal', disabled: carregando }, 'Salvar OAuth'),
+            el('button', { type: 'button', onclick: () => { mostrarConfig = false; desenhar(); } }, 'Cancelar')
+          )
         )
       ));
     }
@@ -269,7 +284,7 @@
         const prog = resumoProgressao(v);
         filhos.push(el('div', { class: 'conta-poe-vinculo' },
           el('div', {},
-            el('div', {}, el('span', { class: 'etiqueta e-ok' }, 'Build vinculada'), ' ', el('b', {}, v.titulo || `${v.classe} ${v.ascensao}`), ` · Nível ${v.nivel}${v.dps ? ` · ${fmt(v.dps)} DPS` : ''}${v.ehp ? ` · ${fmt(v.ehp)} EHP` : ''}`),
+            el('div', {}, el('span', { class: 'etiqueta e-ok' }, 'Build vinculada'), ' ', el('b', {}, v.titulo || `${v.classe} ${v.ascensao}`), ` · Nível ${v.nivel}${v.dps ? ` · ${fmt(v.dps)} Dano/s` : ''}${v.ehp ? ` · ${fmt(v.ehp)} Vida efetiva` : ''}`),
             prog ? el('div', { class: 'conta-poe-prog' }, prog) : null
           ),
           el('div', { class: 'conta-poe-acoes' },
